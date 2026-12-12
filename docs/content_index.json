@@ -15540,7 +15540,7 @@
     },
     {
       "word_id": "word_top625_reporter",
-      "hebrew": "כָּתַב",
+      "hebrew": "כַּתָּב",
       "ukrainian": "репортер",
       "transcription": "katav"
     },
@@ -15632,7 +15632,7 @@
       "word_id": "word_top625_murderer",
       "hebrew": "רוֹצֵחַ",
       "ukrainian": "вбивця",
-      "transcription": "rotzecha"
+      "transcription": "rotzeach"
     },
     {
       "word_id": "word_top625_prison",
@@ -15708,9 +15708,9 @@
     },
     {
       "word_id": "word_top625_chicken",
-      "hebrew": "בָּשָׂר עוֹף",
+      "hebrew": "בְּשַׂר עוֹף",
       "ukrainian": "курятина",
-      "transcription": "basar of"
+      "transcription": "besar of"
     },
     {
       "word_id": "word_top625_pork",
@@ -15978,9 +15978,9 @@
     },
     {
       "word_id": "word_top625_bottom",
-      "hebrew": "תחתית",
+      "hebrew": "תַּחְתִּית",
       "ukrainian": "низ; нижня частина",
-      "transcription": "tchtyt"
+      "transcription": "tachtit"
     },
     {
       "word_id": "word_top625_side",
@@ -16255,7 +16255,7 @@
     {
       "word_id": "word_top625_cool",
       "hebrew": "פּוֹשֵׁר",
-      "ukrainian": "прохолодний",
+      "ukrainian": "ледь теплий",
       "transcription": "posher"
     },
     {
@@ -16284,9 +16284,9 @@
     },
     {
       "word_id": "word_top625_mean",
-      "hebrew": "רֶשַׁע",
+      "hebrew": "רָשָׁע",
       "ukrainian": "злий; підлий",
-      "transcription": "resha"
+      "transcription": "rasha"
     },
     {
       "word_id": "word_top625_thin_person",
@@ -16298,7 +16298,7 @@
       "word_id": "word_top625_flat",
       "hebrew": "שָׁטוּחַ",
       "ukrainian": "плоский",
-      "transcription": "shatucha"
+      "transcription": "shatuach"
     },
     {
       "word_id": "word_top625_curved",
@@ -16386,9 +16386,9 @@
     },
     {
       "word_id": "word_top625_we",
-      "hebrew": "אָנְחוּ",
+      "hebrew": "אֲנַחְנוּ",
       "ukrainian": "ми",
-      "transcription": "anechu"
+      "transcription": "anachnu"
     },
     {
       "word_id": "word_top625_you_plural_m",
@@ -16938,9 +16938,9 @@
     },
     {
       "word_id": "word_top625_111",
-      "hebrew": "מֵאָה וְאַחַד עֶשְׂרֵה",
+      "hebrew": "מֵאָה וְאַחַת עֶשְׂרֵה",
       "ukrainian": "сто одинадцять",
-      "transcription": "meah veachad esere"
+      "transcription": "meah veachat esere"
     },
     {
       "word_id": "word_top625_1_000",

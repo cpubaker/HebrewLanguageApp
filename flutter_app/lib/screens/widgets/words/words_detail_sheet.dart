@@ -98,13 +98,6 @@ void _showWordDetailsSheet({
                         ),
                       ],
                     ),
-                    const SizedBox(height: 14),
-                    Text(
-                      'ID: ${detailWord.wordId}',
-                      style: theme.textTheme.bodyMedium?.copyWith(
-                        color: tokens.secondaryText,
-                      ),
-                    ),
                     const SizedBox(height: 18),
                     _WordContextsSection(
                       contexts: detailWord.contexts,

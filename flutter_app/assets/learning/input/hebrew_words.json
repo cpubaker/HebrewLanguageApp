@@ -10425,7 +10425,7 @@
     },
     {
         "word_id": "word_top625_reporter",
-        "hebrew": "כָּתַב",
+        "hebrew": "כַּתָּב",
         "english": "reporter",
         "ukrainian": "репортер",
         "transcription": "katav",
@@ -10548,7 +10548,7 @@
         "hebrew": "רוֹצֵחַ",
         "english": "murderer",
         "ukrainian": "вбивця",
-        "transcription": "rotzecha",
+        "transcription": "rotzeach",
         "audio_file": "words/word_top625_murderer.mp3"
     },
     {
@@ -10649,10 +10649,10 @@
     },
     {
         "word_id": "word_top625_chicken",
-        "hebrew": "בָּשָׂר עוֹף",
+        "hebrew": "בְּשַׂר עוֹף",
         "english": "chicken",
         "ukrainian": "курятина",
-        "transcription": "basar of",
+        "transcription": "besar of",
         "audio_file": "words/word_top625_chicken.mp3"
     },
     {
@@ -11009,10 +11009,10 @@
     },
     {
         "word_id": "word_top625_bottom",
-        "hebrew": "תחתית",
+        "hebrew": "תַּחְתִּית",
         "english": "bottom",
         "ukrainian": "низ; нижня частина",
-        "transcription": "tchtyt",
+        "transcription": "tachtit",
         "audio_file": "words/word_top625_bottom.mp3"
     },
     {
@@ -11378,8 +11378,8 @@
     {
         "word_id": "word_top625_cool",
         "hebrew": "פּוֹשֵׁר",
-        "english": "cool",
-        "ukrainian": "прохолодний",
+        "english": "lukewarm",
+        "ukrainian": "ледь теплий",
         "transcription": "posher",
         "audio_file": "words/word_top625_cool.mp3"
     },
@@ -11417,10 +11417,10 @@
     },
     {
         "word_id": "word_top625_mean",
-        "hebrew": "רֶשַׁע",
+        "hebrew": "רָשָׁע",
         "english": "mean",
         "ukrainian": "злий; підлий",
-        "transcription": "resha",
+        "transcription": "rasha",
         "audio_file": "words/word_top625_mean.mp3"
     },
     {
@@ -11436,7 +11436,7 @@
         "hebrew": "שָׁטוּחַ",
         "english": "flat",
         "ukrainian": "плоский",
-        "transcription": "shatucha",
+        "transcription": "shatuach",
         "audio_file": "words/word_top625_flat.mp3"
     },
     {
@@ -11553,10 +11553,10 @@
     },
     {
         "word_id": "word_top625_we",
-        "hebrew": "אָנְחוּ",
+        "hebrew": "אֲנַחְנוּ",
         "english": "we",
         "ukrainian": "ми",
-        "transcription": "anechu",
+        "transcription": "anachnu",
         "audio_file": "words/word_top625_we.mp3"
     },
     {
@@ -12289,10 +12289,10 @@
     },
     {
         "word_id": "word_top625_111",
-        "hebrew": "מֵאָה וְאַחַד עֶשְׂרֵה",
+        "hebrew": "מֵאָה וְאַחַת עֶשְׂרֵה",
         "english": "111",
         "ukrainian": "сто одинадцять",
-        "transcription": "meah veachad esere",
+        "transcription": "meah veachat esere",
         "audio_file": "words/word_top625_111.mp3"
     },
     {

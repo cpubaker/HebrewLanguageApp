@@ -97,7 +97,7 @@ void main() {
 
     expect(find.text('Вимова'), findsNothing);
     expect(find.text('чоловік'), findsWidgets);
-    expect(find.text('ID: word_man'), findsOneWidget);
+    expect(find.text('Контексти'), findsOneWidget);
   });
 
   testWidgets('word details sheet expands for context-heavy entries', (
@@ -178,7 +178,7 @@ void main() {
     await tester.tap(find.text('Вчу'));
     await tester.pumpAndSettle();
 
-    expect(find.text('ID: word_man'), findsNothing);
+    expect(find.text('Контексти'), findsNothing);
     expect(changedWord!.lastCorrect, isNotNull);
     expect(changedWord!.lastReviewedAt, isNotNull);
     expect(changedWord!.lastReviewCorrect, isTrue);
@@ -188,7 +188,7 @@ void main() {
     await tester.tap(find.text('Знаю'));
     await tester.pumpAndSettle();
 
-    expect(find.text('ID: word_man'), findsNothing);
+    expect(find.text('Контексти'), findsNothing);
     expect(changedWord!.lastCorrect, isNull);
     expect(changedWord!.lastReviewedAt, isNull);
     expect(changedWord!.lastReviewCorrect, isNull);
@@ -222,7 +222,7 @@ void main() {
     expect(changedWord!.lastCorrect, isNull);
     expect(changedWord!.lastReviewedAt, isNull);
     expect(changedWord!.lastReviewCorrect, isNull);
-    expect(find.text('ID: word_man'), findsNothing);
+    expect(find.text('Контексти'), findsNothing);
     expect(find.text('Не знаю'), findsOneWidget);
     expect(find.text('Нові · 1'), findsOneWidget);
   });
