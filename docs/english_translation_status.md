@@ -43,7 +43,7 @@ Status: `todo`, `doing`, `done`.
 | A2 | Context sentences read `translation_en` and follow locale (code only; content is batch B) | done |
 | A3 | AI services send `target_language` from locale; backend prompts and parsing language-neutral (`backend/ai_api/openai_client.py`, `content.py`) | done |
 | A4 | Validation: coverage report for `localized/en`, no Cyrillic in English files (`scripts/validate.ps1 content`) | done |
-| A5 | Guide metadata: English title for `01_intro_alphabet.md`, English aliases for search | todo |
+| A5 | Guide metadata: English title for `01_intro_alphabet.md`, English aliases for search | done |
 | A6 | Register new `localized/en/reading/<level>/` and `localized/en/verbs/` folders in `pubspec.yaml` as they appear (enforced by `tests/test_localization.py`) | ongoing |
 | A7 | Retranslate condensed guide lessons 42-46 in full (English has 3-9 sections vs 9-15 in the source); then drop them from `CONDENSED_LESSONS` in `tests/test_localization.py` | todo |
 
@@ -105,3 +105,8 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: A4 done. Found guide lessons 42-46 condensed in English, added
   as A7; they are the only allowed exceptions in the structure checks.
   Next: B1 (or A7).
+- 2026-12-13: A5 done. `guide_metadata.json` lessons have `aliases_en` (merged
+  with Ukrainian aliases for search and topic links) and `title_en` where a
+  `title` exists; the guide list uses it before the document loads. Also put
+  English titles of guide 76-79 into sentence case like the rest.
+  Next: A7.

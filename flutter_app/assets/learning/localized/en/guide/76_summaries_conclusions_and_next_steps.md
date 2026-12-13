@@ -1,4 +1,4 @@
-# Summaries, Conclusions, and Next Steps
+# Summaries, conclusions, and next steps
 
 At this level, it is important not only to discuss a topic but also to bring a conversation into a clear shape: summarise the main points, state a conclusion, and agree on the next step. This is useful in correspondence, work conversations, and calm argumentation alike. The patterns **לְסִכּוּם**, **בְּקִצּוּר**, **בְּסוֹפוֹ שֶׁל דָּבָר**, **הַמַּסְקָנָה הִיא שֶׁ...**, **הַשָּׁלָב הַבָּא הוּא...**, and **בֵּינְתַיִם...** are especially helpful here.
 

@@ -125,6 +125,21 @@ class EnglishLocalizationTests(unittest.TestCase):
 
         self.assertEqual(problems, [], "Cyrillic text in English data fields")
 
+    def test_guide_metadata_has_english_aliases(self):
+        metadata = json.loads(read_text(INPUT_ROOT / "guide_metadata.json"))
+        problems = []
+        for filename, lesson in metadata["lessons"].items():
+            aliases = lesson.get("aliases_en") or []
+            if not aliases:
+                problems.append(f"{filename}: no aliases_en")
+            for value in [*aliases, lesson.get("title_en", "")]:
+                if cyrillic_lines(str(value)):
+                    problems.append(f"{filename}: Cyrillic in {value}")
+            if lesson.get("title") and not lesson.get("title_en"):
+                problems.append(f"{filename}: title without title_en")
+
+        self.assertEqual(problems, [], "English guide metadata")
+
     def test_data_coverage_counts_are_consistent(self):
         for row in data_coverage():
             self.assertLessEqual(row.done, row.total, row.area)
