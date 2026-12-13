@@ -72,7 +72,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (56 lessons left)
+### C. Reading (33 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -87,7 +87,7 @@ then the next levels in the same steps.
 | pre-intermediate | 100 | 100 |
 | intermediate | 100 | 100 |
 | upper-intermediate | 100 | 100 |
-| advanced | 46 | 100 |
+| advanced | 69 | 100 |
 | proficient | 0 | 2 |
 
 ### D. Verbs (534 lessons)
@@ -193,3 +193,6 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: C13 done (advanced 24-46, 46/100). Fixed Ukrainian glosses:
   `тихе спільне` to `тиха спільність` (37), `простий мил` to `просте мило` (44).
   Next: C14 (advanced 47-69).
+- 2026-12-13: C14 done (advanced 47-69, 69/100). Fixed Ukrainian glosses: the
+  Latin `i` in `гріти` (60) and `дерев'яна сарайка` to `дерев'яний сарай` (51).
+  Next: C15 (advanced 70-100 and proficient 1-2).
