@@ -236,4 +236,9 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
   translation plan are complete. Fixed Ukrainian titles: 494 `Забезпечувати
   виконання` (was `Запроваджувати примус`), 534 `Приймати душ` (was `Митися душем`).
   Open: listen to `drill.mp3` and `abandon.mp3`; decide on duplicate verbs 361/158
-  and 370/116.
+  and 370/116 (resolved below).
+- 2026-12-13: Replaced the duplicate verbs (decision: keep the IDs, conjugate a
+  new verb): 361 `swap` now conjugates לְהִתְחַלֵּף (`Мінятися; чергуватися`,
+  "To swap; to take turns"), 370 `count_numbers` now conjugates לִמְנוֹת
+  (`Лічити; налічувати`, "To count; to number"). Their audio `swap.mp3` and
+  `count_numbers.mp3` needs re-recording.
