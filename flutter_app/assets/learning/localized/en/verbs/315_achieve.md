@@ -1,0 +1,43 @@
+# To achieve; to obtain
+
+## Infinitive
+
+- לְהַשִּׂיג (lehasíg)
+
+## Present tense
+
+- masculine singular: מַשִּׂיג (masíg)
+- feminine singular: מַשִּׂיגָה (masigá)
+- masculine plural: מַשִּׂיגִים (masigím)
+- feminine plural: מַשִּׂיגוֹת (masigót)
+
+## Past tense
+
+- I (m.): הִשַּׂגְתִּי (hiságti)
+- I (f.): הִשַּׂגְתִּי (hiságti)
+- you (m. sg.): הִשַּׂגְתָּ (hiságta)
+- you (f. sg.): הִשַּׂגְתְּ (hiságt)
+- he: הִשִּׂיג (hisíg)
+- she: הִשִּׂיגָה (hisigá)
+- we: הִשַּׂגְנוּ (hiságnu)
+- you (m./mixed pl.): הִשַּׂגְתֶּם (hisagtém)
+- you (f. pl.): הִשַּׂגְתֶּן (hisagtén)
+- they: הִשִּׂיגוּ (hisigú)
+
+## Future tense
+
+- I: אַשִּׂיג (asíg)
+- you (m. sg.): תַּשִּׂיג (tasíg)
+- you (f. sg.): תַּשִּׂיגִי (tasigí)
+- he: יַשִּׂיג (yasíg)
+- she: תַּשִּׂיג (tasíg)
+- we: נַשִּׂיג (nasíg)
+- you (m./mixed pl.): תַּשִּׂיגוּ (tasigú)
+- you (f. pl.): תַּשֵּׂגְנָה (taségna)
+- they: יַשִּׂיגוּ (yasigú)
+
+## Imperative
+
+- (you, m. sg.): הַשֵּׂג (haség)
+- (you, f. sg.): הַשִּׂיגִי (hasigí)
+- (you, pl.): הַשִּׂיגוּ (hasigú)

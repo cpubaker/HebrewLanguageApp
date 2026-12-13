@@ -1,0 +1,43 @@
+# To slice
+
+## Infinitive
+
+- לִפְרוֹס (lifrós)
+
+## Present tense
+
+- masculine singular: פּוֹרֵס (porés)
+- feminine singular: פּוֹרֶסֶת (poréset)
+- masculine plural: פּוֹרְסִים (porsím)
+- feminine plural: פּוֹרְסוֹת (porsót)
+
+## Past tense
+
+- I (m.): פָּרַסְתִּי (parasti)
+- I (f.): פָּרַסְתִּי (parasti)
+- you (m. sg.): פָּרַסְתָּ (parasta)
+- you (f. sg.): פָּרַסְתְּ (parast)
+- he: פָּרַס (parás)
+- she: פָּרְסָה (parsá)
+- we: פָּרַסְנוּ (parasnu)
+- you (m./mixed pl.): פְּרַסְתֶּם (prastém)
+- you (f. pl.): פְּרַסְתֶּן (prastén)
+- they: פָּרְסוּ (parsú)
+
+## Future tense
+
+- I: אֶפְרֹס (efrós)
+- you (m. sg.): תִּפְרֹס (tifrós)
+- you (f. sg.): תִּפְרְסִי (tifresí)
+- he: יִפְרֹס (yifrós)
+- she: תִּפְרֹס (tifrós)
+- we: נִפְרֹס (nifrós)
+- you (m./mixed pl.): תִּפְרְסוּ (tifresú)
+- you (f. pl.): תִּפְרֹסְנָה (tifrósna)
+- they: יִפְרְסוּ (yifresú)
+
+## Imperative
+
+- (you, m. sg.): פְּרֹס (prós)
+- (you, f. sg.): פִּרְסִי (pirsí)
+- (you, pl.): פִּרְסוּ (pirsú)

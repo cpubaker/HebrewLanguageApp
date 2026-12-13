@@ -1,0 +1,43 @@
+# To unpack; to unload
+
+## Infinitive
+
+- לִפְרוֹק (lifrók)
+
+## Present tense
+
+- masculine singular: פּוֹרֵק (porék)
+- feminine singular: פּוֹרֶקֶת (poréket)
+- masculine plural: פּוֹרְקִים (porkím)
+- feminine plural: פּוֹרְקוֹת (porkót)
+
+## Past tense
+
+- I (m.): פָּרַקְתִּי (parakti)
+- I (f.): פָּרַקְתִּי (parakti)
+- you (m. sg.): פָּרַקְתָּ (parakta)
+- you (f. sg.): פָּרַקְתְּ (parakt)
+- he: פָּרַק (parák)
+- she: פָּרְקָה (parká)
+- we: פָּרַקְנוּ (paraknu)
+- you (m./mixed pl.): פְּרַקְתֶּם (praktém)
+- you (f. pl.): פְּרַקְתֶּן (praktén)
+- they: פָּרְקוּ (parkú)
+
+## Future tense
+
+- I: אֶפְרֹק (efrók)
+- you (m. sg.): תִּפְרֹק (tifrók)
+- you (f. sg.): תִּפְרְקִי (tifrekí)
+- he: יִפְרֹק (yifrók)
+- she: תִּפְרֹק (tifrók)
+- we: נִפְרֹק (nifrók)
+- you (m./mixed pl.): תִּפְרְקוּ (tifrekú)
+- you (f. pl.): תִּפְרֹקְנָה (tifrókna)
+- they: יִפְרְקוּ (yifrekú)
+
+## Imperative
+
+- (you, m. sg.): פְּרֹק (prók)
+- (you, f. sg.): פִּרְקִי (pirkí)
+- (you, pl.): פִּרְקוּ (pirkú)

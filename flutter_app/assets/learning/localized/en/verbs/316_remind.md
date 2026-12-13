@@ -1,0 +1,43 @@
+# To remind
+
+## Infinitive
+
+- לְהַזְכִּיר (lehazkír)
+
+## Present tense
+
+- masculine singular: מַזְכִּיר (mazkír)
+- feminine singular: מַזְכִּירָה (mazkirá)
+- masculine plural: מַזְכִּירִים (mazkirím)
+- feminine plural: מַזְכִּירוֹת (mazkirót)
+
+## Past tense
+
+- I (m.): הִזְכַּרְתִּי (hizkárti)
+- I (f.): הִזְכַּרְתִּי (hizkárti)
+- you (m. sg.): הִזְכַּרְתָּ (hizkárta)
+- you (f. sg.): הִזְכַּרְתְּ (hizkárt)
+- he: הִזְכִּיר (hizkír)
+- she: הִזְכִּירָה (hizkirá)
+- we: הִזְכַּרְנוּ (hizkárnu)
+- you (m./mixed pl.): הִזְכַּרְתֶּם (hizkartém)
+- you (f. pl.): הִזְכַּרְתֶּן (hizkartén)
+- they: הִזְכִּירוּ (hizkirú)
+
+## Future tense
+
+- I: אַזְכִּיר (azkír)
+- you (m. sg.): תַּזְכִּיר (tazkír)
+- you (f. sg.): תַּזְכִּירִי (tazkirí)
+- he: יַזְכִּיר (yazkír)
+- she: תַּזְכִּיר (tazkír)
+- we: נַזְכִּיר (nazkír)
+- you (m./mixed pl.): תַּזְכִּירוּ (tazkirú)
+- you (f. pl.): תַּזְכֵּרְנָה (tazkérna)
+- they: יַזְכִּירוּ (yazkirú)
+
+## Imperative
+
+- (you, m. sg.): הַזְכֵּר (hazkér)
+- (you, f. sg.): הַזְכִּירִי (hazkirí)
+- (you, pl.): הַזְכִּירוּ (hazkirú)

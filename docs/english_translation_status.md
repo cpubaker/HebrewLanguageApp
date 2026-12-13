@@ -107,7 +107,7 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 | D1 | 1-50 (pilot) | done |
 | D2 | 51-150 | done |
 | D3 | 151-250 | done |
-| D4 | 251-350 | todo |
+| D4 | 251-350 | done except 293, 301 |
 | D5 | 351-450 | todo |
 | D6 | 451-534 | todo |
 
@@ -221,3 +221,7 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 - 2026-12-13: D2 done (verbs 51-150, 150/534). Next: D3 (151-250).
 - 2026-12-13: D3 done (verbs 151-250, 250/534). Fixed the Ukrainian title of 237
   (`вишивати гачком` to `в'язати гачком`). Next: D4 (251-350).
+- 2026-12-13: D4 done (verbs 251-350 except 293 and 301, 348/534). Held back:
+  293 `drill` is titled `Свердлити` but conjugates לְקַדֵּד (to encode);
+  301 `abandon` conjugates לִפְחֹד (to be afraid), close to 108 `fear`. Both have
+  audio named after the slug; waiting for a decision. Next: D5 (351-450).
