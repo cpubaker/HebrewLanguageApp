@@ -1,0 +1,43 @@
+# To offer
+
+## Infinitive
+
+- לְהַצִּיעַ (lehatsía)
+
+## Present tense
+
+- masculine singular: מַצִּיעַ (matsía)
+- feminine singular: מַצִּיעָה (matsiá)
+- masculine plural: מַצִּיעִים (matsiím)
+- feminine plural: מַצִּיעוֹת (matsiót)
+
+## Past tense
+
+- I (m.): הִצַּעְתִּי (hitsáti)
+- I (f.): הִצַּעְתִּי (hitsáti)
+- you (m. sg.): הִצַּעְתָּ (hitsáta)
+- you (f. sg.): הִצַּעְתְּ (hitsát)
+- he: הִצִּיעַ (hitsía)
+- she: הִצִּיעָה (hitsiá)
+- we: הִצַּעְנוּ (hitsánu)
+- you (m./mixed pl.): הִצַּעְתֶּם (hitsaatém)
+- you (f. pl.): הִצַּעְתֶּן (hitsaatén)
+- they: הִצִּיעוּ (hitsiú)
+
+## Future tense
+
+- I: אַצִּיעַ (atsía)
+- you (m. sg.): תַּצִּיעַ (tatsía)
+- you (f. sg.): תַּצִּיעִי (tatsií)
+- he: יַצִּיעַ (yatsía)
+- she: תַּצִּיעַ (tatsía)
+- we: נַצִּיעַ (natsía)
+- you (m./mixed pl.): תַּצִּיעוּ (tatsiú)
+- you (f. pl.): תַּצַּעְנָה (tatsána)
+- they: יַצִּיעוּ (yatsiú)
+
+## Imperative
+
+- (you, m. sg.): הַצֵּעַ (hatséa)
+- (you, f. sg.): הַצִּיעִי (hatsií)
+- (you, pl.): הַצִּיעוּ (hatsiú)

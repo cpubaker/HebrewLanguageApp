@@ -17,6 +17,20 @@ void main() {
     ]);
   });
 
+  test('sorts by the English gloss for the English locale', () {
+    final index = buildWordSearchIndex(<LearningWord>[
+      _word(wordId: 'dog', ukrainian: 'собака', english: 'dog'),
+      _word(wordId: 'man', ukrainian: 'чоловік', english: 'man'),
+      _word(wordId: 'home', ukrainian: 'дім', english: 'home'),
+    ], languageCode: 'en');
+
+    expect(index.map((entry) => entry.word.wordId), <String>[
+      'dog',
+      'home',
+      'man',
+    ]);
+  });
+
   test('searches translation, English, transcription, Hebrew, and word id', () {
     final index = buildWordSearchIndex(<LearningWord>[
       _word(

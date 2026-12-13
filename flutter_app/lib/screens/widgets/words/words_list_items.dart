@@ -46,7 +46,9 @@ class _WordCard extends StatelessWidget {
                 children: [
                   Expanded(
                     child: Text(
-                      word.translation,
+                      word.translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      ),
                       style: theme.textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.w800,
                       ),

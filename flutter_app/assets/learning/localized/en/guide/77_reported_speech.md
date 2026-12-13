@@ -1,4 +1,4 @@
-# Reported Speech
+# Reported speech
 
 When you do not quote someone’s words directly but report them in your own words, Hebrew uses distinct patterns. It is not enough simply to say “he said something and then something else”: the form used to convey another person’s speech matters. Is it a statement, a question, or a wish, and how do the tenses behave?
 

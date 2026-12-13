@@ -103,6 +103,17 @@ class LearningWord {
     return english;
   }
 
+  /// Gloss for the given UI language. Ukrainian is the canonical gloss; other
+  /// languages use `english` and fall back to Ukrainian when it is empty.
+  String translationFor(String languageCode) {
+    if (languageCode == 'uk') {
+      return translation;
+    }
+
+    final normalizedEnglish = english.trim();
+    return normalizedEnglish.isNotEmpty ? normalizedEnglish : translation;
+  }
+
   bool get hasPlannedAudio {
     final audioPath = audioAssetPath;
     return audioPath != null && audioPath.trim().isNotEmpty;

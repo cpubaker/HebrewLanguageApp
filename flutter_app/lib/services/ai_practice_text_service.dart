@@ -11,12 +11,16 @@ class AiPracticeTextRequest {
     this.level = 'adaptive',
     this.mode = 'reading_practice',
     this.maxTexts = 1,
+    this.languageCode = 'uk',
   });
 
   final List<LearningWord> words;
   final String level;
   final String mode;
   final int maxTexts;
+
+  /// Language of the translation the backend should return.
+  final String languageCode;
 
   String get cacheKey {
     final wordIds =
@@ -25,7 +29,9 @@ class AiPracticeTextRequest {
             .where((wordId) => wordId.isNotEmpty)
             .toList(growable: false)
           ..sort();
-    return '$mode|$level|${wordIds.join(',')}|$maxTexts';
+    // Ukrainian keeps the old key format so existing cached texts stay valid.
+    final languageSuffix = languageCode == 'uk' ? '' : '|$languageCode';
+    return '$mode|$level|${wordIds.join(',')}|$maxTexts$languageSuffix';
   }
 }
 
@@ -152,7 +158,7 @@ class EndpointAiPracticeTextBackendClient
 
     final payload = <String, dynamic>{
       'prompt_version': promptVersion,
-      'target_language': 'uk',
+      'target_language': request.languageCode,
       'level': request.level,
       'mode': request.mode,
       'max_texts': request.maxTexts,
@@ -162,7 +168,7 @@ class EndpointAiPracticeTextBackendClient
               'word_id': word.wordId,
               'hebrew': word.hebrew,
               'transcription': word.transcription,
-              'translation': word.translation,
+              'translation': word.translationFor(request.languageCode),
               'english': word.english,
             };
           })
@@ -203,8 +209,8 @@ class EndpointAiPracticeTextBackendClient
         title: rawText['title'] as String? ?? '',
         hebrew: rawText['hebrew'] as String? ?? '',
         translation:
-            rawText['ukrainian'] as String? ??
             rawText['translation'] as String? ??
+            rawText['ukrainian'] as String? ??
             '',
         wordIds: (rawText['word_ids'] as List<dynamic>? ?? const <dynamic>[])
             .whereType<String>()

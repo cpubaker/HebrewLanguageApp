@@ -223,8 +223,16 @@ class AssetLearningBundleLoader
             lessonId: lessonId,
             sectionId: sectionId,
             sectionLabel: sectionLabel,
-            aliases: metadataEntry?.aliases ?? const <String>[],
+            // Aliases of every language feed search and topic links alike.
+            aliases: <String>[
+              ...?metadataEntry?.aliases,
+              ...?metadataEntry?.aliasesEn,
+            ],
             relatedIds: metadataEntry?.relatedIds ?? const <String>[],
+            localizedTitles: <String, String>{
+              if (metadataEntry?.titleEn?.trim().isNotEmpty == true)
+                'en': metadataEntry!.titleEn!.trim(),
+            },
           );
         })
         .toList(growable: false);
@@ -395,6 +403,8 @@ class _GuideMetadataEntry {
     this.sectionId,
     this.aliases = const <String>[],
     this.relatedIds = const <String>[],
+    this.titleEn,
+    this.aliasesEn = const <String>[],
   });
 
   final int? sortOrder;
@@ -403,6 +413,8 @@ class _GuideMetadataEntry {
   final String? sectionId;
   final List<String> aliases;
   final List<String> relatedIds;
+  final String? titleEn;
+  final List<String> aliasesEn;
 
   factory _GuideMetadataEntry.fromJson(dynamic value) {
     if (value is! Map<String, dynamic>) {
@@ -419,6 +431,11 @@ class _GuideMetadataEntry {
           .where((item) => item.trim().isNotEmpty)
           .toList(growable: false),
       relatedIds: (value['related_ids'] as List<dynamic>? ?? const <dynamic>[])
+          .map((item) => item.toString())
+          .where((item) => item.trim().isNotEmpty)
+          .toList(growable: false),
+      titleEn: value['title_en']?.toString(),
+      aliasesEn: (value['aliases_en'] as List<dynamic>? ?? const <dynamic>[])
           .map((item) => item.toString())
           .where((item) => item.trim().isNotEmpty)
           .toList(growable: false),

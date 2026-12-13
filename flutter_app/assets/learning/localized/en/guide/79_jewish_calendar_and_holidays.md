@@ -1,4 +1,4 @@
-# The Jewish Calendar and Holidays
+# The Jewish calendar and holidays
 
 Two calendars operate in parallel in Israel: the Western (Gregorian) calendar and the Jewish lunisolar calendar. The Western calendar is used most often in documents, everyday correspondence, and business. However, all holidays, religious events, dates in the news, and many everyday rhythms of life are tied to the Jewish calendar.
 

@@ -1,0 +1,43 @@
+# To separate
+
+## Infinitive
+
+- לְהַפְרִיד (lehafríd)
+
+## Present tense
+
+- masculine singular: מַפְרִיד (mafríd)
+- feminine singular: מַפְרִידָה (mafridá)
+- masculine plural: מַפְרִידִים (mafridím)
+- feminine plural: מַפְרִידוֹת (mafridót)
+
+## Past tense
+
+- I (m.): הִפְרַדְתִּי (hifrádti)
+- I (f.): הִפְרַדְתִּי (hifrádti)
+- you (m. sg.): הִפְרַדְתָּ (hifrádta)
+- you (f. sg.): הִפְרַדְתְּ (hifrádt)
+- he: הִפְרִיד (hifríd)
+- she: הִפְרִידָה (hifridá)
+- we: הִפְרַדְנוּ (hifrádnu)
+- you (m./mixed pl.): הִפְרַדְתֶּם (hifradtém)
+- you (f. pl.): הִפְרַדְתֶּן (hifradtén)
+- they: הִפְרִידוּ (hifridú)
+
+## Future tense
+
+- I: אַפְרִיד (afríd)
+- you (m. sg.): תַּפְרִיד (tafríd)
+- you (f. sg.): תַּפְרִידִי (tafridí)
+- he: יַפְרִיד (yafríd)
+- she: תַּפְרִיד (tafríd)
+- we: נַפְרִיד (nafríd)
+- you (m./mixed pl.): תַּפְרִידוּ (tafridú)
+- you (f. pl.): תַּפְרֵדְנָה (tafrédna)
+- they: יַפְרִידוּ (yafridú)
+
+## Imperative
+
+- (you, m. sg.): הַפְרֵד (hafréd)
+- (you, f. sg.): הַפְרִידִי (hafridí)
+- (you, pl.): הַפְרִידוּ (hafridú)

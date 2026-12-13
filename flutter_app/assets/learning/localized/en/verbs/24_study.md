@@ -1,0 +1,43 @@
+# To study; to learn
+
+## Infinitive
+
+- לִלְמֹד (lilmód)
+
+## Present tense
+
+- masculine singular: לוֹמֵד (loméd)
+- feminine singular: לוֹמֶדֶת (lomédet)
+- masculine plural: לוֹמְדִים (lomdím)
+- feminine plural: לוֹמְדוֹת (lomdót)
+
+## Past tense
+
+- I (m.): לָמַדְתִּי (lamádti)
+- I (f.): לָמַדְתִּי (lamádti)
+- you (m. sg.): לָמַדְתָּ (lamádta)
+- you (f. sg.): לָמַדְתְּ (lamádt)
+- he: לָמַד (lamád)
+- she: לָמְדָה (lamdá)
+- we: לָמַדְנוּ (lamádnu)
+- you (m./mixed pl.): לְמַדְתֶּם (lmadtém)
+- you (f. pl.): לְמַדְתֶּן (lmadtén)
+- they: לָמְדוּ (lamdú)
+
+## Future tense
+
+- I: אֶלְמַד (elmád)
+- you (m. sg.): תִּלְמַד (tilmád)
+- you (f. sg.): תִּלְמְדִי (tilmdí)
+- he: יִלְמַד (yilmád)
+- she: תִּלְמַד (tilmád)
+- we: נִלְמַד (nilmád)
+- you (m./mixed pl.): תִּלְמְדוּ (tilmdú)
+- you (f. pl.): תִּלְמַדְנָה (tilmádna)
+- they: יִלְמְדוּ (yilmdú)
+
+## Imperative
+
+- (you, m. sg.): לְמַד (lmad)
+- (you, f. sg.): לִמְדִי (limdí)
+- (you, pl.): לִמְדוּ (limdú)

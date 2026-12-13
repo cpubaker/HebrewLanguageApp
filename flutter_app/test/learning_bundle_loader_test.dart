@@ -66,6 +66,47 @@ void main() {
       contains('assets/learning/input/contexts/sentences.json'),
     );
   });
+
+  test('guide metadata adds English aliases and titles', () async {
+    final assetBundle = _FakeAssetBundle(
+      strings: <String, String>{
+        'assets/learning/input/hebrew_words.json': jsonEncode(<Object?>[]),
+        'assets/learning/input/contexts/word_context_links.json': jsonEncode(
+          <String, Object?>{},
+        ),
+        'assets/learning/input/guide_metadata.json': jsonEncode(
+          <String, Object?>{
+            'sections': <String, Object?>{},
+            'lessons': <String, Object?>{
+              '01_intro.md': <String, Object?>{
+                'id': 'intro',
+                'title': 'Знайомство з івритом',
+                'title_en': 'Getting to know Hebrew',
+                'aliases': <String>['алфавіт'],
+                'aliases_en': <String>['alphabet'],
+              },
+            },
+          },
+        ),
+        'assets/learning/input/lesson_catalog.json': jsonEncode(
+          <String, Object?>{
+            'guide': <String>['01_intro.md'],
+            'verbs': <String>[],
+            'reading': <String>[],
+          },
+        ),
+      },
+    );
+    final loader = AssetLearningBundleLoader(assetBundle: assetBundle);
+
+    final lesson = (await loader.loadSummary()).guideLessons.single;
+
+    expect(lesson.aliases, <String>['алфавіт', 'alphabet']);
+    expect(lesson.localizedTitles, <String, String>{
+      'en': 'Getting to know Hebrew',
+    });
+    expect(lesson.displayName, '01 Знайомство з івритом');
+  });
 }
 
 class _FakeAssetBundle extends CachingAssetBundle {

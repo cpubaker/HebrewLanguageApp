@@ -5103,7 +5103,7 @@
     {
       "path": "verbs/237_knit.md",
       "id": "knit",
-      "title": "В'язати; вишивати гачком",
+      "title": "В'язати; в'язати гачком",
       "infinitive": "לִסְרֹג",
       "transcription": "лісрóг"
     },
@@ -5538,8 +5538,8 @@
       "path": "verbs/293_drill.md",
       "id": "drill",
       "title": "Свердлити",
-      "infinitive": "לְקַדֵּד",
-      "transcription": "лекадéд"
+      "infinitive": "לִקְדֹּחַ",
+      "transcription": "лікдóах"
     },
     {
       "path": "verbs/294_sharpen.md",
@@ -5600,9 +5600,9 @@
     {
       "path": "verbs/301_abandon.md",
       "id": "abandon",
-      "title": "Боятися; лякатися",
-      "infinitive": "לִפְחֹד",
-      "transcription": "ліфхóд"
+      "title": "Покидати; кидати",
+      "infinitive": "לִנְטֹשׁ",
+      "transcription": "лінтóш"
     },
     {
       "path": "verbs/302_steal.md",
@@ -6274,7 +6274,7 @@
       "id": "improve_self",
       "title": "Покращуватися",
       "infinitive": "לְהִשְׁתַּפֵּר",
-      "transcription": "легіштאַפּéр"
+      "transcription": "легіштапéр"
     },
     {
       "path": "verbs/39_enter.md",
@@ -6512,7 +6512,7 @@
       "id": "arrive",
       "title": "Діставатися; прибувати",
       "infinitive": "לְהַגִּיעַ",
-      "transcription": "легíа"
+      "transcription": "легагíа"
     },
     {
       "path": "verbs/420_forgive.md",
@@ -7084,7 +7084,7 @@
     {
       "path": "verbs/494_enforce.md",
       "id": "enforce",
-      "title": "Запроваджувати примус",
+      "title": "Забезпечувати виконання",
       "infinitive": "לֶאֱכֹף",
       "transcription": "леехóф"
     },
@@ -7392,7 +7392,7 @@
     {
       "path": "verbs/534_shower.md",
       "id": "shower",
-      "title": "Митися душем",
+      "title": "Приймати душ",
       "infinitive": "לְהִתְקַלֵּחַ",
       "transcription": "легіткалéах"
     },

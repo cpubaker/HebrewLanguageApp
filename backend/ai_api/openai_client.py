@@ -6,6 +6,8 @@ import urllib.error
 import urllib.request
 from typing import Any
 
+from .content import target_language_name
+
 
 DEFAULT_MODEL = "gpt-5-nano"
 OPENAI_RESPONSES_URL = "https://api.openai.com/v1/responses"
@@ -151,23 +153,27 @@ def _extract_output_text(response_payload: dict[str, Any]) -> str:
 
 def _word_context_instructions(request_payload: dict[str, Any]) -> str:
     max_contexts = request_payload["max_contexts_per_word"]
+    language = target_language_name(request_payload)
     return (
-        "You generate short, natural Hebrew example sentences for a Ukrainian "
+        f"You generate short, natural Hebrew example sentences for a {language} "
         "speaker learning Hebrew. For each supplied word, create exactly "
         f"{max_contexts} sentence. Keep Hebrew simple, modern, and grammatically "
-        "correct. Use the target word naturally. Return Ukrainian translations. "
+        "correct. Use the target word naturally. Put a natural "
+        f"{language} translation of each sentence in the `translation` field. "
         "Do not explain anything outside the JSON schema."
     )
 
 
 def _practice_text_instructions(request_payload: dict[str, Any]) -> str:
     max_texts = request_payload["max_texts"]
+    language = target_language_name(request_payload)
     return (
-        "You generate short Hebrew reading-practice texts for a Ukrainian "
+        f"You generate short Hebrew reading-practice texts for a {language} "
         "speaker learning Hebrew. Use several supplied words naturally and keep "
-        "the Hebrew appropriate for the requested level. Return Ukrainian "
-        f"translations. Create exactly {max_texts} text item(s). Do not explain "
-        "anything outside the JSON schema."
+        "the Hebrew appropriate for the requested level. Put a natural "
+        f"{language} translation of the text in the `translation` field."
+        f" Create exactly {max_texts} text item(s). Do not "
+        "explain anything outside the JSON schema."
     )
 
 
@@ -184,9 +190,9 @@ def _word_context_schema() -> dict[str, Any]:
                     "properties": {
                         "word_id": {"type": "string"},
                         "hebrew": {"type": "string"},
-                        "ukrainian": {"type": "string"},
+                        "translation": {"type": "string"},
                     },
-                    "required": ["word_id", "hebrew", "ukrainian"],
+                    "required": ["word_id", "hebrew", "translation"],
                 },
             }
         },
@@ -207,13 +213,13 @@ def _practice_text_schema() -> dict[str, Any]:
                     "properties": {
                         "title": {"type": "string"},
                         "hebrew": {"type": "string"},
-                        "ukrainian": {"type": "string"},
+                        "translation": {"type": "string"},
                         "word_ids": {
                             "type": "array",
                             "items": {"type": "string"},
                         },
                     },
-                    "required": ["title", "hebrew", "ukrainian", "word_ids"],
+                    "required": ["title", "hebrew", "translation", "word_ids"],
                 },
             }
         },

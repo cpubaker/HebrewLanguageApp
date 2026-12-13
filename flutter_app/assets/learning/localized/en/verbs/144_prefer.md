@@ -1,0 +1,43 @@
+# To prefer
+
+## Infinitive
+
+- לְהַעֲדִיף (lehaadíf)
+
+## Present tense
+
+- masculine singular: מַעֲדִיף (maadíf)
+- feminine singular: מַעֲדִיפָה (maadifá)
+- masculine plural: מַעֲדִיפִים (maadifím)
+- feminine plural: מַעֲדִיפוֹת (maadifót)
+
+## Past tense
+
+- I (m.): הֶעֱדַפְתִּי (heedáfti)
+- I (f.): הֶעֱדַפְתִּי (heedáfti)
+- you (m. sg.): הֶעֱדַפְתָּ (heedáfta)
+- you (f. sg.): הֶעֱדַפְתְּ (heedáft)
+- he: הֶעֱדִיף (heedíf)
+- she: הֶעֱדִיפָה (heedifá)
+- we: הֶעֱדַפְנוּ (heedáfnu)
+- you (m./mixed pl.): הֶעֱדַפְתֶּם (heedaftém)
+- you (f. pl.): הֶעֱדַפְתֶּן (heedaftén)
+- they: הֶעֱדִיפוּ (heedifú)
+
+## Future tense
+
+- I: אַעֲדִיף (aadíf)
+- you (m. sg.): תַּעֲדִיף (taadíf)
+- you (f. sg.): תַּעֲדִיפִי (taadifí)
+- he: יַעֲדִיף (yaadíf)
+- she: תַּעֲדִיף (taadíf)
+- we: נַעֲדִיף (naadíf)
+- you (m./mixed pl.): תַּעֲדִיפוּ (taadifú)
+- you (f. pl.): תַּעֲדֵפְנָה (taadéfna)
+- they: יַעֲדִיפוּ (yaadifú)
+
+## Imperative
+
+- (you, m. sg.): הַעֲדֵף (haadéf)
+- (you, f. sg.): הַעֲדִיפִי (haadifí)
+- (you, pl.): הַעֲדִיפוּ (haadifú)

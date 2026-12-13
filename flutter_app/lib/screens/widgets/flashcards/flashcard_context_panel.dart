@@ -77,10 +77,15 @@ class FlashcardContextPanel extends StatelessWidget {
             ),
           ),
           if (isAnswerRevealed &&
-              this.context!.translation.trim().isNotEmpty) ...[
+              this.context!
+                  .translationFor(Localizations.localeOf(context).languageCode)
+                  .trim()
+                  .isNotEmpty) ...[
             const SizedBox(height: 10),
             Text(
-              this.context!.translation,
+              this.context!.translationFor(
+                Localizations.localeOf(context).languageCode,
+              ),
               textAlign: TextAlign.center,
               style: theme.textTheme.bodyLarge?.copyWith(
                 color: tokens.secondaryText,

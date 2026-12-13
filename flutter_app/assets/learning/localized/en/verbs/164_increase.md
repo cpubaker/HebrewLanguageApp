@@ -1,0 +1,43 @@
+# To increase
+
+## Infinitive
+
+- לְהַגְדִּיל (lehagdíl)
+
+## Present tense
+
+- masculine singular: מַגְדִּיל (magdíl)
+- feminine singular: מַגְדִּילָה (magdilá)
+- masculine plural: מַגְדִּילִים (magdilím)
+- feminine plural: מַגְדִּילוֹת (magdilót)
+
+## Past tense
+
+- I (m.): הִגְדַּלְתִּי (higdálti)
+- I (f.): הִגְדַּלְתִּי (higdálti)
+- you (m. sg.): הִגְדַּלְתָּ (higdálta)
+- you (f. sg.): הִגְדַּלְתְּ (higdált)
+- he: הִגְדִּיל (higdíl)
+- she: הִגְדִּילָה (higdilá)
+- we: הִגְדַּלְנוּ (higdálnu)
+- you (m./mixed pl.): הִגְדַּלְתֶּם (higdaltém)
+- you (f. pl.): הִגְדַּלְתֶּן (higdaltén)
+- they: הִגְדִּילוּ (higdilú)
+
+## Future tense
+
+- I: אַגְדִּיל (agdíl)
+- you (m. sg.): תַּגְדִּיל (tagdíl)
+- you (f. sg.): תַּגְדִּילִי (tagdilí)
+- he: יַגְדִּיל (yagdíl)
+- she: תַּגְדִּיל (tagdíl)
+- we: נַגְדִּיל (nagdíl)
+- you (m./mixed pl.): תַּגְדִּילוּ (tagdilú)
+- you (f. pl.): תַּגְדֵּלְנָה (tagdélna)
+- they: יַגְדִּילוּ (yagdilú)
+
+## Imperative
+
+- (you, m. sg.): הַגְדֵּל (hagdél)
+- (you, f. sg.): הַגְדִּילִי (hagdilí)
+- (you, pl.): הַגְדִּילוּ (hagdilú)

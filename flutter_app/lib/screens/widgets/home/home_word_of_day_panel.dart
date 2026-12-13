@@ -212,7 +212,9 @@ class _WordOfDayHeroPanelState extends State<_WordOfDayHeroPanel> {
           ),
           const SizedBox(height: 6),
           Text(
-            widget.entry.word.translation,
+            widget.entry.word.translationFor(
+              Localizations.localeOf(context).languageCode,
+            ),
             style: theme.textTheme.titleLarge?.copyWith(
               color: tokens.heroText,
               fontWeight: FontWeight.w800,
@@ -248,11 +250,18 @@ class _WordOfDayHeroPanelState extends State<_WordOfDayHeroPanel> {
                       ),
                     ),
                   ],
-                  if (contextSentence.translation.trim().isNotEmpty) ...[
+                  if (contextSentence
+                      .translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      )
+                      .trim()
+                      .isNotEmpty) ...[
                     if (contextSentence.hebrew.trim().isNotEmpty)
                       const SizedBox(height: 6),
                     Text(
-                      contextSentence.translation,
+                      contextSentence.translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      ),
                       style: theme.textTheme.bodyMedium?.copyWith(
                         color: tokens.heroMutedText,
                         height: 1.4,

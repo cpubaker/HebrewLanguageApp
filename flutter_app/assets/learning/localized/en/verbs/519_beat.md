@@ -1,0 +1,43 @@
+# To hit; to beat
+
+## Infinitive
+
+- לְהַרְבִּיץ (leharbíts)
+
+## Present tense
+
+- masculine singular: מַרְבִּיץ (marbíts)
+- feminine singular: מַרְבִּיצָה (marbitsá)
+- masculine plural: מַרְבִּיצִים (marbitsím)
+- feminine plural: מַרְבִּיצוֹת (marbitsót)
+
+## Past tense
+
+- I (m.): הִרְבַּצְתִּי (hirbátsti)
+- I (f.): הִרְבַּצְתִּי (hirbátsti)
+- you (m. sg.): הִרְבַּצְתָּ (hirbátsta)
+- you (f. sg.): הִרְבַּצְתְּ (hirbátst)
+- he: הִרְבִּיץ (hirbíts)
+- she: הִרְבִּיצָה (hirbitsá)
+- we: הִרְבַּצְנוּ (hirbátsnu)
+- you (m./mixed pl.): הִרְבַּצְתֶּם (hirbatstém)
+- you (f. pl.): הִרְבַּצְתֶּן (hirbatstén)
+- they: הִרְבִּיצוּ (hirbitsú)
+
+## Future tense
+
+- I: אַרְבִּיץ (arbíts)
+- you (m. sg.): תַּרְבִּיץ (tarbíts)
+- you (f. sg.): תַּרְבִּיצִי (tarbitsí)
+- he: יַרְבִּיץ (yarbíts)
+- she: תַּרְבִּיץ (tarbíts)
+- we: נַרְבִּיץ (narbíts)
+- you (m./mixed pl.): תַּרְבִּיצוּ (tarbitsú)
+- you (f. pl.): תַּרְבֵּצְנָה (tarbétsna)
+- they: יַרְבִּיצוּ (yarbitsú)
+
+## Imperative
+
+- (you, m. sg.): הַרְבֵּץ (harbéts)
+- (you, f. sg.): הַרְבִּיצִי (harbitsí)
+- (you, pl.): הַרְבִּיצוּ (harbitsú)

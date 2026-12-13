@@ -60,6 +60,7 @@ class _WordsScreenState extends State<WordsScreen> {
   String _query = '';
   late List<LearningWord> _words;
   late List<IndexedWord> _indexedWords;
+  String _indexLanguageCode = 'uk';
   late List<IndexedWord> _visibleWords;
   WordsFilter _selectedFilter = WordsFilter.all;
   bool _showScrollToTop = false;
@@ -98,8 +99,21 @@ class _WordsScreenState extends State<WordsScreen> {
     super.dispose();
   }
 
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final languageCode = Localizations.localeOf(context).languageCode;
+    if (languageCode != _indexLanguageCode) {
+      _indexLanguageCode = languageCode;
+      _rebuildIndex();
+    }
+  }
+
   void _rebuildIndex() {
-    final indexedWords = buildWordSearchIndex(_words);
+    final indexedWords = buildWordSearchIndex(
+      _words,
+      languageCode: _indexLanguageCode,
+    );
 
     _indexedWords = indexedWords;
     _visibleWords = filterIndexedWords(indexedWords, _query, _selectedFilter);

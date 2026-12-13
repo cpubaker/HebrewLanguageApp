@@ -1,0 +1,43 @@
+# To follow
+
+## Infinitive
+
+- לַעֲקֹב (laakóv)
+
+## Present tense
+
+- masculine singular: עוֹקֵב (okév)
+- feminine singular: עוֹקֶבֶת (okévet)
+- masculine plural: עוֹקְבִים (okvím)
+- feminine plural: עוֹקְבוֹת (okvót)
+
+## Past tense
+
+- I (m.): עָקַבְתִּי (akavti)
+- I (f.): עָקַבְתִּי (akavti)
+- you (m. sg.): עָקַבְתָּ (akavta)
+- you (f. sg.): עָקַבְתְּ (akavt)
+- he: עָקַב (akav)
+- she: עָקְבָה (akvá)
+- we: עָקַבְנוּ (akavnu)
+- you (m./mixed pl.): עָקַבְתֶּם (akavtém)
+- you (f. pl.): עָקַבְתֶּן (akavtén)
+- they: עָקְבוּ (akvú)
+
+## Future tense
+
+- I: אֶעֱקֹב (eekóv)
+- you (m. sg.): תַּעֲקֹב (taakóv)
+- you (f. sg.): תַּעַקְבִי (taakví)
+- he: יַעֲקֹב (yaakóv)
+- she: תַּעֲקֹב (taakóv)
+- we: נַעֲקֹב (naakóv)
+- you (m./mixed pl.): תַּעַקְבוּ (taakvú)
+- you (f. pl.): תַּעֲקֹבְנָה (taakóvna)
+- they: יַעַקְבוּ (yaakvú)
+
+## Imperative
+
+- (you, m. sg.): עֲקֹב (akóv)
+- (you, f. sg.): עִקְבִי (ikví)
+- (you, pl.): עִקְבוּ (ikvú)

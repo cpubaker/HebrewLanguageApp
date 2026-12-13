@@ -11,6 +11,7 @@ $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $flutterAppRoot = Join-Path $projectRoot "flutter_app"
 $learningCatalogScript = Join-Path $flutterAppRoot "tool\generate_learning_catalog.ps1"
 $contentIndexScript = Join-Path $projectRoot "scripts\generate_content_index.py"
+$localizationReportScript = Join-Path $projectRoot "scripts\localization_report.py"
 
 function Resolve-CommandPath {
     param(
@@ -115,6 +116,12 @@ function Invoke-ContentValidation {
         -Command "python" `
         -Arguments @($contentIndexScript)
 
+    Invoke-ValidationStep `
+        -Name "Localization coverage report" `
+        -WorkingDirectory $projectRoot `
+        -Command "python" `
+        -Arguments @("-X", "utf8", $localizationReportScript)
+
     Invoke-PythonValidation
 }
 
@@ -147,6 +154,7 @@ function Invoke-PythonValidation {
 Assert-PathExists -Path $flutterAppRoot -Description "Flutter app root"
 Assert-PathExists -Path $learningCatalogScript -Description "Learning catalog script"
 Assert-PathExists -Path $contentIndexScript -Description "Content index script"
+Assert-PathExists -Path $localizationReportScript -Description "Localization report script"
 
 Write-Host "Validation mode: $Mode"
 

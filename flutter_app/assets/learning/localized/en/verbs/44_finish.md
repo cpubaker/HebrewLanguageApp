@@ -1,0 +1,43 @@
+# To finish
+
+## Infinitive
+
+- לְסַיֵּם (lesayém)
+
+## Present tense
+
+- masculine singular: מְסַיֵּם (mesayém)
+- feminine singular: מְסַיֶּמֶת (mesayémet)
+- masculine plural: מְסַיְּמִים (mesaymím)
+- feminine plural: מְסַיְּמוֹת (mesaymót)
+
+## Past tense
+
+- I (m.): סִיַּמְתִּי (siyamti)
+- I (f.): סִיַּמְתִּי (siyamti)
+- you (m. sg.): סִיַּמְתָּ (siyamta)
+- you (f. sg.): סִיַּמְתְּ (siyamt)
+- he: סִיֵּם (siyem)
+- she: סִיְּמָה (siymá)
+- we: סִיַּמְנוּ (siyamnu)
+- you (m./mixed pl.): סִיַּמְתֶּם (siyamtém)
+- you (f. pl.): סִיַּמְתֶּן (siyamtén)
+- they: סִיְּמוּ (siymú)
+
+## Future tense
+
+- I: אֲסַיֵּם (asayém)
+- you (m. sg.): תְּסַיֵּם (tesayém)
+- you (f. sg.): תְּסַיְּמִי (tesaymí)
+- he: יְסַיֵּם (yesayém)
+- she: תְּסַיֵּם (tesayém)
+- we: נְסַיֵּם (nesayém)
+- you (m./mixed pl.): תְּסַיְּמוּ (tesaymú)
+- you (f. pl.): תְּסַיֵּמְנָה (tesayémna)
+- they: יְסַיְּמוּ (yesaymú)
+
+## Imperative
+
+- (you, m. sg.): סַיֵּם (sayém)
+- (you, f. sg.): סַיְּמִי (saymí)
+- (you, pl.): סַיְּמוּ (saymú)

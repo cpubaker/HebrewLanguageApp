@@ -11,6 +11,7 @@ class LessonEntry {
     this.sectionLabel,
     this.aliases = const <String>[],
     this.relatedIds = const <String>[],
+    this.localizedTitles = const <String, String>{},
   });
 
   final String assetPath;
@@ -21,6 +22,10 @@ class LessonEntry {
   final String? sectionLabel;
   final List<String> aliases;
   final List<String> relatedIds;
+
+  /// Titles from lesson metadata by language code, for languages other than
+  /// the Ukrainian source. Used before the lesson document itself is loaded.
+  final Map<String, String> localizedTitles;
 
   String get progressKey =>
       lessonProgressKey(assetPath: assetPath, lessonId: lessonId);

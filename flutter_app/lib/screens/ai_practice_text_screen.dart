@@ -30,11 +30,16 @@ class AiPracticeTextScreen extends StatefulWidget {
 
 class _AiPracticeTextScreenState extends State<AiPracticeTextScreen> {
   late Future<List<GeneratedPracticeText>> _textsFuture;
+  String? _languageCode;
 
   @override
-  void initState() {
-    super.initState();
-    _textsFuture = _loadTexts();
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final languageCode = Localizations.localeOf(context).languageCode;
+    if (languageCode != _languageCode) {
+      _languageCode = languageCode;
+      _textsFuture = _loadTexts();
+    }
   }
 
   Future<List<GeneratedPracticeText>> _loadTexts() {
@@ -44,6 +49,7 @@ class _AiPracticeTextScreenState extends State<AiPracticeTextScreen> {
         level: 'adaptive',
         mode: 'practice_hub',
         maxTexts: 1,
+        languageCode: _languageCode ?? 'uk',
       ),
     );
   }
@@ -136,7 +142,7 @@ class _TargetWordsPanel extends StatelessWidget {
                   border: Border.all(color: tokens.outlineSoft),
                 ),
                 child: Text(
-                  '${word.hebrew} · ${word.translation}',
+                  '${word.hebrew} · ${word.translationFor(Localizations.localeOf(context).languageCode)}',
                   textDirection: TextDirection.ltr,
                   style: theme.textTheme.labelLarge?.copyWith(
                     color: tokens.secondaryText,
@@ -232,7 +238,9 @@ class _GeneratedTextPanel extends StatelessWidget {
               children: [
                 for (final word in usedWords)
                   Chip(
-                    label: Text('${word.hebrew} · ${word.translation}'),
+                    label: Text(
+                      '${word.hebrew} · ${word.translationFor(Localizations.localeOf(context).languageCode)}',
+                    ),
                     visualDensity: VisualDensity.compact,
                   ),
               ],

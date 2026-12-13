@@ -292,6 +292,12 @@ class _GuideScreenState extends State<GuideScreen>
       return cachedTitle.trim();
     }
 
+    final languageCode = Localizations.localeOf(context).languageCode;
+    final localizedTitle = lesson.localizedTitles[languageCode];
+    if (localizedTitle != null) {
+      return localizedTitle;
+    }
+
     return lesson.displayName.replaceFirst(RegExp(r'^\d+\s+'), '');
   }
 

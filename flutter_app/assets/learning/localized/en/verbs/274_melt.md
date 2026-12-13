@@ -1,0 +1,43 @@
+# To melt; to dissolve
+
+## Infinitive
+
+- לְהָמִיס (lehamís)
+
+## Present tense
+
+- masculine singular: מֵמִיס (memís)
+- feminine singular: מְמִיסָה (memisá)
+- masculine plural: מְמִיסִים (memisím)
+- feminine plural: מְמִיסוֹת (memisót)
+
+## Past tense
+
+- I (m.): הֵמַסְתִּי (hemásti)
+- I (f.): הֵמַסְתִּי (hemásti)
+- you (m. sg.): הֵמַסְתָּ (hemásta)
+- you (f. sg.): הֵמַסְתְּ (hemást)
+- he: הֵמִיס (hemís)
+- she: הֵמִיסָה (hemisá)
+- we: הֵמַסְנוּ (hemásnu)
+- you (m./mixed pl.): הֵמַסְתֶּם (hemastém)
+- you (f. pl.): הֵמַסְתֶּן (hemastén)
+- they: הֵמִיסוּ (hemisú)
+
+## Future tense
+
+- I: אָמִיס (amís)
+- you (m. sg.): תָּמִיס (tamís)
+- you (f. sg.): תָּמִיסִי (tamisí)
+- he: יָמִיס (yamís)
+- she: תָּמִיס (tamís)
+- we: נָמִיס (namís)
+- you (m./mixed pl.): תָּמִיסוּ (tamisú)
+- you (f. pl.): תְּמִיסֶינָה (temiséyna)
+- they: יָמִיסוּ (yamisú)
+
+## Imperative
+
+- (you, m. sg.): הָמֵס (hamés)
+- (you, f. sg.): הָמִיסִי (hamisí)
+- (you, pl.): הָמִיסוּ (hamisú)

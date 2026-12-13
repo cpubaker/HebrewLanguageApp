@@ -1,4 +1,4 @@
-# Adverbs of Manner
+# Adverbs of manner
 
 Hebrew does not have one general ending like English *-ly*. Instead, it uses several different patterns in which the construction itself, rather than a word ending, does the main work. As a result, the question “how?” is often conveyed not by one word but by a short, ready-made phrase.
 

@@ -22,7 +22,14 @@
                 "reading_rules",
                 "whole_alphabet",
                 "gender_number"
-            ]
+            ],
+            "aliases_en": [
+                "alphabet",
+                "letters",
+                "alef-bet",
+                "aleph-bet"
+            ],
+            "title_en": "Getting to know Hebrew"
         },
         "02_reading_rules.md": {
             "id": "reading_rules",
@@ -36,6 +43,12 @@
                 "intro_alphabet",
                 "whole_alphabet",
                 "verbs_intro"
+            ],
+            "aliases_en": [
+                "reading",
+                "reading rules",
+                "vowels",
+                "niqqud"
             ]
         },
         "03_whole_alphabet.md": {
@@ -50,6 +63,11 @@
                 "intro_alphabet",
                 "reading_rules",
                 "gender_number"
+            ],
+            "aliases_en": [
+                "full alphabet",
+                "letters",
+                "final letters"
             ]
         },
         "04_definiteness_demonstratives.md": {
@@ -67,6 +85,13 @@
                 "gender_number",
                 "agreement",
                 "nominal_sentences"
+            ],
+            "aliases_en": [
+                "definite article",
+                "the",
+                "this",
+                "that",
+                "these"
             ]
         },
         "05_gender_number.md": {
@@ -83,6 +108,12 @@
                 "agreement",
                 "numbers",
                 "definiteness_demonstratives"
+            ],
+            "aliases_en": [
+                "gender",
+                "number",
+                "singular",
+                "plural"
             ]
         },
         "06_agreement.md": {
@@ -96,6 +127,10 @@
                 "gender_number",
                 "definiteness_demonstratives",
                 "present_tense_patterns"
+            ],
+            "aliases_en": [
+                "agreement",
+                "adjective agreement"
             ]
         },
         "07_smixut.md": {
@@ -110,6 +145,11 @@
                 "construct_state_advanced",
                 "shel_possession",
                 "definiteness_demonstratives"
+            ],
+            "aliases_en": [
+                "smikhut",
+                "smichut",
+                "construct state"
             ]
         },
         "08_personal_pronouns.md": {
@@ -124,6 +164,10 @@
                 "nominal_sentences",
                 "et_with_pronoun_objects",
                 "prepositions_with_suffixes"
+            ],
+            "aliases_en": [
+                "personal pronouns",
+                "pronouns"
             ]
         },
         "09_nominal_sentences.md": {
@@ -138,6 +182,10 @@
                 "personal_pronouns",
                 "word_order",
                 "definiteness_demonstratives"
+            ],
+            "aliases_en": [
+                "nominal sentences",
+                "no verb to be"
             ]
         },
         "10_possession.md": {
@@ -153,6 +201,13 @@
                 "shel_possession",
                 "prepositions_with_suffixes",
                 "nominal_sentences"
+            ],
+            "aliases_en": [
+                "possession",
+                "to have",
+                "I have",
+                "yesh",
+                "ein"
             ]
         },
         "11_shel_possession.md": {
@@ -167,6 +222,11 @@
                 "possession",
                 "smixut",
                 "construct_state_advanced"
+            ],
+            "aliases_en": [
+                "shel",
+                "belonging",
+                "of"
             ]
         },
         "12_et_direct_object.md": {
@@ -181,6 +241,10 @@
                 "et_with_pronoun_objects",
                 "word_order",
                 "personal_pronouns"
+            ],
+            "aliases_en": [
+                "et",
+                "direct object"
             ]
         },
         "13_word_order.md": {
@@ -193,6 +257,9 @@
             "related_ids": [
                 "nominal_sentences",
                 "connectors_story_flow"
+            ],
+            "aliases_en": [
+                "word order"
             ]
         },
         "14_negation_and_questions.md": {
@@ -207,6 +274,11 @@
                 "more_on_questions",
                 "negation_advanced",
                 "question_particles_intonation"
+            ],
+            "aliases_en": [
+                "negation",
+                "questions",
+                "lo"
             ]
         },
         "15_more_on_questions.md": {
@@ -221,6 +293,13 @@
                 "negation_and_questions",
                 "question_particles_intonation",
                 "conversation_fillers"
+            ],
+            "aliases_en": [
+                "question words",
+                "who",
+                "what",
+                "where",
+                "why"
             ]
         },
         "16_numbers.md": {
@@ -236,6 +315,11 @@
                 "time_dates",
                 "extended_numbers_ordinals",
                 "gender_number"
+            ],
+            "aliases_en": [
+                "numbers",
+                "digits",
+                "counting"
             ]
         },
         "17_time_dates.md": {
@@ -252,6 +336,13 @@
                 "numbers",
                 "extended_numbers_ordinals",
                 "adverbs_particles"
+            ],
+            "aliases_en": [
+                "time",
+                "dates",
+                "calendar",
+                "months",
+                "age"
             ]
         },
         "18_basic_prepositions.md": {
@@ -265,6 +356,9 @@
                 "prepositions_with_suffixes",
                 "extended_prepositions_space_time",
                 "common_verb_preposition_pairs"
+            ],
+            "aliases_en": [
+                "prepositions"
             ]
         },
         "19_prepositions_with_suffixes.md": {
@@ -278,6 +372,10 @@
                 "basic_prepositions",
                 "et_with_pronoun_objects",
                 "possession"
+            ],
+            "aliases_en": [
+                "prepositions with suffixes",
+                "inflected prepositions"
             ]
         },
         "20_verbs_intro.md": {
@@ -292,6 +390,10 @@
                 "more_on_verbs",
                 "verb_system_root_binyanim",
                 "present_tense_patterns"
+            ],
+            "aliases_en": [
+                "verbs",
+                "introduction to verbs"
             ]
         },
         "21_more_on_verbs.md": {
@@ -302,6 +404,10 @@
                 "verbs_intro",
                 "three_tenses_compared",
                 "verb_system_root_binyanim"
+            ],
+            "aliases_en": [
+                "present tense",
+                "verbs"
             ]
         },
         "22_past_tense_intro.md": {
@@ -315,6 +421,9 @@
                 "past_tense_patterns",
                 "three_tenses_compared",
                 "irregular_common_verbs"
+            ],
+            "aliases_en": [
+                "past tense"
             ]
         },
         "23_future_tense_intro.md": {
@@ -328,6 +437,9 @@
                 "future_tense_patterns",
                 "three_tenses_compared",
                 "irregular_common_verbs"
+            ],
+            "aliases_en": [
+                "future tense"
             ]
         },
         "24_three_tenses_compared.md": {
@@ -342,6 +454,10 @@
                 "present_tense_patterns",
                 "past_tense_intro",
                 "future_tense_intro"
+            ],
+            "aliases_en": [
+                "three tenses",
+                "comparing tenses"
             ]
         },
         "25_modal_verbs.md": {
@@ -358,6 +474,13 @@
                 "infinitive_constructions",
                 "imperative_requests",
                 "common_verb_preposition_pairs"
+            ],
+            "aliases_en": [
+                "modal verbs",
+                "want",
+                "can",
+                "must",
+                "need to"
             ]
         },
         "26_imperative_requests.md": {
@@ -372,6 +495,11 @@
                 "modal_verbs",
                 "infinitive_constructions",
                 "register_formal_spoken"
+            ],
+            "aliases_en": [
+                "imperative",
+                "requests",
+                "commands"
             ]
         },
         "27_verb_system_root_binyanim.md": {
@@ -387,6 +515,12 @@
                 "verbs_intro",
                 "infinitive_constructions",
                 "past_tense_patterns"
+            ],
+            "aliases_en": [
+                "binyanim",
+                "binyan",
+                "root",
+                "verb system"
             ]
         },
         "28_present_tense_patterns.md": {
@@ -401,6 +535,10 @@
                 "verbs_intro",
                 "three_tenses_compared",
                 "gender_sound_changes"
+            ],
+            "aliases_en": [
+                "present tense patterns",
+                "present tense forms"
             ]
         },
         "29_past_tense_patterns.md": {
@@ -414,6 +552,10 @@
                 "past_tense_intro",
                 "irregular_common_verbs",
                 "three_tenses_compared"
+            ],
+            "aliases_en": [
+                "past tense patterns",
+                "past tense forms"
             ]
         },
         "30_future_tense_patterns.md": {
@@ -427,6 +569,10 @@
                 "future_tense_intro",
                 "irregular_common_verbs",
                 "three_tenses_compared"
+            ],
+            "aliases_en": [
+                "future tense patterns",
+                "future tense forms"
             ]
         },
         "31_irregular_common_verbs.md": {
@@ -440,6 +586,10 @@
                 "past_tense_patterns",
                 "future_tense_patterns",
                 "common_verb_preposition_pairs"
+            ],
+            "aliases_en": [
+                "irregular verbs",
+                "common verbs"
             ]
         },
         "32_gender_sound_changes.md": {
@@ -454,6 +604,10 @@
                 "gender_number",
                 "agreement",
                 "present_tense_patterns"
+            ],
+            "aliases_en": [
+                "sound changes",
+                "gender in forms"
             ]
         },
         "33_et_with_pronoun_objects.md": {
@@ -470,6 +624,13 @@
                 "et_direct_object",
                 "personal_pronouns",
                 "prepositions_with_suffixes"
+            ],
+            "aliases_en": [
+                "et with pronouns",
+                "oti",
+                "otcha",
+                "oto",
+                "object pronouns"
             ]
         },
         "34_infinitive_constructions.md": {
@@ -485,6 +646,11 @@
                 "modal_verbs",
                 "subordinate_clauses_basics",
                 "verb_system_root_binyanim"
+            ],
+            "aliases_en": [
+                "infinitive",
+                "in order to",
+                "start doing"
             ]
         },
         "35_common_verb_preposition_pairs.md": {
@@ -499,6 +665,10 @@
                 "basic_prepositions",
                 "prepositions_with_suffixes",
                 "typical_mistakes_ukrainians"
+            ],
+            "aliases_en": [
+                "verb plus preposition",
+                "verb government"
             ]
         },
         "36_typical_mistakes_ukrainians.md": {
@@ -514,6 +684,11 @@
                 "register_formal_spoken",
                 "bookish_vs_natural_syntax",
                 "common_verb_preposition_pairs"
+            ],
+            "aliases_en": [
+                "typical mistakes",
+                "calques",
+                "pitfalls"
             ]
         },
         "37_connectors_and_story_flow.md": {
@@ -529,6 +704,11 @@
                 "cause_result_concession",
                 "subordinate_clauses_basics",
                 "word_order"
+            ],
+            "aliases_en": [
+                "connectors",
+                "linking words",
+                "storytelling"
             ]
         },
         "38_subordinate_clauses_basics.md": {
@@ -545,6 +725,12 @@
                 "relative_and_she",
                 "conditions_beyond_basic_im",
                 "perception_thought_speech"
+            ],
+            "aliases_en": [
+                "subordinate clauses",
+                "that",
+                "when",
+                "if"
             ]
         },
         "39_relative_and_she.md": {
@@ -561,6 +747,12 @@
                 "subordinate_clauses_basics",
                 "perception_thought_speech",
                 "bookish_vs_natural_syntax"
+            ],
+            "aliases_en": [
+                "relative clauses",
+                "she",
+                "who",
+                "which"
             ]
         },
         "40_negation_advanced.md": {
@@ -576,6 +768,11 @@
                 "adverbs_particles",
                 "cause_result_concession",
                 "bookish_vs_natural_syntax"
+            ],
+            "aliases_en": [
+                "advanced negation",
+                "not yet",
+                "no longer"
             ]
         },
         "41_comparison_and_degrees.md": {
@@ -590,6 +787,13 @@
                 "adverbs_particles",
                 "extended_numbers_ordinals",
                 "cause_result_concession"
+            ],
+            "aliases_en": [
+                "comparison",
+                "degrees",
+                "more",
+                "less",
+                "most"
             ]
         },
         "42_extended_numbers_and_ordinals.md": {
@@ -605,6 +809,12 @@
                 "numbers",
                 "time_dates",
                 "comparison_and_degrees"
+            ],
+            "aliases_en": [
+                "ordinal numbers",
+                "ordinals",
+                "dates",
+                "years"
             ]
         },
         "43_extended_prepositions_space_time.md": {
@@ -620,6 +830,12 @@
                 "basic_prepositions",
                 "time_dates",
                 "common_verb_preposition_pairs"
+            ],
+            "aliases_en": [
+                "space",
+                "time",
+                "complex prepositions",
+                "place"
             ]
         },
         "44_adverbs_and_particles.md": {
@@ -634,6 +850,13 @@
                 "question_particles_intonation",
                 "conversation_fillers",
                 "cause_result_concession"
+            ],
+            "aliases_en": [
+                "adverbs",
+                "particles",
+                "already",
+                "still",
+                "only"
             ]
         },
         "45_construct_state_advanced.md": {
@@ -648,6 +871,10 @@
                 "smixut",
                 "shel_possession",
                 "definiteness_demonstratives"
+            ],
+            "aliases_en": [
+                "advanced smikhut",
+                "construct state advanced"
             ]
         },
         "46_being_existence_beyond_present.md": {
@@ -669,6 +896,13 @@
                 "nominal_sentences",
                 "possession",
                 "past_tense_intro"
+            ],
+            "aliases_en": [
+                "to be",
+                "there is",
+                "there is not",
+                "was",
+                "will be"
             ]
         },
         "47_dative_experiencer_patterns.md": {
@@ -686,6 +920,12 @@
                 "prepositions_with_suffixes",
                 "modal_verbs",
                 "predicative_words_complements"
+            ],
+            "aliases_en": [
+                "I am cold",
+                "it seems to me",
+                "dative",
+                "experiencer"
             ]
         },
         "48_predicative_words_and_complements.md": {
@@ -705,6 +945,13 @@
                 "dative_experiencer_patterns",
                 "modal_verbs",
                 "infinitive_constructions"
+            ],
+            "aliases_en": [
+                "worth it",
+                "important",
+                "clear",
+                "ready",
+                "predicative words"
             ]
         },
         "49_infinitive_purpose_and_clause_choice.md": {
@@ -722,6 +969,13 @@
                 "infinitive_constructions",
                 "subordinate_clauses_basics",
                 "conditions_beyond_basic_im"
+            ],
+            "aliases_en": [
+                "in order to",
+                "kedei",
+                "without",
+                "instead of",
+                "purpose"
             ]
         },
         "50_passive_reflexive_real_usage.md": {
@@ -737,6 +991,11 @@
                 "verb_system_root_binyanim",
                 "change_of_state_result",
                 "bookish_vs_natural_syntax"
+            ],
+            "aliases_en": [
+                "passive",
+                "reflexive",
+                "passive forms"
             ]
         },
         "51_word_order_focus_and_emphasis.md": {
@@ -753,6 +1012,12 @@
                 "word_order",
                 "adverbs_particles",
                 "bookish_vs_natural_syntax"
+            ],
+            "aliases_en": [
+                "focus",
+                "emphasis",
+                "word order",
+                "stress"
             ]
         },
         "52_action_timing_and_phase.md": {
@@ -771,6 +1036,14 @@
                 "adverbs_particles",
                 "three_tenses_compared",
                 "change_of_state_result"
+            ],
+            "aliases_en": [
+                "already",
+                "still",
+                "not yet",
+                "started",
+                "continues",
+                "stopped"
             ]
         },
         "53_motion_direction_and_transfer.md": {
@@ -788,6 +1061,13 @@
                 "basic_prepositions",
                 "extended_prepositions_space_time",
                 "irregular_common_verbs"
+            ],
+            "aliases_en": [
+                "motion",
+                "direction",
+                "come",
+                "return",
+                "bring"
             ]
         },
         "54_change_of_state_and_result.md": {
@@ -805,6 +1085,13 @@
                 "being_existence_beyond_present",
                 "action_timing_phase",
                 "passive_reflexive_real_usage"
+            ],
+            "aliases_en": [
+                "change of state",
+                "became",
+                "remained",
+                "finished",
+                "changed"
             ]
         },
         "55_social_formulas_and_everyday_politeness.md": {
@@ -821,6 +1108,13 @@
                 "soft_requests_polite_mitigation",
                 "register_formal_spoken",
                 "conversation_fillers"
+            ],
+            "aliases_en": [
+                "greetings",
+                "thanks",
+                "apologies",
+                "wishes",
+                "politeness"
             ]
         },
         "56_soft_requests_and_polite_mitigation.md": {
@@ -838,6 +1132,13 @@
                 "social_formulas_everyday_politeness",
                 "question_particles_intonation",
                 "register_formal_spoken"
+            ],
+            "aliases_en": [
+                "soft requests",
+                "polite",
+                "efshar",
+                "ulay",
+                "I would be glad"
             ]
         },
         "57_question_particles_and_intonation.md": {
@@ -852,6 +1153,10 @@
                 "conversation_fillers",
                 "register_formal_spoken",
                 "adverbs_particles"
+            ],
+            "aliases_en": [
+                "question particles",
+                "intonation"
             ]
         },
         "58_conversation_fillers_and_discourse_markers.md": {
@@ -871,6 +1176,14 @@
                 "question_particles_intonation",
                 "register_formal_spoken",
                 "adverbs_particles"
+            ],
+            "aliases_en": [
+                "conversational markers",
+                "fillers",
+                "az",
+                "tov",
+                "beetsem",
+                "kloma"
             ]
         },
         "59_register_formal_vs_spoken.md": {
@@ -886,6 +1199,12 @@
                 "conversation_fillers",
                 "question_particles_intonation",
                 "bookish_vs_natural_syntax"
+            ],
+            "aliases_en": [
+                "formal",
+                "spoken",
+                "register",
+                "colloquial"
             ]
         },
         "60_bookish_vs_natural_syntax.md": {
@@ -902,6 +1221,11 @@
                 "register_formal_spoken",
                 "typical_mistakes_ukrainians",
                 "conditions_beyond_basic_im"
+            ],
+            "aliases_en": [
+                "bookish",
+                "natural",
+                "natural speech"
             ]
         },
         "61_phone_service_and_help_patterns.md": {
@@ -918,6 +1242,12 @@
                 "soft_requests_polite_mitigation",
                 "social_formulas_everyday_politeness",
                 "formal_writing_email_requests"
+            ],
+            "aliases_en": [
+                "phone",
+                "customer service",
+                "ask again",
+                "call back"
             ]
         },
         "62_chat_coordination_and_followup_patterns.md": {
@@ -934,6 +1264,12 @@
                 "conversation_fillers",
                 "soft_requests_polite_mitigation",
                 "formal_writing_email_requests"
+            ],
+            "aliases_en": [
+                "chat",
+                "arrange",
+                "confirm",
+                "remind"
             ]
         },
         "63_perception_thought_speech_patterns.md": {
@@ -950,6 +1286,12 @@
                 "subordinate_clauses_basics",
                 "relative_and_she",
                 "uncertainty_agreement_soft_disagreement"
+            ],
+            "aliases_en": [
+                "I think",
+                "it seems to me",
+                "I see that",
+                "I say that"
             ]
         },
         "64_uncertainty_agreement_and_soft_disagreement.md": {
@@ -968,6 +1310,12 @@
                 "perception_thought_speech",
                 "position_argument_stance_markers",
                 "clarification_reformulation_precision"
+            ],
+            "aliases_en": [
+                "maybe",
+                "probably",
+                "agreement",
+                "disagreement"
             ]
         },
         "65_cause_result_concession.md": {
@@ -984,6 +1332,12 @@
                 "connectors_story_flow",
                 "conditions_beyond_basic_im",
                 "perception_thought_speech"
+            ],
+            "aliases_en": [
+                "because",
+                "therefore",
+                "although",
+                "despite"
             ]
         },
         "66_conditions_beyond_basic_im.md": {
@@ -999,6 +1353,12 @@
                 "subordinate_clauses_basics",
                 "cause_result_concession",
                 "bookish_vs_natural_syntax"
+            ],
+            "aliases_en": [
+                "conditions",
+                "if",
+                "conditional",
+                "im"
             ]
         },
         "67_quantity_approximation_and_scope.md": {
@@ -1016,6 +1376,13 @@
                 "numbers",
                 "extended_numbers_ordinals",
                 "adverbs_particles"
+            ],
+            "aliases_en": [
+                "quantity",
+                "many",
+                "few",
+                "almost all",
+                "none"
             ]
         },
         "68_position_argument_and_stance_markers.md": {
@@ -1032,6 +1399,12 @@
                 "uncertainty_agreement_soft_disagreement",
                 "cause_result_concession",
                 "examples_evidence_supporting_points"
+            ],
+            "aliases_en": [
+                "position",
+                "argument",
+                "in my opinion",
+                "I think"
             ]
         },
         "69_clarification_reformulation_and_precision.md": {
@@ -1048,6 +1421,12 @@
                 "uncertainty_agreement_soft_disagreement",
                 "position_argument_stance_markers",
                 "summaries_conclusions_next_steps"
+            ],
+            "aliases_en": [
+                "clarification",
+                "reformulation",
+                "more precisely",
+                "that is"
             ]
         },
         "70_examples_evidence_and_supporting_points.md": {
@@ -1064,6 +1443,12 @@
                 "position_argument_stance_markers",
                 "clarification_reformulation_precision",
                 "comparing_options_tradeoffs_preferences"
+            ],
+            "aliases_en": [
+                "example",
+                "evidence",
+                "fact",
+                "source"
             ]
         },
         "71_comparing_options_tradeoffs_and_preferences.md": {
@@ -1080,6 +1465,12 @@
                 "comparison_and_degrees",
                 "constraints_requirements_priorities",
                 "position_argument_stance_markers"
+            ],
+            "aliases_en": [
+                "comparing options",
+                "trade-off",
+                "advantages",
+                "preferences"
             ]
         },
         "72_constraints_requirements_and_priorities.md": {
@@ -1097,6 +1488,13 @@
                 "modal_verbs",
                 "comparing_options_tradeoffs_preferences",
                 "formal_writing_email_requests"
+            ],
+            "aliases_en": [
+                "constraints",
+                "requirements",
+                "priorities",
+                "must",
+                "possible"
             ]
         },
         "73_formal_writing_email_and_requests.md": {
@@ -1114,6 +1512,12 @@
                 "register_formal_spoken",
                 "formal_followups_status_attachments",
                 "formal_complaints_escalation"
+            ],
+            "aliases_en": [
+                "email",
+                "request",
+                "formal writing",
+                "letter"
             ]
         },
         "74_followups_attachments_status_and_reminders.md": {
@@ -1131,6 +1535,13 @@
                 "formal_writing_email_requests",
                 "formal_complaints_escalation",
                 "summaries_conclusions_next_steps"
+            ],
+            "aliases_en": [
+                "follow-up",
+                "reminder",
+                "attachment",
+                "status",
+                "confirmation"
             ]
         },
         "75_formal_complaints_problems_and_escalation.md": {
@@ -1147,6 +1558,12 @@
                 "formal_writing_email_requests",
                 "formal_followups_status_attachments",
                 "summaries_conclusions_next_steps"
+            ],
+            "aliases_en": [
+                "complaint",
+                "escalation",
+                "problem",
+                "unacceptable"
             ]
         },
         "76_summaries_conclusions_and_next_steps.md": {
@@ -1163,6 +1580,12 @@
                 "formal_writing_email_requests",
                 "formal_followups_status_attachments",
                 "position_argument_stance_markers"
+            ],
+            "aliases_en": [
+                "summary",
+                "conclusion",
+                "next steps",
+                "in short"
             ]
         },
         "77_reported_speech.md": {
@@ -1181,6 +1604,12 @@
                 "perception_thought_speech",
                 "subordinate_clauses_basics",
                 "future_tense_intro"
+            ],
+            "aliases_en": [
+                "reported speech",
+                "indirect speech",
+                "he said that",
+                "she asked if"
             ]
         },
         "78_manner_adverbs.md": {
@@ -1199,6 +1628,13 @@
                 "adverbs_particles",
                 "agreement",
                 "gender_sound_changes"
+            ],
+            "aliases_en": [
+                "adverbs of manner",
+                "how exactly",
+                "quietly",
+                "carefully",
+                "quickly"
             ]
         },
         "79_jewish_calendar_and_holidays.md": {
@@ -1218,6 +1654,15 @@
                 "time_dates",
                 "extended_numbers_ordinals",
                 "social_formulas_everyday_politeness"
+            ],
+            "aliases_en": [
+                "Jewish calendar",
+                "holidays",
+                "Rosh Hashanah",
+                "Passover",
+                "Hanukkah",
+                "Shabbat",
+                "Tishrei"
             ]
         }
     }
