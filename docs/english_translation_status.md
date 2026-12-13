@@ -22,6 +22,7 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 - [x] UI strings: `app_en.arb` 326/326 keys.
 - [x] Guide: 79/79 (42-46 retranslated in full, A7).
 - [x] Reading beginner: 100/100.
+- [x] Reading pre-intermediate: 100/100.
 - [x] Context sentences: 1524/1524 (B1-B10).
 
 ## Checking progress
@@ -69,7 +70,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (325 lessons left)
+### C. Reading (302 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -81,7 +82,7 @@ then the next levels in the same steps.
 | Level | Done | Total |
 |---|---|---|
 | beginner | 100 | 100 |
-| pre-intermediate | 77 | 100 |
+| pre-intermediate | 100 | 100 |
 | intermediate | 0 | 100 |
 | upper-intermediate | 0 | 100 |
 | advanced | 0 | 100 |
@@ -160,3 +161,6 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: C1 done (pre-intermediate 32-54, 54/100). Added
   `tools/apply_reading_translations.py`. Next: C2 (pre-intermediate 55-77).
 - 2026-12-13: C2 done (pre-intermediate 55-77, 77/100). Next: C3 (78-100).
+- 2026-12-13: C3 done (pre-intermediate 78-100, 100/100). Fixed the source
+  list item `הקרנה ערב` to `הקרנת ערב` in lesson 81. Next: C4 (intermediate 1-23,
+  register its folder in `pubspec.yaml`).
