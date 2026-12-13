@@ -167,3 +167,5 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: C4 done (intermediate 1-23, 23/100); registered
   `localized/en/reading/intermediate/` in `pubspec.yaml`. Next: C5 (intermediate 24-46).
 - 2026-12-13: C5 done (intermediate 24-46, 46/100). Next: C6 (intermediate 47-69).
+- 2026-12-13: Fixed the Ukrainian gloss in intermediate 29: `לְהַכִּיר אֶחָד אֶת
+  הַשֵּׁנִי` is now "знайомитися одне з одним" (was "впізнавати одне одного").
