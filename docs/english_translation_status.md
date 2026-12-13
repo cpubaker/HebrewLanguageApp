@@ -20,8 +20,16 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 ## Done
 
 - [x] UI strings: `app_en.arb` 326/326 keys.
-- [x] Guide: 79/79.
+- [x] Guide: 79/79 files (5 of them condensed, see A7).
 - [x] Reading beginner: 100/100.
+
+## Checking progress
+
+- Coverage report: `python -X utf8 scripts/localization_report.py` (also runs in
+  `scripts/validate.ps1 content`).
+- Hard checks in `tests/test_localization.py`: every English file has a source,
+  no Cyrillic, Hebrew-only lines and section count match the source, folders
+  registered in `pubspec.yaml`, no Cyrillic in `english` / `translation_en`.
 
 ## Chunks
 
@@ -34,9 +42,10 @@ Status: `todo`, `doing`, `done`.
 | A1 | Word glosses follow locale (`LearningWord.translationFor`) in words, flashcards, repetition, sprint, writing, word of the day, AI practice screen | done |
 | A2 | Context sentences read `translation_en` and follow locale (code only; content is batch B) | done |
 | A3 | AI services send `target_language` from locale; backend prompts and parsing language-neutral (`backend/ai_api/openai_client.py`, `content.py`) | done |
-| A4 | Validation: coverage report for `localized/en`, no Cyrillic in English files (`scripts/validate.ps1 content`) | todo |
+| A4 | Validation: coverage report for `localized/en`, no Cyrillic in English files (`scripts/validate.ps1 content`) | done |
 | A5 | Guide metadata: English title for `01_intro_alphabet.md`, English aliases for search | todo |
-| A6 | Register new `localized/en/reading/<level>/` and `localized/en/verbs/` folders in `pubspec.yaml` as they appear | todo |
+| A6 | Register new `localized/en/reading/<level>/` and `localized/en/verbs/` folders in `pubspec.yaml` as they appear (enforced by `tests/test_localization.py`) | ongoing |
+| A7 | Retranslate condensed guide lessons 42-46 in full (English has 3-9 sections vs 9-15 in the source); then drop them from `CONDENSED_LESSONS` in `tests/test_localization.py` | todo |
 
 ### B. Context sentences (`translation_en`, 1524 total)
 
@@ -93,3 +102,6 @@ transliteration) with a script, translate meanings and examples by hand.
   Ukrainian keys unchanged. Known edge: after switching language mid-session,
   contexts already merged into the open bundle stay until the bundle reloads.
   Next: A4, then B1.
+- 2026-12-13: A4 done. Found guide lessons 42-46 condensed in English, added
+  as A7; they are the only allowed exceptions in the structure checks.
+  Next: B1 (or A7).
