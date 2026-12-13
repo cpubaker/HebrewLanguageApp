@@ -508,7 +508,11 @@ class _AppShellScreenState extends State<AppShellScreen> {
       bundle = await _ensureFullWordContextsLoaded();
       bundle = await _withAiContextsForWords(
         bundle,
-        aiContextScopeWords(bundle, mode),
+        aiContextScopeWords(
+          bundle,
+          mode,
+          languageCode: widget.localePreference.locale.languageCode,
+        ),
       );
     } catch (error) {
       debugPrint('Failed to load word contexts for flashcards: $error');
@@ -527,7 +531,10 @@ class _AppShellScreenState extends State<AppShellScreen> {
       MaterialPageRoute<void>(
         builder: (_) => _FullscreenModuleScreen(
           child: FlashcardsScreen(
-            words: bundle.words,
+            words: wordsWithContextsFor(
+              bundle.words,
+              widget.localePreference.locale.languageCode,
+            ),
             onWordProgressChanged: _handleWordProgressChanged,
             initialDeckMode: mode,
             audioPlayerFactory: widget.audioPlayerFactory,
@@ -619,7 +626,11 @@ class _AppShellScreenState extends State<AppShellScreen> {
       bundle = await _ensureFullWordContextsLoaded();
       bundle = await _withAiContextsForWords(
         bundle,
-        aiContextScopeWords(bundle, FlashcardDeckMode.needsReview),
+        aiContextScopeWords(
+          bundle,
+          FlashcardDeckMode.needsReview,
+          languageCode: widget.localePreference.locale.languageCode,
+        ),
       );
     } catch (error) {
       debugPrint('Failed to load word contexts for repetition: $error');
@@ -638,7 +649,10 @@ class _AppShellScreenState extends State<AppShellScreen> {
       MaterialPageRoute<void>(
         builder: (_) => _FullscreenModuleScreen(
           child: RepetitionScreen(
-            words: bundle.words,
+            words: wordsWithContextsFor(
+              bundle.words,
+              widget.localePreference.locale.languageCode,
+            ),
             audioPlayerFactory: widget.audioPlayerFactory,
             audioPlaybackAwareness: _audioPlaybackAwareness,
           ),

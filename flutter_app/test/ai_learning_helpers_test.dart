@@ -133,9 +133,89 @@ void main() {
     );
 
     expect(
-      aiContextScopeWords(bundle, FlashcardDeckMode.needsReview),
+      aiContextScopeWords(
+        bundle,
+        FlashcardDeckMode.needsReview,
+        languageCode: 'uk',
+      ),
       const <LearningWord>[_reviewWord],
     );
+  });
+
+  test(
+    'AI context scope includes words whose AI context is in another language',
+    () {
+      const englishOnlyWord = LearningWord(
+        wordId: 'word_english_ai_context',
+        hebrew: 'ים',
+        english: 'sea',
+        transcription: 'yam',
+        correct: 0,
+        wrong: 1,
+        contexts: <LearningContext>[
+          LearningContext(
+            contextId: 'ctx_ai_en',
+            hebrew: 'הים כחול',
+            translation: '',
+            translationEn: 'The sea is blue.',
+            source: LearningContextSource.aiGenerated,
+          ),
+        ],
+      );
+      const bundle = LearningBundle(
+        words: <LearningWord>[englishOnlyWord],
+        guideLessons: <LessonEntry>[],
+        verbLessons: <LessonEntry>[],
+        readingLessons: <LessonEntry>[],
+      );
+
+      expect(
+        aiContextScopeWords(
+          bundle,
+          FlashcardDeckMode.needsReview,
+          languageCode: 'uk',
+        ),
+        const <LearningWord>[englishOnlyWord],
+      );
+      expect(
+        aiContextScopeWords(
+          bundle,
+          FlashcardDeckMode.needsReview,
+          languageCode: 'en',
+        ),
+        isEmpty,
+      );
+    },
+  );
+
+  test('practice words drop AI contexts not translated into the language', () {
+    const curated = LearningContext(
+      contextId: 'ctx_curated',
+      hebrew: 'הים גדול',
+      translation: 'Море велике.',
+    );
+    const englishAi = LearningContext(
+      contextId: 'ctx_ai_en',
+      hebrew: 'הים כחול',
+      translation: '',
+      translationEn: 'The sea is blue.',
+      source: LearningContextSource.aiGenerated,
+    );
+    const word = LearningWord(
+      wordId: 'word_sea',
+      hebrew: 'ים',
+      english: 'sea',
+      transcription: 'yam',
+      correct: 0,
+      wrong: 0,
+      contexts: <LearningContext>[englishAi, curated],
+    );
+
+    final ukrainian = wordsWithContextsFor(const <LearningWord>[word], 'uk');
+    expect(ukrainian.single.contexts, const <LearningContext>[curated]);
+
+    final english = wordsWithContextsFor(const <LearningWord>[word], 'en');
+    expect(identical(english.single, word), isTrue);
   });
 
   test('AI practice text scope prefers review words, then new words', () {

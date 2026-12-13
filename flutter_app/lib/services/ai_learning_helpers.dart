@@ -58,10 +58,39 @@ List<LearningContext> mergeWordContexts(
   return <LearningContext>[...uniqueGeneratedContexts, ...currentContexts];
 }
 
+/// Whether [context] can be shown in [languageCode]: curated contexts always
+/// can (English falls back to Ukrainian), AI contexts only when they were
+/// generated with a translation into that language.
+bool isContextUsableIn(LearningContext context, String languageCode) {
+  return !context.isAiGenerated || context.hasOwnTranslationFor(languageCode);
+}
+
+/// [words] without the AI contexts that have no translation for
+/// [languageCode], so practice never shows an untranslated AI context.
+List<LearningWord> wordsWithContextsFor(
+  List<LearningWord> words,
+  String languageCode,
+) {
+  return words
+      .map((word) {
+        final usableContexts = word.contexts
+            .where((context) => isContextUsableIn(context, languageCode))
+            .toList(growable: false);
+        if (usableContexts.length == word.contexts.length) {
+          return word;
+        }
+        return word.copyWith(contexts: usableContexts);
+      })
+      .toList(growable: false);
+}
+
+/// Words in [mode] that still need an AI context in [languageCode]: a word
+/// with AI contexts only in another language is included again.
 List<LearningWord> aiContextScopeWords(
   LearningBundle bundle,
-  FlashcardDeckMode mode,
-) {
+  FlashcardDeckMode mode, {
+  required String languageCode,
+}) {
   final words = switch (mode) {
     FlashcardDeckMode.allWords => bundle.words,
     FlashcardDeckMode.withContexts => bundle.words,
@@ -76,7 +105,13 @@ List<LearningWord> aiContextScopeWords(
   };
 
   return words
-      .where((word) => word.contexts.every((context) => !context.isAiGenerated))
+      .where(
+        (word) => !word.contexts.any(
+          (context) =>
+              context.isAiGenerated &&
+              context.hasOwnTranslationFor(languageCode),
+        ),
+      )
       .toList(growable: false);
 }
 
