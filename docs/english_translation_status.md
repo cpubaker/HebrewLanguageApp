@@ -71,7 +71,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (179 lessons left)
+### C. Reading (156 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -85,7 +85,7 @@ then the next levels in the same steps.
 | beginner | 100 | 100 |
 | pre-intermediate | 100 | 100 |
 | intermediate | 100 | 100 |
-| upper-intermediate | 23 | 100 |
+| upper-intermediate | 46 | 100 |
 | advanced | 0 | 100 |
 | proficient | 0 | 2 |
 
@@ -177,3 +177,5 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: C8 done (upper-intermediate 1-23, 23/100); registered
   `localized/en/reading/upper-intermediate/` in `pubspec.yaml`. Next: C9
   (upper-intermediate 24-46).
+- 2026-12-13: C9 done (upper-intermediate 24-46, 46/100). Next: C10
+  (upper-intermediate 47-69).
