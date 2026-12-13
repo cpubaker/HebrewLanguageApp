@@ -58,7 +58,7 @@ keep the sentence-final punctuation.
 | Batch | Range | Status |
 |---|---|---|
 | B1 | 1-150 | done |
-| B2 | 151-300 | todo |
+| B2 | 151-300 | done |
 | B3 | 301-450 | todo |
 | B4 | 451-600 | todo |
 | B5 | 601-750 | todo |
@@ -127,3 +127,4 @@ transliteration) with a script, translate meanings and examples by hand.
   Next: B1.
 - 2026-12-13: B1 done (contexts 1-150, 150/1524 filled). Added
   `tools/apply_context_translations.py`. Next: B2.
+- 2026-12-13: B2 done (contexts 151-300, 300/1524 filled). Next: B3.

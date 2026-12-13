@@ -902,752 +902,902 @@
   {
     "id": "ctx_young_auto_01",
     "hebrew": "המורה הצעיר הכין פעילות קצרה לכיתה.",
-    "translation": "Молодий учитель підготував коротку вправу для класу."
+    "translation": "Молодий учитель підготував коротку вправу для класу.",
+    "translation_en": "The young teacher prepared a short activity for the class."
   },
   {
     "id": "ctx_beautiful_auto_01",
     "hebrew": "העיר היפה נצצה באורות הנמל בלילה.",
-    "translation": "Гарне місто вночі сяяло вогнями порту."
+    "translation": "Гарне місто вночі сяяло вогнями порту.",
+    "translation_en": "The beautiful city sparkled with the harbour lights at night."
   },
   {
     "id": "ctx_long_auto_01",
     "hebrew": "הדרך הארוכה עברה בין שדות ירוקים.",
-    "translation": "Довга дорога проходила між зеленими полями."
+    "translation": "Довга дорога проходила між зеленими полями.",
+    "translation_en": "The long road ran between green fields."
   },
   {
     "id": "ctx_short_auto_01",
     "hebrew": "השיעור הקצר הסתיים לפני ההפסקה.",
-    "translation": "Короткий урок закінчився перед перервою."
+    "translation": "Короткий урок закінчився перед перервою.",
+    "translation_en": "The short lesson ended before the break."
   },
   {
     "id": "ctx_high_auto_01",
     "hebrew": "ההר הגבוה הסתיר את השמש בבוקר.",
-    "translation": "Висока гора вранці закривала сонце."
+    "translation": "Висока гора вранці закривала сонце.",
+    "translation_en": "The high mountain hid the sun in the morning."
   },
   {
     "id": "ctx_low_auto_01",
     "hebrew": "הכיסא הנמוך הוזז לשולחן הילדים.",
-    "translation": "Низький стілець пересунули до дитячого столу."
+    "translation": "Низький стілець пересунули до дитячого столу.",
+    "translation_en": "The low chair was moved to the children’s table."
   },
   {
     "id": "ctx_hot_auto_01",
     "hebrew": "המרק החם נמזג לקערות עמוקות.",
-    "translation": "Гарячий суп розлили в глибокі миски."
+    "translation": "Гарячий суп розлили в глибокі миски.",
+    "translation_en": "The hot soup was poured into deep bowls."
   },
   {
     "id": "ctx_cold_auto_01",
     "hebrew": "החדר הקר התחמם אחרי שסגרו את החלון.",
-    "translation": "Холодна кімната зігрілася після того, як зачинили вікно."
+    "translation": "Холодна кімната зігрілася після того, як зачинили вікно.",
+    "translation_en": "The cold room warmed up after they closed the window."
   },
   {
     "id": "ctx_clean_auto_01",
     "hebrew": "החדר הנקי נשאר מסודר עד הערב.",
-    "translation": "Чиста кімната залишалася охайною до вечора."
+    "translation": "Чиста кімната залишалася охайною до вечора.",
+    "translation_en": "The clean room stayed tidy until the evening."
   },
   {
     "id": "ctx_dirty_auto_01",
     "hebrew": "השולחן המלוכלך נוקה אחרי ארוחת הערב.",
-    "translation": "Брудний стіл прибрали після вечері."
+    "translation": "Брудний стіл прибрали після вечері.",
+    "translation_en": "The dirty table was cleaned after dinner."
   },
   {
     "id": "ctx_fast_auto_01",
     "hebrew": "האוטובוס המהיר עקף את הפקק בדרך לעיר.",
-    "translation": "Швидкий автобус об’їхав затор дорогою до міста."
+    "translation": "Швидкий автобус об’їхав затор дорогою до міста.",
+    "translation_en": "The fast bus got round the traffic jam on the way to the city."
   },
   {
     "id": "ctx_slow_auto_01",
     "hebrew": "המחשב האיטי נתקע בזמן פתיחת הקובץ.",
-    "translation": "Повільний комп’ютер завис під час відкриття файлу."
+    "translation": "Повільний комп’ютер завис під час відкриття файлу.",
+    "translation_en": "The slow computer froze while opening the file."
   },
   {
     "id": "ctx_strong_auto_01",
     "hebrew": "הילד החזק הרים את התיק הכבד לבד.",
-    "translation": "Сильний хлопець сам підняв важку сумку."
+    "translation": "Сильний хлопець сам підняв важку сумку.",
+    "translation_en": "The strong boy lifted the heavy bag by himself."
   },
   {
     "id": "ctx_weak_auto_01",
     "hebrew": "הוא הרגיש חלש אחרי הלילה בלי שינה.",
-    "translation": "Він почувався слабким після ночі без сну."
+    "translation": "Він почувався слабким після ночі без сну.",
+    "translation_en": "He felt weak after a night without sleep."
   },
   {
     "id": "ctx_easy_auto_01",
     "hebrew": "התרגיל היה קל אחרי ההסבר.",
-    "translation": "Вправа стала легкою після пояснення."
+    "translation": "Вправа стала легкою після пояснення.",
+    "translation_en": "The exercise was easy after the explanation."
   },
   {
     "id": "ctx_difficult_auto_01",
     "hebrew": "המבחן הקשה דרש ריכוז עד הדקה האחרונה.",
-    "translation": "Складний іспит вимагав зосередженості до останньої хвилини."
+    "translation": "Складний іспит вимагав зосередженості до останньої хвилини.",
+    "translation_en": "The difficult exam required concentration until the last minute."
   },
   {
     "id": "ctx_happy_auto_01",
     "hebrew": "אני שמח היום כי אחי חזר הביתה.",
-    "translation": "Я сьогодні щасливий, бо брат повернувся додому."
+    "translation": "Я сьогодні щасливий, бо брат повернувся додому.",
+    "translation_en": "I am happy today because my brother came home."
   },
   {
     "id": "ctx_sad_auto_01",
     "hebrew": "הוא היה עצוב בבוקר אחרי הפרידה.",
-    "translation": "Він був сумний уранці після прощання."
+    "translation": "Він був сумний уранці після прощання.",
+    "translation_en": "He was sad in the morning after the parting."
   },
   {
     "id": "ctx_important_auto_01",
     "hebrew": "הפרט החשוב נכתב בראש הדף.",
-    "translation": "Важливу деталь записали вгорі сторінки."
+    "translation": "Важливу деталь записали вгорі сторінки.",
+    "translation_en": "The important detail was written at the top of the page."
   },
   {
     "id": "ctx_interesting_auto_01",
     "hebrew": "הספר המעניין נשאר פתוח כל הערב.",
-    "translation": "Цікава книга залишалася відкритою весь вечір."
+    "translation": "Цікава книга залишалася відкритою весь вечір.",
+    "translation_en": "The interesting book stayed open all evening."
   },
   {
     "id": "ctx_open_auto_01",
     "hebrew": "החלון הפתוח הכניס ריח של גשם.",
-    "translation": "Відкрите вікно впустило запах дощу."
+    "translation": "Відкрите вікно впустило запах дощу.",
+    "translation_en": "The open window let in the smell of rain."
   },
   {
     "id": "ctx_closed_auto_01",
     "hebrew": "הדלת הסגורה שמרה על השקט בחדר.",
-    "translation": "Зачинені двері зберігали тишу в кімнаті."
+    "translation": "Зачинені двері зберігали тишу в кімнаті.",
+    "translation_en": "The closed door kept the room quiet."
   },
   {
     "id": "ctx_full_auto_01",
     "hebrew": "הבקבוק המלא הוכנס לתיק לפני ההליכה.",
-    "translation": "Повну пляшку поклали в сумку перед прогулянкою."
+    "translation": "Повну пляшку поклали в сумку перед прогулянкою.",
+    "translation_en": "The full bottle was put in the bag before the walk."
   },
   {
     "id": "ctx_empty_auto_01",
     "hebrew": "החדר הריק הדהד אחרי שהרהיטים הוצאו.",
-    "translation": "Порожня кімната відлунювала після того, як винесли меблі."
+    "translation": "Порожня кімната відлунювала після того, як винесли меблі.",
+    "translation_en": "The empty room echoed after the furniture was taken out."
   },
   {
     "id": "ctx_expensive_auto_01",
     "hebrew": "הטלפון היקר נשמר בכיסוי קשיח.",
-    "translation": "Дорогий телефон тримали в міцному чохлі."
+    "translation": "Дорогий телефон тримали в міцному чохлі.",
+    "translation_en": "The expensive phone was kept in a hard case."
   },
   {
     "id": "ctx_cheap_auto_01",
     "hebrew": "הספר הזול נמכר בדוכן ליד התחנה.",
-    "translation": "Дешеву книгу продавали в кіоску біля станції."
+    "translation": "Дешеву книгу продавали в кіоску біля станції.",
+    "translation_en": "The cheap book was sold at a stall near the station."
   },
   {
     "id": "ctx_world_auto_01",
     "hebrew": "העולם הגדול נראה קרוב דרך המסך הקטן.",
-    "translation": "Великий світ здавався близьким через малий екран."
+    "translation": "Великий світ здавався близьким через малий екран.",
+    "translation_en": "The big world seemed close through the small screen."
   },
   {
     "id": "ctx_office_auto_01",
     "hebrew": "המשרד נפתח בבוקר לקבלת קהל.",
-    "translation": "Офіс відкрився вранці для прийому відвідувачів."
+    "translation": "Офіс відкрився вранці для прийому відвідувачів.",
+    "translation_en": "The office opened in the morning to receive the public."
   },
   {
     "id": "ctx_company_auto_01",
     "hebrew": "החברה הקטנה עברה למשרד גדול יותר.",
-    "translation": "Маленька компанія переїхала до більшого офісу."
+    "translation": "Маленька компанія переїхала до більшого офісу.",
+    "translation_en": "The small company moved to a bigger office."
   },
   {
     "id": "ctx_class_auto_01",
     "hebrew": "הכיתה השקטה הקשיבה להסבר של המורה.",
-    "translation": "Тихий клас слухав пояснення вчителя."
+    "translation": "Тихий клас слухав пояснення вчителя.",
+    "translation_en": "The quiet class listened to the teacher’s explanation."
   },
   {
     "id": "ctx_lesson_auto_01",
     "hebrew": "השיעור התחיל בזמן למרות הגשם.",
-    "translation": "Урок почався вчасно попри дощ."
+    "translation": "Урок почався вчасно попри дощ.",
+    "translation_en": "The lesson started on time despite the rain."
   },
   {
     "id": "ctx_page_auto_01",
     "hebrew": "הדף הראשון התמלא הערות בעיפרון.",
-    "translation": "Перша сторінка заповнилася нотатками олівцем."
+    "translation": "Перша сторінка заповнилася нотатками олівцем.",
+    "translation_en": "The first page filled up with pencil notes."
   },
   {
     "id": "ctx_letter_auto_01",
     "hebrew": "אתמול קיבלתי מכתב ארוך מסבתא.",
-    "translation": "Учора я отримав довгий лист від бабусі."
+    "translation": "Учора я отримав довгий лист від бабусі.",
+    "translation_en": "Yesterday I received a long letter from Grandma."
   },
   {
     "id": "ctx_note_auto_01",
     "hebrew": "כתבתי פתק קצר והדבקתי אותו על הדלת.",
-    "translation": "Я написав коротку записку й приклеїв її на двері."
+    "translation": "Я написав коротку записку й приклеїв її на двері.",
+    "translation_en": "I wrote a short note and stuck it on the door."
   },
   {
     "id": "ctx_example_auto_01",
     "hebrew": "הדוגמה הטובה עזרה לכיתה להבין.",
-    "translation": "Хороший приклад допоміг класу зрозуміти."
+    "translation": "Хороший приклад допоміг класу зрозуміти.",
+    "translation_en": "The good example helped the class understand."
   },
   {
     "id": "ctx_idea_auto_01",
     "hebrew": "הרעיון החדש שינה את תוכנית העבודה.",
-    "translation": "Нова ідея змінила робочий план."
+    "translation": "Нова ідея змінила робочий план.",
+    "translation_en": "The new idea changed the work plan."
   },
   {
     "id": "ctx_plan_auto_01",
     "hebrew": "התוכנית הברורה חילקה את העבודה לשלבים.",
-    "translation": "Зрозумілий план розділив роботу на етапи."
+    "translation": "Зрозумілий план розділив роботу на етапи.",
+    "translation_en": "The clear plan divided the work into stages."
   },
   {
     "id": "ctx_result_auto_01",
     "hebrew": "התוצאה הטובה הפתיעה את כל הצוות.",
-    "translation": "Хороший результат здивував усю команду."
+    "translation": "Хороший результат здивував усю команду.",
+    "translation_en": "The good result surprised the whole team."
   },
   {
     "id": "ctx_problem_auto_01",
     "hebrew": "הבעיה הקטנה עצרה את כל התהליך.",
-    "translation": "Маленька проблема зупинила весь процес."
+    "translation": "Маленька проблема зупинила весь процес.",
+    "translation_en": "The small problem held up the whole process."
   },
   {
     "id": "ctx_news_auto_01",
     "hebrew": "החדשות מתחילות בשמונה.",
-    "translation": "Новини починаються о восьмій."
+    "translation": "Новини починаються о восьмій.",
+    "translation_en": "The news starts at eight."
   },
   {
     "id": "ctx_voice_auto_01",
     "hebrew": "הקול השקט שלה הרגיע את הילד.",
-    "translation": "Її тихий голос заспокоїв дитину."
+    "translation": "Її тихий голос заспокоїв дитину.",
+    "translation_en": "Her quiet voice calmed the child."
   },
   {
     "id": "ctx_color_auto_01",
     "hebrew": "הצבע הזה נבחר לקיר המרכזי בסלון.",
-    "translation": "Цей колір обрали для головної стіни у вітальні."
+    "translation": "Цей колір обрали для головної стіни у вітальні.",
+    "translation_en": "This colour was chosen for the main wall in the living room."
   },
   {
     "id": "ctx_cup_auto_01",
     "hebrew": "הכוס התמלאה תה חם עד השפה.",
-    "translation": "Чашка наповнилася гарячим чаєм до краю."
+    "translation": "Чашка наповнилася гарячим чаєм до краю.",
+    "translation_en": "The cup was filled to the brim with hot tea."
   },
   {
     "id": "ctx_plate_auto_01",
     "hebrew": "הצלחת הנקייה הונחה ליד הסיר.",
-    "translation": "Чисту тарілку поставили біля каструлі."
+    "translation": "Чисту тарілку поставили біля каструлі.",
+    "translation_en": "The clean plate was put next to the pot."
   },
   {
     "id": "ctx_bottle_auto_01",
     "hebrew": "הבקבוק הקר הוצא מהמקרר לפני הארוחה.",
-    "translation": "Холодну пляшку дістали з холодильника перед їжею."
+    "translation": "Холодну пляшку дістали з холодильника перед їжею.",
+    "translation_en": "The cold bottle was taken out of the fridge before the meal."
   },
   {
     "id": "ctx_knife_auto_01",
     "hebrew": "הסכין החדה חתכה את הלחם בלי מאמץ.",
-    "translation": "Гострий ніж без зусиль нарізав хліб."
+    "translation": "Гострий ніж без зусиль нарізав хліб.",
+    "translation_en": "The sharp knife cut the bread effortlessly."
   },
   {
     "id": "ctx_government_auto_01",
     "hebrew": "הממשלה הודיעה על שינוי.",
-    "translation": "Уряд оголосив про зміни."
+    "translation": "Уряд оголосив про зміни.",
+    "translation_en": "The government announced a change."
   },
   {
     "id": "ctx_village_auto_01",
     "hebrew": "הכפר השקט התעורר עם קריאת התרנגול.",
-    "translation": "Тихе село прокинулося з криком півня."
+    "translation": "Тихе село прокинулося з криком півня.",
+    "translation_en": "The quiet village woke up to the cock’s crow."
   },
   {
     "id": "ctx_neighborhood_auto_01",
     "hebrew": "השכונה הירוקה התמלאה עצים חדשים.",
-    "translation": "Зелений район наповнився новими деревами."
+    "translation": "Зелений район наповнився новими деревами.",
+    "translation_en": "The green neighbourhood filled with new trees."
   },
   {
     "id": "ctx_factory_auto_01",
     "hebrew": "המפעל עבד כל היום כדי לסיים את ההזמנה.",
-    "translation": "Фабрика працювала весь день, щоб завершити замовлення."
+    "translation": "Фабрика працювала весь день, щоб завершити замовлення.",
+    "translation_en": "The factory worked all day to finish the order."
   },
   {
     "id": "ctx_meeting_auto_01",
     "hebrew": "הפגישה בבוקר התחילה בדיוק בזמן.",
-    "translation": "Ранкова зустріч почалася точно вчасно."
+    "translation": "Ранкова зустріч почалася точно вчасно.",
+    "translation_en": "The morning meeting started exactly on time."
   },
   {
     "id": "ctx_team_auto_01",
     "hebrew": "הקבוצה החזקה חזרה למשחק במחצית השנייה.",
-    "translation": "Сильна команда повернулася в гру в другому таймі."
+    "translation": "Сильна команда повернулася в гру в другому таймі.",
+    "translation_en": "The strong team came back into the game in the second half."
   },
   {
     "id": "ctx_spoon_auto_01",
     "hebrew": "הכף נפלה ליד הצלחת בזמן הארוחה.",
-    "translation": "Ложка впала біля тарілки під час їжі."
+    "translation": "Ложка впала біля тарілки під час їжі.",
+    "translation_en": "The spoon fell next to the plate during the meal."
   },
   {
     "id": "ctx_fork_auto_01",
     "hebrew": "המזלג נפל לצלחת הריקה.",
-    "translation": "Виделка впала в порожню тарілку."
+    "translation": "Виделка впала в порожню тарілку.",
+    "translation_en": "The fork fell onto the empty plate."
   },
   {
     "id": "ctx_wall_auto_01",
     "hebrew": "התמונה נתלתה על הקיר מעל הפסנתר.",
-    "translation": "Картину повісили на стіну над піаніно."
+    "translation": "Картину повісили на стіну над піаніно.",
+    "translation_en": "The picture was hung on the wall above the piano."
   },
   {
     "id": "ctx_floor_auto_01",
     "hebrew": "הרצפה הנקייה הבריקה אחרי השטיפה.",
-    "translation": "Чиста підлога блищала після миття."
+    "translation": "Чиста підлога блищала після миття.",
+    "translation_en": "The clean floor shone after it was washed."
   },
   {
     "id": "ctx_roof_auto_01",
     "hebrew": "החתול על הגג הביט אל הרחוב השקט.",
-    "translation": "Кіт на даху дивився на тиху вулицю."
+    "translation": "Кіт на даху дивився на тиху вулицю.",
+    "translation_en": "The cat on the roof looked down at the quiet street."
   },
   {
     "id": "ctx_garden_auto_01",
     "hebrew": "בגינה פרחו ורדים אחרי הגשם.",
-    "translation": "У саду після дощу зацвіли троянди."
+    "translation": "У саду після дощу зацвіли троянди.",
+    "translation_en": "Roses bloomed in the garden after the rain."
   },
   {
     "id": "ctx_bathroom_auto_01",
     "hebrew": "חדר האמבטיה התפנה אחרי שהילדים התקלחו.",
-    "translation": "Ванна кімната звільнилася після того, як діти прийняли душ."
+    "translation": "Ванна кімната звільнилася після того, як діти прийняли душ.",
+    "translation_en": "The bathroom was free after the children had showered."
   },
   {
     "id": "ctx_mouth_auto_01",
     "hebrew": "הילד פתח את הפה כדי לענות בקול.",
-    "translation": "Хлопець відкрив рот, щоб відповісти вголос."
+    "translation": "Хлопець відкрив рот, щоб відповісти вголос.",
+    "translation_en": "The boy opened his mouth to answer out loud."
   },
   {
     "id": "ctx_tooth_auto_01",
     "hebrew": "כואבת לי שן אחת.",
-    "translation": "У мене болить один зуб."
+    "translation": "У мене болить один зуб.",
+    "translation_en": "One of my teeth hurts."
   },
   {
     "id": "ctx_nose_auto_01",
     "hebrew": "האף הקר האדים ברוח החורף.",
-    "translation": "Холодний ніс почервонів на зимовому вітрі."
+    "translation": "Холодний ніс почервонів на зимовому вітрі.",
+    "translation_en": "The cold nose went red in the winter wind."
   },
   {
     "id": "ctx_ear_auto_01",
     "hebrew": "האוזן כאבה אחרי השחייה בבריכה.",
-    "translation": "Вухо боліло після плавання в басейні."
+    "translation": "Вухо боліло після плавання в басейні.",
+    "translation_en": "The ear hurt after swimming in the pool."
   },
   {
     "id": "ctx_hair_auto_01",
     "hebrew": "השיער הארוך נקשר לפני האימון.",
-    "translation": "Довге волосся зав’язали перед тренуванням."
+    "translation": "Довге волосся зав’язали перед тренуванням.",
+    "translation_en": "The long hair was tied back before training."
   },
   {
     "id": "ctx_center_auto_01",
     "hebrew": "אנחנו נפגשים במרכז העיר.",
-    "translation": "Ми зустрічаємося в центрі міста."
+    "translation": "Ми зустрічаємося в центрі міста.",
+    "translation_en": "We are meeting in the city centre."
   },
   {
     "id": "ctx_number_auto_01",
     "hebrew": "המספר החשוב נכתב על הכרטיס.",
-    "translation": "Важливе число написали на квитку."
+    "translation": "Важливе число написали на квитку.",
+    "translation_en": "The important number was written on the ticket."
   },
   {
     "id": "ctx_point_auto_01",
     "hebrew": "הנקודה השחורה סימנה את תחילת המסלול.",
-    "translation": "Чорна точка позначала початок маршруту."
+    "translation": "Чорна точка позначала початок маршруту.",
+    "translation_en": "The black dot marked the start of the route."
   },
   {
     "id": "ctx_map_auto_01",
     "hebrew": "המפה הראתה דרך קצרה אל הנמל.",
-    "translation": "Мапа показувала короткий шлях до порту."
+    "translation": "Мапа показувала короткий шлях до порту.",
+    "translation_en": "The map showed a short way to the harbour."
   },
   {
     "id": "ctx_line_auto_01",
     "hebrew": "הקו ישר וברור.",
-    "translation": "Лінія пряма й чітка."
+    "translation": "Лінія пряма й чітка.",
+    "translation_en": "The line is straight and clear."
   },
   {
     "id": "ctx_price_auto_01",
     "hebrew": "המחיר הגבוה הבריח קונים מהחנות.",
-    "translation": "Висока ціна відлякала покупців від магазину."
+    "translation": "Висока ціна відлякала покупців від магазину.",
+    "translation_en": "The high price drove customers away from the shop."
   },
   {
     "id": "ctx_wide_auto_01",
     "hebrew": "הרחוב הרחב התמלא דוכנים ביום השוק.",
-    "translation": "Широка вулиця заповнилася ятками в базарний день."
+    "translation": "Широка вулиця заповнилася ятками в базарний день.",
+    "translation_en": "The wide street filled with stalls on market day."
   },
   {
     "id": "ctx_narrow_auto_01",
     "hebrew": "המעבר הצר אילץ אותנו ללכת בטור.",
-    "translation": "Вузький прохід змусив нас іти колоною."
+    "translation": "Вузький прохід змусив нас іти колоною.",
+    "translation_en": "The narrow passage forced us to walk in single file."
   },
   {
     "id": "ctx_rich_auto_01",
     "hebrew": "האיש העשיר תרם מחשבים לבית הספר.",
-    "translation": "Багатий чоловік пожертвував комп’ютери школі."
+    "translation": "Багатий чоловік пожертвував комп’ютери школі.",
+    "translation_en": "The rich man donated computers to the school."
   },
   {
     "id": "ctx_poor_auto_01",
     "hebrew": "האיש העני קיבל עזרה מהקהילה.",
-    "translation": "Бідний чоловік отримав допомогу від громади."
+    "translation": "Бідний чоловік отримав допомогу від громади.",
+    "translation_en": "The poor man received help from the community."
   },
   {
     "id": "ctx_loud_auto_01",
     "hebrew": "הקול הרם נשמע גם מחוץ לאולם.",
-    "translation": "Гучний голос було чути навіть за межами зали."
+    "translation": "Гучний голос було чути навіть за межами зали.",
+    "translation_en": "The loud voice could be heard even outside the hall."
   },
   {
     "id": "ctx_quiet_auto_01",
     "hebrew": "הבית נעשה שקט אחרי שהאורחים הלכו.",
-    "translation": "У домі стало тихо після того, як гості пішли."
+    "translation": "У домі стало тихо після того, як гості пішли.",
+    "translation_en": "The house became quiet after the guests left."
   },
   {
     "id": "ctx_dark_auto_01",
     "hebrew": "החדר הכהה הואר במנורת שולחן קטנה.",
-    "translation": "Темну кімнату освітила маленька настільна лампа."
+    "translation": "Темну кімнату освітила маленька настільна лампа.",
+    "translation_en": "The dark room was lit by a small desk lamp."
   },
   {
     "id": "ctx_bright_auto_01",
     "hebrew": "הקיר הבהיר החזיר את אור החלון.",
-    "translation": "Світла стіна відбивала світло з вікна."
+    "translation": "Світла стіна відбивала світло з вікна.",
+    "translation_en": "The light-coloured wall reflected the light from the window."
   },
   {
     "id": "ctx_soft_auto_01",
     "hebrew": "הלחם רך וטרי.",
-    "translation": "Хліб м'який і свіжий."
+    "translation": "Хліб м'який і свіжий.",
+    "translation_en": "The bread is soft and fresh."
   },
   {
     "id": "ctx_deep_auto_01",
     "hebrew": "הבור העמוק כוסה בלוח עץ.",
-    "translation": "Глибоку яму накрили дерев’яною дошкою."
+    "translation": "Глибоку яму накрили дерев’яною дошкою.",
+    "translation_en": "The deep pit was covered with a wooden board."
   },
   {
     "id": "ctx_sweet_auto_01",
     "hebrew": "התה המתוק הוגש עם עוגייה יבשה.",
-    "translation": "Солодкий чай подали із сухим печивом."
+    "translation": "Солодкий чай подали із сухим печивом.",
+    "translation_en": "The sweet tea was served with a dry biscuit."
   },
   {
     "id": "ctx_bitter_auto_01",
     "hebrew": "הקפה המר התקרר ליד המחשב.",
-    "translation": "Гірка кава охолола біля комп’ютера."
+    "translation": "Гірка кава охолола біля комп’ютера.",
+    "translation_en": "The bitter coffee went cold next to the computer."
   },
   {
     "id": "ctx_spicy_auto_01",
     "hebrew": "המרק החריף גרם לכולם לבקש מים.",
-    "translation": "Гострий суп змусив усіх попросити води."
+    "translation": "Гострий суп змусив усіх попросити води.",
+    "translation_en": "The spicy soup made everyone ask for water."
   },
   {
     "id": "ctx_dry_auto_01",
     "hebrew": "הלחם היבש הושרה במרק החם.",
-    "translation": "Сухий хліб розмочили в гарячому супі."
+    "translation": "Сухий хліб розмочили в гарячому супі.",
+    "translation_en": "The dry bread was soaked in the hot soup."
   },
   {
     "id": "ctx_wet_auto_01",
     "hebrew": "המעיל רטוב מהגשם.",
-    "translation": "Пальто мокре від дощу."
+    "translation": "Пальто мокре від дощу.",
+    "translation_en": "The coat is wet from the rain."
   },
   {
     "id": "ctx_heavy_auto_01",
     "hebrew": "התיק הכבד לחץ על הכתף כל הדרך.",
-    "translation": "Важка сумка тиснула на плече всю дорогу."
+    "translation": "Важка сумка тиснула на плече всю дорогу.",
+    "translation_en": "The heavy bag pressed on my shoulder all the way."
   },
   {
     "id": "ctx_river_auto_01",
     "hebrew": "הנהר ליד העיר עלה על גדותיו אחרי הגשם.",
-    "translation": "Річка біля міста вийшла з берегів після дощу."
+    "translation": "Річка біля міста вийшла з берегів після дощу.",
+    "translation_en": "The river near the city burst its banks after the rain."
   },
   {
     "id": "ctx_lake_auto_01",
     "hebrew": "האגם יפה בשקיעה.",
-    "translation": "Озеро гарне на заході сонця."
+    "translation": "Озеро гарне на заході сонця.",
+    "translation_en": "The lake is beautiful at sunset."
   },
   {
     "id": "ctx_mountain_auto_01",
     "hebrew": "ההר גבוה וקר.",
-    "translation": "Гора висока й холодна."
+    "translation": "Гора висока й холодна.",
+    "translation_en": "The mountain is high and cold."
   },
   {
     "id": "ctx_hill_auto_01",
     "hebrew": "הגבעה קטנה וירוקה.",
-    "translation": "Пагорб маленький і зелений."
+    "translation": "Пагорб маленький і зелений.",
+    "translation_en": "The hill is small and green."
   },
   {
     "id": "ctx_forest_auto_01",
     "hebrew": "היער השקט התמלא ערפל בבוקר.",
-    "translation": "Тихий ліс уранці наповнився туманом."
+    "translation": "Тихий ліс уранці наповнився туманом.",
+    "translation_en": "The quiet forest filled with mist in the morning."
   },
   {
     "id": "ctx_field_auto_01",
     "hebrew": "השדה רחב ופתוח.",
-    "translation": "Поле широке й відкрите."
+    "translation": "Поле широке й відкрите.",
+    "translation_en": "The field is wide and open."
   },
   {
     "id": "ctx_beach_auto_01",
     "hebrew": "החוף התמלא אנשים לפני השקיעה.",
-    "translation": "Пляж наповнився людьми перед заходом сонця."
+    "translation": "Пляж наповнився людьми перед заходом сонця.",
+    "translation_en": "The beach filled with people before sunset."
   },
   {
     "id": "ctx_island_auto_01",
     "hebrew": "האי הקטן הופיע באופק עם הזריחה.",
-    "translation": "Маленький острів з’явився на горизонті зі сходом сонця."
+    "translation": "Маленький острів з’явився на горизонті зі сходом сонця.",
+    "translation_en": "The small island appeared on the horizon at sunrise."
   },
   {
     "id": "ctx_desert_auto_01",
     "hebrew": "המדבר חם ויבש.",
-    "translation": "Пустеля спекотна й суха."
+    "translation": "Пустеля спекотна й суха.",
+    "translation_en": "The desert is hot and dry."
   },
   {
     "id": "ctx_sky_auto_01",
     "hebrew": "אחרי הסערה השמיים שוב היו כחולים.",
-    "translation": "Після бурі небо знову стало блакитним."
+    "translation": "Після бурі небо знову стало блакитним.",
+    "translation_en": "After the storm the sky was blue again."
   },
   {
     "id": "ctx_cloud_auto_01",
     "hebrew": "ענן גדול מעל הבית.",
-    "translation": "Велика хмара над будинком."
+    "translation": "Велика хмара над будинком.",
+    "translation_en": "A big cloud is above the house."
   },
   {
     "id": "ctx_snow_auto_01",
     "hebrew": "השלג ירד בשקט על גגות הכפר.",
-    "translation": "Сніг тихо падав на дахи села."
+    "translation": "Сніг тихо падав на дахи села.",
+    "translation_en": "The snow fell quietly on the village roofs."
   },
   {
     "id": "ctx_ice_auto_01",
     "hebrew": "הקרח נמס לאט בתוך הכוס.",
-    "translation": "Лід повільно танув у склянці."
+    "translation": "Лід повільно танув у склянці.",
+    "translation_en": "The ice melted slowly in the glass."
   },
   {
     "id": "ctx_bridge_auto_01",
     "hebrew": "הגשר מעל הנהר נסגר לתיקון בבוקר.",
-    "translation": "Міст над річкою вранці закрили на ремонт."
+    "translation": "Міст над річкою вранці закрили на ремонт.",
+    "translation_en": "The bridge over the river was closed for repairs in the morning."
   },
   {
     "id": "ctx_building_auto_01",
     "hebrew": "הבניין חדש וגבוה.",
-    "translation": "Будівля нова й висока."
+    "translation": "Будівля нова й висока.",
+    "translation_en": "The building is new and tall."
   },
   {
     "id": "ctx_apartment_auto_01",
     "hebrew": "הדירה הקטנה התמלאה קופסאות לפני המעבר.",
-    "translation": "Маленька квартира заповнилася коробками перед переїздом."
+    "translation": "Маленька квартира заповнилася коробками перед переїздом.",
+    "translation_en": "The small flat filled up with boxes before the move."
   },
   {
     "id": "ctx_balcony_auto_01",
     "hebrew": "המרפסת פונה לים.",
-    "translation": "Балкон виходить до моря."
+    "translation": "Балкон виходить до моря.",
+    "translation_en": "The balcony faces the sea."
   },
   {
     "id": "ctx_elevator_auto_01",
     "hebrew": "המעלית מגיעה לקומה החמישית.",
-    "translation": "Ліфт піднімається на п'ятий поверх."
+    "translation": "Ліфт піднімається на п'ятий поверх.",
+    "translation_en": "The lift goes up to the fifth floor."
   },
   {
     "id": "ctx_stairs_auto_01",
     "hebrew": "המדרגות ארוכות ותלולות.",
-    "translation": "Сходи довгі й круті."
+    "translation": "Сходи довгі й круті.",
+    "translation_en": "The stairs are long and steep."
   },
   {
     "id": "ctx_yard_auto_01",
     "hebrew": "הילדים משחקים בחצר.",
-    "translation": "Діти граються у дворі."
+    "translation": "Діти граються у дворі.",
+    "translation_en": "The children are playing in the yard."
   },
   {
     "id": "ctx_podcast_auto_01",
     "hebrew": "אני שומע פודקאסט בדרך לעבודה.",
-    "translation": "Я слухаю подкаст дорогою на роботу."
+    "translation": "Я слухаю подкаст дорогою на роботу.",
+    "translation_en": "I listen to a podcast on the way to work."
   },
   {
     "id": "ctx_appointment_auto_01",
     "hebrew": "התור לרופא נדחה לשעה מאוחרת יותר.",
-    "translation": "Запис до лікаря перенесли на пізніший час."
+    "translation": "Запис до лікаря перенесли на пізніший час.",
+    "translation_en": "The doctor’s appointment was moved to a later time."
   },
   {
     "id": "ctx_subscription_auto_01",
     "hebrew": "המנוי שלי לעיתון בתוקף.",
-    "translation": "Моя підписка на газету активна."
+    "translation": "Моя підписка на газету активна.",
+    "translation_en": "My newspaper subscription is valid."
   },
   {
     "id": "ctx_refund_auto_01",
     "hebrew": "ביקשתי החזר על המוצר.",
-    "translation": "Я попросив повернення коштів за товар."
+    "translation": "Я попросив повернення коштів за товар.",
+    "translation_en": "I asked for a refund on the product."
   },
   {
     "id": "ctx_privacy_auto_01",
     "hebrew": "הפרטיות שלך חשובה לנו.",
-    "translation": "Ваша конфіденційність важлива для нас."
+    "translation": "Ваша конфіденційність важлива для нас.",
+    "translation_en": "Your privacy is important to us."
   },
   {
     "id": "ctx_deadline_auto_01",
     "hebrew": "מועד אחרון להגשה הוא מחר.",
-    "translation": "Кінцевий термін подання — завтра."
+    "translation": "Кінцевий термін подання — завтра.",
+    "translation_en": "The deadline for submission is tomorrow."
   },
   {
     "id": "ctx_gesture_auto_01",
     "hebrew": "המחווה שלו הייתה מאוד מרגשת.",
-    "translation": "Його жест був дуже зворушливим."
+    "translation": "Його жест був дуже зворушливим.",
+    "translation_en": "His gesture was very moving."
   },
   {
     "id": "ctx_landmark_auto_01",
     "hebrew": "המגדל הוא ציון דרך בעיר.",
-    "translation": "Вежа є орієнтиром у місті."
+    "translation": "Вежа є орієнтиром у місті.",
+    "translation_en": "The tower is a landmark in the city."
   },
   {
     "id": "ctx_tram_auto_01",
     "hebrew": "החשמלית מגיעה לתחנה בזמן.",
-    "translation": "Трамвай прибуває на зупинку вчасно."
+    "translation": "Трамвай прибуває на зупинку вчасно.",
+    "translation_en": "The tram arrives at the stop on time."
   },
   {
     "id": "ctx_metro_auto_01",
     "hebrew": "במטרו אפשר להגיע מהר למרכז.",
-    "translation": "Метро дозволяє швидко дістатися до центру."
+    "translation": "Метро дозволяє швидко дістатися до центру.",
+    "translation_en": "By metro you can get to the centre quickly."
   },
   {
     "id": "ctx_ferry_auto_01",
     "hebrew": "המעבורת יוצאת מהנמל בשמונה.",
-    "translation": "Паром відпливає з порту о восьмій."
+    "translation": "Паром відпливає з порту о восьмій.",
+    "translation_en": "The ferry leaves the harbour at eight."
   },
   {
     "id": "ctx_recycling_auto_01",
     "hebrew": "אנחנו ממחזרים פלסטיק ונייר.",
-    "translation": "Ми переробляємо пластик і папір."
+    "translation": "Ми переробляємо пластик і папір.",
+    "translation_en": "We recycle plastic and paper."
   },
   {
     "id": "ctx_calculator_auto_01",
     "hebrew": "התלמיד משתמש במחשבון בשיעור מתמטיקה.",
-    "translation": "Учень користується калькулятором на уроці математики."
+    "translation": "Учень користується калькулятором на уроці математики.",
+    "translation_en": "The pupil uses a calculator in the maths lesson."
   },
   {
     "id": "ctx_library_auto_01",
     "hebrew": "בספרייה מצאתי מילון עברי חדש.",
-    "translation": "У бібліотеці я знайшов новий івритський словник."
+    "translation": "У бібліотеці я знайшов новий івритський словник.",
+    "translation_en": "In the library I found a new Hebrew dictionary."
   },
   {
     "id": "ctx_museum_auto_01",
     "hebrew": "המוזיאון מציג כלים עתיקים מן המדבר.",
-    "translation": "Музей показує стародавні знаряддя з пустелі."
+    "translation": "Музей показує стародавні знаряддя з пустелі.",
+    "translation_en": "The museum displays ancient tools from the desert."
   },
   {
     "id": "ctx_theater_auto_01",
     "hebrew": "בתיאטרון הקטן הציגו מחזה מצחיק.",
-    "translation": "У маленькому театрі показали смішну виставу."
+    "translation": "У маленькому театрі показали смішну виставу.",
+    "translation_en": "At the small theatre they put on a funny play."
   },
   {
     "id": "ctx_bank_auto_01",
     "hebrew": "הבנק נסגר מוקדם בערב החג.",
-    "translation": "Банк зачинився рано перед святом."
+    "translation": "Банк зачинився рано перед святом.",
+    "translation_en": "The bank closed early on the eve of the holiday."
   },
   {
     "id": "ctx_hotel_auto_01",
     "hebrew": "המלון משקיף אל הים מן הקומה החמישית.",
-    "translation": "Готель виходить видом на море з п’ятого поверху."
+    "translation": "Готель виходить видом на море з п’ятого поверху.",
+    "translation_en": "The hotel looks out over the sea from the fifth floor."
   },
   {
     "id": "ctx_airport_auto_01",
     "hebrew": "בשדה התעופה חיכינו למזוודות שעה שלמה.",
-    "translation": "В аеропорту ми чекали на валізи цілу годину."
+    "translation": "В аеропорту ми чекали на валізи цілу годину.",
+    "translation_en": "At the airport we waited a whole hour for our suitcases."
   },
   {
     "id": "ctx_airplane_auto_01",
     "hebrew": "המטוס המריא מעל הים בשקיעה.",
-    "translation": "Літак злетів над морем на заході сонця."
+    "translation": "Літак злетів над морем на заході сонця.",
+    "translation_en": "The plane took off over the sea at sunset."
   },
   {
     "id": "ctx_bicycle_auto_01",
     "hebrew": "האופניים נשענו על הגדר ליד הבית.",
-    "translation": "Велосипед спирався на паркан біля будинку."
+    "translation": "Велосипед спирався на паркан біля будинку.",
+    "translation_en": "The bicycle was leaning against the fence by the house."
   },
   {
     "id": "ctx_motorcycle_auto_01",
     "hebrew": "האופנוע עבר במהירות ברחוב הריק.",
-    "translation": "Мотоцикл швидко проїхав порожньою вулицею."
+    "translation": "Мотоцикл швидко проїхав порожньою вулицею.",
+    "translation_en": "The motorbike sped down the empty street."
   },
   {
     "id": "ctx_truck_auto_01",
     "hebrew": "המשאית הביאה ארגזי ירקות לשוק.",
-    "translation": "Вантажівка привезла ящики овочів на ринок."
+    "translation": "Вантажівка привезла ящики овочів на ринок.",
+    "translation_en": "The lorry brought crates of vegetables to the market."
   },
   {
     "id": "ctx_ship_auto_01",
     "hebrew": "האונייה עגנה בנמל לפני הזריחה.",
-    "translation": "Корабель пришвартувався в порту перед світанком."
+    "translation": "Корабель пришвартувався в порту перед світанком.",
+    "translation_en": "The ship docked in the harbour before sunrise."
   },
   {
     "id": "ctx_boat_auto_01",
     "hebrew": "הסירה הקטנה שטה לאורך החוף.",
-    "translation": "Маленький човен плив уздовж узбережжя."
+    "translation": "Маленький човен плив уздовж узбережжя.",
+    "translation_en": "The small boat sailed along the coast."
   },
   {
     "id": "ctx_ticket_auto_01",
     "hebrew": "הכַּרְטִיס בתיק שלי.",
-    "translation": "Квиток у моїй сумці."
+    "translation": "Квиток у моїй сумці.",
+    "translation_en": "The ticket is in my bag."
   },
   {
     "id": "ctx_trip_auto_01",
     "hebrew": "הטיול מתחיל בתחנת הרכבת הישנה.",
-    "translation": "Подорож починається на старому залізничному вокзалі."
+    "translation": "Подорож починається на старому залізничному вокзалі.",
+    "translation_en": "The trip starts at the old railway station."
   },
   {
     "id": "ctx_vacation_auto_01",
     "hebrew": "בחופשה אנחנו קמים מאוחר וקוראים ספרים.",
-    "translation": "У відпустці ми встаємо пізно й читаємо книжки."
+    "translation": "У відпустці ми встаємо пізно й читаємо книжки.",
+    "translation_en": "On holiday we get up late and read books."
   },
   {
     "id": "ctx_suitcase_auto_01",
     "hebrew": "המזוודה חיכתה ליד הדלת משעות הבוקר.",
-    "translation": "Валіза чекала біля дверей із самого ранку."
+    "translation": "Валіза чекала біля дверей із самого ранку.",
+    "translation_en": "The suitcase had been waiting by the door since the morning."
   },
   {
     "id": "ctx_passport_auto_01",
     "hebrew": "הדַּרְכּוֹן בתיק שלי.",
-    "translation": "Паспорт у моїй сумці."
+    "translation": "Паспорт у моїй сумці.",
+    "translation_en": "The passport is in my bag."
   },
   {
     "id": "ctx_address_auto_01",
     "hebrew": "אני כותב כְּתוֹבֶת על המעטפה.",
-    "translation": "Я пишу адресу на конверті."
+    "translation": "Я пишу адресу на конверті.",
+    "translation_en": "I am writing an address on the envelope."
   },
   {
     "id": "ctx_entrance_auto_01",
     "hebrew": "הכניסה לבניין נמצאת ליד הגינה.",
-    "translation": "Вхід до будівлі розташований біля саду."
+    "translation": "Вхід до будівлі розташований біля саду.",
+    "translation_en": "The entrance to the building is next to the garden."
   },
   {
     "id": "ctx_exit_auto_01",
     "hebrew": "היציאה מהתחנה מובילה לרחוב הראשי.",
-    "translation": "Вихід зі станції веде на головну вулицю."
+    "translation": "Вихід зі станції веде на головну вулицю.",
+    "translation_en": "The exit from the station leads to the main street."
   },
   {
     "id": "ctx_corner_auto_01",
     "hebrew": "בפינה השקטה עומד בית קפה קטן.",
-    "translation": "У тихому кутку стоїть маленька кав’ярня."
+    "translation": "У тихому кутку стоїть маленька кав’ярня.",
+    "translation_en": "In the quiet corner there is a small café."
   },
   {
     "id": "ctx_direction_auto_01",
     "hebrew": "אני הולך בכִּוּוּן הנכון.",
-    "translation": "Я йду в правильному напрямку."
+    "translation": "Я йду в правильному напрямку.",
+    "translation_en": "I am going in the right direction."
   },
   {
     "id": "ctx_capital_auto_01",
     "hebrew": "ירושלים היא בירה עם היסטוריה ארוכה.",
-    "translation": "Єрусалим — столиця з довгою історією."
+    "translation": "Єрусалим — столиця з довгою історією.",
+    "translation_en": "Jerusalem is a capital with a long history."
   },
   {
     "id": "ctx_paper_auto_01",
     "hebrew": "הנייר התקמט על השולחן בזמן הכתיבה.",
-    "translation": "Папір зім’явся на столі під час письма."
+    "translation": "Папір зім’явся на столі під час письма.",
+    "translation_en": "The paper got crumpled on the desk while I was writing."
   },
   {
     "id": "ctx_pencil_auto_01",
     "hebrew": "העיפרון נשבר בתוך הקלמר באמצע השיעור.",
-    "translation": "Олівець зламався в пеналі посеред уроку."
+    "translation": "Олівець зламався в пеналі посеред уроку.",
+    "translation_en": "The pencil broke inside the pencil case in the middle of the lesson."
   },
   {
     "id": "ctx_pen_auto_01",
     "hebrew": "העט נשאר ליד המחברת אחרי ההכתבה.",
-    "translation": "Ручка залишилася біля зошита після диктанту."
+    "translation": "Ручка залишилася біля зошита після диктанту.",
+    "translation_en": "The pen stayed next to the notebook after the dictation."
   },
   {
     "id": "ctx_notebook_auto_01",
     "hebrew": "המַחְבֶּרֶת בתיק שלי.",
-    "translation": "Зошит у моїй сумці."
+    "translation": "Зошит у моїй сумці.",
+    "translation_en": "The notebook is in my bag."
   },
   {
     "id": "ctx_dictionary_auto_01",
     "hebrew": "המילון הונח על המדף ליד ספרי הדקדוק.",
-    "translation": "Словник поставили на полицю біля книжок із граматики."
+    "translation": "Словник поставили на полицю біля книжок із граматики.",
+    "translation_en": "The dictionary was put on the shelf next to the grammar books."
   },
   {
     "id": "ctx_exam_auto_01",
     "hebrew": "המבחן התחיל בבוקר באולם הגדול.",
-    "translation": "Іспит почався вранці у великій залі."
+    "translation": "Іспит почався вранці у великій залі.",
+    "translation_en": "The exam started in the morning in the big hall."
   },
   {
     "id": "ctx_grade_auto_01",
     "hebrew": "הציון הטוב שימח אותי אחרי המבחן.",
-    "translation": "Добра оцінка потішила мене після іспиту."
+    "translation": "Добра оцінка потішила мене після іспиту.",
+    "translation_en": "The good mark made me happy after the exam."
   },
   {
     "id": "ctx_box_auto_01",
     "hebrew": "הקופסה נסגרה בסרט נייר חום.",
-    "translation": "Коробку закрили коричневою паперовою стрічкою."
+    "translation": "Коробку закрили коричневою паперовою стрічкою.",
+    "translation_en": "The box was sealed with brown paper tape."
   },
   {
     "id": "ctx_basket_auto_01",
