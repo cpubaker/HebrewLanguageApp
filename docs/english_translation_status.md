@@ -20,7 +20,7 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 ## Done
 
 - [x] UI strings: `app_en.arb` 326/326 keys.
-- [x] Guide: 79/79 files (5 of them condensed, see A7).
+- [x] Guide: 79/79 (42-46 retranslated in full, A7).
 - [x] Reading beginner: 100/100.
 
 ## Checking progress
@@ -45,7 +45,7 @@ Status: `todo`, `doing`, `done`.
 | A4 | Validation: coverage report for `localized/en`, no Cyrillic in English files (`scripts/validate.ps1 content`) | done |
 | A5 | Guide metadata: English title for `01_intro_alphabet.md`, English aliases for search | done |
 | A6 | Register new `localized/en/reading/<level>/` and `localized/en/verbs/` folders in `pubspec.yaml` as they appear (enforced by `tests/test_localization.py`) | ongoing |
-| A7 | Retranslate condensed guide lessons 42-46 in full (English has 3-9 sections vs 9-15 in the source); then drop them from `CONDENSED_LESSONS` in `tests/test_localization.py` | todo |
+| A7 | Retranslate condensed guide lessons 42-46 in full (English has 3-9 sections vs 9-15 in the source); then drop them from `CONDENSED_LESSONS` in `tests/test_localization.py` | done |
 
 ### B. Context sentences (`translation_en`, 1524 total)
 
@@ -110,3 +110,10 @@ transliteration) with a script, translate meanings and examples by hand.
   `title` exists; the guide list uses it before the document loads. Also put
   English titles of guide 76-79 into sentence case like the rest.
   Next: A7.
+- 2026-12-13: A7 done. Guide 42-46 translated in full; every section and all
+  Hebrew from the source kept; `CONDENSED_LESSONS` is now empty.
+  Noticed in the Ukrainian source of guide 42 (not fixed, out of scope):
+  Cyrillic transliteration `шалош меот` / `теша меот` for שְׁלוֹשׁ מֵאוֹת /
+  תְּשַׁע מֵאוֹת (should be `шлош меот` / `тша меот`) and `махберот` for
+  מַחְבָּרוֹת (`махбарот`). The English version uses the correct forms.
+  All A chunks done. Next: B1.

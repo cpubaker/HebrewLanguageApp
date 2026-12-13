@@ -16,16 +16,9 @@ from scripts.localization_report import (
 
 LANGUAGE = "en"
 
-# English lessons known to be shorter than their Ukrainian source. Tracked in
-# docs/english_translation_status.md; remove an entry once the lesson is
-# translated in full, and do not add new ones.
-CONDENSED_LESSONS = {
-    "guide/42_extended_numbers_and_ordinals.md",
-    "guide/43_extended_prepositions_space_time.md",
-    "guide/44_adverbs_and_particles.md",
-    "guide/45_construct_state_advanced.md",
-    "guide/46_being_existence_beyond_present.md",
-}
+# English lessons known to be shorter than their Ukrainian source. Keep this
+# empty: a lesson listed here is skipped by the structure checks.
+CONDENSED_LESSONS: set[str] = set()
 
 
 def _relative(path: Path) -> str:
