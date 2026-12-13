@@ -63,7 +63,7 @@ keep the sentence-final punctuation.
 | B4 | 451-600 | done |
 | B5 | 601-750 | done |
 | B6 | 751-900 | done |
-| B7 | 901-1050 | todo |
+| B7 | 901-1050 | done |
 | B8 | 1051-1200 | todo |
 | B9 | 1201-1350 | todo |
 | B10 | 1351-1524 | todo |
@@ -135,3 +135,4 @@ transliteration) with a script, translate meanings and examples by hand.
   contains בְּטִיחוּת, `ctx_title_auto_01` no longer duplicates the headline
   sentence (the word card keeps כּוֹתֶר). Next: B6.
 - 2026-12-13: B6 done (contexts 751-900, 900/1524 filled). Next: B7.
+- 2026-12-13: B7 done (contexts 901-1050, 1050/1524 filled). Next: B8.
