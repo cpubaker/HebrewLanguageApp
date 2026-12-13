@@ -8102,871 +8102,1045 @@
   {
     "id": "ctx_top625_consonant_auto_01",
     "hebrew": "בעברית כותבים בעיקר עיצורים.",
-    "translation": "Івритом пишуть переважно приголосні."
+    "translation": "Івритом пишуть переважно приголосні.",
+    "translation_en": "In Hebrew you mostly write consonants."
   },
   {
     "id": "ctx_top625_top_auto_01",
     "hebrew": "הספרים הישנים מונחים בחלק העליון של הארון.",
-    "translation": "Старі книжки лежать у верхній частині шафи."
+    "translation": "Старі книжки лежать у верхній частині шафи.",
+    "translation_en": "The old books are on the top part of the bookcase."
   },
   {
     "id": "ctx_top625_bottom_auto_01",
     "hebrew": "המפתחות נפלו לתחתית התיק.",
-    "translation": "Ключі впали на самий низ сумки."
+    "translation": "Ключі впали на самий низ сумки.",
+    "translation_en": "The keys fell to the bottom of the bag."
   },
   {
     "id": "ctx_top625_side_auto_01",
     "hebrew": "חנינו בצד השני של הרחוב.",
-    "translation": "Ми припаркувалися на іншому боці вулиці."
+    "translation": "Ми припаркувалися на іншому боці вулиці.",
+    "translation_en": "We parked on the other side of the street."
   },
   {
     "id": "ctx_top625_front_auto_01",
     "hebrew": "בחזית הבניין יש שלט חדש.",
-    "translation": "На передній частині будинку нова вивіска."
+    "translation": "На передній частині будинку нова вивіска.",
+    "translation_en": "There is a new sign on the front of the building."
   },
   {
     "id": "ctx_top625_outside_auto_01",
     "hebrew": "בחוץ יורד גשם חזק.",
-    "translation": "Надворі йде сильний дощ."
+    "translation": "Надворі йде сильний дощ.",
+    "translation_en": "It’s raining hard outside."
   },
   {
     "id": "ctx_top625_up_auto_01",
     "hebrew": "עלינו למעלה במדרגות.",
-    "translation": "Ми піднялися сходами вгору."
+    "translation": "Ми піднялися сходами вгору.",
+    "translation_en": "We went up the stairs."
   },
   {
     "id": "ctx_top625_down_auto_01",
     "hebrew": "החתול קפץ למטה מהגג.",
-    "translation": "Кіт стрибнув униз із даху."
+    "translation": "Кіт стрибнув униз із даху.",
+    "translation_en": "The cat jumped down from the roof."
   },
   {
     "id": "ctx_top625_left_auto_01",
     "hebrew": "בצומת הבא תפנה שמאלה.",
-    "translation": "На наступному перехресті поверни ліворуч."
+    "translation": "На наступному перехресті поверни ліворуч.",
+    "translation_en": "Turn left at the next junction."
   },
   {
     "id": "ctx_top625_right_auto_01",
     "hebrew": "הבית שלי הוא השני מימין.",
-    "translation": "Мій будинок другий праворуч."
+    "translation": "Мій будинок другий праворуч.",
+    "translation_en": "My house is the second on the right."
   },
   {
     "id": "ctx_top625_north_auto_01",
     "hebrew": "בצפון הארץ יש הרים ירוקים.",
-    "translation": "На півночі країни зелені гори."
+    "translation": "На півночі країни зелені гори.",
+    "translation_en": "In the north of the country there are green mountains."
   },
   {
     "id": "ctx_top625_south_auto_01",
     "hebrew": "הם עברו לגור בדרום, ליד באר שבע.",
-    "translation": "Вони переїхали на південь, ближче до Беер-Шеви."
+    "translation": "Вони переїхали на південь, ближче до Беер-Шеви.",
+    "translation_en": "They moved to the south, near Be’er Sheva."
   },
   {
     "id": "ctx_top625_east_auto_01",
     "hebrew": "השמש עולה במזרח.",
-    "translation": "Сонце сходить на сході."
+    "translation": "Сонце сходить на сході.",
+    "translation_en": "The sun rises in the east."
   },
   {
     "id": "ctx_top625_west_auto_01",
     "hebrew": "בתל אביב הים נמצא במערב העיר.",
-    "translation": "У Тель-Авіві море на заході міста."
+    "translation": "У Тель-Авіві море на заході міста.",
+    "translation_en": "In Tel Aviv the sea is to the west of the city."
   },
   {
     "id": "ctx_top625_january_auto_01",
     "hebrew": "בינואר קר מאוד בירושלים.",
-    "translation": "У січні в Єрусалимі дуже холодно."
+    "translation": "У січні в Єрусалимі дуже холодно.",
+    "translation_en": "It’s very cold in Jerusalem in January."
   },
   {
     "id": "ctx_top625_february_auto_01",
     "hebrew": "פברואר הוא החודש הקצר ביותר.",
-    "translation": "Лютий є найкоротшим місяцем."
+    "translation": "Лютий є найкоротшим місяцем.",
+    "translation_en": "February is the shortest month."
   },
   {
     "id": "ctx_top625_march_auto_01",
     "hebrew": "יום ההולדת של אחי חל במרץ.",
-    "translation": "День народження мого брата припадає на березень."
+    "translation": "День народження мого брата припадає на березень.",
+    "translation_en": "My brother’s birthday falls in March."
   },
   {
     "id": "ctx_top625_april_auto_01",
     "hebrew": "באפריל הפרחים פורחים בכל מקום.",
-    "translation": "У квітні всюди цвітуть квіти."
+    "translation": "У квітні всюди цвітуть квіти.",
+    "translation_en": "In April flowers bloom everywhere."
   },
   {
     "id": "ctx_top625_may_auto_01",
     "hebrew": "התחלתי לעבוד כאן במאי שעבר.",
-    "translation": "Я почав тут працювати минулого травня."
+    "translation": "Я почав тут працювати минулого травня.",
+    "translation_en": "I started working here last May."
   },
   {
     "id": "ctx_top625_june_auto_01",
     "hebrew": "ביוני אנחנו נוסעים לים כל שבוע.",
-    "translation": "У червні ми щотижня їздимо на море."
+    "translation": "У червні ми щотижня їздимо на море.",
+    "translation_en": "In June we go to the beach every week."
   },
   {
     "id": "ctx_top625_july_auto_01",
     "hebrew": "יולי הוא חודש חם ולח.",
-    "translation": "Липень спекотний і вологий місяць."
+    "translation": "Липень спекотний і вологий місяць.",
+    "translation_en": "July is a hot and humid month."
   },
   {
     "id": "ctx_top625_august_auto_01",
     "hebrew": "החופשה המשפחתית שלנו מתחילה באוגוסט.",
-    "translation": "Наша сімейна відпустка починається в серпні."
+    "translation": "Наша сімейна відпустка починається в серпні.",
+    "translation_en": "Our family holiday starts in August."
   },
   {
     "id": "ctx_top625_september_auto_01",
     "hebrew": "שנת הלימודים מתחילה בספטמבר.",
-    "translation": "Навчальний рік починається у вересні."
+    "translation": "Навчальний рік починається у вересні.",
+    "translation_en": "The school year starts in September."
   },
   {
     "id": "ctx_top625_october_auto_01",
     "hebrew": "עד אוקטובר עוד חם בחוץ.",
-    "translation": "До жовтня надворі ще тепло."
+    "translation": "До жовтня надворі ще тепло.",
+    "translation_en": "Until October it’s still warm outside."
   },
   {
     "id": "ctx_top625_november_auto_01",
     "hebrew": "בנובמבר יורד הגשם הראשון.",
-    "translation": "У листопаді випадає перший дощ."
+    "translation": "У листопаді випадає перший дощ.",
+    "translation_en": "The first rain falls in November."
   },
   {
     "id": "ctx_top625_december_auto_01",
     "hebrew": "החנויות מתקשטות לקראת דצמבר.",
-    "translation": "Крамниці прикрашаються до грудня."
+    "translation": "Крамниці прикрашаються до грудня.",
+    "translation_en": "The shops put up decorations ahead of December."
   },
   {
     "id": "ctx_top625_monday_auto_01",
     "hebrew": "ביום שני יש לי פגישה בעשר.",
-    "translation": "У понеділок у мене зустріч о десятій."
+    "translation": "У понеділок у мене зустріч о десятій.",
+    "translation_en": "On Monday I have a meeting at ten."
   },
   {
     "id": "ctx_top625_tuesday_auto_01",
     "hebrew": "חוג הציור מתקיים כל יום שלישי.",
-    "translation": "Гурток малювання збирається щовівторка."
+    "translation": "Гурток малювання збирається щовівторка.",
+    "translation_en": "The art club meets every Tuesday."
   },
   {
     "id": "ctx_top625_wednesday_auto_01",
     "hebrew": "נדבר שוב ביום רביעי בערב.",
-    "translation": "Поговоримо знову в середу ввечері."
+    "translation": "Поговоримо знову в середу ввечері.",
+    "translation_en": "We’ll talk again on Wednesday evening."
   },
   {
     "id": "ctx_top625_thursday_auto_01",
     "hebrew": "ביום חמישי הבא אני טס לאילת.",
-    "translation": "Наступного четверга я лечу до Ейлату."
+    "translation": "Наступного четверга я лечу до Ейлату.",
+    "translation_en": "Next Thursday I’m flying to Eilat."
   },
   {
     "id": "ctx_top625_friday_auto_01",
     "hebrew": "ביום שישי המשרדים סגורים.",
-    "translation": "У п’ятницю офіси зачинені."
+    "translation": "У п’ятницю офіси зачинені.",
+    "translation_en": "On Friday the offices are closed."
   },
   {
     "id": "ctx_top625_saturday_auto_01",
     "hebrew": "ביום שבת אנחנו נחים בבית.",
-    "translation": "У суботу ми відпочиваємо вдома."
+    "translation": "У суботу ми відпочиваємо вдома.",
+    "translation_en": "On Saturday we rest at home."
   },
   {
     "id": "ctx_top625_sunday_auto_01",
     "hebrew": "השבוע בישראל מתחיל ביום ראשון.",
-    "translation": "В Ізраїлі тиждень починається в неділю."
+    "translation": "В Ізраїлі тиждень починається в неділю.",
+    "translation_en": "In Israel the week starts on Sunday."
   },
   {
     "id": "ctx_top625_afternoon_auto_01",
     "hebrew": "אחרי הצהריים אני ישן שעה.",
-    "translation": "Після обіду я сплю годину."
+    "translation": "Після обіду я сплю годину.",
+    "translation_en": "In the afternoon I sleep for an hour."
   },
   {
     "id": "ctx_top625_present_auto_01",
     "hebrew": "בשיעור למדנו את זמן ההווה.",
-    "translation": "На уроці ми вивчили теперішній час."
+    "translation": "На уроці ми вивчили теперішній час.",
+    "translation_en": "In the lesson we learned the present tense."
   },
   {
     "id": "ctx_top625_after_auto_01",
     "hebrew": "נלך לקולנוע אחרי הארוחה.",
-    "translation": "Підемо в кіно після вечері."
+    "translation": "Підемо в кіно після вечері.",
+    "translation_en": "We’ll go to the cinema after the meal."
   },
   {
     "id": "ctx_top625_often_auto_01",
     "hebrew": "אני מבקר את ההורים לעיתים קרובות.",
-    "translation": "Я часто навідую батьків."
+    "translation": "Я часто навідую батьків.",
+    "translation_en": "I often visit my parents."
   },
   {
     "id": "ctx_top625_seldom_auto_01",
     "hebrew": "לעיתים רחוקות יורד שלג בתל אביב.",
-    "translation": "У Тель-Авіві рідко падає сніг."
+    "translation": "У Тель-Авіві рідко падає сніг.",
+    "translation_en": "It seldom snows in Tel Aviv."
   },
   {
     "id": "ctx_top625_sometimes_auto_01",
     "hebrew": "לפעמים אני הולך לעבודה ברגל.",
-    "translation": "Іноді я ходжу на роботу пішки."
+    "translation": "Іноді я ходжу на роботу пішки.",
+    "translation_en": "Sometimes I walk to work."
   },
   {
     "id": "ctx_top625_usually_auto_01",
     "hebrew": "בדרך כלל אני קם בשבע.",
-    "translation": "Зазвичай я встаю о сьомій."
+    "translation": "Зазвичай я встаю о сьомій.",
+    "translation_en": "I usually get up at seven."
   },
   {
     "id": "ctx_top625_all_the_time_auto_01",
     "hebrew": "התינוק בוכה כל הזמן.",
-    "translation": "Немовля весь час плаче."
+    "translation": "Немовля весь час плаче.",
+    "translation_en": "The baby cries all the time."
   },
   {
     "id": "ctx_top625_always_auto_01",
     "hebrew": "היא תמיד מגיעה בזמן.",
-    "translation": "Вона завжди приходить вчасно."
+    "translation": "Вона завжди приходить вчасно.",
+    "translation_en": "She always arrives on time."
   },
   {
     "id": "ctx_top625_never_auto_01",
     "hebrew": "אף פעם לא הייתי ביפן.",
-    "translation": "Я ніколи не був в Японії."
+    "translation": "Я ніколи не був в Японії.",
+    "translation_en": "I have never been to Japan."
   },
   {
     "id": "ctx_top625_first_auto_01",
     "hebrew": "זה היום הראשון שלי בעבודה.",
-    "translation": "Це мій перший день на роботі."
+    "translation": "Це мій перший день на роботі.",
+    "translation_en": "This is my first day at work."
   },
   {
     "id": "ctx_top625_last_auto_01",
     "hebrew": "זה האוטובוס האחרון הלילה.",
-    "translation": "Це останній автобус сьогодні вночі."
+    "translation": "Це останній автобус сьогодні вночі.",
+    "translation_en": "This is the last bus tonight."
   },
   {
     "id": "ctx_top625_once_auto_01",
     "hebrew": "ראיתי את הסרט הזה רק פעם אחת.",
-    "translation": "Я бачив цей фільм лише один раз."
+    "translation": "Я бачив цей фільм лише один раз.",
+    "translation_en": "I have seen this film only once."
   },
   {
     "id": "ctx_top625_twice_auto_01",
     "hebrew": "אני משקה את העציצים פעמיים בשבוע.",
-    "translation": "Я поливаю вазони двічі на тиждень."
+    "translation": "Я поливаю вазони двічі на тиждень.",
+    "translation_en": "I water the plants twice a week."
   },
   {
     "id": "ctx_top625_warm_auto_01",
     "hebrew": "השמיכה החמימה הזאת מושלמת לחורף.",
-    "translation": "Ця тепла ковдра ідеально підходить на зиму."
+    "translation": "Ця тепла ковдра ідеально підходить на зиму.",
+    "translation_en": "This warm blanket is perfect for winter."
   },
   {
     "id": "ctx_top625_cool_auto_01",
     "hebrew": "המים במקלחת יצאו פושרים.",
-    "translation": "Вода в душі була ледь теплою."
+    "translation": "Вода в душі була ледь теплою.",
+    "translation_en": "The water in the shower came out lukewarm."
   },
   {
     "id": "ctx_top625_old_young_auto_01",
     "hebrew": "האיש הזקן יושב על הספסל.",
-    "translation": "Старий чоловік сидить на лавці."
+    "translation": "Старий чоловік сидить на лавці.",
+    "translation_en": "The old man is sitting on the bench."
   },
   {
     "id": "ctx_top625_loud_auto_01",
     "hebrew": "השכנים מדברים בקול רם.",
-    "translation": "Сусіди голосно розмовляють."
+    "translation": "Сусіди голосно розмовляють.",
+    "translation_en": "The neighbours talk loudly."
   },
   {
     "id": "ctx_top625_deaf_auto_01",
     "hebrew": "סבא שלי כמעט חירש.",
-    "translation": "Мій дідусь майже глухий."
+    "translation": "Мій дідусь майже глухий.",
+    "translation_en": "My grandad is almost deaf."
   },
   {
     "id": "ctx_top625_nice_auto_01",
     "hebrew": "המוכרת הייתה נחמדה אליי.",
-    "translation": "Продавчиня була зі мною привітна."
+    "translation": "Продавчиня була зі мною привітна.",
+    "translation_en": "The shop assistant was nice to me."
   },
   {
     "id": "ctx_top625_mean_auto_01",
     "hebrew": "בסיפור יש מכשף רשע.",
-    "translation": "У казці є злий чаклун."
+    "translation": "У казці є злий чаклун.",
+    "translation_en": "There is a wicked sorcerer in the story."
   },
   {
     "id": "ctx_top625_thin_person_auto_01",
     "hebrew": "היא רזה מאוד אחרי המחלה.",
-    "translation": "Після хвороби вона дуже худа."
+    "translation": "Після хвороби вона дуже худа.",
+    "translation_en": "She is very thin after her illness."
   },
   {
     "id": "ctx_top625_flat_auto_01",
     "hebrew": "הגג של הבית שטוח.",
-    "translation": "Дах будинку плаский."
+    "translation": "Дах будинку плаский.",
+    "translation_en": "The roof of the house is flat."
   },
   {
     "id": "ctx_top625_curved_auto_01",
     "hebrew": "לכיסא יש משענת מעוקלת.",
-    "translation": "У крісла вигнута спинка."
+    "translation": "У крісла вигнута спинка.",
+    "translation_en": "The chair has a curved back."
   },
   {
     "id": "ctx_top625_male_auto_01",
     "hebrew": "במילון כתוב שהמילה הזאת בלשון זכר.",
-    "translation": "У словнику написано, що це слово чоловічого роду."
+    "translation": "У словнику написано, що це слово чоловічого роду.",
+    "translation_en": "The dictionary says this word is masculine."
   },
   {
     "id": "ctx_top625_female_auto_01",
     "hebrew": "הווטרינר אמר שהגור הוא נקבה.",
-    "translation": "Ветеринар сказав, що це цуценя самичка."
+    "translation": "Ветеринар сказав, що це цуценя самичка.",
+    "translation_en": "The vet said the puppy is a female."
   },
   {
     "id": "ctx_top625_tight_auto_01",
     "hebrew": "המכנסיים האלה הדוקים מדי.",
-    "translation": "Ці штани надто тісні."
+    "translation": "Ці штани надто тісні.",
+    "translation_en": "These trousers are too tight."
   },
   {
     "id": "ctx_top625_loose_auto_01",
     "hebrew": "השרוך שלך רפוי, תקשור אותו.",
-    "translation": "У тебе ослаб шнурок, зав’яжи його."
+    "translation": "У тебе ослаб шнурок, зав’яжи його.",
+    "translation_en": "Your shoelace is loose, tie it up."
   },
   {
     "id": "ctx_top625_shallow_auto_01",
     "hebrew": "הילדים שוחים בצד הרדוד של הבריכה.",
-    "translation": "Діти плавають у мілкій частині басейну."
+    "translation": "Діти плавають у мілкій частині басейну.",
+    "translation_en": "The children are swimming at the shallow end of the pool."
   },
   {
     "id": "ctx_top625_dead_auto_01",
     "hebrew": "מצאנו ציפור מתה בחצר.",
-    "translation": "Ми знайшли мертву пташку на подвір’ї."
+    "translation": "Ми знайшли мертву пташку на подвір’ї.",
+    "translation_en": "We found a dead bird in the yard."
   },
   {
     "id": "ctx_top625_alive_auto_01",
     "hebrew": "הדג עדיין חי בדלי.",
-    "translation": "Риба у відрі ще жива."
+    "translation": "Риба у відрі ще жива.",
+    "translation_en": "The fish in the bucket is still alive."
   },
   {
     "id": "ctx_top625_nuclear_auto_01",
     "hebrew": "המדינה בונה תחנת כוח גרעינית.",
-    "translation": "Країна будує ядерну електростанцію."
+    "translation": "Країна будує ядерну електростанцію.",
+    "translation_en": "The country is building a nuclear power station."
   },
   {
     "id": "ctx_top625_i_auto_01",
     "hebrew": "אני גר קרוב לים.",
-    "translation": "Я живу недалеко від моря."
+    "translation": "Я живу недалеко від моря.",
+    "translation_en": "I live near the sea."
   },
   {
     "id": "ctx_top625_you_singular_m_auto_01",
     "hebrew": "אתה רוצה לבוא איתנו?",
-    "translation": "Ти хочеш піти з нами?"
+    "translation": "Ти хочеш піти з нами?",
+    "translation_en": "Do you want to come with us?"
   },
   {
     "id": "ctx_top625_he_auto_01",
     "hebrew": "הוא עובד במאפייה.",
-    "translation": "Він працює в пекарні."
+    "translation": "Він працює в пекарні.",
+    "translation_en": "He works at a bakery."
   },
   {
     "id": "ctx_top625_she_auto_01",
     "hebrew": "היא מנגנת בפסנתר אחרי הלימודים.",
-    "translation": "Після навчання вона грає на піаніно."
+    "translation": "Після навчання вона грає на піаніно.",
+    "translation_en": "She plays the piano after school."
   },
   {
     "id": "ctx_top625_it_auto_01",
     "hebrew": "זה לא עובד, צריך לתקן.",
-    "translation": "Воно не працює, треба полагодити."
+    "translation": "Воно не працює, треба полагодити.",
+    "translation_en": "It doesn’t work, it needs fixing."
   },
   {
     "id": "ctx_top625_we_auto_01",
     "hebrew": "אנחנו לומדים עברית ביחד.",
-    "translation": "Ми разом вивчаємо іврит."
+    "translation": "Ми разом вивчаємо іврит.",
+    "translation_en": "We study Hebrew together."
   },
   {
     "id": "ctx_top625_you_plural_m_auto_01",
     "hebrew": "אתם צריכים לחכות כאן.",
-    "translation": "Вам треба зачекати тут."
+    "translation": "Вам треба зачекати тут.",
+    "translation_en": "You need to wait here."
   },
   {
     "id": "ctx_top625_you_plural_f_auto_01",
     "hebrew": "בנות, אתן מוזמנות למסיבה שלי.",
-    "translation": "Дівчата, ви запрошені на мою вечірку."
+    "translation": "Дівчата, ви запрошені на мою вечірку.",
+    "translation_en": "Girls, you are invited to my party."
   },
   {
     "id": "ctx_top625_they_m_auto_01",
     "hebrew": "הם גרים באותו בניין.",
-    "translation": "Вони живуть в одному будинку."
+    "translation": "Вони живуть в одному будинку.",
+    "translation_en": "They live in the same building."
   },
   {
     "id": "ctx_top625_they_f_auto_01",
     "hebrew": "הן חברות עוד מהגן.",
-    "translation": "Вони подруги ще з дитсадка."
+    "translation": "Вони подруги ще з дитсадка.",
+    "translation_en": "They have been friends since kindergarten."
   },
   {
     "id": "ctx_top625_this_that_auto_01",
     "hebrew": "הספר הזה מעניין מאוד.",
-    "translation": "Ця книжка дуже цікава."
+    "translation": "Ця книжка дуже цікава.",
+    "translation_en": "This book is very interesting."
   },
   {
     "id": "ctx_top625_these_those_auto_01",
     "hebrew": "התפוחים האלה מתוקים.",
-    "translation": "Ці яблука солодкі."
+    "translation": "Ці яблука солодкі.",
+    "translation_en": "These apples are sweet."
   },
   {
     "id": "ctx_top625_now_auto_01",
     "hebrew": "אני לא יכול לדבר עכשיו.",
-    "translation": "Я не можу зараз говорити."
+    "translation": "Я не можу зараз говорити.",
+    "translation_en": "I can’t talk now."
   },
   {
     "id": "ctx_top625_today_auto_01",
     "hebrew": "היום יש לנו מבחן במתמטיקה.",
-    "translation": "Сьогодні в нас контрольна з математики."
+    "translation": "Сьогодні в нас контрольна з математики.",
+    "translation_en": "Today we have a maths test."
   },
   {
     "id": "ctx_top625_tomorrow_auto_01",
     "hebrew": "מחר אני קם מוקדם.",
-    "translation": "Завтра я встаю рано."
+    "translation": "Завтра я встаю рано.",
+    "translation_en": "Tomorrow I’m getting up early."
   },
   {
     "id": "ctx_top625_yesterday_auto_01",
     "hebrew": "אתמול ירד שלג בחרמון.",
-    "translation": "Учора на Хермоні випав сніг."
+    "translation": "Учора на Хермоні випав сніг.",
+    "translation_en": "Yesterday it snowed on Mount Hermon."
   },
   {
     "id": "ctx_top625_then_auto_01",
     "hebrew": "סיימנו לאכול, ואז יצאנו לטייל.",
-    "translation": "Ми поїли, а тоді пішли гуляти."
+    "translation": "Ми поїли, а тоді пішли гуляти.",
+    "translation_en": "We finished eating, and then we went for a walk."
   },
   {
     "id": "ctx_top625_my_mine_auto_01",
     "hebrew": "המכונית שלי ישנה.",
-    "translation": "Моя машина стара."
+    "translation": "Моя машина стара.",
+    "translation_en": "My car is old."
   },
   {
     "id": "ctx_top625_your_yours_singular_m_auto_01",
     "hebrew": "איפה התיק שלך, דני?",
-    "translation": "Де твоя сумка, Дані?"
+    "translation": "Де твоя сумка, Дані?",
+    "translation_en": "Where is your bag, Danny?"
   },
   {
     "id": "ctx_top625_your_yours_singular_f_auto_01",
     "hebrew": "השמלה שלך יפה, מיכל.",
-    "translation": "Твоя сукня гарна, Міхаль."
+    "translation": "Твоя сукня гарна, Міхаль.",
+    "translation_en": "Your dress is pretty, Michal."
   },
   {
     "id": "ctx_top625_his_auto_01",
     "hebrew": "החדר שלו קטן אבל נעים.",
-    "translation": "Його кімната маленька, але затишна."
+    "translation": "Його кімната маленька, але затишна.",
+    "translation_en": "His room is small but cosy."
   },
   {
     "id": "ctx_top625_her_hers_auto_01",
     "hebrew": "אמא שלה מורה.",
-    "translation": "Її мама вчителька."
+    "translation": "Її мама вчителька.",
+    "translation_en": "Her mum is a teacher."
   },
   {
     "id": "ctx_top625_our_ours_auto_01",
     "hebrew": "השכנים שלנו מאוד שקטים.",
-    "translation": "Наші сусіди дуже тихі."
+    "translation": "Наші сусіди дуже тихі.",
+    "translation_en": "Our neighbours are very quiet."
   },
   {
     "id": "ctx_top625_your_yours_plural_m_auto_01",
     "hebrew": "המורה בדק את המבחנים שלכם.",
-    "translation": "Учитель перевірив ваші контрольні."
+    "translation": "Учитель перевірив ваші контрольні.",
+    "translation_en": "The teacher marked your tests."
   },
   {
     "id": "ctx_top625_your_yours_plural_f_auto_01",
     "hebrew": "בנות, המעילים שלכן על הכיסא.",
-    "translation": "Дівчата, ваші пальта на стільці."
+    "translation": "Дівчата, ваші пальта на стільці.",
+    "translation_en": "Girls, your coats are on the chair."
   },
   {
     "id": "ctx_top625_their_theirs_plural_m_auto_01",
     "hebrew": "הכלב שלהם נובח כל לילה.",
-    "translation": "Їхній собака гавкає щоночі."
+    "translation": "Їхній собака гавкає щоночі.",
+    "translation_en": "Their dog barks every night."
   },
   {
     "id": "ctx_top625_their_theirs_plural_f_auto_01",
     "hebrew": "הבנות סיימו את שיעורי הבית שלהן.",
-    "translation": "Дівчата зробили своє домашнє завдання."
+    "translation": "Дівчата зробили своє домашнє завдання.",
+    "translation_en": "The girls finished their homework."
   },
   {
     "id": "ctx_top625_all_everything_auto_01",
     "hebrew": "הכול מוכן לארוחה.",
-    "translation": "Усе готово до вечері."
+    "translation": "Усе готово до вечері.",
+    "translation_en": "Everything is ready for the meal."
   },
   {
     "id": "ctx_top625_everyone_everybody_auto_01",
     "hebrew": "כולם הגיעו בזמן לפגישה.",
-    "translation": "Усі прийшли на зустріч вчасно."
+    "translation": "Усі прийшли на зустріч вчасно.",
+    "translation_en": "Everyone arrived at the meeting on time."
   },
   {
     "id": "ctx_top625_no_one_nobody_auto_01",
     "hebrew": "אף אחד לא ענה לטלפון.",
-    "translation": "Ніхто не відповів на дзвінок."
+    "translation": "Ніхто не відповів на дзвінок.",
+    "translation_en": "Nobody answered the phone."
   },
   {
     "id": "ctx_top625_many_auto_01",
     "hebrew": "רבים מהתלמידים אוהבים ספורט.",
-    "translation": "Багато учнів люблять спорт."
+    "translation": "Багато учнів люблять спорт.",
+    "translation_en": "Many of the pupils like sport."
   },
   {
     "id": "ctx_top625_most_majority_auto_01",
     "hebrew": "רוב החברים שלי גרים בעיר.",
-    "translation": "Більшість моїх друзів живе в місті."
+    "translation": "Більшість моїх друзів живе в місті.",
+    "translation_en": "Most of my friends live in the city."
   },
   {
     "id": "ctx_top625_each_auto_01",
     "hebrew": "כל אחד מהילדים קיבל מתנה.",
-    "translation": "Кожна дитина отримала подарунок."
+    "translation": "Кожна дитина отримала подарунок.",
+    "translation_en": "Each of the children got a present."
   },
   {
     "id": "ctx_top625_both_auto_01",
     "hebrew": "שניהם עובדים בבית החולים.",
-    "translation": "Обидва працюють у лікарні."
+    "translation": "Обидва працюють у лікарні.",
+    "translation_en": "They both work at the hospital."
   },
   {
     "id": "ctx_top625_a_few_auto_01",
     "hebrew": "יש לי כמה שאלות למורה.",
-    "translation": "У мене є кілька запитань до вчителя."
+    "translation": "У мене є кілька запитань до вчителя.",
+    "translation_en": "I have a few questions for the teacher."
   },
   {
     "id": "ctx_top625_somebody_auto_01",
     "hebrew": "מישהו דופק בדלת.",
-    "translation": "Хтось стукає у двері."
+    "translation": "Хтось стукає у двері.",
+    "translation_en": "Somebody is knocking at the door."
   },
   {
     "id": "ctx_top625_anyone_auto_01",
     "hebrew": "כל אחד יכול ללמוד לשחות.",
-    "translation": "Будь-хто може навчитися плавати."
+    "translation": "Будь-хто може навчитися плавати.",
+    "translation_en": "Anyone can learn to swim."
   },
   {
     "id": "ctx_top625_who_auto_01",
     "hebrew": "מי השאיר את האור דולק?",
-    "translation": "Хто залишив світло увімкненим?"
+    "translation": "Хто залишив світло увімкненим?",
+    "translation_en": "Who left the light on?"
   },
   {
     "id": "ctx_top625_what_auto_01",
     "hebrew": "מה קנית בשוק?",
-    "translation": "Що ти купив на ринку?"
+    "translation": "Що ти купив на ринку?",
+    "translation_en": "What did you buy at the market?"
   },
   {
     "id": "ctx_top625_where_auto_01",
     "hebrew": "איפה החנות הכי קרובה?",
-    "translation": "Де найближча крамниця?"
+    "translation": "Де найближча крамниця?",
+    "translation_en": "Where is the nearest shop?"
   },
   {
     "id": "ctx_top625_when_auto_01",
     "hebrew": "מתי מתחיל הסרט?",
-    "translation": "Коли починається фільм?"
+    "translation": "Коли починається фільм?",
+    "translation_en": "When does the film start?"
   },
   {
     "id": "ctx_top625_why_auto_01",
     "hebrew": "למה את עצובה?",
-    "translation": "Чому ти сумна?"
+    "translation": "Чому ти сумна?",
+    "translation_en": "Why are you sad?"
   },
   {
     "id": "ctx_top625_how_auto_01",
     "hebrew": "איך מגיעים לתחנה המרכזית?",
-    "translation": "Як дістатися до центральної автостанції?"
+    "translation": "Як дістатися до центральної автостанції?",
+    "translation_en": "How do you get to the central bus station?"
   },
   {
     "id": "ctx_top625_which_auto_01",
     "hebrew": "איזה צבע אתה אוהב?",
-    "translation": "Який колір тобі подобається?"
+    "translation": "Який колір тобі подобається?",
+    "translation_en": "Which colour do you like?"
   },
   {
     "id": "ctx_top625_whose_auto_01",
     "hebrew": "של מי המפתחות האלה?",
-    "translation": "Чиї це ключі?"
+    "translation": "Чиї це ключі?",
+    "translation_en": "Whose keys are these?"
   },
   {
     "id": "ctx_top625_how_much_how_many_auto_01",
     "hebrew": "כמה עולה הכרטיס?",
-    "translation": "Скільки коштує квиток?"
+    "translation": "Скільки коштує квиток?",
+    "translation_en": "How much is the ticket?"
   },
   {
     "id": "ctx_top625_from_where_auto_01",
     "hebrew": "מאיפה אתה במקור?",
-    "translation": "Звідки ти родом?"
+    "translation": "Звідки ти родом?",
+    "translation_en": "Where are you from originally?"
   },
   {
     "id": "ctx_top625_where_to_auto_01",
     "hebrew": "לאן אתם נוסעים בחופש?",
-    "translation": "Куди ви їдете на канікули?"
+    "translation": "Куди ви їдете на канікули?",
+    "translation_en": "Where are you going for the holidays?"
   },
   {
     "id": "ctx_top625_since_when_auto_01",
     "hebrew": "ממתי אתה גר בחיפה?",
-    "translation": "Відколи ти живеш у Хайфі?"
+    "translation": "Відколи ти живеш у Хайфі?",
+    "translation_en": "Since when have you lived in Haifa?"
   },
   {
     "id": "ctx_top625_0_auto_01",
     "hebrew": "הטמפרטורה בחוץ ירדה לאפס.",
-    "translation": "Температура надворі впала до нуля."
+    "translation": "Температура надворі впала до нуля.",
+    "translation_en": "The temperature outside dropped to zero."
   },
   {
     "id": "ctx_top625_1_auto_01",
     "hebrew": "בחנות נשארה רק כיכר לחם אחת.",
-    "translation": "У крамниці залишилася лише одна хлібина."
+    "translation": "У крамниці залишилася лише одна хлібина.",
+    "translation_en": "Only one loaf of bread was left in the shop."
   },
   {
     "id": "ctx_top625_2_auto_01",
     "hebrew": "ביקשתי קפה אחד וקיבלתי שניים.",
-    "translation": "Я замовив одну каву, а отримав дві."
+    "translation": "Я замовив одну каву, а отримав дві.",
+    "translation_en": "I asked for one coffee and got two."
   },
   {
     "id": "ctx_top625_3_auto_01",
     "hebrew": "יש לנו שלוש בנות.",
-    "translation": "У нас три доньки."
+    "translation": "У нас три доньки.",
+    "translation_en": "We have three daughters."
   },
   {
     "id": "ctx_top625_4_auto_01",
     "hebrew": "ארבע חברות שלי באו לבקר.",
-    "translation": "До мене в гості прийшли чотири подруги."
+    "translation": "До мене в гості прийшли чотири подруги.",
+    "translation_en": "Four of my friends came to visit."
   },
   {
     "id": "ctx_top625_5_auto_01",
     "hebrew": "התחנה במרחק חמש דקות מהבית.",
-    "translation": "Зупинка за п’ять хвилин від дому."
+    "translation": "Зупинка за п’ять хвилин від дому.",
+    "translation_en": "The stop is five minutes from home."
   },
   {
     "id": "ctx_top625_6_auto_01",
     "hebrew": "קמתי בשש בבוקר.",
-    "translation": "Я встав о шостій ранку."
+    "translation": "Я встав о шостій ранку.",
+    "translation_en": "I got up at six in the morning."
   },
   {
     "id": "ctx_top625_7_auto_01",
     "hebrew": "לסבתא יש שבע נכדות.",
-    "translation": "У бабусі сім онучок."
+    "translation": "У бабусі сім онучок.",
+    "translation_en": "Grandma has seven granddaughters."
   },
   {
     "id": "ctx_top625_8_auto_01",
     "hebrew": "הבנק פותח בשמונה.",
-    "translation": "Банк відчиняється о восьмій."
+    "translation": "Банк відчиняється о восьмій.",
+    "translation_en": "The bank opens at eight."
   },
   {
     "id": "ctx_top625_9_auto_01",
     "hebrew": "הבת שלי בת תשע.",
-    "translation": "Моїй доньці дев’ять років."
+    "translation": "Моїй доньці дев’ять років.",
+    "translation_en": "My daughter is nine."
   },
   {
     "id": "ctx_top625_10_auto_01",
     "hebrew": "חיכיתי לך עשר דקות!",
-    "translation": "Я чекав на тебе десять хвилин!"
+    "translation": "Я чекав на тебе десять хвилин!",
+    "translation_en": "I waited for you for ten minutes!"
   },
   {
     "id": "ctx_top625_11_auto_01",
     "hebrew": "הסרט נגמר באחת עשרה בלילה.",
-    "translation": "Фільм закінчився об одинадцятій вечора."
+    "translation": "Фільм закінчився об одинадцятій вечора.",
+    "translation_en": "The film ended at eleven at night."
   },
   {
     "id": "ctx_top625_12_auto_01",
     "hebrew": "צריך שתים עשרה ביצים לעוגה הזאת.",
-    "translation": "Для цього торта потрібно дванадцять яєць."
+    "translation": "Для цього торта потрібно дванадцять яєць.",
+    "translation_en": "You need twelve eggs for this cake."
   },
   {
     "id": "ctx_top625_13_auto_01",
     "hebrew": "הילדה כתבה שלוש עשרה מילים חדשות.",
-    "translation": "Дівчинка записала тринадцять нових слів."
+    "translation": "Дівчинка записала тринадцять нових слів.",
+    "translation_en": "The girl wrote down thirteen new words."
   },
   {
     "id": "ctx_top625_14_auto_01",
     "hebrew": "הטיסה נמשכה ארבע עשרה שעות.",
-    "translation": "Переліт тривав чотирнадцять годин."
+    "translation": "Переліт тривав чотирнадцять годин.",
+    "translation_en": "The flight took fourteen hours."
   },
   {
     "id": "ctx_top625_15_auto_01",
     "hebrew": "ההפסקה בעבודה היא חמש עשרה דקות.",
-    "translation": "Перерва на роботі триває п’ятнадцять хвилин."
+    "translation": "Перерва на роботі триває п’ятнадцять хвилин.",
+    "translation_en": "The break at work is fifteen minutes."
   },
   {
     "id": "ctx_top625_16_auto_01",
     "hebrew": "בגיל שש עשרה התחלתי לעבוד.",
-    "translation": "У шістнадцять років я почав працювати."
+    "translation": "У шістнадцять років я почав працювати.",
+    "translation_en": "I started working at sixteen."
   },
   {
     "id": "ctx_top625_17_auto_01",
     "hebrew": "המכתב הגיע אחרי שבע עשרה שנים.",
-    "translation": "Лист прийшов через сімнадцять років."
+    "translation": "Лист прийшов через сімнадцять років.",
+    "translation_en": "The letter arrived seventeen years later."
   },
   {
     "id": "ctx_top625_18_auto_01",
     "hebrew": "בישראל מצביעים מגיל שמונה עשרה.",
-    "translation": "В Ізраїлі голосують із вісімнадцяти років."
+    "translation": "В Ізраїлі голосують із вісімнадцяти років.",
+    "translation_en": "In Israel you can vote from the age of eighteen."
   },
   {
     "id": "ctx_top625_19_auto_01",
     "hebrew": "ספרתי תשע עשרה ציפורים על הגדר.",
-    "translation": "Я нарахував на паркані дев’ятнадцять пташок."
+    "translation": "Я нарахував на паркані дев’ятнадцять пташок.",
+    "translation_en": "I counted nineteen birds on the fence."
   },
   {
     "id": "ctx_top625_20_auto_01",
     "hebrew": "הנסיעה לעבודה לוקחת עשרים דקות.",
-    "translation": "Дорога на роботу займає двадцять хвилин."
+    "translation": "Дорога на роботу займає двадцять хвилин.",
+    "translation_en": "The journey to work takes twenty minutes."
   },
   {
     "id": "ctx_top625_21_auto_01",
     "hebrew": "בכיתה ישבו עשרים ואחד תלמידים.",
-    "translation": "У класі сидів двадцять один учень."
+    "translation": "У класі сидів двадцять один учень.",
+    "translation_en": "Twenty-one pupils sat in the classroom."
   },
   {
     "id": "ctx_top625_22_auto_01",
     "hebrew": "בקבוצה שלנו יש עשרים ושניים שחקנים.",
-    "translation": "У нашій команді двадцять два гравці."
+    "translation": "У нашій команді двадцять два гравці.",
+    "translation_en": "There are twenty-two players in our team."
   },
   {
     "id": "ctx_top625_30_auto_01",
     "hebrew": "בחודש הזה יש שלושים ימים.",
-    "translation": "У цьому місяці тридцять днів."
+    "translation": "У цьому місяці тридцять днів.",
+    "translation_en": "This month has thirty days."
   },
   {
     "id": "ctx_top625_31_auto_01",
     "hebrew": "האוטובוס מספר שלושים ואחד נוסע לחוף.",
-    "translation": "Автобус номер тридцять один їде до пляжу."
+    "translation": "Автобус номер тридцять один їде до пляжу.",
+    "translation_en": "Bus number thirty-one goes to the beach."
   },
   {
     "id": "ctx_top625_32_auto_01",
     "hebrew": "צפיתי בשלושים ושניים פרקים בשבוע אחד.",
-    "translation": "За один тиждень я подивився тридцять дві серії."
+    "translation": "За один тиждень я подивився тридцять дві серії.",
+    "translation_en": "I watched thirty-two episodes in one week."
   },
   {
     "id": "ctx_top625_40_auto_01",
     "hebrew": "השכנה שלנו חגגה ארבעים בשבוע שעבר.",
-    "translation": "Минулого тижня наша сусідка відзначила сорокаріччя."
+    "translation": "Минулого тижня наша сусідка відзначила сорокаріччя.",
+    "translation_en": "Our neighbour turned forty last week."
   },
   {
     "id": "ctx_top625_41_auto_01",
     "hebrew": "בדקתי ארבעים ואחד מבחנים עד הערב.",
-    "translation": "До вечора я перевірив сорок одну контрольну."
+    "translation": "До вечора я перевірив сорок одну контрольну.",
+    "translation_en": "I marked forty-one tests by the evening."
   },
   {
     "id": "ctx_top625_42_auto_01",
     "hebrew": "נסענו ארבעים ושניים קילומטרים.",
-    "translation": "Ми проїхали сорок два кілометри."
+    "translation": "Ми проїхали сорок два кілометри.",
+    "translation_en": "We drove forty-two kilometres."
   },
   {
     "id": "ctx_top625_50_auto_01",
     "hebrew": "המעיל היה בהנחה של חמישים אחוז.",
-    "translation": "Пальто продавали зі знижкою п’ятдесят відсотків."
+    "translation": "Пальто продавали зі знижкою п’ятдесят відсотків.",
+    "translation_en": "The coat was fifty per cent off."
   },
   {
     "id": "ctx_top625_51_auto_01",
     "hebrew": "השכן שלנו רץ חמישים ואחד ימים ברצף.",
-    "translation": "Наш сусід бігав п’ятдесят один день поспіль."
+    "translation": "Наш сусід бігав п’ятдесят один день поспіль.",
+    "translation_en": "Our neighbour ran fifty-one days in a row."
   },
   {
     "id": "ctx_top625_52_auto_01",
     "hebrew": "בשנה יש חמישים ושניים שבועות.",
-    "translation": "У році п’ятдесят два тижні."
+    "translation": "У році п’ятдесят два тижні.",
+    "translation_en": "There are fifty-two weeks in a year."
   },
   {
     "id": "ctx_top625_60_auto_01",
     "hebrew": "המהירות המותרת כאן היא שישים.",
-    "translation": "Дозволена швидкість тут шістдесят."
+    "translation": "Дозволена швидкість тут шістдесят.",
+    "translation_en": "The speed limit here is sixty."
   },
   {
     "id": "ctx_top625_61_auto_01",
     "hebrew": "סבא הגיע לגיל שישים ואחד.",
-    "translation": "Дідусеві виповнився шістдесят один рік."
+    "translation": "Дідусеві виповнився шістдесят один рік.",
+    "translation_en": "Grandpa has turned sixty-one."
   },
   {
     "id": "ctx_top625_62_auto_01",
     "hebrew": "קניתי ספר בשישים ושניים שקלים.",
-    "translation": "Я купив книжку за шістдесят два шекелі."
+    "translation": "Я купив книжку за шістдесят два шекелі.",
+    "translation_en": "I bought a book for sixty-two shekels."
   },
   {
     "id": "ctx_top625_70_auto_01",
     "hebrew": "סבתא שלי בת שבעים, והיא עדיין רוקדת.",
-    "translation": "Моїй бабусі сімдесят, і вона досі танцює."
+    "translation": "Моїй бабусі сімдесят, і вона досі танцює.",
+    "translation_en": "My grandmother is seventy, and she still dances."
   },
   {
     "id": "ctx_top625_71_auto_01",
     "hebrew": "הזמר הקליט שבעים ואחד שירים.",
-    "translation": "Співак записав сімдесят одну пісню."
+    "translation": "Співак записав сімдесят одну пісню.",
+    "translation_en": "The singer recorded seventy-one songs."
   },
   {
     "id": "ctx_top625_72_auto_01",
     "hebrew": "המלון החדש כולל שבעים ושניים חדרים.",
-    "translation": "У новому готелі сімдесят два номери."
+    "translation": "У новому готелі сімдесят два номери.",
+    "translation_en": "The new hotel has seventy-two rooms."
   },
   {
     "id": "ctx_top625_80_auto_01",
     "hebrew": "הגדר באורך שמונים מטר.",
-    "translation": "Паркан завдовжки вісімдесят метрів."
+    "translation": "Паркан завдовжки вісімдесят метрів.",
+    "translation_en": "The fence is eighty metres long."
   },
   {
     "id": "ctx_top625_81_auto_01",
     "hebrew": "באולם ישבו שמונים ואחד אורחים.",
-    "translation": "У залі сидів вісімдесят один гість."
+    "translation": "У залі сидів вісімдесят один гість.",
+    "translation_en": "Eighty-one guests sat in the hall."
   },
   {
     "id": "ctx_top625_82_auto_01",
     "hebrew": "החניון מחזיק שמונים ושניים רכבים.",
-    "translation": "Парковка вміщує вісімдесят два автомобілі."
+    "translation": "Парковка вміщує вісімдесят два автомобілі.",
+    "translation_en": "The car park holds eighty-two cars."
   },
   {
     "id": "ctx_top625_90_auto_01",
     "hebrew": "הזקן חי עד גיל תשעים.",
-    "translation": "Старий дожив до дев’яноста років."
+    "translation": "Старий дожив до дев’яноста років.",
+    "translation_en": "The old man lived to ninety."
   },
   {
     "id": "ctx_top625_91_auto_01",
     "hebrew": "על המדף עומדים תשעים ואחד ספרים.",
-    "translation": "На полиці стоїть дев’яносто одна книжка."
+    "translation": "На полиці стоїть дев’яносто одна книжка.",
+    "translation_en": "Ninety-one books stand on the shelf."
   },
   {
     "id": "ctx_top625_92_auto_01",
     "hebrew": "קיבלתי תשעים ושניים במבחן.",
-    "translation": "Я отримав дев’яносто два бали за тест."
+    "translation": "Я отримав дев’яносто два бали за тест.",
+    "translation_en": "I got ninety-two in the test."
   },
   {
     "id": "ctx_top625_100_auto_01",
     "hebrew": "השמלה עלתה מאה שקלים.",
-    "translation": "Сукня коштувала сто шекелів."
+    "translation": "Сукня коштувала сто шекелів.",
+    "translation_en": "The dress cost a hundred shekels."
   },
   {
     "id": "ctx_top625_101_auto_01",
     "hebrew": "סבתא אספה מאה ואחד מתכונים במחברת.",
-    "translation": "Бабуся зібрала в зошиті сто один рецепт."
+    "translation": "Бабуся зібрала в зошиті сто один рецепт.",
+    "translation_en": "Grandma collected a hundred and one recipes in a notebook."
   },
   {
     "id": "ctx_top625_102_auto_01",
     "hebrew": "קראתי מאה ושניים עמודים בלילה אחד.",
-    "translation": "За одну ніч я прочитав сто дві сторінки."
+    "translation": "За одну ніч я прочитав сто дві сторінки.",
+    "translation_en": "I read a hundred and two pages in one night."
   },
   {
     "id": "ctx_top625_110_auto_01",
     "hebrew": "מאה ועשרה אנשים נרשמו לקורס.",
-    "translation": "На курс записалися сто десять людей."
+    "translation": "На курс записалися сто десять людей.",
+    "translation_en": "A hundred and ten people signed up for the course."
   },
   {
     "id": "ctx_top625_111_auto_01",
     "hebrew": "באלבום המשפחתי יש מאה ואחת עשרה תמונות.",
-    "translation": "У сімейному альбомі сто одинадцять фотографій."
+    "translation": "У сімейному альбомі сто одинадцять фотографій.",
+    "translation_en": "The family album has a hundred and eleven photos."
   },
   {
     "id": "ctx_top625_1_000_auto_01",
     "hebrew": "אלף איש הגיעו להופעה.",
-    "translation": "На концерт прийшла тисяча людей."
+    "translation": "На концерт прийшла тисяча людей.",
+    "translation_en": "A thousand people came to the concert."
   },
   {
     "id": "ctx_top625_1_001_auto_01",
     "hebrew": "יש לי אלף ואחד דברים לעשות היום.",
-    "translation": "У мене сьогодні тисяча й одна справа."
+    "translation": "У мене сьогодні тисяча й одна справа.",
+    "translation_en": "I have a thousand and one things to do today."
   },
   {
     "id": "ctx_top625_10_000_auto_01",
     "hebrew": "עשרת אלפים רצים השתתפו במרתון.",
-    "translation": "У марафоні взяли участь десять тисяч бігунів."
+    "translation": "У марафоні взяли участь десять тисяч бігунів.",
+    "translation_en": "Ten thousand runners took part in the marathon."
   },
   {
     "id": "ctx_top625_100_000_auto_01",
     "hebrew": "בעיר גרים מאה אלף תושבים.",
-    "translation": "У місті живе сто тисяч мешканців."
+    "translation": "У місті живе сто тисяч мешканців.",
+    "translation_en": "A hundred thousand people live in the city."
   },
   {
     "id": "ctx_top625_million_auto_01",
     "hebrew": "מיליון אנשים צפו בסרטון.",
-    "translation": "Відео переглянуло мільйон людей."
+    "translation": "Відео переглянуло мільйон людей.",
+    "translation_en": "A million people watched the video."
   },
   {
     "id": "ctx_top625_billion_auto_01",
     "hebrew": "החברה הרוויחה מיליארד דולר השנה.",
-    "translation": "Цього року компанія заробила мільярд доларів."
+    "translation": "Цього року компанія заробила мільярд доларів.",
+    "translation_en": "The company made a billion dollars this year."
   },
   {
     "id": "ctx_top625_1st_auto_01",
     "hebrew": "הוא סיים את המרוץ במקום הראשון.",
-    "translation": "Він фінішував на першому місці."
+    "translation": "Він фінішував на першому місці.",
+    "translation_en": "He finished the race in first place."
   },
   {
     "id": "ctx_top625_2nd_auto_01",
     "hebrew": "זה הניסיון השני שלי לעבור טסט.",
-    "translation": "Це моя друга спроба скласти іспит з водіння."
+    "translation": "Це моя друга спроба скласти іспит з водіння.",
+    "translation_en": "This is my second attempt to pass the driving test."
   },
   {
     "id": "ctx_top625_3rd_auto_01",
     "hebrew": "הבית השלישי ברחוב הוא שלנו.",
-    "translation": "Третій будинок на вулиці наш."
+    "translation": "Третій будинок на вулиці наш.",
+    "translation_en": "The third house on the street is ours."
   },
   {
     "id": "ctx_top625_4th_auto_01",
     "hebrew": "הבן הרביעי שלהם נולד בחורף.",
-    "translation": "Їхній четвертий син народився взимку."
+    "translation": "Їхній четвертий син народився взимку.",
+    "translation_en": "Their fourth son was born in winter."
   },
   {
     "id": "ctx_top625_5th_auto_01",
     "hebrew": "בפרק החמישי הכול משתנה.",
-    "translation": "У п’ятому розділі все змінюється."
+    "translation": "У п’ятому розділі все змінюється.",
+    "translation_en": "In the fifth chapter everything changes."
   }
 ]

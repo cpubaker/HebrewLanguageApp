@@ -22,6 +22,7 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 - [x] UI strings: `app_en.arb` 326/326 keys.
 - [x] Guide: 79/79 (42-46 retranslated in full, A7).
 - [x] Reading beginner: 100/100.
+- [x] Context sentences: 1524/1524 (B1-B10).
 
 ## Checking progress
 
@@ -66,7 +67,7 @@ keep the sentence-final punctuation.
 | B7 | 901-1050 | done |
 | B8 | 1051-1200 | done |
 | B9 | 1201-1350 | done |
-| B10 | 1351-1524 | todo |
+| B10 | 1351-1524 | done |
 
 ### C. Reading (371 lessons left)
 
@@ -147,3 +148,5 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: Fixed those card glosses ("autumn leaf fall", "vest, tank top",
   "recorder") and the typo (now "מזגתי"). Next: B9.
 - 2026-12-13: B9 done (contexts 1201-1350, 1350/1524 filled). Next: B10.
+- 2026-12-13: B10 done (contexts 1351-1524, 1524/1524 filled). Section B is
+  complete. Next: C (reading, pre-intermediate 32-100).
