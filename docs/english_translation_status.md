@@ -131,3 +131,6 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: B3 done (contexts 301-450, 450/1524 filled). Next: B4.
 - 2026-12-13: B4 done (contexts 451-600, 600/1524 filled). Next: B5.
 - 2026-12-13: B5 done (contexts 601-750, 750/1524 filled). Next: B6.
+- 2026-12-13: Rewrote two Hebrew source contexts: `ctx_safety_auto_01` now
+  contains בְּטִיחוּת, `ctx_title_auto_01` no longer duplicates the headline
+  sentence (the word card keeps כּוֹתֶר). Next: B6.

@@ -3703,9 +3703,9 @@
   },
   {
     "id": "ctx_safety_auto_01",
-    "hebrew": "לפני החג בדקו את המנעולים והחיישנים בבית.",
-    "translation": "Перед святом перевірили замки й датчики вдома.",
-    "translation_en": "Before the holiday they checked the locks and sensors in the house."
+    "hebrew": "לפני החג בדקו את הבְּטִיחוּת בבית: את המנעולים ואת החיישנים.",
+    "translation": "Перед святом перевірили безпеку вдома: замки й датчики.",
+    "translation_en": "Before the holiday they checked the safety of the house: the locks and the sensors."
   },
   {
     "id": "ctx_permission_auto_01",
@@ -4153,9 +4153,9 @@
   },
   {
     "id": "ctx_title_auto_01",
-    "hebrew": "הכּוֹתֶר קצר וברור.",
-    "translation": "Назва коротка й зрозуміла.",
-    "translation_en": "The title is short and clear."
+    "hebrew": "לספר החדש יש כּוֹתֶר קצר וברור.",
+    "translation": "Нова книга має коротку й зрозумілу назву.",
+    "translation_en": "The new book has a short, clear title."
   },
   {
     "id": "ctx_paragraph_auto_01",
