@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִסְפּוֹר (lispór)
+- לִמְנוֹת (limnót)
 
 ## Present tense
 
-- masculine singular: סוֹפֵר (sofér)
-- feminine singular: סוֹפֶרֶת (soféret)
-- masculine plural: סוֹפְרִים (sofrím)
-- feminine plural: סוֹפְרוֹת (sofrót)
+- masculine singular: מוֹנֶה (moné)
+- feminine singular: מוֹנָה (moná)
+- masculine plural: מוֹנִים (moním)
+- feminine plural: מוֹנוֹת (monót)
 
 ## Past tense
 
-- I (m.): סָפַרְתִּי (safárti)
-- I (f.): סָפַרְתִּי (safárti)
-- you (m. sg.): סָפַרְתָּ (safárta)
-- you (f. sg.): סָפַרְתְּ (safárt)
-- he: סָפַר (safár)
-- she: סָפְרָה (safrá)
-- we: סָפַרְנוּ (safárnu)
-- you (m./mixed pl.): סָפַרְתֶּם (safartém)
-- you (f. pl.): סָפַרְתֶּן (safartén)
-- they: סָפְרוּ (safrú)
+- I (m.): מָנִיתִי (maníti)
+- I (f.): מָנִיתִי (maníti)
+- you (m. sg.): מָנִיתָ (maníta)
+- you (f. sg.): מָנִית (manít)
+- he: מָנָה (maná)
+- she: מָנְתָה (mantá)
+- we: מָנִינוּ (manínu)
+- you (m./mixed pl.): מְנִיתֶם (mnitém)
+- you (f. pl.): מְנִיתֶן (mnitén)
+- they: מָנוּ (manú)
 
 ## Future tense
 
-- I: אֶסְפֹּר (espór)
-- you (m. sg.): תִּסְפֹּר (tispór)
-- you (f. sg.): תִּסְפְּרִי (tisperí)
-- he: יִסְפֹּר (yispór)
-- she: תִּסְפֹּר (tispór)
-- we: נִסְפֹּר (nispór)
-- you (m./mixed pl.): תִּסְפְּרוּ (tisperú)
-- you (f. pl.): תִּסְפֹּרְנָה (tispórna)
-- they: יִסְפְּרוּ (yisperú)
+- I: אֶמְנֶה (emné)
+- you (m. sg.): תִּמְנֶה (timné)
+- you (f. sg.): תִּמְנִי (timní)
+- he: יִמְנֶה (yimné)
+- she: תִּמְנֶה (timné)
+- we: נִמְנֶה (nimné)
+- you (m./mixed pl.): תִּמְנוּ (timnú)
+- you (f. pl.): תִּמְנֶינָה (timnéyna)
+- they: יִמְנוּ (yimnú)
 
 ## Imperative
 
-- (you, m. sg.): סְפֹר (sfor)
-- (you, f. sg.): סִפְרִי (sifrí)
-- (you, pl.): סִפְרוּ (sifrú)
+- (you, m. sg.): מְנֵה (mné)
+- (you, f. sg.): מְנִי (mní)
+- (you, pl.): מְנוּ (mnú)
