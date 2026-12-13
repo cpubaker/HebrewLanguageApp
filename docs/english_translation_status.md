@@ -64,7 +64,7 @@ keep the sentence-final punctuation.
 | B5 | 601-750 | done |
 | B6 | 751-900 | done |
 | B7 | 901-1050 | done |
-| B8 | 1051-1200 | todo |
+| B8 | 1051-1200 | done |
 | B9 | 1201-1350 | todo |
 | B10 | 1351-1524 | todo |
 
@@ -139,3 +139,8 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: Rewrote `ctx_unknown_8_auto_01` (IDF) into a meaningful sentence; the
   card `word_unknown_26` (תֹּף מִרְיָם) had the English gloss "drum", now
   "tambourine, hand drum" to match its Ukrainian "бубон". Next: B8.
+- 2026-12-13: B8 done (contexts 1051-1200, 1200/1524 filled). Found card glosses
+  that do not match the word: `word_unknown_121` שַׁלֶּכֶת "November" (means
+  autumn leaf fall), `word_unknown_124` גּוּפִיָּה "T-shirt" (a vest), and
+  `word_unknown_66` חֲלִילִית "flute" (a recorder); context
+  `ctx_unknown_108_auto_01` has the typo "המזגתי". Next: B9.
