@@ -24,6 +24,7 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 - [x] Reading beginner: 100/100.
 - [x] Reading pre-intermediate: 100/100.
 - [x] Reading intermediate: 100/100.
+- [x] Reading upper-intermediate: 100/100.
 - [x] Context sentences: 1524/1524 (B1-B10).
 
 ## Checking progress
@@ -71,7 +72,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (133 lessons left)
+### C. Reading (102 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -85,7 +86,7 @@ then the next levels in the same steps.
 | beginner | 100 | 100 |
 | pre-intermediate | 100 | 100 |
 | intermediate | 100 | 100 |
-| upper-intermediate | 69 | 100 |
+| upper-intermediate | 100 | 100 |
 | advanced | 0 | 100 |
 | proficient | 0 | 2 |
 
@@ -181,3 +182,7 @@ transliteration) with a script, translate meanings and examples by hand.
   (upper-intermediate 47-69).
 - 2026-12-13: C10 done (upper-intermediate 47-69, 69/100). Next: C11
   (upper-intermediate 70-100).
+- 2026-12-13: C11 done (upper-intermediate 70-100, 100/100). Fixed Ukrainian
+  glosses: `коротка перепочинок` to `короткий перепочинок` (79) and the
+  English `close reading` to `уважне читання` (98). Next: C12 (advanced 1-23,
+  register its folder in `pubspec.yaml`).
