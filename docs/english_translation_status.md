@@ -70,7 +70,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (279 lessons left)
+### C. Reading (256 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -83,7 +83,7 @@ then the next levels in the same steps.
 |---|---|---|
 | beginner | 100 | 100 |
 | pre-intermediate | 100 | 100 |
-| intermediate | 23 | 100 |
+| intermediate | 46 | 100 |
 | upper-intermediate | 0 | 100 |
 | advanced | 0 | 100 |
 | proficient | 0 | 2 |
@@ -166,3 +166,4 @@ transliteration) with a script, translate meanings and examples by hand.
   register its folder in `pubspec.yaml`).
 - 2026-12-13: C4 done (intermediate 1-23, 23/100); registered
   `localized/en/reading/intermediate/` in `pubspec.yaml`. Next: C5 (intermediate 24-46).
+- 2026-12-13: C5 done (intermediate 24-46, 46/100). Next: C6 (intermediate 47-69).
