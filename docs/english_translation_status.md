@@ -108,7 +108,7 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 | D2 | 51-150 | done |
 | D3 | 151-250 | done |
 | D4 | 251-350 | done |
-| D5 | 351-450 | todo |
+| D5 | 351-450 | done |
 | D6 | 451-534 | todo |
 
 ## Log
@@ -228,3 +228,6 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 - 2026-12-13: Rewrote the Hebrew of 293 `drill` to לִקְדֹּחַ and of 301 `abandon`
   to לִנְטֹשׁ (title `Покидати; кидати`), then translated both (350/534).
   Their audio `drill.mp3` and `abandon.mp3` still needs a listen. Next: D5.
+- 2026-12-13: D5 done (verbs 351-450, 450/534). Noticed duplicate verbs (not
+  changed): 370 `count_numbers` repeats 116 `count` (לִסְפֹּר), 361 `swap` repeats
+  158 `replace` (לְהַחֲלִיף). Next: D6 (451-534).

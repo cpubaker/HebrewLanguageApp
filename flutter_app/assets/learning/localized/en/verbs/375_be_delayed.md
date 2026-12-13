@@ -1,0 +1,43 @@
+# To be delayed
+
+## Infinitive
+
+- לְהִתְעַכֵּב (lehitakév)
+
+## Present tense
+
+- masculine singular: מִתְעַכֵּב (mitakév)
+- feminine singular: מִתְעַכֶּבֶת (mitakévet)
+- masculine plural: מִתְעַכְּבִים (mitakvím)
+- feminine plural: מִתְעַכְּבוֹת (mitakvót)
+
+## Past tense
+
+- I (m.): הִתְעַכַּבְתִּי (hitakavti)
+- I (f.): הִתְעַכַּבְתִּי (hitakavti)
+- you (m. sg.): הִתְעַכַּבְתָּ (hitakavta)
+- you (f. sg.): הִתְעַכַּבְתְּ (hitakavt)
+- he: הִתְעַכֵּב (hitakév)
+- she: הִתְעַכְּבָה (hitakvá)
+- we: הִתְעַכַּבְנוּ (hitakavnu)
+- you (m./mixed pl.): הִתְעַכַּבְתֶּם (hitakavtém)
+- you (f. pl.): הִתְעַכַּבְתֶּן (hitakavtén)
+- they: הִתְעַכְּבוּ (hitakvú)
+
+## Future tense
+
+- I: אֶתְעַכֵּב (etakév)
+- you (m. sg.): תִּתְעַכֵּב (titakév)
+- you (f. sg.): תִּתְעַכְּבִי (titakví)
+- he: יִתְעַכֵּב (yitakév)
+- she: תִּתְעַכֵּב (titakév)
+- we: נִתְעַכֵּב (nitakév)
+- you (m./mixed pl.): תִּתְעַכְּבוּ (titakvú)
+- you (f. pl.): תִּתְעַכֵּבְנָה (titakévna)
+- they: יִתְעַכְּבוּ (yitakvú)
+
+## Imperative
+
+- (you, m. sg.): הִתְעַכֵּב (hitakév)
+- (you, f. sg.): הִתְעַכְּבִי (hitakví)
+- (you, pl.): הִתְעַכְּבוּ (hitakvú)
