@@ -62,7 +62,7 @@ keep the sentence-final punctuation.
 | B3 | 301-450 | done |
 | B4 | 451-600 | done |
 | B5 | 601-750 | done |
-| B6 | 751-900 | todo |
+| B6 | 751-900 | done |
 | B7 | 901-1050 | todo |
 | B8 | 1051-1200 | todo |
 | B9 | 1201-1350 | todo |
@@ -134,3 +134,4 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: Rewrote two Hebrew source contexts: `ctx_safety_auto_01` now
   contains בְּטִיחוּת, `ctx_title_auto_01` no longer duplicates the headline
   sentence (the word card keeps כּוֹתֶר). Next: B6.
+- 2026-12-13: B6 done (contexts 751-900, 900/1524 filled). Next: B7.
