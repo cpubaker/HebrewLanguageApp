@@ -28,6 +28,7 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 - [x] Reading advanced: 100/100.
 - [x] Reading proficient: 2/2.
 - [x] Context sentences: 1524/1524 (B1-B10).
+- [x] Verbs: 534/534 (D1-D6).
 
 ## Checking progress
 
@@ -92,7 +93,7 @@ then the next levels in the same steps.
 | advanced | 100 | 100 |
 | proficient | 2 | 2 |
 
-### D. Verbs (534 lessons)
+### D. Verbs (534 lessons, done)
 
 `tools/build_verb_translations.py` builds the English lessons: headings and
 person labels come from a fixed table, the Hebrew is copied, and the Cyrillic
@@ -109,7 +110,7 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 | D3 | 151-250 | done |
 | D4 | 251-350 | done |
 | D5 | 351-450 | done |
-| D6 | 451-534 | todo |
+| D6 | 451-534 | done |
 
 ## Log
 
@@ -231,3 +232,8 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 - 2026-12-13: D5 done (verbs 351-450, 450/534). Noticed duplicate verbs (not
   changed): 370 `count_numbers` repeats 116 `count` (לִסְפֹּר), 361 `swap` repeats
   158 `replace` (לְהַחֲלִיף). Next: D6 (451-534).
+- 2026-12-13: D6 done (verbs 451-534, 534/534). Section D and the whole
+  translation plan are complete. Fixed Ukrainian titles: 494 `Забезпечувати
+  виконання` (was `Запроваджувати примус`), 534 `Приймати душ` (was `Митися душем`).
+  Open: listen to `drill.mp3` and `abandon.mp3`; decide on duplicate verbs 361/158
+  and 370/116.
