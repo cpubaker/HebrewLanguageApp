@@ -61,7 +61,7 @@ keep the sentence-final punctuation.
 | B2 | 151-300 | done |
 | B3 | 301-450 | done |
 | B4 | 451-600 | done |
-| B5 | 601-750 | todo |
+| B5 | 601-750 | done |
 | B6 | 751-900 | todo |
 | B7 | 901-1050 | todo |
 | B8 | 1051-1200 | todo |
@@ -130,3 +130,4 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: B2 done (contexts 151-300, 300/1524 filled). Next: B3.
 - 2026-12-13: B3 done (contexts 301-450, 450/1524 filled). Next: B4.
 - 2026-12-13: B4 done (contexts 451-600, 600/1524 filled). Next: B5.
+- 2026-12-13: B5 done (contexts 601-750, 750/1524 filled). Next: B6.
