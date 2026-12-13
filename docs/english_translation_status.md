@@ -72,7 +72,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (102 lessons left)
+### C. Reading (79 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -87,7 +87,7 @@ then the next levels in the same steps.
 | pre-intermediate | 100 | 100 |
 | intermediate | 100 | 100 |
 | upper-intermediate | 100 | 100 |
-| advanced | 0 | 100 |
+| advanced | 23 | 100 |
 | proficient | 0 | 2 |
 
 ### D. Verbs (534 lessons)
@@ -186,3 +186,7 @@ transliteration) with a script, translate meanings and examples by hand.
   glosses: `коротка перепочинок` to `короткий перепочинок` (79) and the
   English `close reading` to `уважне читання` (98). Next: C12 (advanced 1-23,
   register its folder in `pubspec.yaml`).
+- 2026-12-13: C12 done (advanced 1-23, 23/100); registered
+  `localized/en/reading/advanced/` in `pubspec.yaml`. Fixed the Ukrainian gloss
+  `спокій на напруга` to `спокій на напругу` (13). Known: advanced 60 has a Latin
+  `i` in `грiти`. Next: C13 (advanced 24-46).
