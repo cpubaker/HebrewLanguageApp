@@ -1,0 +1,43 @@
+# To hear
+
+## Infinitive
+
+- לִשְׁמוֹעַ (lishmóa)
+
+## Present tense
+
+- masculine singular: שׁוֹמֵעַ (shoméa)
+- feminine singular: שׁוֹמַעַת (shomáat)
+- masculine plural: שׁוֹמְעִים (shom'ím)
+- feminine plural: שׁוֹמְעוֹת (shom'ót)
+
+## Past tense
+
+- I (m.): שָׁמַעְתִּי (shamáti)
+- I (f.): שָׁמַעְתִּי (shamáti)
+- you (m. sg.): שָׁמַעְתָּ (shamáta)
+- you (f. sg.): שָׁמַעַתְּ (shamáat)
+- he: שָׁמַע (shamá)
+- she: שָׁמְעָה (sham'á)
+- we: שָׁמַעְנוּ (shamánu)
+- you (m./mixed pl.): שְׁמַעְתֶּם (shmátem)
+- you (f. pl.): שְׁמַעְתֶּן (shmáten)
+- they: שָׁמְעוּ (sham'ú)
+
+## Future tense
+
+- I: אֶשְׁמַע (eshmá)
+- you (m. sg.): תִּשְׁמַע (tishmá)
+- you (f. sg.): תִּשְׁמְעִי (tishm'í)
+- he: יִשְׁמַע (yishmá)
+- she: תִּשְׁמַע (tishmá)
+- we: נִשְׁמַע (nishmá)
+- you (m./mixed pl.): תִּשְׁמְעוּ (tishm'ú)
+- you (f. pl.): תִּשְׁמַעְנָה (tishmána)
+- they: יִשְׁמְעוּ (yishm'ú)
+
+## Imperative
+
+- (you, m. sg.): שְׁמַע (shmá)
+- (you, f. sg.): שִׁמְעִי (shim'í)
+- (you, pl.): שִׁמְעוּ (shim'ú)

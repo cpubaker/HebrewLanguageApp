@@ -94,12 +94,22 @@ then the next levels in the same steps.
 
 ### D. Verbs (534 lessons)
 
-| Range | Done |
-|---|---|
-| all | 0 / 534 |
+`tools/build_verb_translations.py` builds the English lessons: headings and
+person labels come from a fixed table, the Hebrew is copied, and the Cyrillic
+transliteration is converted to Latin with the stress marks kept (`х` -> `kh`,
+`г` -> `h` or `g` by the Hebrew letter, `ь` dropped). Only the title is
+translated by hand: write `{"<file stem>": "To ..."}` and run
+`python -X utf8 tools/build_verb_translations.py build <file>`.
+`... check` converts all verbs in memory and lists anything it cannot map.
 
-Approach to settle before starting: generate the skeleton (forms, Latin
-transliteration) with a script, translate meanings and examples by hand.
+| # | Range | Status |
+|---|---|---|
+| D1 | 1-50 (pilot) | done |
+| D2 | 51-150 | todo |
+| D3 | 151-250 | todo |
+| D4 | 251-350 | todo |
+| D5 | 351-450 | todo |
+| D6 | 451-534 | todo |
 
 ## Log
 
@@ -203,3 +213,8 @@ transliteration) with a script, translate meanings and examples by hand.
   Fixed Ukrainian glosses: `тиха мережа речей` to `маленька мережа речей` (87),
   `тканинний екран` to `тканинний навіс` (99). Next: D (verbs), settle the
   Latin transliteration scheme first.
+- 2026-12-13: D1 done (verbs 1-50). Added `tools/build_verb_translations.py`;
+  scheme agreed: `kh`, stress marks kept. Registered `localized/en/verbs/` in
+  `pubspec.yaml`. Fixed Ukrainian transliteration slips found by the check:
+  Latin `h` (33), Hebrew letters inside the Cyrillic (389), `ъ` (506), `гг` (508),
+  `э` (509), and the missing `га` in `легагíа` (42). Next: D2 (51-150).

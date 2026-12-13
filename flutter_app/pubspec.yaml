@@ -63,6 +63,7 @@ flutter:
     - assets/learning/localized/en/reading/upper-intermediate/
     - assets/learning/localized/en/reading/advanced/
     - assets/learning/localized/en/reading/proficient/
+    - assets/learning/localized/en/verbs/
     - assets/learning/input/verbs/
     - assets/learning/input/reading/
     - assets/learning/input/reading/advanced/

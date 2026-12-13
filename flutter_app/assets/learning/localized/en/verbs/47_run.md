@@ -1,0 +1,43 @@
+# To run
+
+## Infinitive
+
+- לָרוּץ (larúts)
+
+## Present tense
+
+- masculine singular: רָץ (rats)
+- feminine singular: רָצָה (ratsá)
+- masculine plural: רָצִים (ratsím)
+- feminine plural: רָצוֹת (ratsót)
+
+## Past tense
+
+- I (m.): רַצְתִּי (rátsti)
+- I (f.): רַצְתִּי (rátsti)
+- you (m. sg.): רַצְתָּ (rátsta)
+- you (f. sg.): רַצְתְּ (rátst)
+- he: רָץ (rats)
+- she: רָצָה (ratsá)
+- we: רַצְנוּ (ratsnú)
+- you (m./mixed pl.): רַצְתֶּם (ratstém)
+- you (f. pl.): רַצְתֶּן (ratstén)
+- they: רָצוּ (ratsú)
+
+## Future tense
+
+- I: אָרוּץ (arúts)
+- you (m. sg.): תָּרוּץ (tarúts)
+- you (f. sg.): תָּרוּצִי (tarutsí)
+- he: יָרוּץ (yarúts)
+- she: תָּרוּץ (tarúts)
+- we: נָרוּץ (narúts)
+- you (m./mixed pl.): תָּרוּצוּ (tarutsú)
+- you (f. pl.): תָּרֹצְנָה (tarótsna)
+- they: יָרוּצוּ (yarutsú)
+
+## Imperative
+
+- (you, m. sg.): רוּץ (ruts)
+- (you, f. sg.): רוּצִי (rutsí)
+- (you, pl.): רוּצוּ (rutsú)

@@ -1,0 +1,43 @@
+# To arrive; to get to
+
+## Infinitive
+
+- לְהַגִּיעַ (lehagía)
+
+## Present tense
+
+- masculine singular: מַגִּיעַ (magía)
+- feminine singular: מַגִּיעָה (magiá)
+- masculine plural: מַגִּיעִים (magi'ím)
+- feminine plural: מַגִּיעוֹת (magi'ót)
+
+## Past tense
+
+- I (m.): הִגַּעְתִּי (higáti)
+- I (f.): הִגַּעְתִּי (higáti)
+- you (m. sg.): הִגַּעְתָּ (higáta)
+- you (f. sg.): הִגַּעְתְּ (higát)
+- he: הִגִּיעַ (higía)
+- she: הִגִּיעָה (higiá)
+- we: הִגַּעְנוּ (higánu)
+- you (m./mixed pl.): הִגַּעְתֶּם (higatém)
+- you (f. pl.): הִגַּעְתֶּן (higatén)
+- they: הִגִּיעוּ (higi'ú)
+
+## Future tense
+
+- I: אַגִּיעַ (agía)
+- you (m. sg.): תַּגִּיעַ (tagía)
+- you (f. sg.): תַּגִּיעִי (tagi'í)
+- he: יַגִּיעַ (yagía)
+- she: תַּגִּיעַ (tagía)
+- we: נַגִּיעַ (nagía)
+- you (m./mixed pl.): תַּגִּיעוּ (tagi'ú)
+- you (f. pl.): תַּגַּעְנָה (tagána)
+- they: יַגִּיעוּ (yagi'ú)
+
+## Imperative
+
+- (you, m. sg.): הַגֵּעַ (hagéa)
+- (you, f. sg.): הַגִּיעִי (hagi'í)
+- (you, pl.): הַגִּיעוּ (hagi'ú)
