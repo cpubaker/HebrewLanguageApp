@@ -23,6 +23,7 @@ Ukrainian source in `assets/learning/input/...` when a file is missing.
 - [x] Guide: 79/79 (42-46 retranslated in full, A7).
 - [x] Reading beginner: 100/100.
 - [x] Reading pre-intermediate: 100/100.
+- [x] Reading intermediate: 100/100.
 - [x] Context sentences: 1524/1524 (B1-B10).
 
 ## Checking progress
@@ -70,7 +71,7 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (233 lessons left)
+### C. Reading (202 lessons left)
 
 Only the title, the section headings and the glosses of the word lists are
 translated; the Hebrew text is copied as is. Write a batch JSON
@@ -83,7 +84,7 @@ then the next levels in the same steps.
 |---|---|---|
 | beginner | 100 | 100 |
 | pre-intermediate | 100 | 100 |
-| intermediate | 69 | 100 |
+| intermediate | 100 | 100 |
 | upper-intermediate | 0 | 100 |
 | advanced | 0 | 100 |
 | proficient | 0 | 2 |
@@ -170,3 +171,6 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: Fixed the Ukrainian gloss in intermediate 29: `לְהַכִּיר אֶחָד אֶת
   הַשֵּׁנִי` is now "знайомитися одне з одним" (was "впізнавати одне одного").
 - 2026-12-13: C6 done (intermediate 47-69, 69/100). Next: C7 (intermediate 70-100).
+- 2026-12-13: C7 done (intermediate 70-100, 100/100). Fixed the Ukrainian
+  gloss `далекая гора` to `далека гора` in intermediate 99. Next: C8
+  (upper-intermediate 1-23, register its folder in `pubspec.yaml`).
