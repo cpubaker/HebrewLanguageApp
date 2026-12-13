@@ -1,0 +1,43 @@
+# To celebrate
+
+## Infinitive
+
+- לַחְגֹּג (lakhgóg)
+
+## Present tense
+
+- masculine singular: חוֹגֵג (khogég)
+- feminine singular: חוֹגֶגֶת (khogéget)
+- masculine plural: חוֹגְגִים (khoggím)
+- feminine plural: חוֹגְגוֹת (khoggót)
+
+## Past tense
+
+- I (m.): חָגַגְתִּי (khagágti)
+- I (f.): חָגַגְתִּי (khagágti)
+- you (m. sg.): חָגַגְתָּ (khagágta)
+- you (f. sg.): חָגַגְתְּ (khagágt)
+- he: חָגַג (khagág)
+- she: חָגְגָה (khaggá)
+- we: חָגַגְנוּ (khagágnu)
+- you (m./mixed pl.): חָגַגְתֶּם (khagagtém)
+- you (f. pl.): חָגַגְתֶּן (khagagtén)
+- they: חָגְגוּ (khaggú)
+
+## Future tense
+
+- I: אֶחְגֹּג (ekhgóg)
+- you (m. sg.): תַּחְגֹּג (takhgóg)
+- you (f. sg.): תַּחְגְּגִי (takhgegí)
+- he: יַחְגֹּג (yakhgóg)
+- she: תַּחְגֹּג (takhgóg)
+- we: נַחְגֹּג (nakhgóg)
+- you (m./mixed pl.): תַּחְגְּגוּ (takhgegú)
+- you (f. pl.): תַּחְגֹּגְנָה (takhgógna)
+- they: יַחְגְּגוּ (yakhgegú)
+
+## Imperative
+
+- (you, m. sg.): חֲגֹג (khagóg)
+- (you, f. sg.): חִגְגִי (khiggí)
+- (you, pl.): חִגְגוּ (khiggú)
