@@ -144,3 +144,5 @@ transliteration) with a script, translate meanings and examples by hand.
   autumn leaf fall), `word_unknown_124` גּוּפִיָּה "T-shirt" (a vest), and
   `word_unknown_66` חֲלִילִית "flute" (a recorder); context
   `ctx_unknown_108_auto_01` has the typo "המזגתי". Next: B9.
+- 2026-12-13: Fixed those card glosses ("autumn leaf fall", "vest, tank top",
+  "recorder") and the typo (now "מזגתי"). Next: B9.
