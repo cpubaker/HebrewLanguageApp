@@ -117,3 +117,7 @@ transliteration) with a script, translate meanings and examples by hand.
   תְּשַׁע מֵאוֹת (should be `шлош меот` / `тша меот`) and `махберот` for
   מַחְבָּרוֹת (`махбарот`). The English version uses the correct forms.
   All A chunks done. Next: B1.
+- 2026-12-13: Fixed the Ukrainian source transliteration noted above:
+  `шлош есре`, `шлош меот`, `тша меот` in guide 42, and `махбарот` in guide
+  16, 42 and 43. Standalone `шалош` / `теша` (שָׁלוֹשׁ, תֵּשַׁע) are correct and stay.
+  Next: B1.
