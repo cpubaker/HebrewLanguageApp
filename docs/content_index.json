@@ -5538,8 +5538,8 @@
       "path": "verbs/293_drill.md",
       "id": "drill",
       "title": "Свердлити",
-      "infinitive": "לְקַדֵּד",
-      "transcription": "лекадéд"
+      "infinitive": "לִקְדֹּחַ",
+      "transcription": "лікдóах"
     },
     {
       "path": "verbs/294_sharpen.md",
@@ -5600,9 +5600,9 @@
     {
       "path": "verbs/301_abandon.md",
       "id": "abandon",
-      "title": "Боятися; лякатися",
-      "infinitive": "לִפְחֹד",
-      "transcription": "ліфхóд"
+      "title": "Покидати; кидати",
+      "infinitive": "לִנְטֹשׁ",
+      "transcription": "лінтóш"
     },
     {
       "path": "verbs/302_steal.md",

@@ -107,7 +107,7 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 | D1 | 1-50 (pilot) | done |
 | D2 | 51-150 | done |
 | D3 | 151-250 | done |
-| D4 | 251-350 | done except 293, 301 |
+| D4 | 251-350 | done |
 | D5 | 351-450 | todo |
 | D6 | 451-534 | todo |
 
@@ -225,3 +225,6 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
   293 `drill` is titled `Свердлити` but conjugates לְקַדֵּד (to encode);
   301 `abandon` conjugates לִפְחֹד (to be afraid), close to 108 `fear`. Both have
   audio named after the slug; waiting for a decision. Next: D5 (351-450).
+- 2026-12-13: Rewrote the Hebrew of 293 `drill` to לִקְדֹּחַ and of 301 `abandon`
+  to לִנְטֹשׁ (title `Покидати; кидати`), then translated both (350/534).
+  Their audio `drill.mp3` and `abandon.mp3` still needs a listen. Next: D5.
