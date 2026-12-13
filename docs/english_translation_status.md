@@ -136,3 +136,6 @@ transliteration) with a script, translate meanings and examples by hand.
   sentence (the word card keeps כּוֹתֶר). Next: B6.
 - 2026-12-13: B6 done (contexts 751-900, 900/1524 filled). Next: B7.
 - 2026-12-13: B7 done (contexts 901-1050, 1050/1524 filled). Next: B8.
+- 2026-12-13: Rewrote `ctx_unknown_8_auto_01` (IDF) into a meaningful sentence; the
+  card `word_unknown_26` (תֹּף מִרְיָם) had the English gloss "drum", now
+  "tambourine, hand drum" to match its Ukrainian "бубон". Next: B8.
