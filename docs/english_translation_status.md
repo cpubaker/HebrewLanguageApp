@@ -49,11 +49,15 @@ Status: `todo`, `doing`, `done`.
 
 ### B. Context sentences (`translation_en`, 1524 total)
 
-Batches of about 150 sentences in file order.
+Batches of about 150 sentences in file order. Write a JSON object
+`{id: English}` and merge it with
+`python -X utf8 tools/apply_context_translations.py <batch.json>`.
+Translate from the Hebrew (the Ukrainian is a cross-check), British spelling,
+keep the sentence-final punctuation.
 
 | Batch | Range | Status |
 |---|---|---|
-| B1 | 1-150 | todo |
+| B1 | 1-150 | done |
 | B2 | 151-300 | todo |
 | B3 | 301-450 | todo |
 | B4 | 451-600 | todo |
@@ -121,3 +125,5 @@ transliteration) with a script, translate meanings and examples by hand.
   `шлош есре`, `шлош меот`, `тша меот` in guide 42, and `махбарот` in guide
   16, 42 and 43. Standalone `шалош` / `теша` (שָׁלוֹשׁ, תֵּשַׁע) are correct and stay.
   Next: B1.
+- 2026-12-13: B1 done (contexts 1-150, 150/1524 filled). Added
+  `tools/apply_context_translations.py`. Next: B2.
