@@ -69,12 +69,19 @@ keep the sentence-final punctuation.
 | B9 | 1201-1350 | done |
 | B10 | 1351-1524 | done |
 
-### C. Reading (371 lessons left)
+### C. Reading (348 lessons left)
+
+Only the title, the section headings and the glosses of the word lists are
+translated; the Hebrew text is copied as is. Write a batch JSON
+`{"<level>/<file>.md": {"title": ..., "items": [gloss, ...]}}` and build the
+English files with `python -X utf8 tools/apply_reading_translations.py <file>`.
+Chunks of about 23 lessons: C1 pre-intermediate 32-54, C2 55-77, C3 78-100,
+then the next levels in the same steps.
 
 | Level | Done | Total |
 |---|---|---|
 | beginner | 100 | 100 |
-| pre-intermediate | 31 | 100 |
+| pre-intermediate | 54 | 100 |
 | intermediate | 0 | 100 |
 | upper-intermediate | 0 | 100 |
 | advanced | 0 | 100 |
@@ -150,3 +157,5 @@ transliteration) with a script, translate meanings and examples by hand.
 - 2026-12-13: B9 done (contexts 1201-1350, 1350/1524 filled). Next: B10.
 - 2026-12-13: B10 done (contexts 1351-1524, 1524/1524 filled). Section B is
   complete. Next: C (reading, pre-intermediate 32-100).
+- 2026-12-13: C1 done (pre-intermediate 32-54, 54/100). Added
+  `tools/apply_reading_translations.py`. Next: C2 (pre-intermediate 55-77).
