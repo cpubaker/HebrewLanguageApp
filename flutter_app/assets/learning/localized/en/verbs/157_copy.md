@@ -1,0 +1,43 @@
+# To copy
+
+## Infinitive
+
+- לְהַעְתִּיק (lehaatík)
+
+## Present tense
+
+- masculine singular: מַעְתִּיק (maatík)
+- feminine singular: מַעְתִּיקָה (maatiká)
+- masculine plural: מַעְתִּיקִים (maatikím)
+- feminine plural: מַעְתִּיקוֹת (maatikót)
+
+## Past tense
+
+- I (m.): הֶעְתַּקְתִּי (heitákti)
+- I (f.): הֶעְתַּקְתִּי (heitákti)
+- you (m. sg.): הֶעְתַּקְתָּ (heitákta)
+- you (f. sg.): הֶעְתַּקְתְּ (heitákt)
+- he: הֶעְתִּיק (heitík)
+- she: הֶעְתִּיקָה (heitiká)
+- we: הֶעְתַּקְנוּ (heitáknu)
+- you (m./mixed pl.): הֶעְתַּקְתֶּם (heitaktém)
+- you (f. pl.): הֶעְתַּקְתֶּן (heitaktén)
+- they: הֶעְתִּיקוּ (heitikú)
+
+## Future tense
+
+- I: אַעְתִּיק (aatík)
+- you (m. sg.): תַּעְתִּיק (taatík)
+- you (f. sg.): תַּעְתִּיקִי (taatikí)
+- he: יַעְתִּיק (yaatík)
+- she: תַּעְתִּיק (taatík)
+- we: נַעְתִּיק (naatík)
+- you (m./mixed pl.): תַּעְתִּיקוּ (taatikú)
+- you (f. pl.): תַּעְתֵּקְנָה (taatékna)
+- they: יַעְתִּיקוּ (yaatikú)
+
+## Imperative
+
+- (you, m. sg.): הַעְתֵּק (haaték)
+- (you, f. sg.): הַעְתִּיקִי (haatikí)
+- (you, pl.): הַעְתִּיקוּ (haatikú)

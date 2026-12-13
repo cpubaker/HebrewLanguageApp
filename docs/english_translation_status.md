@@ -106,7 +106,7 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
 |---|---|---|
 | D1 | 1-50 (pilot) | done |
 | D2 | 51-150 | done |
-| D3 | 151-250 | todo |
+| D3 | 151-250 | done |
 | D4 | 251-350 | todo |
 | D5 | 351-450 | todo |
 | D6 | 451-534 | todo |
@@ -219,3 +219,5 @@ translated by hand: write `{"<file stem>": "To ..."}` and run
   Latin `h` (33), Hebrew letters inside the Cyrillic (389), `ъ` (506), `гг` (508),
   `э` (509), and the missing `га` in `легагíа` (42). Next: D2 (51-150).
 - 2026-12-13: D2 done (verbs 51-150, 150/534). Next: D3 (151-250).
+- 2026-12-13: D3 done (verbs 151-250, 250/534). Fixed the Ukrainian title of 237
+  (`вишивати гачком` to `в'язати гачком`). Next: D4 (251-350).

@@ -749,7 +749,7 @@
     {"id":"whistle","path":"verbs/234_whistle.md","title":"Свистіти","infinitive":"לִשְׁרוֹק"},
     {"id":"drip","path":"verbs/235_drip.md","title":"Капати; протікати","infinitive":"לִנְטֹף"},
     {"id":"smear","path":"verbs/236_smear.md","title":"Мазати; намазувати","infinitive":"לִמְרֹחַ"},
-    {"id":"knit","path":"verbs/237_knit.md","title":"В'язати; вишивати гачком","infinitive":"לִסְרֹג"},
+    {"id":"knit","path":"verbs/237_knit.md","title":"В'язати; в'язати гачком","infinitive":"לִסְרֹג"},
     {"id":"charge","path":"verbs/238_charge.md","title":"Заряджати","infinitive":"לְהַטְעִין"},
     {"id":"stretch","path":"verbs/239_stretch.md","title":"Розтягувати; натягувати","infinitive":"לִמְתֹּחַ"},
     {"id":"study","path":"verbs/24_study.md","title":"Вчитися","infinitive":"לִלְמֹד"},

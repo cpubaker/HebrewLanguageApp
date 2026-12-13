@@ -1,0 +1,43 @@
+# To wrap
+
+## Infinitive
+
+- לַעֲטֹף (laatóf)
+
+## Present tense
+
+- masculine singular: עוֹטֵף (otéf)
+- feminine singular: עוֹטֶפֶת (otéfet)
+- masculine plural: עוֹטְפִים (otfím)
+- feminine plural: עוֹטְפוֹת (otfót)
+
+## Past tense
+
+- I (m.): עָטַפְתִּי (atáfti)
+- I (f.): עָטַפְתִּי (atáfti)
+- you (m. sg.): עָטַפְתָּ (atáfta)
+- you (f. sg.): עָטַפְתְּ (atáft)
+- he: עָטַף (atáf)
+- she: עָטְפָה (atfá)
+- we: עָטַפְנוּ (atáfnu)
+- you (m./mixed pl.): עֲטַפְתֶּם (ataftém)
+- you (f. pl.): עֲטַפְתֶּן (ataftén)
+- they: עָטְפוּ (atfú)
+
+## Future tense
+
+- I: אֶעֱטֹף (eetóf)
+- you (m. sg.): תַּעֲטֹף (taatóf)
+- you (f. sg.): תַּעַטְפִי (taatfí)
+- he: יַעֲטֹף (yaatóf)
+- she: תַּעֲטֹף (taatóf)
+- we: נַעֲטֹף (naatóf)
+- you (m./mixed pl.): תַּעַטְפוּ (taatfú)
+- you (f. pl.): תַּעֲטֹפְנָה (taatófna)
+- they: יַעַטְפוּ (yaatfú)
+
+## Imperative
+
+- (you, m. sg.): עֲטֹף (atóf)
+- (you, f. sg.): עִטְפִי (itfí)
+- (you, pl.): עִטְפוּ (itfú)
