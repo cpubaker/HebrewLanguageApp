@@ -33,7 +33,7 @@ Status: `todo`, `doing`, `done`.
 |---|---|---|
 | A1 | Word glosses follow locale (`LearningWord.translationFor`) in words, flashcards, repetition, sprint, writing, word of the day, AI practice screen | done |
 | A2 | Context sentences read `translation_en` and follow locale (code only; content is batch B) | done |
-| A3 | AI services send `target_language` from locale; backend prompts and parsing language-neutral (`backend/ai_api/openai_client.py`, `content.py`) | todo |
+| A3 | AI services send `target_language` from locale; backend prompts and parsing language-neutral (`backend/ai_api/openai_client.py`, `content.py`) | done |
 | A4 | Validation: coverage report for `localized/en`, no Cyrillic in English files (`scripts/validate.ps1 content`) | todo |
 | A5 | Guide metadata: English title for `01_intro_alphabet.md`, English aliases for search | todo |
 | A6 | Register new `localized/en/reading/<level>/` and `localized/en/verbs/` folders in `pubspec.yaml` as they appear | todo |
@@ -84,3 +84,12 @@ transliteration) with a script, translate meanings and examples by hand.
   purpose: AI services still send Ukrainian glosses (that is A3), repetition
   queue tie-break still sorts by Ukrainian.
   Next: A3 or A4, then B1.
+- 2026-12-13: A3 done. Backend accepts `target_language` `uk` or `en` (anything
+  else is a 400), prompts name the language, schema field is `translation`;
+  responses keep `ukrainian` only for Ukrainian requests (older app builds).
+  App sends the locale; AI contexts for English go to `translationEn`, the
+  cache keeps both languages per word and regenerates a word when it has no
+  context in the current language. Practice text cache key gets `|en` suffix,
+  Ukrainian keys unchanged. Known edge: after switching language mid-session,
+  contexts already merged into the open bundle stay until the bundle reloads.
+  Next: A4, then B1.

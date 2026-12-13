@@ -30,11 +30,16 @@ class AiPracticeTextScreen extends StatefulWidget {
 
 class _AiPracticeTextScreenState extends State<AiPracticeTextScreen> {
   late Future<List<GeneratedPracticeText>> _textsFuture;
+  String? _languageCode;
 
   @override
-  void initState() {
-    super.initState();
-    _textsFuture = _loadTexts();
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final languageCode = Localizations.localeOf(context).languageCode;
+    if (languageCode != _languageCode) {
+      _languageCode = languageCode;
+      _textsFuture = _loadTexts();
+    }
   }
 
   Future<List<GeneratedPracticeText>> _loadTexts() {
@@ -44,6 +49,7 @@ class _AiPracticeTextScreenState extends State<AiPracticeTextScreen> {
         level: 'adaptive',
         mode: 'practice_hub',
         maxTexts: 1,
+        languageCode: _languageCode ?? 'uk',
       ),
     );
   }

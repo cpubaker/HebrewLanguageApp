@@ -51,6 +51,13 @@ class LearningContext {
     return normalizedEnglish.isNotEmpty ? normalizedEnglish : translation;
   }
 
+  /// Whether this context has its own translation for [languageCode], without
+  /// falling back to another language.
+  bool hasOwnTranslationFor(String languageCode) {
+    final ownTranslation = languageCode == 'uk' ? translation : translationEn;
+    return ownTranslation.trim().isNotEmpty;
+  }
+
   LearningContext copyWith({
     String? contextId,
     String? hebrew,

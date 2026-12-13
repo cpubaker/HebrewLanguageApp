@@ -7,8 +7,9 @@ import 'shared_preferences_json_map_store.dart';
 
 abstract interface class AiContextService {
   Future<Map<String, List<LearningContext>>> contextsForWords(
-    List<LearningWord> words,
-  );
+    List<LearningWord> words, {
+    String languageCode = 'uk',
+  });
 }
 
 class NoopAiContextService implements AiContextService {
@@ -16,8 +17,9 @@ class NoopAiContextService implements AiContextService {
 
   @override
   Future<Map<String, List<LearningContext>>> contextsForWords(
-    List<LearningWord> words,
-  ) async {
+    List<LearningWord> words, {
+    String languageCode = 'uk',
+  }) async {
     return const <String, List<LearningContext>>{};
   }
 }
@@ -35,39 +37,54 @@ class CachedAiContextService implements AiContextService {
 
   @override
   Future<Map<String, List<LearningContext>>> contextsForWords(
-    List<LearningWord> words,
-  ) async {
+    List<LearningWord> words, {
+    String languageCode = 'uk',
+  }) async {
     if (words.isEmpty) {
       return const <String, List<LearningContext>>{};
     }
 
+    // The cache keeps contexts of every language; only those translated into
+    // [languageCode] are returned, and words without one are generated again.
     final cache = await cacheStore.load();
     final requestedWordIds = words.map((word) => word.wordId).toSet();
-    final result = <String, List<LearningContext>>{
-      for (final entry in cache.entries)
-        if (requestedWordIds.contains(entry.key)) entry.key: entry.value,
-    };
+    final result = <String, List<LearningContext>>{};
+    for (final entry in cache.entries) {
+      if (!requestedWordIds.contains(entry.key)) {
+        continue;
+      }
+      final translated = entry.value
+          .where((context) => context.hasOwnTranslationFor(languageCode))
+          .toList(growable: false);
+      if (translated.isNotEmpty) {
+        result[entry.key] = translated;
+      }
+    }
 
     final missingWords = words
         .where((word) => word.wordId.trim().isNotEmpty)
-        .where(
-          (word) => (cache[word.wordId] ?? const <LearningContext>[]).isEmpty,
-        )
+        .where((word) => !result.containsKey(word.wordId))
         .take(batchSize)
         .toList(growable: false);
     if (missingWords.isEmpty) {
       return result;
     }
 
-    final generated = await backendClient.generateContexts(missingWords);
+    final generated = await backendClient.generateContexts(
+      missingWords,
+      languageCode: languageCode,
+    );
     if (generated.isEmpty) {
       return result;
     }
 
-    final updatedCache = <String, List<LearningContext>>{
-      ...cache,
-      ...generated,
-    };
+    final updatedCache = <String, List<LearningContext>>{...cache};
+    for (final entry in generated.entries) {
+      updatedCache[entry.key] = <LearningContext>[
+        ...?cache[entry.key],
+        ...entry.value,
+      ];
+    }
     await cacheStore.save(updatedCache);
     result.addAll(generated);
     return result;
@@ -103,8 +120,9 @@ class SharedPreferencesAiContextCacheStore implements AiContextCacheStore {
 
 abstract interface class AiContextBackendClient {
   Future<Map<String, List<LearningContext>>> generateContexts(
-    List<LearningWord> words,
-  );
+    List<LearningWord> words, {
+    String languageCode = 'uk',
+  });
 }
 
 class NoopAiContextBackendClient implements AiContextBackendClient {
@@ -112,8 +130,9 @@ class NoopAiContextBackendClient implements AiContextBackendClient {
 
   @override
   Future<Map<String, List<LearningContext>>> generateContexts(
-    List<LearningWord> words,
-  ) async {
+    List<LearningWord> words, {
+    String languageCode = 'uk',
+  }) async {
     return const <String, List<LearningContext>>{};
   }
 }
@@ -133,15 +152,16 @@ class EndpointAiContextBackendClient implements AiContextBackendClient {
 
   @override
   Future<Map<String, List<LearningContext>>> generateContexts(
-    List<LearningWord> words,
-  ) async {
+    List<LearningWord> words, {
+    String languageCode = 'uk',
+  }) async {
     if (words.isEmpty) {
       return const <String, List<LearningContext>>{};
     }
 
     final payload = <String, dynamic>{
       'prompt_version': promptVersion,
-      'target_language': 'uk',
+      'target_language': languageCode,
       'max_contexts_per_word': 1,
       'words': words
           .map((word) {
@@ -149,7 +169,7 @@ class EndpointAiContextBackendClient implements AiContextBackendClient {
               'word_id': word.wordId,
               'hebrew': word.hebrew,
               'transcription': word.transcription,
-              'translation': word.translation,
+              'translation': word.translationFor(languageCode),
               'english': word.english,
             };
           })
@@ -163,12 +183,13 @@ class EndpointAiContextBackendClient implements AiContextBackendClient {
       timeout: timeout,
     );
 
-    return _parseResponse(responseBody, words);
+    return _parseResponse(responseBody, words, languageCode);
   }
 
   Map<String, List<LearningContext>> _parseResponse(
     String responseBody,
     List<LearningWord> words,
+    String languageCode,
   ) {
     final wordIds = words.map((word) => word.wordId).toSet();
     final decoded = jsonDecode(responseBody) as Map<String, dynamic>;
@@ -188,14 +209,16 @@ class EndpointAiContextBackendClient implements AiContextBackendClient {
         continue;
       }
 
+      final translatedText =
+          rawContext['translation'] as String? ??
+          rawContext['ukrainian'] as String? ??
+          '';
       final context = LearningContext(
         contextId:
             rawContext['id'] as String? ?? 'ai_${wordId}_${createdAt}_$index',
         hebrew: rawContext['hebrew'] as String? ?? '',
-        translation:
-            rawContext['ukrainian'] as String? ??
-            rawContext['translation'] as String? ??
-            '',
+        translation: languageCode == 'uk' ? translatedText : '',
+        translationEn: languageCode == 'uk' ? '' : translatedText,
         source: LearningContextSource.aiGenerated,
         isNew: true,
         createdAt: createdAt,
@@ -247,5 +270,6 @@ AiContextService createDefaultAiContextService() {
 bool _isUsableContext(LearningContext context) {
   return context.contextId.trim().isNotEmpty &&
       context.hebrew.trim().isNotEmpty &&
-      context.translation.trim().isNotEmpty;
+      (context.translation.trim().isNotEmpty ||
+          context.translationEn.trim().isNotEmpty);
 }

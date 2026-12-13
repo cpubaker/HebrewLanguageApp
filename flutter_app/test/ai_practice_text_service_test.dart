@@ -72,6 +72,25 @@ void main() {
     expect(store.savedTexts[request.cacheKey]?.single.textId, 'ai_text_house');
     expect(backend.requestedRequests.single.cacheKey, request.cacheKey);
   });
+
+  test('cache key keeps the old format for Ukrainian and splits English', () {
+    const word = LearningWord(
+      wordId: 'word_house',
+      hebrew: 'בית',
+      english: 'house',
+      transcription: 'bayit',
+      correct: 0,
+      wrong: 0,
+    );
+    const ukrainian = AiPracticeTextRequest(words: <LearningWord>[word]);
+    const english = AiPracticeTextRequest(
+      words: <LearningWord>[word],
+      languageCode: 'en',
+    );
+
+    expect(ukrainian.cacheKey, 'reading_practice|adaptive|word_house|1');
+    expect(english.cacheKey, 'reading_practice|adaptive|word_house|1|en');
+  });
 }
 
 class _MemoryAiPracticeTextCacheStore implements AiPracticeTextCacheStore {

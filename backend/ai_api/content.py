@@ -10,6 +10,11 @@ MAX_TEXT_WORDS = 20
 MAX_CONTEXTS_PER_WORD = 1
 MAX_TEXTS = 3
 
+SUPPORTED_TARGET_LANGUAGES = ("uk", "en")
+DEFAULT_TARGET_LANGUAGE = "uk"
+TARGET_LANGUAGE_NAMES = {"uk": "Ukrainian", "en": "English"}
+DEFAULT_PRACTICE_TEXT_TITLES = {"uk": "Текст для практики", "en": "Practice text"}
+
 
 class RequestValidationError(ValueError):
     pass
@@ -31,9 +36,7 @@ def normalize_word_context_request(payload: dict[str, Any]) -> dict[str, Any]:
         "prompt_version": _clean_text(
             payload.get("prompt_version"), default="word-contexts-v1", limit=80
         ),
-        "target_language": _clean_text(
-            payload.get("target_language"), default="uk", limit=12
-        ),
+        "target_language": _normalize_target_language(payload.get("target_language")),
         "max_contexts_per_word": max_contexts,
         "words": words,
     }
@@ -48,9 +51,7 @@ def normalize_practice_text_request(payload: dict[str, Any]) -> dict[str, Any]:
         "prompt_version": _clean_text(
             payload.get("prompt_version"), default="practice-texts-v1", limit=80
         ),
-        "target_language": _clean_text(
-            payload.get("target_language"), default="uk", limit=12
-        ),
+        "target_language": _normalize_target_language(payload.get("target_language")),
         "level": _clean_text(payload.get("level"), default="adaptive", limit=40),
         "mode": _clean_text(
             payload.get("mode"), default="reading_practice", limit=60
@@ -82,10 +83,10 @@ def build_context_response(
 
         word_id = _clean_text(item.get("word_id"), limit=120)
         hebrew = _clean_text(item.get("hebrew"), limit=220)
-        ukrainian = _clean_text(
-            item.get("ukrainian") or item.get("translation"), limit=260
+        translation = _clean_text(
+            item.get("translation") or item.get("ukrainian"), limit=260
         )
-        if word_id not in word_ids or not _looks_like_hebrew(hebrew) or not ukrainian:
+        if word_id not in word_ids or not _looks_like_hebrew(hebrew) or not translation:
             continue
 
         contexts.append(
@@ -93,7 +94,7 @@ def build_context_response(
                 "id": _stable_id("ai_ctx", word_id, hebrew, request_payload),
                 "word_id": word_id,
                 "hebrew": hebrew,
-                "ukrainian": ukrainian,
+                **_translation_fields(translation, request_payload),
                 "source": "ai",
                 "is_new": True,
                 "created_at": created_at,
@@ -121,23 +122,24 @@ def build_practice_text_response(
 
         title = _clean_text(item.get("title"), limit=100)
         hebrew = _clean_text(item.get("hebrew"), limit=900)
-        ukrainian = _clean_text(
-            item.get("ukrainian") or item.get("translation"), limit=1000
+        translation = _clean_text(
+            item.get("translation") or item.get("ukrainian"), limit=1000
         )
         word_ids = [
             word_id
             for word_id in item.get("word_ids", [])
             if isinstance(word_id, str) and word_id in requested_word_ids
         ]
-        if not _looks_like_hebrew(hebrew) or not ukrainian:
+        if not _looks_like_hebrew(hebrew) or not translation:
             continue
 
         texts.append(
             {
                 "id": _stable_id("ai_text", ",".join(word_ids), hebrew, request_payload),
-                "title": title or "Текст для практики",
+                "title": title
+                or DEFAULT_PRACTICE_TEXT_TITLES[request_payload["target_language"]],
                 "hebrew": hebrew,
-                "ukrainian": ukrainian,
+                **_translation_fields(translation, request_payload),
                 "word_ids": word_ids,
                 "source": "ai",
                 "is_new": True,
@@ -183,6 +185,34 @@ def _normalize_words(raw_words: Any, *, limit: int) -> list[dict[str, str]]:
             break
 
     return words
+
+
+def target_language_name(request_payload: dict[str, Any]) -> str:
+    return TARGET_LANGUAGE_NAMES[request_payload["target_language"]]
+
+
+def _normalize_target_language(value: Any) -> str:
+    language = _clean_text(value, limit=12).lower() or DEFAULT_TARGET_LANGUAGE
+    if language not in SUPPORTED_TARGET_LANGUAGES:
+        raise RequestValidationError(
+            "target_language must be one of: "
+            + ", ".join(SUPPORTED_TARGET_LANGUAGES)
+            + "."
+        )
+    return language
+
+
+def _translation_fields(
+    translation: str, request_payload: dict[str, Any]
+) -> dict[str, str]:
+    # `ukrainian` is kept for Ukrainian requests so older app builds still work.
+    fields = {
+        "translation": translation,
+        "target_language": request_payload["target_language"],
+    }
+    if request_payload["target_language"] == "uk":
+        fields["ukrainian"] = translation
+    return fields
 
 
 def _clean_text(value: Any, *, default: str = "", limit: int) -> str:

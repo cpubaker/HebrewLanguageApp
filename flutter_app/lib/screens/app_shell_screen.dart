@@ -294,6 +294,7 @@ class _AppShellScreenState extends State<AppShellScreen> {
     try {
       final contextsByWordId = await widget.aiContextService.contextsForWords(
         scopeWords,
+        languageCode: widget.localePreference.locale.languageCode,
       );
       if (contextsByWordId.isEmpty) {
         return bundle;
@@ -326,6 +327,7 @@ class _AppShellScreenState extends State<AppShellScreen> {
     try {
       final contextsByWordId = await widget.aiContextService.contextsForWords(
         <LearningWord>[word],
+        languageCode: widget.localePreference.locale.languageCode,
       );
       final generatedContexts = contextsByWordId[word.wordId];
       if (generatedContexts == null || generatedContexts.isEmpty) {
