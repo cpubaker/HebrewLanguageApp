@@ -1,0 +1,86 @@
+# English translation status
+
+Working log for the English localization of the app. Update this file at the end
+of every chunk: mark what is done, note decisions, and pick the next chunk.
+
+Base mechanism: `LocalizedLessonDocumentLoader` reads
+`flutter_app/assets/learning/localized/<lang>/...` and silently falls back to the
+Ukrainian source in `assets/learning/input/...` when a file is missing.
+
+## Decisions
+
+- Spelling: British (matches existing readings: `organise`, `labelled`).
+- Word glosses: `hebrew_words.json` field `english` (already filled for all words).
+- Context sentences: new optional field `translation_en` in
+  `contexts/sentences.json`; `translation` stays Ukrainian. Missing English
+  falls back to Ukrainian.
+- Verb lessons in English use Latin transliteration (style of the `transcription`
+  field in `hebrew_words.json`), not the Cyrillic one from the Ukrainian files.
+
+## Done
+
+- [x] UI strings: `app_en.arb` 326/326 keys.
+- [x] Guide: 79/79.
+- [x] Reading beginner: 100/100.
+
+## Chunks
+
+Status: `todo`, `doing`, `done`.
+
+### A. Code
+
+| # | Chunk | Status |
+|---|---|---|
+| A1 | Word glosses follow locale (`LearningWord.translationFor`) in words, flashcards, repetition, sprint, writing, word of the day, AI practice screen | done |
+| A2 | Context sentences read `translation_en` and follow locale (code only; content is batch B) | done |
+| A3 | AI services send `target_language` from locale; backend prompts and parsing language-neutral (`backend/ai_api/openai_client.py`, `content.py`) | todo |
+| A4 | Validation: coverage report for `localized/en`, no Cyrillic in English files (`scripts/validate.ps1 content`) | todo |
+| A5 | Guide metadata: English title for `01_intro_alphabet.md`, English aliases for search | todo |
+| A6 | Register new `localized/en/reading/<level>/` and `localized/en/verbs/` folders in `pubspec.yaml` as they appear | todo |
+
+### B. Context sentences (`translation_en`, 1524 total)
+
+Batches of about 150 sentences in file order.
+
+| Batch | Range | Status |
+|---|---|---|
+| B1 | 1-150 | todo |
+| B2 | 151-300 | todo |
+| B3 | 301-450 | todo |
+| B4 | 451-600 | todo |
+| B5 | 601-750 | todo |
+| B6 | 751-900 | todo |
+| B7 | 901-1050 | todo |
+| B8 | 1051-1200 | todo |
+| B9 | 1201-1350 | todo |
+| B10 | 1351-1524 | todo |
+
+### C. Reading (371 lessons left)
+
+| Level | Done | Total |
+|---|---|---|
+| beginner | 100 | 100 |
+| pre-intermediate | 31 | 100 |
+| intermediate | 0 | 100 |
+| upper-intermediate | 0 | 100 |
+| advanced | 0 | 100 |
+| proficient | 0 | 2 |
+
+### D. Verbs (534 lessons)
+
+| Range | Done |
+|---|---|
+| all | 0 / 534 |
+
+Approach to settle before starting: generate the skeleton (forms, Latin
+transliteration) with a script, translate meanings and examples by hand.
+
+## Log
+
+- 2026-12-13: audit done, status file created.
+- 2026-12-13: A1 and A2 done. `translationFor(languageCode)` on `LearningWord`
+  and `LearningContext`; sprint session takes `languageCode`; word list sorts by
+  the gloss of the current locale and still finds Ukrainian. Not changed on
+  purpose: AI services still send Ukrainian glosses (that is A3), repetition
+  queue tie-break still sorts by Ukrainian.
+  Next: A3 or A4, then B1.

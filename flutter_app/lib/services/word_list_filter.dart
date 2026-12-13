@@ -10,8 +10,15 @@ class IndexedWord {
     required this.searchText,
   });
 
-  factory IndexedWord.fromWord(LearningWord word) {
-    final normalizedTranslation = word.translation.trim().toLowerCase();
+  factory IndexedWord.fromWord(
+    LearningWord word, {
+    String languageCode = 'uk',
+  }) {
+    final normalizedTranslation = word
+        .translationFor(languageCode)
+        .trim()
+        .toLowerCase();
+    final normalizedUkrainian = word.translation.trim().toLowerCase();
     final normalizedEnglish = word.english.trim().toLowerCase();
     final normalizedTranscription = word.transcription.trim().toLowerCase();
     final normalizedHebrew = word.hebrew.trim();
@@ -23,6 +30,7 @@ class IndexedWord {
       sortKey: normalizedTranslation,
       searchText: [
         normalizedTranslation,
+        normalizedUkrainian,
         normalizedEnglish,
         normalizedTranscription,
         normalizedHebrew,
@@ -37,8 +45,13 @@ class IndexedWord {
   final String searchText;
 }
 
-List<IndexedWord> buildWordSearchIndex(Iterable<LearningWord> words) {
-  return words.map(IndexedWord.fromWord).toList(growable: false)
+List<IndexedWord> buildWordSearchIndex(
+  Iterable<LearningWord> words, {
+  String languageCode = 'uk',
+}) {
+  return words
+      .map((word) => IndexedWord.fromWord(word, languageCode: languageCode))
+      .toList(growable: false)
     ..sort((left, right) => left.sortKey.compareTo(right.sortKey));
 }
 

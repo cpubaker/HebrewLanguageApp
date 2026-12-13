@@ -53,7 +53,9 @@ void _showWordDetailsSheet({
                               ),
                               const SizedBox(height: 8),
                               Text(
-                                detailWord.translation,
+                                detailWord.translationFor(
+                                  Localizations.localeOf(context).languageCode,
+                                ),
                                 style: theme.textTheme.titleLarge?.copyWith(
                                   fontWeight: FontWeight.w800,
                                 ),
@@ -91,7 +93,9 @@ void _showWordDetailsSheet({
                         const SizedBox(width: 12),
                         Expanded(
                           child: _StatPill(
-                            label: AppLocalizations.of(context).wordStatMistakes,
+                            label: AppLocalizations.of(
+                              context,
+                            ).wordStatMistakes,
                             value: detailWord.wrong,
                             accent: tokens.dangerAccent,
                           ),
@@ -218,10 +222,15 @@ class _WordContextTile extends StatelessWidget {
                 height: 1.4,
               ),
             ),
-          if (contextEntry.translation.trim().isNotEmpty) ...[
+          if (contextEntry
+              .translationFor(Localizations.localeOf(context).languageCode)
+              .trim()
+              .isNotEmpty) ...[
             const SizedBox(height: 8),
             Text(
-              contextEntry.translation,
+              contextEntry.translationFor(
+                Localizations.localeOf(context).languageCode,
+              ),
               style: theme.textTheme.bodyMedium?.copyWith(
                 color: tokens.secondaryText,
                 height: 1.45,

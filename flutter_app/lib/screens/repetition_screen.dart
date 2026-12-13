@@ -420,7 +420,9 @@ class _RepetitionCard extends StatelessWidget {
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      word.translation,
+                      word.translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      ),
                       style: theme.textTheme.titleLarge?.copyWith(
                         fontWeight: FontWeight.w800,
                         color: theme.colorScheme.onSurface,
@@ -629,10 +631,17 @@ class _ContextPanel extends StatelessWidget {
                       height: 1.4,
                     ),
                   ),
-                  if (contextEntry!.translation.trim().isNotEmpty) ...[
+                  if (contextEntry!
+                      .translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      )
+                      .trim()
+                      .isNotEmpty) ...[
                     const SizedBox(height: 10),
                     Text(
-                      contextEntry!.translation,
+                      contextEntry!.translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      ),
                       style: theme.textTheme.bodyLarge?.copyWith(
                         color: tokens.secondaryText,
                         height: 1.45,

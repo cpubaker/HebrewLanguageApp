@@ -251,7 +251,9 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
         ? FlashcardAnswerRevealCard(
             key: ValueKey('action_${wordId}_a'),
             isKnownAnswer: isKnownAnswer,
-            translation: word.translation,
+            translation: word.translationFor(
+              Localizations.localeOf(context).languageCode,
+            ),
             onTap: _moveToNextCard,
             isLastCard: isLastCard,
           )
@@ -261,10 +263,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
             onKnowTap: () => _answerCard(true),
           );
 
-    Widget slideTransitionBuilder(
-      Widget child,
-      Animation<double> animation,
-    ) {
+    Widget slideTransitionBuilder(Widget child, Animation<double> animation) {
       final slide = Tween<Offset>(
         begin: Offset(_slideDirection * 0.18, 0),
         end: Offset.zero,
@@ -292,10 +291,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                   (Widget? currentChild, List<Widget> previousChildren) {
                     return Stack(
                       alignment: Alignment.topCenter,
-                      children: <Widget>[
-                        ...previousChildren,
-                        ?currentChild,
-                      ],
+                      children: <Widget>[...previousChildren, ?currentChild],
                     );
                   },
               child: topCard,
@@ -318,10 +314,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                   (Widget? currentChild, List<Widget> previousChildren) {
                     return Stack(
                       alignment: Alignment.bottomCenter,
-                      children: <Widget>[
-                        ...previousChildren,
-                        ?currentChild,
-                      ],
+                      children: <Widget>[...previousChildren, ?currentChild],
                     );
                   },
               child: actionArea,

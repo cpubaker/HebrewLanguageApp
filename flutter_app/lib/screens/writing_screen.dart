@@ -252,7 +252,9 @@ class _WritingScreenState extends State<WritingScreen> {
                     ),
                     const SizedBox(height: 10),
                     Text(
-                      currentPrompt.prompt,
+                      currentPrompt.word.translationFor(
+                        Localizations.localeOf(context).languageCode,
+                      ),
                       textAlign: TextAlign.center,
                       style: theme.textTheme.headlineSmall?.copyWith(
                         fontWeight: FontWeight.w800,

@@ -136,7 +136,7 @@ class _TargetWordsPanel extends StatelessWidget {
                   border: Border.all(color: tokens.outlineSoft),
                 ),
                 child: Text(
-                  '${word.hebrew} · ${word.translation}',
+                  '${word.hebrew} · ${word.translationFor(Localizations.localeOf(context).languageCode)}',
                   textDirection: TextDirection.ltr,
                   style: theme.textTheme.labelLarge?.copyWith(
                     color: tokens.secondaryText,
@@ -232,7 +232,9 @@ class _GeneratedTextPanel extends StatelessWidget {
               children: [
                 for (final word in usedWords)
                   Chip(
-                    label: Text('${word.hebrew} · ${word.translation}'),
+                    label: Text(
+                      '${word.hebrew} · ${word.translationFor(Localizations.localeOf(context).languageCode)}',
+                    ),
                     visualDensity: VisualDensity.compact,
                   ),
               ],

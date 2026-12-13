@@ -81,7 +81,12 @@ class _SprintScreenState extends State<SprintScreen> {
   void _startSprint() {
     _timer?.cancel();
     _runToken += 1;
-    _session = SprintSession(widget.words, rng: widget.rng, now: widget.now);
+    _session = SprintSession(
+      widget.words,
+      rng: widget.rng,
+      now: widget.now,
+      languageCode: Localizations.localeOf(context).languageCode,
+    );
 
     if (!_session.canStart) {
       setState(() {
@@ -102,8 +107,7 @@ class _SprintScreenState extends State<SprintScreen> {
       _isActive = firstPrompt != null;
       _remainingSeconds = widget.duration.inSeconds;
       _currentPrompt = firstPrompt;
-      _feedbackMessage =
-          AppLocalizations.of(context).sprintTimeStarted;
+      _feedbackMessage = AppLocalizations.of(context).sprintTimeStarted;
       _lastAnswerCorrect = null;
       _completionMessage = null;
       _lastRunFeedback = null;
@@ -196,7 +200,11 @@ class _SprintScreenState extends State<SprintScreen> {
         messenger
           ?..hideCurrentSnackBar()
           ..showSnackBar(
-            SnackBar(content: Text(AppLocalizations.of(context).sprintStatsSaveFailure)),
+            SnackBar(
+              content: Text(
+                AppLocalizations.of(context).sprintStatsSaveFailure,
+              ),
+            ),
           );
       }
     }
@@ -217,17 +225,19 @@ class _SprintScreenState extends State<SprintScreen> {
     final nextPrompt = _session.nextPrompt();
     setState(() {
       _feedbackMessage = result.isCorrect
-          ? AppLocalizations.of(context).sprintAnswerCorrect(result.correctTranslation)
-          : AppLocalizations.of(context).sprintAnswerWrong(result.correctTranslation);
+          ? AppLocalizations.of(
+              context,
+            ).sprintAnswerCorrect(result.correctTranslation)
+          : AppLocalizations.of(
+              context,
+            ).sprintAnswerWrong(result.correctTranslation);
       _lastAnswerCorrect = result.isCorrect;
       _currentPrompt = nextPrompt;
     });
     unawaited(_syncPromptAudio(nextPrompt));
 
     if (nextPrompt == null) {
-      _finishSprint(
-        AppLocalizations.of(context).sprintEarlyCompletion,
-      );
+      _finishSprint(AppLocalizations.of(context).sprintEarlyCompletion);
     }
   }
 
@@ -277,8 +287,7 @@ class _SprintScreenState extends State<SprintScreen> {
         else
           _SprintCompletedCard(
             completionMessage:
-                _completionMessage ??
-                localizations.sprintCompleted,
+                _completionMessage ?? localizations.sprintCompleted,
             correctCount: _session.correctCount,
             wrongCount: _session.wrongCount,
             attempts: _session.attempts,
@@ -303,7 +312,11 @@ class _SprintScreenState extends State<SprintScreen> {
     );
   }
 
-  List<String> _sprintHistoryLines(SprintStats stats, bool statsLoaded, AppLocalizations localizations) {
+  List<String> _sprintHistoryLines(
+    SprintStats stats,
+    bool statsLoaded,
+    AppLocalizations localizations,
+  ) {
     if (!statsLoaded) {
       return <String>[localizations.sprintLoadingStats];
     }
@@ -477,9 +490,7 @@ class _ActiveSprintCard extends StatelessWidget {
             ],
             const SizedBox(height: 18),
             PracticeFeedbackCard(
-              message:
-                  feedbackMessage ??
-                  localizations.sprintAwaitingAnswer,
+              message: feedbackMessage ?? localizations.sprintAwaitingAnswer,
               tone: switch (lastAnswerCorrect) {
                 true => PracticeFeedbackTone.success,
                 false => PracticeFeedbackTone.error,
@@ -551,7 +562,8 @@ class _SprintCompletedCard extends StatelessWidget {
     );
 
     return PracticeCompletionCard(
-      badgeLabel: runFeedback?.badgeLabel(localizations) ?? localizations.sprintTimeUp,
+      badgeLabel:
+          runFeedback?.badgeLabel(localizations) ?? localizations.sprintTimeUp,
       title: localizations.sprintCorrectCount(correctCount),
       body: body,
       stats: [
@@ -672,12 +684,16 @@ class _SprintRunFeedback {
 
   String? _recordLine(AppLocalizations localizations) {
     return switch (recordStatus) {
-      _SprintRecordStatus.first =>
-        localizations.sprintFirstRecordBody(correctCount),
-      _SprintRecordStatus.broken =>
-        localizations.sprintNewRecordBody(correctCount, previousBest),
-      _SprintRecordStatus.tied =>
-        localizations.sprintRecordMatchedBody(correctCount),
+      _SprintRecordStatus.first => localizations.sprintFirstRecordBody(
+        correctCount,
+      ),
+      _SprintRecordStatus.broken => localizations.sprintNewRecordBody(
+        correctCount,
+        previousBest,
+      ),
+      _SprintRecordStatus.tied => localizations.sprintRecordMatchedBody(
+        correctCount,
+      ),
       _SprintRecordStatus.none => null,
     };
   }

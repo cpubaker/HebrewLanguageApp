@@ -29,6 +29,7 @@ class SprintSession {
     List<LearningWord> words, {
     Random? rng,
     DateTime Function()? now,
+    this.languageCode = 'uk',
   }) : _words = List<LearningWord>.from(words),
        _rng = rng ?? Random(),
        _now = now ?? DateTime.now {
@@ -36,6 +37,7 @@ class SprintSession {
   }
 
   final List<LearningWord> _words;
+  final String languageCode;
   final Random _rng;
   final DateTime Function() _now;
   final Set<String> _seenWordKeys = <String>{};
@@ -54,7 +56,7 @@ class SprintSession {
     }
 
     final uniqueTranslations = eligibleWords
-        .map((word) => word.translation.trim())
+        .map((word) => word.translationFor(languageCode).trim())
         .where((translation) => translation.isNotEmpty)
         .toSet();
     return uniqueTranslations.length >= 2;
@@ -81,14 +83,14 @@ class SprintSession {
     }
 
     final nextWord = candidates[_rng.nextInt(candidates.length)];
-    final correctTranslation = nextWord.translation.trim();
+    final correctTranslation = nextWord.translationFor(languageCode).trim();
     final distractors = eligibleWords
         .where(
           (word) =>
               !_isSameWord(word, nextWord) &&
-              word.translation.trim() != correctTranslation,
+              word.translationFor(languageCode).trim() != correctTranslation,
         )
-        .map((word) => word.translation.trim())
+        .map((word) => word.translationFor(languageCode).trim())
         .toList(growable: false);
 
     if (distractors.isEmpty) {
@@ -115,7 +117,7 @@ class SprintSession {
       return null;
     }
 
-    final correctTranslation = activeWord.translation.trim();
+    final correctTranslation = activeWord.translationFor(languageCode).trim();
     final isCorrect = selectedTranslation == correctTranslation;
     final reviewedAt = _now().toIso8601String();
     final updatedWord = activeWord.copyWith(
@@ -144,7 +146,7 @@ class SprintSession {
   }
 
   List<LearningWord> get _eligibleWords => _words
-      .where((word) => word.translation.trim().isNotEmpty)
+      .where((word) => word.translationFor(languageCode).trim().isNotEmpty)
       .toList(growable: false);
 
   bool _isSameWord(LearningWord left, LearningWord right) {
