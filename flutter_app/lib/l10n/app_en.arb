@@ -49,7 +49,7 @@
   "homeActionTry": "Try it",
   "homeActionReviewTitle": "Continue reviewing",
   "homeActionReviewSubtitle": "{count} words are waiting in your flashcards for review.",
-  "homeActionGoToReview": "Review",
+  "homeActionGoToReview": "Open flashcards",
   "homeActionNewWordsTitle": "Ready for something new?",
   "homeActionNewWordsSubtitle": "{count} words are waiting to be seen for the first time.",
   "homeActionGoToNewWords": "New words",

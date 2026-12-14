@@ -169,7 +169,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get homeActionGoToReview => 'Review';
+  String get homeActionGoToReview => 'Open flashcards';
 
   @override
   String get homeActionNewWordsTitle => 'Ready for something new?';

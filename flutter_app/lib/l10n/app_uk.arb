@@ -81,7 +81,7 @@
       "count": {"type": "int"}
     }
   },
-  "homeActionGoToReview": "До повторення",
+  "homeActionGoToReview": "До карток",
   "homeActionNewWordsTitle": "Готовий до нового?",
   "homeActionNewWordsSubtitle": "{count} слів ще чекають свого першого знайомства.",
   "@homeActionNewWordsSubtitle": {
