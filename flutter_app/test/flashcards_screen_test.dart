@@ -215,6 +215,62 @@ void main() {
     expect(find.text('2/3'), findsOneWidget);
   });
 
+  testWidgets('re-selecting the current mode keeps the pending card', (
+    tester,
+  ) async {
+    await _pumpFlashcardsScreen(
+      tester,
+      words: const [
+        LearningWord(
+          wordId: 'word_peace',
+          hebrew: 'שלום',
+          english: 'peace',
+          ukrainian: 'мир',
+          transcription: 'shalom',
+          correct: 0,
+          wrong: 0,
+        ),
+        LearningWord(
+          wordId: 'word_house',
+          hebrew: 'בית',
+          english: 'house',
+          ukrainian: 'дім',
+          transcription: 'bayit',
+          correct: 0,
+          wrong: 0,
+        ),
+        LearningWord(
+          wordId: 'word_book',
+          hebrew: 'ספר',
+          english: 'book',
+          ukrainian: 'книга',
+          transcription: 'sefer',
+          correct: 0,
+          wrong: 0,
+        ),
+      ],
+    );
+
+    await tester.tap(find.text('Знаю'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(FlashcardAnswerRevealCard));
+    await tester.pumpAndSettle();
+    expect(find.text('2/3'), findsOneWidget);
+
+    await tester.tap(find.byKey(const ValueKey('flashcards-finish')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Усі'));
+    await tester.pumpAndSettle();
+
+    expect(find.byType(FlashcardCompletedState), findsOneWidget);
+
+    await tester.tap(find.text('Продовжити'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('2/3'), findsOneWidget);
+    expect(find.byType(FlashcardSwipeHintStrip), findsOneWidget);
+  });
+
   testWidgets('summary lists the words marked again', (tester) async {
     await _pumpFlashcardsScreen(
       tester,

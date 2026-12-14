@@ -103,6 +103,11 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
   }
 
   void _changeDeckMode(FlashcardDeckMode mode) {
+    // Re-selecting the current mode changes nothing. Advancing here would
+    // skip a pending card that the summary is still holding.
+    if (mode == _session.deckMode) {
+      return;
+    }
     _session.setDeckMode(mode);
     final nextCard = _session.nextCard();
     setState(() {
