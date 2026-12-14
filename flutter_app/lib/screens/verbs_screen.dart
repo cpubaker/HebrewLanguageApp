@@ -413,11 +413,12 @@ class _VerbSearchCard extends StatelessWidget {
               value: hasQuery ? visibleCount : totalCount,
               accent: Theme.of(context).appTokens.verbAccent,
             ),
-            AppStatChip(
-              label: localizations.verbsTotal,
-              value: totalCount,
-              accent: Theme.of(context).appTokens.vocabularyAccent,
-            ),
+            if (hasQuery)
+              AppStatChip(
+                label: localizations.verbsTotal,
+                value: totalCount,
+                accent: Theme.of(context).appTokens.vocabularyAccent,
+              ),
             if (isLoadingLessonTitles) const _LoadingTitlesChip(),
           ],
         ),

@@ -105,20 +105,12 @@ class _WordCard extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 8),
-                      IconButton(
-                        tooltip: AppLocalizations.of(context).wordOpenTooltip,
-                        onPressed: onOpenDetails,
-                        visualDensity: VisualDensity.compact,
-                        padding: EdgeInsets.zero,
-                        constraints: const BoxConstraints.tightFor(
-                          width: 28,
-                          height: 28,
-                        ),
-                        icon: Icon(
-                          Icons.arrow_forward_ios_rounded,
-                          size: 18,
-                          color: tokens.vocabularyAccent,
-                        ),
+                      // The whole card opens the details; the chevron only
+                      // hints at that, so it is not a separate small button.
+                      Icon(
+                        Icons.arrow_forward_ios_rounded,
+                        size: 18,
+                        color: tokens.vocabularyAccent,
                       ),
                     ],
                   ),
@@ -208,7 +200,7 @@ class _WordStatusPresentation {
         accent: tokens.vocabularyAccent,
       ),
       WordLearningState.known => _WordStatusPresentation(
-        label: localizations.wordStatusKnown,
+        label: localizations.wordStatusLearned,
         icon: Icons.check_rounded,
         accent: tokens.successAccent,
       ),

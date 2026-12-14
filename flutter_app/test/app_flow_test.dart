@@ -44,7 +44,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 250));
     await tester.pumpAndSettle();
 
-    expect(find.text('Видимі: 1'), findsOneWidget);
+    expect(find.text('Знайдено: 1'), findsOneWidget);
     expect(find.text('Усього: 2'), findsOneWidget);
   });
 

@@ -161,9 +161,9 @@ void main() {
         changedWord = word;
       },
     );
-    expect(find.text('Не знаю'), findsOneWidget);
+    expect(find.text('Нове'), findsOneWidget);
 
-    await tester.tap(find.text('Не знаю'));
+    await tester.tap(find.text('Нове'));
     await tester.pump();
 
     expect(changedWord, isNotNull);
@@ -172,27 +172,27 @@ void main() {
     expect(changedWord!.wrong, 0);
     expect(changedWord!.lastReviewedAt, isNotNull);
     expect(changedWord!.lastReviewCorrect, isFalse);
-    expect(find.text('Вчу'), findsOneWidget);
+    expect(find.text('Повторити'), findsOneWidget);
     expect(find.text('Повторити · 1'), findsOneWidget);
 
-    await tester.tap(find.text('Вчу'));
+    await tester.tap(find.text('Повторити'));
     await tester.pumpAndSettle();
 
     expect(find.text('Контексти'), findsNothing);
     expect(changedWord!.lastCorrect, isNotNull);
     expect(changedWord!.lastReviewedAt, isNotNull);
     expect(changedWord!.lastReviewCorrect, isTrue);
-    expect(find.text('Знаю'), findsOneWidget);
+    expect(find.text('Вивчене'), findsOneWidget);
     expect(find.text('Вивчені · 1'), findsOneWidget);
 
-    await tester.tap(find.text('Знаю'));
+    await tester.tap(find.text('Вивчене'));
     await tester.pumpAndSettle();
 
     expect(find.text('Контексти'), findsNothing);
     expect(changedWord!.lastCorrect, isNull);
     expect(changedWord!.lastReviewedAt, isNull);
     expect(changedWord!.lastReviewCorrect, isNull);
-    expect(find.text('Не знаю'), findsOneWidget);
+    expect(find.text('Нове'), findsOneWidget);
     expect(find.text('Нові · 1'), findsOneWidget);
   });
 
@@ -210,9 +210,9 @@ void main() {
         changedWord = word;
       },
     );
-    expect(find.text('Знаю'), findsOneWidget);
+    expect(find.text('Вивчене'), findsOneWidget);
 
-    await tester.tap(find.text('Знаю'));
+    await tester.tap(find.text('Вивчене'));
     await tester.pump();
 
     expect(changedWord, isNotNull);
@@ -223,7 +223,7 @@ void main() {
     expect(changedWord!.lastReviewedAt, isNull);
     expect(changedWord!.lastReviewCorrect, isNull);
     expect(find.text('Контексти'), findsNothing);
-    expect(find.text('Не знаю'), findsOneWidget);
+    expect(find.text('Нове'), findsOneWidget);
     expect(find.text('Нові · 1'), findsOneWidget);
   });
 
@@ -319,7 +319,7 @@ Future<void> _pumpWordsScreen(
 }
 
 Future<void> _openWordDetails(WidgetTester tester) async {
-  await tester.tap(find.byTooltip('Відкрити слово'));
+  await tester.tap(find.byIcon(Icons.arrow_forward_ios_rounded).first);
   await tester.pumpAndSettle();
 }
 
