@@ -445,14 +445,9 @@ class _GuideScreenState extends State<GuideScreen>
                             lesson: lesson,
                             allLessons: widget.lessons,
                             documentLoader: widget.documentLoader,
-                            lessonStatuses: widget.lessonStatuses,
+                            lessonStatuses: lessonStatuses,
                             initialStatus: statusFor(lesson),
-                            onStatusChanged: (status) {
-                              return widget.onStatusChanged(
-                                lesson.progressKey,
-                                status,
-                              );
-                            },
+                            onStatusChanged: handleLessonStatusChange,
                           ),
                         ),
                       );
@@ -514,7 +509,11 @@ class GuideDetailScreen extends StatefulWidget {
   final Map<String, GuideLessonStatus> lessonStatuses;
   final LessonDocumentLoader documentLoader;
   final GuideLessonStatus initialStatus;
-  final FutureOr<bool> Function(GuideLessonStatus status) onStatusChanged;
+
+  /// Called with the key of the lesson whose status changed. Going to the
+  /// previous or next topic keeps the same handler, so the key must come
+  /// from the lesson on screen, not from a closure.
+  final LessonStatusChangeHandler onStatusChanged;
 
   @override
   State<GuideDetailScreen> createState() => _GuideDetailScreenState();
@@ -522,6 +521,7 @@ class GuideDetailScreen extends StatefulWidget {
 
 class _GuideDetailScreenState extends State<GuideDetailScreen> {
   late GuideLessonStatus _status;
+  late Map<String, GuideLessonStatus> _lessonStatuses;
   late final GuideDetailLinkResolver _linkResolver;
   late final Future<LessonDocument> _lessonDocumentFuture;
   late final Future<Map<String, String>> _adjacentLessonTitlesFuture;
@@ -533,6 +533,8 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
     _status = widget.initialStatus == GuideLessonStatus.unread
         ? GuideLessonStatus.studying
         : widget.initialStatus;
+    _lessonStatuses = Map<String, GuideLessonStatus>.from(widget.lessonStatuses)
+      ..[widget.lesson.progressKey] = _status;
     _linkResolver = GuideDetailLinkResolver(
       lesson: widget.lesson,
       allLessons: widget.allLessons,
@@ -551,7 +553,11 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
           return;
         }
 
-        unawaited(Future.value(widget.onStatusChanged(_status)));
+        unawaited(
+          Future.value(
+            widget.onStatusChanged(widget.lesson.progressKey, _status),
+          ),
+        );
       });
     }
   }
@@ -563,8 +569,11 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
 
     setState(() {
       _status = status;
+      _lessonStatuses[widget.lesson.progressKey] = status;
     });
-    unawaited(Future.value(widget.onStatusChanged(status)));
+    unawaited(
+      Future.value(widget.onStatusChanged(widget.lesson.progressKey, status)),
+    );
   }
 
   LessonEntry? get _previousLesson => _linkResolver.previousLesson;
@@ -577,11 +586,10 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
         builder: (_) => GuideDetailScreen(
           lesson: lesson,
           allLessons: widget.allLessons,
-          lessonStatuses: widget.lessonStatuses,
+          lessonStatuses: _lessonStatuses,
           documentLoader: widget.documentLoader,
           initialStatus:
-              widget.lessonStatuses[lesson.progressKey] ??
-              GuideLessonStatus.unread,
+              _lessonStatuses[lesson.progressKey] ?? GuideLessonStatus.unread,
           onStatusChanged: widget.onStatusChanged,
         ),
       ),

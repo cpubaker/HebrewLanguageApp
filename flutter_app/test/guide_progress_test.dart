@@ -235,7 +235,7 @@ void main() {
       allLessons: [_introRelatedLesson, _readingRulesLesson],
       documentLoader: _MapGuideDocumentLoader(_relatedCleanupDocuments),
       initialStatus: GuideLessonStatus.unread,
-      onStatusChanged: (status) {
+      onStatusChanged: (_, status) {
         latestStatus = status;
         return true;
       },
@@ -258,7 +258,7 @@ void main() {
       lesson: _introLesson,
       documentLoader: const _LongGuideDocumentLoader(),
       initialStatus: GuideLessonStatus.studying,
-      onStatusChanged: (status) {
+      onStatusChanged: (_, status) {
         latestStatus = status;
         return true;
       },
@@ -314,6 +314,55 @@ void main() {
       expect(find.text('Missing Topic'), findsNothing);
     },
   );
+
+  testWidgets('guide list shows the status a lesson got while open', (
+    WidgetTester tester,
+  ) async {
+    await _pumpGuideScreen(
+      tester,
+      lessons: [_introLesson, _readingRulesLesson, _wholeAlphabetLesson],
+      documentLoader: _MapGuideDocumentLoader(_navigationDocuments),
+    );
+    expect(find.text(_studyingLabel), findsNothing);
+
+    await tester.tap(find.text(_readingRulesTitle));
+    await tester.pumpAndSettle();
+    Navigator.of(tester.element(find.byType(GuideDetailScreen))).pop();
+    await tester.pumpAndSettle();
+
+    expect(find.text(_studyingLabel), findsOneWidget);
+  });
+
+  testWidgets('opening the next topic saves its status under its own key', (
+    WidgetTester tester,
+  ) async {
+    final saved = <String, GuideLessonStatus>{};
+    await _pumpGuideScreen(
+      tester,
+      lessons: [_introLesson, _readingRulesLesson, _wholeAlphabetLesson],
+      documentLoader: _MapGuideDocumentLoader(_navigationDocuments),
+      onStatusChanged: (lessonKey, status) {
+        saved[lessonKey] = status;
+        return true;
+      },
+    );
+
+    await tester.tap(find.text(_readingRulesTitle));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text(_wholeAlphabetTitle));
+    await tester.tap(find.text(_wholeAlphabetTitle));
+    await tester.pumpAndSettle();
+
+    // Each lesson's status lands under its own key; before the fix the
+    // next topic's status overwrote the first lesson's entry.
+    expect(
+      saved.keys,
+      containsAll([
+        _readingRulesLesson.progressKey,
+        _wholeAlphabetLesson.progressKey,
+      ]),
+    );
+  });
 
   testWidgets(
     'guide back button returns to guide list after opening adjacent lesson',
@@ -376,7 +425,8 @@ Future<void> _pumpGuideDetail(
   List<LessonEntry> allLessons = const <LessonEntry>[],
   required LessonDocumentLoader documentLoader,
   GuideLessonStatus initialStatus = GuideLessonStatus.studying,
-  bool Function(GuideLessonStatus) onStatusChanged = _acceptDetailStatusChange,
+  bool Function(String, GuideLessonStatus) onStatusChanged =
+      _acceptDetailStatusChange,
 }) async {
   await tester.pumpWidget(
     MaterialApp(
@@ -411,7 +461,7 @@ bool _acceptListStatusChange(String lessonKey, GuideLessonStatus status) {
   return true;
 }
 
-bool _acceptDetailStatusChange(GuideLessonStatus status) {
+bool _acceptDetailStatusChange(String lessonKey, GuideLessonStatus status) {
   return true;
 }
 

@@ -34,11 +34,20 @@ mixin LessonStatusHandlerMixin<T extends StatefulWidget> on State<T> {
     return _lessonStatuses[lesson.progressKey] ?? GuideLessonStatus.unread;
   }
 
-  Future<void> handleLessonStatusSelected(
+  Future<bool> handleLessonStatusSelected(
     LessonEntry lesson,
     GuideLessonStatus status,
+  ) {
+    return handleLessonStatusChange(lesson.progressKey, status);
+  }
+
+  /// Applies [status] to the list right away, saves it, and rolls the list
+  /// back if saving fails. Detail screens report their changes through
+  /// this too, so the list is current when the user comes back.
+  Future<bool> handleLessonStatusChange(
+    String lessonKey,
+    GuideLessonStatus status,
   ) async {
-    final lessonKey = lesson.progressKey;
     final previousStatus = _lessonStatuses[lessonKey];
     setState(() {
       _lessonStatuses = applyLessonStatus(
@@ -58,5 +67,6 @@ mixin LessonStatusHandlerMixin<T extends StatefulWidget> on State<T> {
         );
       });
     }
+    return saved;
   }
 }
