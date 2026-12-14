@@ -1,6 +1,13 @@
+import contextlib
+import http.client
+import json
+import os
 import tempfile
+import threading
 import unittest
+from http.server import ThreadingHTTPServer
 from pathlib import Path
+from unittest import mock
 
 from backend.ai_api.cache import JsonDiskCache
 from backend.ai_api.content import (
@@ -10,7 +17,7 @@ from backend.ai_api.content import (
 )
 from backend.ai_api.openai_client import OpenAIClientError
 from backend.ai_api.rate_limiter import RateLimiter
-from backend.ai_api.server import AiApiApplication
+from backend.ai_api.server import AiApiApplication, create_handler
 
 
 class AiApiApplicationTests(unittest.TestCase):
@@ -188,6 +195,91 @@ def _make_application(temp_dir, fake_client):
         cache=JsonDiskCache(Path(temp_dir) / "cache.json"),
         openai_client=fake_client,
     )
+
+
+WORD_PAYLOAD = {"words": [{"word_id": "word_book", "hebrew": "ספר"}]}
+
+
+class AiApiHttpTests(unittest.TestCase):
+    def test_health_and_unknown_endpoints(self):
+        with _serve() as request:
+            self.assertEqual(request("GET", "/health")[:2], (200, {"status": "ok"}))
+            self.assertEqual(request("GET", "/nope")[0], 404)
+            self.assertEqual(request("POST", "/nope", WORD_PAYLOAD)[0], 404)
+
+    def test_post_returns_generated_contexts(self):
+        with _serve() as request:
+            status, body, _ = request("POST", "/ai/word-contexts", WORD_PAYLOAD)
+
+        self.assertEqual(status, 200)
+        self.assertEqual(body["contexts"][0]["word_id"], "word_book")
+
+    def test_bad_requests_are_rejected(self):
+        with _serve() as request:
+            self.assertEqual(request("POST", "/ai/word-contexts", {"words": []})[0], 400)
+            self.assertEqual(request("POST", "/ai/word-contexts", [1, 2])[0], 400)
+            self.assertEqual(request("POST", "/ai/word-contexts", "{broken")[0], 400)
+            self.assertEqual(request("POST", "/ai/word-contexts")[0], 400)
+
+    def test_upstream_error_is_hidden_behind_bad_gateway(self):
+        with _serve(client=FailingOpenAIClient()) as request:
+            status, body, _ = request("POST", "/ai/word-contexts", WORD_PAYLOAD)
+
+        self.assertEqual(status, 502)
+        self.assertEqual(body, {"error": "AI upstream error."})
+
+    def test_rate_limit_returns_429(self):
+        limiter = RateLimiter(max_requests=1, window_seconds=60.0)
+        with _serve(rate_limiter=limiter) as request:
+            self.assertEqual(request("POST", "/ai/word-contexts", WORD_PAYLOAD)[0], 200)
+            self.assertEqual(request("POST", "/ai/word-contexts", WORD_PAYLOAD)[0], 429)
+
+    def test_cors_headers_only_for_allowed_origins(self):
+        allowed = "https://app.example"
+        with _serve(allowed_origins=frozenset({allowed})) as request:
+            _, _, ok_headers = request("OPTIONS", "/ai/word-contexts", origin=allowed)
+            _, _, other_headers = request(
+                "OPTIONS", "/ai/word-contexts", origin="https://evil.example"
+            )
+
+        self.assertEqual(ok_headers.get("Access-Control-Allow-Origin"), allowed)
+        self.assertIsNone(other_headers.get("Access-Control-Allow-Origin"))
+
+
+class FailingOpenAIClient(FakeOpenAIClient):
+    def generate_word_contexts(self, request_payload):
+        raise OpenAIClientError("boom", upstream_status=500, upstream_body="secret")
+
+
+@contextlib.contextmanager
+def _serve(client=None, **handler_options):
+    """Runs the real HTTP handler on a free local port and yields a request helper."""
+    with tempfile.TemporaryDirectory() as temp_dir, mock.patch.dict(
+        os.environ, {"AI_API_QUIET_LOGS": "1"}
+    ):
+        app = _make_application(temp_dir, client or FakeOpenAIClient())
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), create_handler(app, **handler_options)
+        )
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+
+        def request(method, path, body=None, origin=None):
+            connection = http.client.HTTPConnection(*server.server_address)
+            headers = {"Origin": origin} if origin else {}
+            raw = body if isinstance(body, str) else None
+            if body is not None and raw is None:
+                raw = json.dumps(body)
+            connection.request(method, path, body=raw, headers=headers)
+            response = connection.getresponse()
+            data = response.read()
+            connection.close()
+            return response.status, json.loads(data) if data else None, response.headers
+
+        try:
+            yield request
+        finally:
+            server.shutdown()
+            server.server_close()
 
 
 class OpenAIClientErrorTests(unittest.TestCase):
