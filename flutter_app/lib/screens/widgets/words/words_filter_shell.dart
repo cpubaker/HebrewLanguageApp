@@ -60,21 +60,25 @@ class _WordsFilterHeader extends StatelessWidget {
                 ),
             ],
           ),
-          const SizedBox(height: 16),
-          AppActionWrap(
-            children: [
-              AppStatChip(
-                label: localizations.wordsVisible,
-                value: visibleWordCount,
-                accent: tokens.infoAccent,
-              ),
-              AppStatChip(
-                label: localizations.wordsTotal,
-                value: totalWordCount,
-                accent: tokens.vocabularyAccent,
-              ),
-            ],
-          ),
+          // Without a search the filter chips already show the counts, so
+          // the found/total summary only appears while searching.
+          if (query.isNotEmpty) ...[
+            const SizedBox(height: 16),
+            AppActionWrap(
+              children: [
+                AppStatChip(
+                  label: localizations.wordsVisible,
+                  value: visibleWordCount,
+                  accent: tokens.infoAccent,
+                ),
+                AppStatChip(
+                  label: localizations.wordsTotal,
+                  value: totalWordCount,
+                  accent: tokens.vocabularyAccent,
+                ),
+              ],
+            ),
+          ],
         ],
       ),
     );

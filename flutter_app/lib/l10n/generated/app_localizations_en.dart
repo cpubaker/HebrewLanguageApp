@@ -225,7 +225,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wordsFilterReview => 'Review';
 
   @override
-  String get wordsVisible => 'Visible';
+  String get wordsVisible => 'Found';
 
   @override
   String get wordsTotal => 'Total';
@@ -246,19 +246,19 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get wordOpenTooltip => 'Open word';
-
-  @override
   String get wordChangeStatusTooltip => 'Change word status';
 
   @override
-  String get wordStatusUnknown => 'Don\'t know';
+  String get wordStatusUnknown => 'New';
 
   @override
-  String get wordStatusLearning => 'Learning';
+  String get wordStatusLearning => 'Review';
 
   @override
   String get wordStatusKnown => 'Know it';
+
+  @override
+  String get wordStatusLearned => 'Learned';
 
   @override
   String get wordStatCorrect => 'Correct';

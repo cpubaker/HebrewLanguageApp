@@ -497,7 +497,7 @@ abstract class AppLocalizations {
   /// No description provided for @wordsVisible.
   ///
   /// In uk, this message translates to:
-  /// **'Видимі'**
+  /// **'Знайдено'**
   String get wordsVisible;
 
   /// No description provided for @wordsTotal.
@@ -530,12 +530,6 @@ abstract class AppLocalizations {
   /// **'У поточному зрізі «{filter}» поки немає результатів. Спробуйте інший фільтр або запит.'**
   String wordsNoResultsFilter(String filter);
 
-  /// No description provided for @wordOpenTooltip.
-  ///
-  /// In uk, this message translates to:
-  /// **'Відкрити слово'**
-  String get wordOpenTooltip;
-
   /// No description provided for @wordChangeStatusTooltip.
   ///
   /// In uk, this message translates to:
@@ -545,13 +539,13 @@ abstract class AppLocalizations {
   /// No description provided for @wordStatusUnknown.
   ///
   /// In uk, this message translates to:
-  /// **'Не знаю'**
+  /// **'Нове'**
   String get wordStatusUnknown;
 
   /// No description provided for @wordStatusLearning.
   ///
   /// In uk, this message translates to:
-  /// **'Вчу'**
+  /// **'Повторити'**
   String get wordStatusLearning;
 
   /// No description provided for @wordStatusKnown.
@@ -559,6 +553,12 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Знаю'**
   String get wordStatusKnown;
+
+  /// No description provided for @wordStatusLearned.
+  ///
+  /// In uk, this message translates to:
+  /// **'Вивчене'**
+  String get wordStatusLearned;
 
   /// No description provided for @wordStatCorrect.
   ///

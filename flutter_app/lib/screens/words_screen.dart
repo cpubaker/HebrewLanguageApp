@@ -320,7 +320,9 @@ class _WordsScreenState extends State<WordsScreen> {
                   tokens.pagePadding.left,
                   16,
                   tokens.pagePadding.right,
-                  32,
+                  // Room for the floating search button, so the last card
+                  // can scroll clear of it.
+                  88,
                 ),
                 sliver: SliverList.builder(
                   itemCount: _visibleWords.length,

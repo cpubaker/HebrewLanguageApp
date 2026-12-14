@@ -103,7 +103,7 @@
   "wordsFilterNew": "Нові",
   "wordsFilterLearned": "Вивчені",
   "wordsFilterReview": "Повторити",
-  "wordsVisible": "Видимі",
+  "wordsVisible": "Знайдено",
   "wordsTotal": "Усього",
   "wordsSearchTooltip": "Пошук по словнику",
   "wordsNoResultsTitle": "Нічого не знайдено",
@@ -114,11 +114,11 @@
       "filter": {"type": "String"}
     }
   },
-  "wordOpenTooltip": "Відкрити слово",
   "wordChangeStatusTooltip": "Змінити статус слова",
-  "wordStatusUnknown": "Не знаю",
-  "wordStatusLearning": "Вчу",
+  "wordStatusUnknown": "Нове",
+  "wordStatusLearning": "Повторити",
   "wordStatusKnown": "Знаю",
+  "wordStatusLearned": "Вивчене",
   "wordStatCorrect": "Правильно",
   "wordStatMistakes": "Помилки",
   "wordContexts": "Контексти",

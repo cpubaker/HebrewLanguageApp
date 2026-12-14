@@ -224,7 +224,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get wordsFilterReview => 'Повторити';
 
   @override
-  String get wordsVisible => 'Видимі';
+  String get wordsVisible => 'Знайдено';
 
   @override
   String get wordsTotal => 'Усього';
@@ -245,19 +245,19 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get wordOpenTooltip => 'Відкрити слово';
-
-  @override
   String get wordChangeStatusTooltip => 'Змінити статус слова';
 
   @override
-  String get wordStatusUnknown => 'Не знаю';
+  String get wordStatusUnknown => 'Нове';
 
   @override
-  String get wordStatusLearning => 'Вчу';
+  String get wordStatusLearning => 'Повторити';
 
   @override
   String get wordStatusKnown => 'Знаю';
+
+  @override
+  String get wordStatusLearned => 'Вивчене';
 
   @override
   String get wordStatCorrect => 'Правильно';
