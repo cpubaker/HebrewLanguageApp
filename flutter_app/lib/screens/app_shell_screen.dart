@@ -588,9 +588,7 @@ class _AppShellScreenState extends State<AppShellScreen> {
     }
 
     if (!_aiPracticeTextsEnabled) {
-      _showPersistenceError(
-        AppLocalizations.of(context).shellAiTextsDisabled,
-      );
+      _showPersistenceError(AppLocalizations.of(context).shellAiTextsDisabled);
       return;
     }
 
@@ -837,9 +835,7 @@ class _AppShellScreenState extends State<AppShellScreen> {
         });
       }
 
-      _showPersistenceError(
-        AppLocalizations.of(context).shellWordSaveFailure,
-      );
+      _showPersistenceError(AppLocalizations.of(context).shellWordSaveFailure);
     }
   }
 
@@ -920,100 +916,112 @@ class _AppShellScreenState extends State<AppShellScreen> {
         }
 
         final bundle = _bundle ?? snapshot.requireData;
-        return Scaffold(
-          body: NotificationListener<ScrollNotification>(
-            onNotification: _handleShellScrollNotification,
-            child: Stack(
-              children: [
-                SafeArea(
-                  child: AnimatedPadding(
-                    duration: _bottomNavAnimationDuration,
-                    curve: Curves.easeOutCubic,
-                    padding: EdgeInsets.only(
-                      bottom: _isBottomNavVisible
-                          ? _expandedBodyBottomInset
-                          : _collapsedBodyBottomInset,
-                    ),
-                    child: IndexedStack(
-                      index: _selectedArea.index,
-                      children: [
-                        HomeScreen(
-                          bundle: bundle,
-                          audioPlayerFactory: widget.audioPlayerFactory,
-                          audioPlaybackAwareness: _audioPlaybackAwareness,
-                          onOpenWords: _openLearnWords,
-                          onOpenFlashcards: _openFlashcards,
-                          onOpenWriting: () => _openWritingPractice(),
-                          onOpenSprint: _openSprint,
-                          onOpenGuide: _openGuide,
-                          onOpenVerbs: _openLearnVerbs,
-                          onOpenReading: _openReading,
-                          firstActionCompletedStore:
-                              const SharedPreferencesBoolSettingStore(
-                            key: 'home.first_action_completed',
+        // System back on a non-home tab returns to Home instead of closing
+        // the app, as is usual for Android bottom navigation.
+        return PopScope(
+          canPop: _selectedArea == AppRootArea.home,
+          onPopInvokedWithResult: (didPop, _) {
+            if (!didPop) {
+              _selectArea(AppRootArea.home.index);
+            }
+          },
+          child: Scaffold(
+            body: NotificationListener<ScrollNotification>(
+              onNotification: _handleShellScrollNotification,
+              child: Stack(
+                children: [
+                  SafeArea(
+                    child: AnimatedPadding(
+                      duration: _bottomNavAnimationDuration,
+                      curve: Curves.easeOutCubic,
+                      padding: EdgeInsets.only(
+                        bottom: _isBottomNavVisible
+                            ? _expandedBodyBottomInset
+                            : _collapsedBodyBottomInset,
+                      ),
+                      child: IndexedStack(
+                        index: _selectedArea.index,
+                        children: [
+                          HomeScreen(
+                            bundle: bundle,
+                            audioPlayerFactory: widget.audioPlayerFactory,
+                            audioPlaybackAwareness: _audioPlaybackAwareness,
+                            onOpenWords: _openLearnWords,
+                            onOpenFlashcards: _openFlashcards,
+                            onOpenWriting: () => _openWritingPractice(),
+                            onOpenSprint: _openSprint,
+                            onOpenGuide: _openGuide,
+                            onOpenVerbs: _openLearnVerbs,
+                            onOpenReading: _openReading,
+                            firstActionCompletedStore:
+                                const SharedPreferencesBoolSettingStore(
+                                  key: 'home.first_action_completed',
+                                ),
                           ),
-                        ),
-                        AppShellLearnWorkspace(
-                          onOpenWords: _openLearnWords,
-                          onOpenVerbs: _openLearnVerbs,
-                          onOpenGuide: _openGuide,
-                          onOpenReading: _openReading,
-                        ),
-                        AppShellPracticeWorkspace(
-                          onOpenFlashcards: _openFlashcards,
-                          onOpenWriting: () => _openWritingPractice(),
-                          onOpenWritingConstructor: () => _openWritingPractice(
-                            WritingPracticeMode.constructor,
+                          AppShellLearnWorkspace(
+                            onOpenWords: _openLearnWords,
+                            onOpenVerbs: _openLearnVerbs,
+                            onOpenGuide: _openGuide,
+                            onOpenReading: _openReading,
                           ),
-                          onOpenRepetition: _openRepetition,
-                          onOpenSprint: _openSprint,
-                          onOpenAiPracticeText: _openAiPracticeText,
-                        ),
-                        AppShellProfileWorkspace(
-                          bundle: bundle,
-                          guideLessonStatuses: _guideLessonStatuses,
-                          readingLessonStatuses: _readingLessonStatuses,
-                          autoHideBottomNavOnScroll: _autoHideBottomNavOnScroll,
-                          onAutoHideBottomNavOnScrollChanged:
-                              _setAutoHideBottomNavOnScroll,
-                          aiWordContextsEnabled: _aiWordContextsEnabled,
-                          aiWordContextsAccess: widget.featureAccessService
-                              .accessFor(AppFeature.aiWordContexts),
-                          onAiWordContextsEnabledChanged:
-                              _setAiWordContextsEnabled,
-                          aiPracticeTextsEnabled: _aiPracticeTextsEnabled,
-                          aiPracticeTextsAccess: widget.featureAccessService
-                              .accessFor(AppFeature.aiPracticeTexts),
-                          onAiPracticeTextsEnabledChanged:
-                              _setAiPracticeTextsEnabled,
-                          themePreference: widget.themePreference,
-                          nightModeAccess: widget.featureAccessService
-                              .accessFor(AppFeature.nightMode),
-                          onThemePreferenceChanged:
-                              _handleThemePreferenceChangeRequested,
-                          localePreference: widget.localePreference,
-                          onLocalePreferenceChanged:
-                              widget.onLocalePreferenceChanged,
-                          onOpenWords: _openLearnWords,
-                          onOpenWriting: () => _openWritingPractice(),
-                          onOpenGuide: _openGuide,
-                          onOpenReading: _openReading,
-                        ),
-                      ],
+                          AppShellPracticeWorkspace(
+                            onOpenFlashcards: _openFlashcards,
+                            onOpenWriting: () => _openWritingPractice(),
+                            onOpenWritingConstructor: () =>
+                                _openWritingPractice(
+                                  WritingPracticeMode.constructor,
+                                ),
+                            onOpenRepetition: _openRepetition,
+                            onOpenSprint: _openSprint,
+                            onOpenAiPracticeText: _openAiPracticeText,
+                          ),
+                          AppShellProfileWorkspace(
+                            bundle: bundle,
+                            guideLessonStatuses: _guideLessonStatuses,
+                            readingLessonStatuses: _readingLessonStatuses,
+                            autoHideBottomNavOnScroll:
+                                _autoHideBottomNavOnScroll,
+                            onAutoHideBottomNavOnScrollChanged:
+                                _setAutoHideBottomNavOnScroll,
+                            aiWordContextsEnabled: _aiWordContextsEnabled,
+                            aiWordContextsAccess: widget.featureAccessService
+                                .accessFor(AppFeature.aiWordContexts),
+                            onAiWordContextsEnabledChanged:
+                                _setAiWordContextsEnabled,
+                            aiPracticeTextsEnabled: _aiPracticeTextsEnabled,
+                            aiPracticeTextsAccess: widget.featureAccessService
+                                .accessFor(AppFeature.aiPracticeTexts),
+                            onAiPracticeTextsEnabledChanged:
+                                _setAiPracticeTextsEnabled,
+                            themePreference: widget.themePreference,
+                            nightModeAccess: widget.featureAccessService
+                                .accessFor(AppFeature.nightMode),
+                            onThemePreferenceChanged:
+                                _handleThemePreferenceChangeRequested,
+                            localePreference: widget.localePreference,
+                            onLocalePreferenceChanged:
+                                widget.onLocalePreferenceChanged,
+                            onOpenWords: _openLearnWords,
+                            onOpenWriting: () => _openWritingPractice(),
+                            onOpenGuide: _openGuide,
+                            onOpenReading: _openReading,
+                          ),
+                        ],
+                      ),
                     ),
                   ),
-                ),
-                Align(
-                  alignment: Alignment.bottomCenter,
-                  child: AppShellBottomNavigation(
-                    isVisible: _isBottomNavVisible,
-                    duration: _bottomNavAnimationDuration,
-                    selectedIndex: _selectedArea.index,
-                    onDestinationSelected: _selectArea,
-                    onRevealRequested: () => _setBottomNavVisibility(true),
+                  Align(
+                    alignment: Alignment.bottomCenter,
+                    child: AppShellBottomNavigation(
+                      isVisible: _isBottomNavVisible,
+                      duration: _bottomNavAnimationDuration,
+                      selectedIndex: _selectedArea.index,
+                      onDestinationSelected: _selectArea,
+                      onRevealRequested: () => _setBottomNavVisibility(true),
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         );
