@@ -12,6 +12,22 @@ import 'support/app_test_harness.dart';
 import 'support/fakes.dart';
 
 void main() {
+  testWidgets('system back on a non-home tab returns to home', (
+    WidgetTester tester,
+  ) async {
+    await pumpHebrewTestApp(tester);
+
+    await tester.tap(find.byIcon(Icons.bolt_outlined));
+    await tester.pumpAndSettle();
+    expect(find.text('Слово дня'), findsNothing);
+
+    final handled = await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+
+    expect(handled, isTrue);
+    expect(find.text('Слово дня'), findsOneWidget);
+  });
+
   testWidgets('navigates to words and filters the shared bundle', (
     WidgetTester tester,
   ) async {
