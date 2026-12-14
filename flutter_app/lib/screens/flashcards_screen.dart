@@ -52,6 +52,10 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
   FlashcardAnswerResult? _currentAnswer;
   double _slideDirection = 1;
 
+  /// True after the learner taps Finish: the summary shows over the deck
+  /// until they continue or restart.
+  bool _endedEarly = false;
+
   @override
   void initState() {
     super.initState();
@@ -79,6 +83,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
   void _moveToNextCard() {
     final nextCard = _session.nextCard();
     setState(() {
+      _endedEarly = false;
       _currentCard = nextCard;
       _currentAnswer = null;
     });
@@ -101,6 +106,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
     _session.setDeckMode(mode);
     final nextCard = _session.nextCard();
     setState(() {
+      _endedEarly = false;
       _currentCard = nextCard;
       _currentAnswer = null;
       _slideDirection = 1;
@@ -125,11 +131,26 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
     _session.resetDeck(mode: mode ?? _session.deckMode);
     final nextCard = _session.nextCard();
     setState(() {
+      _endedEarly = false;
       _currentCard = nextCard;
       _currentAnswer = null;
       _slideDirection = 1;
     });
     unawaited(_syncWordAudio(nextCard?.word));
+  }
+
+  void _endSession() {
+    setState(() => _endedEarly = true);
+    unawaited(_syncWordAudio(null));
+  }
+
+  void _continueSession() {
+    if (_currentAnswer != null) {
+      _moveToNextCard();
+      return;
+    }
+    setState(() => _endedEarly = false);
+    unawaited(_syncWordAudio(_currentCard?.word));
   }
 
   Future<void> _syncWordAudio(LearningWord? word) async {
@@ -180,14 +201,20 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
   Widget build(BuildContext context) {
     final tokens = Theme.of(context).appTokens;
     final currentCard = _currentCard;
-    if (currentCard == null) {
+    if (currentCard == null || _endedEarly) {
       if (_session.wordCount > 0 && _session.answeredCount > 0) {
+        final canContinue = currentCard != null && _endedEarly;
         return FlashcardCompletedState(
           mode: _session.deckMode,
-          wordCount: _session.wordCount,
+          wordCount: _session.answeredCount,
           correctAnswers: _session.correctAnswers,
           repeatAnswers: _session.repeatAnswers,
           reviewWordCount: _session.reviewWordCount,
+          repeatWords: _session.repeatWords,
+          remainingCount: _currentAnswer == null
+              ? _session.remainingCount + 1
+              : _session.remainingCount,
+          onContinue: canContinue ? _continueSession : null,
           onRestartDeck: _restartDeck,
           onChanged: _changeDeckMode,
         );
@@ -201,7 +228,6 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
 
     final word = _currentAnswer?.word ?? currentCard.word;
     final currentContext = _currentAnswer?.context ?? currentCard.context;
-    final stats = _session.currentWordStats();
     final hasAnswered = _currentAnswer != null;
     final isKnownAnswer = _currentAnswer?.known == true;
     final isLastCard = _session.seenCount == _session.wordCount;
@@ -298,11 +324,10 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
             ),
             const Spacer(),
             FlashcardProgressStrip(
-              correctCount: stats.correct,
-              wrongCount: stats.wrong,
               currentCardNumber: _session.currentCardNumber,
               wordCount: _session.wordCount,
               sessionProgress: _session.sessionProgress,
+              onFinish: _session.answeredCount > 0 ? _endSession : null,
             ),
             const SizedBox(height: 14),
             AnimatedSwitcher(

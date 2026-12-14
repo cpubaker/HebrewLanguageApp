@@ -100,8 +100,23 @@
   "flashcardsEmptyReviewBody": "Mark words as “Again” and they will appear here separately.",
   "flashcardsCompletedSubtitle": "You have completed this deck. You can start again or move on.",
   "flashcardsDone": "Done",
-  "flashcardsCompletedTitle": "{count} flashcards completed",
+  "flashcardsCompletedTitle": "{count, plural, one{{count} flashcard completed} other{{count} flashcards completed}}",
   "flashcardsRepeat": "Again",
+  "flashcardsRepeatWordsTitle": "Worth another look: {count}",
+  "@flashcardsRepeatWordsTitle": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "flashcardsFinish": "Finish",
+  "flashcardsContinue": "Continue",
+  "flashcardsEndedSubtitle": "Progress is saved. You can pick up where you left off.",
+  "flashcardsEndedRemaining": "{count, plural, one{{count} card left in this deck.} other{{count} cards left in this deck.}}",
+  "@flashcardsEndedRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
   "flashcardsRestart": "Start again",
   "flashcardsGoToReview": "Go to review",
   "flashcardsCompletionAllWithReview": "{count} flashcards are waiting for review.",

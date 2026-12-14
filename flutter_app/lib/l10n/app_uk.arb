@@ -139,13 +139,28 @@
   "flashcardsEmptyReviewBody": "Позначайте слова як «Ще раз», і вони з’являться тут окремо.",
   "flashcardsCompletedSubtitle": "Цю колоду вже пройдено. Можна почати ще раз або перейти далі.",
   "flashcardsDone": "Готово",
-  "flashcardsCompletedTitle": "{count} карток пройдено",
+  "flashcardsCompletedTitle": "{count, plural, one{{count} картку пройдено} few{{count} картки пройдено} other{{count} карток пройдено}}",
   "@flashcardsCompletedTitle": {
     "placeholders": {
       "count": {"type": "int"}
     }
   },
   "flashcardsRepeat": "Ще раз",
+  "flashcardsRepeatWordsTitle": "Варто повторити: {count}",
+  "@flashcardsRepeatWordsTitle": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "flashcardsFinish": "Завершити",
+  "flashcardsContinue": "Продовжити",
+  "flashcardsEndedSubtitle": "Прогрес збережено. Можна продовжити з того ж місця.",
+  "flashcardsEndedRemaining": "{count, plural, one{Ще {count} картка в цій колоді.} few{Ще {count} картки в цій колоді.} other{Ще {count} карток у цій колоді.}}",
+  "@flashcardsEndedRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
   "flashcardsRestart": "Почати ще раз",
   "flashcardsGoToReview": "До повторення",
   "flashcardsCompletionAllWithReview": "На повторення чекають {count} карток.",

@@ -337,11 +337,43 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String flashcardsCompletedTitle(int count) {
-    return '$count flashcards completed';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count flashcards completed',
+      one: '$count flashcard completed',
+    );
+    return '$_temp0';
   }
 
   @override
   String get flashcardsRepeat => 'Again';
+
+  @override
+  String flashcardsRepeatWordsTitle(int count) {
+    return 'Worth another look: $count';
+  }
+
+  @override
+  String get flashcardsFinish => 'Finish';
+
+  @override
+  String get flashcardsContinue => 'Continue';
+
+  @override
+  String get flashcardsEndedSubtitle =>
+      'Progress is saved. You can pick up where you left off.';
+
+  @override
+  String flashcardsEndedRemaining(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cards left in this deck.',
+      one: '$count card left in this deck.',
+    );
+    return '$_temp0';
+  }
 
   @override
   String get flashcardsRestart => 'Start again';

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../l10n/generated/app_localizations.dart';
+import '../../../models/learning_word.dart';
 import '../../../services/flashcard_session.dart';
 import '../../../theme/app_theme.dart';
 import '../practice_completion_card.dart';
@@ -98,6 +99,9 @@ class FlashcardCompletedState extends StatelessWidget {
     required this.correctAnswers,
     required this.repeatAnswers,
     required this.reviewWordCount,
+    this.repeatWords = const <LearningWord>[],
+    this.remainingCount = 0,
+    this.onContinue,
     required this.onRestartDeck,
     required this.onChanged,
   });
@@ -107,6 +111,13 @@ class FlashcardCompletedState extends StatelessWidget {
   final int correctAnswers;
   final int repeatAnswers;
   final int reviewWordCount;
+  final List<LearningWord> repeatWords;
+
+  /// Cards not yet shown when the session was ended early.
+  final int remainingCount;
+
+  /// Set when the session was ended early: resumes the same deck.
+  final VoidCallback? onContinue;
   final void Function([FlashcardDeckMode? mode]) onRestartDeck;
   final ValueChanged<FlashcardDeckMode> onChanged;
 
@@ -119,14 +130,18 @@ class FlashcardCompletedState extends StatelessWidget {
       children: [
         PracticeHeader(
           title: localizations.flashcardsTitle,
-          subtitle: localizations.flashcardsCompletedSubtitle,
+          subtitle: onContinue != null
+              ? localizations.flashcardsEndedSubtitle
+              : localizations.flashcardsCompletedSubtitle,
         ),
         FlashcardDeckModeSection(selectedMode: mode, onChanged: onChanged),
         const SizedBox(height: 18),
         PracticeCompletionCard(
           badgeLabel: localizations.flashcardsDone,
           title: localizations.flashcardsCompletedTitle(wordCount),
-          body: _completionBody(mode, reviewWordCount, localizations),
+          body: onContinue != null
+              ? localizations.flashcardsEndedRemaining(remainingCount)
+              : _completionBody(mode, reviewWordCount, localizations),
           stats: [
             PracticeCompletionStat(
               label: localizations.wordStatusKnown,
@@ -141,13 +156,25 @@ class FlashcardCompletedState extends StatelessWidget {
               accent: tokens.warningAccent,
             ),
           ],
-          primaryAction: PracticeCompletionAction(
-            label: localizations.flashcardsRestart,
-            icon: Icons.refresh_rounded,
-            onPressed: () => onRestartDeck(),
-          ),
-          secondaryAction:
-              mode != FlashcardDeckMode.needsReview && reviewWordCount > 0
+          primaryAction: onContinue != null
+              ? PracticeCompletionAction(
+                  label: localizations.flashcardsContinue,
+                  icon: Icons.play_arrow_rounded,
+                  onPressed: onContinue!,
+                )
+              : PracticeCompletionAction(
+                  label: localizations.flashcardsRestart,
+                  icon: Icons.refresh_rounded,
+                  onPressed: () => onRestartDeck(),
+                ),
+          secondaryAction: onContinue != null
+              ? PracticeCompletionAction(
+                  label: localizations.flashcardsRestart,
+                  icon: Icons.refresh_rounded,
+                  onPressed: () => onRestartDeck(),
+                  style: PracticeCompletionActionStyle.outlined,
+                )
+              : mode != FlashcardDeckMode.needsReview && reviewWordCount > 0
               ? PracticeCompletionAction(
                   label: localizations.flashcardsGoToReview,
                   icon: Icons.rule_rounded,
@@ -156,6 +183,10 @@ class FlashcardCompletedState extends StatelessWidget {
                 )
               : null,
         ),
+        if (repeatWords.isNotEmpty) ...[
+          const SizedBox(height: 18),
+          _RepeatWordsCard(words: repeatWords),
+        ],
       ],
     );
   }
@@ -183,5 +214,73 @@ class FlashcardCompletedState extends StatelessWidget {
       case FlashcardDeckMode.needsReview:
         return localizations.flashcardsCompletionReview;
     }
+  }
+}
+
+/// Lists the words answered with "again" in the pass that just ended, so the
+/// summary shows what to look at, not only how many.
+class _RepeatWordsCard extends StatelessWidget {
+  const _RepeatWordsCard({required this.words});
+
+  final List<LearningWord> words;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final tokens = theme.appTokens;
+    final localizations = AppLocalizations.of(context);
+    final languageCode = Localizations.localeOf(context).languageCode;
+
+    return Container(
+      key: const ValueKey('flashcards-repeat-words'),
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 8),
+      decoration: BoxDecoration(
+        color: tokens.elevatedSurface,
+        borderRadius: BorderRadius.circular(28),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            localizations.flashcardsRepeatWordsTitle(words.length),
+            style: theme.textTheme.titleMedium?.copyWith(
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+          const SizedBox(height: 6),
+          for (var index = 0; index < words.length; index++) ...[
+            if (index > 0) Divider(height: 1, color: tokens.outlineSoft),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 12),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Flexible(
+                    child: Text(
+                      words[index].translationFor(languageCode),
+                      style: theme.textTheme.bodyLarge?.copyWith(
+                        color: tokens.secondaryText,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 14),
+                  Flexible(
+                    child: Text(
+                      words[index].hebrew,
+                      textDirection: TextDirection.rtl,
+                      textAlign: TextAlign.right,
+                      style: theme.textTheme.titleLarge?.copyWith(
+                        color: theme.colorScheme.primary,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
   }
 }
