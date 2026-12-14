@@ -62,7 +62,7 @@ void main() {
       500,
     );
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('theme-mode-tile')));
+    await tester.tap(find.byKey(const ValueKey('theme-option-dark')));
     await tester.pumpAndSettle();
 
     final app = tester.widget<MaterialApp>(find.byType(MaterialApp));

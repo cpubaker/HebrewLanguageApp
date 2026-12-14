@@ -122,12 +122,6 @@ abstract class AppLocalizations {
   /// **'Мова'**
   String get profileLanguageTitle;
 
-  /// Subtitle of the language switcher tile.
-  ///
-  /// In uk, this message translates to:
-  /// **'Перемикає мову інтерфейсу між українською та англійською.'**
-  String get profileLanguageBody;
-
   /// Greeting on the home screen between midnight and 5 AM.
   ///
   /// In uk, this message translates to:
@@ -1127,7 +1121,7 @@ abstract class AppLocalizations {
   /// No description provided for @featureAiDescription.
   ///
   /// In uk, this message translates to:
-  /// **'AI-функції готуються до запуску. Скоро з\'являться.'**
+  /// **'ШІ-функції готуються до запуску. Скоро з\'являться.'**
   String get featureAiDescription;
 
   /// No description provided for @featureUpgradePro.
@@ -1837,12 +1831,6 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Тема'**
   String get profileTheme;
-
-  /// No description provided for @profileThemeBody.
-  ///
-  /// In uk, this message translates to:
-  /// **'Перемикає світлу, темну та системну.'**
-  String get profileThemeBody;
 
   /// No description provided for @sprintTitle.
   ///

@@ -8,13 +8,14 @@ class AppMetricTile extends StatelessWidget {
     required this.label,
     required this.value,
     required this.accent,
-    this.width = 148,
+    this.width,
   });
 
   final String label;
   final int value;
   final Color accent;
-  final double width;
+  /// Fixed width, or null to fill the space the parent gives.
+  final double? width;
 
   @override
   Widget build(BuildContext context) {

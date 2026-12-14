@@ -21,10 +21,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get profileLanguageTitle => 'Language';
 
   @override
-  String get profileLanguageBody =>
-      'Switches the interface between Ukrainian and English.';
-
-  @override
   String get homeGreetingNight => 'Good night';
 
   @override
@@ -980,10 +976,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profileTheme => 'Theme';
-
-  @override
-  String get profileThemeBody =>
-      'Switches between light, dark, and system themes.';
 
   @override
   String get sprintTitle => 'Sprint';

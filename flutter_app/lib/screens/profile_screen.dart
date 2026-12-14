@@ -225,19 +225,27 @@ class _ProfileProgressSection extends StatelessWidget {
             onTap: onOpenReading,
           ),
           const SizedBox(height: 16),
-          AppActionWrap(
-            children: [
-              AppMetricTile(
-                label: localizations.profileKnownWords,
-                value: study.known,
-                accent: tokens.successAccent,
-              ),
-              AppMetricTile(
-                label: localizations.profileReview,
-                value: study.needsReview,
-                accent: tokens.warningAccent,
-              ),
-            ],
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: AppMetricTile(
+                    label: localizations.profileKnownWords,
+                    value: study.known,
+                    accent: tokens.successAccent,
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: AppMetricTile(
+                    label: localizations.profileReview,
+                    value: study.needsReview,
+                    accent: tokens.warningAccent,
+                  ),
+                ),
+              ],
+            ),
           ),
         ],
       ),
@@ -288,14 +296,14 @@ class _ProfileSettingsSection extends StatelessWidget {
             children: [
               AppPageHeader(title: localizations.profileSettings),
               const SizedBox(height: 18),
-              _ThemeCycleTile(
+              _ThemeSettingTile(
                 key: const ValueKey('theme-mode-tile'),
                 preference: themePreference,
                 nightModeAccess: nightModeAccess,
                 onChanged: onThemePreferenceChanged,
               ),
               const SizedBox(height: 12),
-              _LocaleCycleTile(
+              _LocaleSettingTile(
                 key: const ValueKey('locale-tile'),
                 preference: localePreference,
                 onChanged: onLocalePreferenceChanged,
@@ -487,8 +495,8 @@ class _SettingsSwitchTile extends StatelessWidget {
   }
 }
 
-class _ThemeCycleTile extends StatelessWidget {
-  const _ThemeCycleTile({
+class _ThemeSettingTile extends StatelessWidget {
+  const _ThemeSettingTile({
     super.key,
     required this.preference,
     required this.nightModeAccess,
@@ -501,103 +509,28 @@ class _ThemeCycleTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final tokens = theme.appTokens;
+    final localizations = AppLocalizations.of(context);
     final isLocked = !nightModeAccess.isEnabled;
 
-    final content = Padding(
-      padding: const EdgeInsets.all(16),
-      child: Row(
-        children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  AppLocalizations.of(context).profileTheme,
-                  style: theme.textTheme.titleSmall?.copyWith(
-                    fontWeight: FontWeight.w700,
-                    color: isLocked ? tokens.mutedText : null,
-                  ),
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  isLocked
-                      ? nightModeAccess.localizedDescription(
-                          AppLocalizations.of(context),
-                        )
-                      : AppLocalizations.of(context).profileThemeBody,
-                  style: theme.textTheme.bodyMedium?.copyWith(
-                    color: isLocked
-                        ? tokens.inactiveForeground(tokens.mutedText)
-                        : tokens.mutedText,
-                    height: 1.45,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 16),
-          if (isLocked) ...[
-            Icon(Icons.lock_rounded, color: tokens.mutedText, size: 20),
-            const SizedBox(width: 8),
-          ],
-          _ThemeValuePill(
-            label: switch (preference) {
-              AppThemePreference.light => AppLocalizations.of(context).themeLight,
-              AppThemePreference.dark => AppLocalizations.of(context).themeDark,
-              AppThemePreference.system => AppLocalizations.of(context).themeSystem,
-            },
-            isLocked: isLocked,
-          ),
-        ],
-      ),
-    );
-
-    return Material(
-      color: tokens.subtleSurface,
-      borderRadius: BorderRadius.circular(20),
-      child: isLocked
-          ? content
-          : InkWell(
-              onTap: () => onChanged(preference.next),
-              borderRadius: BorderRadius.circular(20),
-              child: content,
-            ),
+    return _SegmentedSettingTile<AppThemePreference>(
+      title: localizations.profileTheme,
+      lockedSubtitle: isLocked
+          ? nightModeAccess.localizedDescription(localizations)
+          : null,
+      selected: preference,
+      onChanged: isLocked ? null : onChanged,
+      options: [
+        (AppThemePreference.light, localizations.themeLight),
+        (AppThemePreference.dark, localizations.themeDark),
+        (AppThemePreference.system, localizations.themeSystem),
+      ],
+      optionKeyPrefix: 'theme-option',
     );
   }
 }
 
-class _ThemeValuePill extends StatelessWidget {
-  const _ThemeValuePill({required this.label, required this.isLocked});
-
-  final String label;
-  final bool isLocked;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final tokens = theme.appTokens;
-
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-      decoration: BoxDecoration(
-        color: isLocked ? tokens.elevatedSurface : theme.colorScheme.primary,
-        borderRadius: BorderRadius.circular(999),
-      ),
-      child: Text(
-        label,
-        style: theme.textTheme.labelLarge?.copyWith(
-          color: isLocked ? tokens.mutedText : theme.colorScheme.onPrimary,
-          fontWeight: FontWeight.w700,
-        ),
-      ),
-    );
-  }
-}
-
-class _LocaleCycleTile extends StatelessWidget {
-  const _LocaleCycleTile({
+class _LocaleSettingTile extends StatelessWidget {
+  const _LocaleSettingTile({
     super.key,
     required this.preference,
     required this.onChanged,
@@ -608,52 +541,107 @@ class _LocaleCycleTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final localizations = AppLocalizations.of(context);
+
+    return _SegmentedSettingTile<AppLocalePreference>(
+      title: localizations.profileLanguageTitle,
+      selected: preference,
+      onChanged: onChanged,
+      options: [
+        (AppLocalePreference.uk, localizations.localeNameUk),
+        (AppLocalePreference.en, localizations.localeNameEn),
+      ],
+      optionKeyPrefix: 'locale-option',
+    );
+  }
+}
+
+/// A settings card with a title and every option visible at once, so the
+/// current choice and the alternatives are clear without tapping through.
+class _SegmentedSettingTile<T extends Enum> extends StatelessWidget {
+  const _SegmentedSettingTile({
+    super.key,
+    required this.title,
+    required this.selected,
+    required this.onChanged,
+    required this.options,
+    required this.optionKeyPrefix,
+    this.lockedSubtitle,
+  });
+
+  final String title;
+  final T selected;
+  final ValueChanged<T>? onChanged;
+  final List<(T, String)> options;
+  final String optionKeyPrefix;
+  final String? lockedSubtitle;
+
+  @override
+  Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final tokens = theme.appTokens;
-    final localizations = AppLocalizations.of(context);
-    final label = switch (preference) {
-      AppLocalePreference.uk => localizations.localeNameUk,
-      AppLocalePreference.en => localizations.localeNameEn,
-    };
+    final isEnabled = onChanged != null;
+    final subtitle = lockedSubtitle?.trim();
 
-    final content = Padding(
+    return Container(
       padding: const EdgeInsets.all(16),
-      child: Row(
+      decoration: BoxDecoration(
+        color: tokens.subtleSurface,
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  localizations.profileLanguageTitle,
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  title,
                   style: theme.textTheme.titleSmall?.copyWith(
                     fontWeight: FontWeight.w700,
+                    color: isEnabled ? null : tokens.mutedText,
                   ),
                 ),
-                const SizedBox(height: 6),
-                Text(
-                  localizations.profileLanguageBody,
-                  style: theme.textTheme.bodyMedium?.copyWith(
-                    color: tokens.mutedText,
-                    height: 1.45,
-                  ),
-                ),
-              ],
-            ),
+              ),
+              if (!isEnabled)
+                Icon(Icons.lock_rounded, color: tokens.mutedText, size: 20),
+            ],
           ),
-          const SizedBox(width: 16),
-          _ThemeValuePill(label: label, isLocked: false),
+          if (subtitle != null && subtitle.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text(
+              subtitle,
+              style: theme.textTheme.bodyMedium?.copyWith(
+                color: tokens.inactiveForeground(tokens.mutedText),
+                height: 1.45,
+              ),
+            ),
+          ],
+          const SizedBox(height: 12),
+          SegmentedButton<T>(
+            showSelectedIcon: false,
+            segments: [
+              for (final (value, label) in options)
+                ButtonSegment<T>(
+                  value: value,
+                  // Shrink rather than truncate long labels at large
+                  // system font sizes.
+                  label: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      label,
+                      key: ValueKey('$optionKeyPrefix-${value.name}'),
+                      maxLines: 1,
+                    ),
+                  ),
+                ),
+            ],
+            selected: {selected},
+            onSelectionChanged: isEnabled
+                ? (selection) => onChanged!(selection.single)
+                : null,
+          ),
         ],
-      ),
-    );
-
-    return Material(
-      color: tokens.subtleSurface,
-      borderRadius: BorderRadius.circular(20),
-      child: InkWell(
-        onTap: () => onChanged(preference.next),
-        borderRadius: BorderRadius.circular(20),
-        child: content,
       ),
     );
   }

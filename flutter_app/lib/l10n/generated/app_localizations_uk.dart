@@ -21,10 +21,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get profileLanguageTitle => 'Мова';
 
   @override
-  String get profileLanguageBody =>
-      'Перемикає мову інтерфейсу між українською та англійською.';
-
-  @override
   String get homeGreetingNight => 'Доброї ночі';
 
   @override
@@ -580,7 +576,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get featureAiDescription =>
-      'AI-функції готуються до запуску. Скоро з\'являться.';
+      'ШІ-функції готуються до запуску. Скоро з\'являться.';
 
   @override
   String get featureUpgradePro => 'Перейти на Pro';
@@ -980,9 +976,6 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get profileTheme => 'Тема';
-
-  @override
-  String get profileThemeBody => 'Перемикає світлу, темну та системну.';
 
   @override
   String get sprintTitle => 'Спринт';
