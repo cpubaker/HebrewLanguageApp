@@ -120,6 +120,7 @@ class _ProfileInventorySection extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           AppPageHeader(title: localizations.profileSystem),
+          // Same section colours as the Learn tab cards.
           const SizedBox(height: 16),
           AppActionWrap(
             spacing: 10,
@@ -128,12 +129,12 @@ class _ProfileInventorySection extends StatelessWidget {
               AppStatChip(
                 label: localizations.profileWords,
                 value: bundle.words.length,
-                accent: tokens.successAccent,
+                accent: tokens.primaryAccent,
               ),
               AppStatChip(
                 label: localizations.profileGuide,
                 value: bundle.guideLessons.length,
-                accent: tokens.warningAccent,
+                accent: tokens.guideAccent,
               ),
               AppStatChip(
                 label: localizations.profileReading,
@@ -143,7 +144,7 @@ class _ProfileInventorySection extends StatelessWidget {
               AppStatChip(
                 label: localizations.profileVerbs,
                 value: bundle.verbLessons.length,
-                accent: tokens.vocabularyAccent,
+                accent: tokens.verbAccent,
               ),
             ],
           ),
@@ -213,7 +214,7 @@ class _ProfileProgressSection extends StatelessWidget {
             label: localizations.profileGuideCompleted,
             completedLabel: '${guide.read}/${guide.total}',
             ratio: guide.completionRatio,
-            accent: tokens.warningAccent,
+            accent: tokens.guideAccent,
             onTap: onOpenGuide,
           ),
           const SizedBox(height: 12),
