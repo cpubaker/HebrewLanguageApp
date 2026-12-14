@@ -652,16 +652,17 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
                       _updateStatus(nextLessonProgressStatus(_status));
                     },
                   ),
-                  const SizedBox(height: 16),
-                  const SizedBox(height: 20),
-                  MarkdownLessonBody(
-                    body: document.body,
-                    accentColor: tokens.guideSecondaryAccent,
-                  ),
+                  // The outline previews the sections, so it comes before
+                  // the text rather than after it.
                   if (document.headings.isNotEmpty) ...[
                     const SizedBox(height: 18),
                     GuideOutlineCard(headings: document.headings),
                   ],
+                  const SizedBox(height: 18),
+                  MarkdownLessonBody(
+                    body: document.body,
+                    accentColor: tokens.guideSecondaryAccent,
+                  ),
                   if (_previousLesson != null || _nextLesson != null) ...[
                     const SizedBox(height: 18),
                     FutureBuilder<Map<String, String>>(

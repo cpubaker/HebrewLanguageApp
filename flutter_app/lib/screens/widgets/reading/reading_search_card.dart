@@ -37,9 +37,21 @@ class ReadingSearchCard extends StatelessWidget {
     final localizations = AppLocalizations.of(context);
     final hasQuery = query.trim().isNotEmpty;
     final hasAnyFilter = hasQuery || hasLevelFilter;
+    final readCount =
+        int.tryParse(
+          RegExp(r'\d+').firstMatch(completedLabel)?.group(0) ?? '',
+        ) ??
+        0;
+    final readSummary = localizations.catalogReadingReadCount(
+      readCount,
+      totalCount,
+    );
+    // Unfiltered, "N lessons" over "X/N" repeated the total, so the read
+    // progress becomes the title on its own.
     final title = hasAnyFilter
         ? localizations.catalogFound(totalCount, visibleCount)
-        : localizations.catalogReadingCount(totalCount);
+        : readSummary;
+    final String? subtitle = hasAnyFilter ? readSummary : null;
 
     return AnimatedContainer(
       duration: const Duration(milliseconds: 220),
@@ -81,14 +93,17 @@ class ReadingSearchCard extends StatelessWidget {
                         fontWeight: FontWeight.w800,
                       ),
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      completedLabel,
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: tokens.mutedText,
-                        fontWeight: FontWeight.w600,
+                    if (subtitle != null) ...[
+                      const SizedBox(height: 4),
+                      Text(
+                        subtitle,
+                        style: Theme.of(context).textTheme.bodyMedium
+                            ?.copyWith(
+                              color: tokens.mutedText,
+                              fontWeight: FontWeight.w600,
+                            ),
                       ),
-                    ),
+                    ],
                   ],
                 ),
               ),
