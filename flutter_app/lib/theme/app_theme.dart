@@ -25,6 +25,7 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
     required this.heroText,
     required this.heroMutedText,
     required this.heroShadowColor,
+    this.heroAccentStrength = 1.0,
     required this.successAccent,
     required this.dangerAccent,
     required this.warningAccent,
@@ -81,6 +82,7 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
       heroText = Colors.white,
       heroMutedText = const Color(0xFFF7F3E8),
       heroShadowColor = const Color(0x22000000),
+      heroAccentStrength = 1.0,
       successAccent = const Color(0xFF0F766E),
       dangerAccent = const Color(0xFFB91C1C),
       warningAccent = const Color(0xFFB45309),
@@ -135,6 +137,12 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
   final Color heroText;
   final Color heroMutedText;
   final Color heroShadowColor;
+
+  /// How strongly section accents (guide, reading, verbs) show in hero
+  /// gradients. The night accents are light text colors, so on the dark
+  /// theme they are blended into [heroGradientStart] to keep hero text
+  /// readable.
+  final double heroAccentStrength;
   final Color successAccent;
   final Color dangerAccent;
   final Color warningAccent;
@@ -191,6 +199,20 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
   Color heroControlSurface(Color foreground) =>
       foreground.withValues(alpha: 0.18);
 
+  /// Background gradient for a section hero (lesson headers) built from
+  /// two section accents, toned down on themes where they are too light
+  /// to carry [heroText].
+  List<Color> accentHeroGradient(Color start, Color end) {
+    if (heroAccentStrength >= 1) {
+      return [start, end];
+    }
+    Color tone(Color accent) => Color.alphaBlend(
+      accent.withValues(alpha: heroAccentStrength),
+      heroGradientStart,
+    );
+    return [tone(start), tone(end)];
+  }
+
   Color get guideBorder => accentSoftBorder(guideAccent);
   Color get guideIconSurface => accentMutedSurface(guideAccent);
   Color get guideSelectedSurface => accentSubtleSurface(guideAccent);
@@ -218,6 +240,7 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
     Color? heroText,
     Color? heroMutedText,
     Color? heroShadowColor,
+    double? heroAccentStrength,
     Color? successAccent,
     Color? dangerAccent,
     Color? warningAccent,
@@ -273,6 +296,7 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
       heroText: heroText ?? this.heroText,
       heroMutedText: heroMutedText ?? this.heroMutedText,
       heroShadowColor: heroShadowColor ?? this.heroShadowColor,
+      heroAccentStrength: heroAccentStrength ?? this.heroAccentStrength,
       successAccent: successAccent ?? this.successAccent,
       dangerAccent: dangerAccent ?? this.dangerAccent,
       warningAccent: warningAccent ?? this.warningAccent,
@@ -362,6 +386,11 @@ class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
       heroText: Color.lerp(heroText, other.heroText, t)!,
       heroMutedText: Color.lerp(heroMutedText, other.heroMutedText, t)!,
       heroShadowColor: Color.lerp(heroShadowColor, other.heroShadowColor, t)!,
+      heroAccentStrength: lerpDouble(
+        heroAccentStrength,
+        other.heroAccentStrength,
+        t,
+      )!,
       successAccent: Color.lerp(successAccent, other.successAccent, t)!,
       dangerAccent: Color.lerp(dangerAccent, other.dangerAccent, t)!,
       warningAccent: Color.lerp(warningAccent, other.warningAccent, t)!,
@@ -593,6 +622,7 @@ class _AppThemePalette {
         heroText: Color(0xFFDAD1C3),
         heroMutedText: Color(0xFFC8BDAF),
         heroShadowColor: Color(0x44000000),
+        heroAccentStrength: 0.42,
         successAccent: Color(0xFF38B2A5),
         dangerAccent: Color(0xFFE06B65),
         warningAccent: Color(0xFFD6A451),
