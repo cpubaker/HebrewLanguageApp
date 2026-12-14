@@ -686,24 +686,17 @@ class _ReadingLessonCard extends StatelessWidget {
                       spacing: 8,
                       runSpacing: 6,
                       children: [
-                        Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Icon(
-                              statusTheme.icon,
-                              size: 18,
-                              color: statusTheme.color,
-                            ),
-                            const SizedBox(width: 6),
-                            Text(
-                              statusTheme.label,
-                              style: Theme.of(context).textTheme.bodyMedium
-                                  ?.copyWith(
-                                    color: statusTheme.color,
-                                    fontWeight: FontWeight.w600,
-                                  ),
-                            ),
-                          ],
+                        // One status control: shows the status and
+                        // changes it.
+                        LessonStatusToggleButton(
+                          status: status,
+                          dense: true,
+                          backgroundColor: tokens.accentSurface(
+                            statusTheme.color,
+                          ),
+                          onPressed: () {
+                            onStatusSelected(nextLessonProgressStatus(status));
+                          },
                         ),
                         Text(
                           level,
@@ -718,14 +711,7 @@ class _ReadingLessonCard extends StatelessWidget {
                   ],
                 ),
               ),
-              LessonStatusToggleButton(
-                status: status,
-                compact: true,
-                onPressed: () {
-                  onStatusSelected(nextLessonProgressStatus(status));
-                },
-              ),
-              const SizedBox(width: 4),
+              const SizedBox(width: 8),
               Icon(
                 Icons.arrow_forward_ios_rounded,
                 size: 18,

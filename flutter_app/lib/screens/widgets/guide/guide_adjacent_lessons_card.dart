@@ -19,26 +19,32 @@ class GuideAdjacentLessonsCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // The first and last topics have no neighbour on one side; show only
+    // the button that leads somewhere instead of a disabled "none" card.
+    final hasPrevious = onOpenPrevious != null;
+    final hasNext = onOpenNext != null;
     return Row(
       children: [
-        Expanded(
-          child: GuideNavigationButton(
-            label: AppLocalizations.of(context).guidePreviousTopic,
-            title: previousLessonTitle,
-            icon: Icons.arrow_back_rounded,
-            onPressed: onOpenPrevious,
+        if (hasPrevious)
+          Expanded(
+            child: GuideNavigationButton(
+              label: AppLocalizations.of(context).guidePreviousTopic,
+              title: previousLessonTitle,
+              icon: Icons.arrow_back_rounded,
+              onPressed: onOpenPrevious,
+            ),
           ),
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: GuideNavigationButton(
-            label: AppLocalizations.of(context).guideNextTopic,
-            title: nextLessonTitle,
-            icon: Icons.arrow_forward_rounded,
-            iconTrailing: true,
-            onPressed: onOpenNext,
+        if (hasPrevious && hasNext) const SizedBox(width: 12),
+        if (hasNext)
+          Expanded(
+            child: GuideNavigationButton(
+              label: AppLocalizations.of(context).guideNextTopic,
+              title: nextLessonTitle,
+              icon: Icons.arrow_forward_rounded,
+              iconTrailing: true,
+              onPressed: onOpenNext,
+            ),
           ),
-        ),
       ],
     );
   }

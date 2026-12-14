@@ -39,19 +39,23 @@ class GuideSearchCard extends StatelessWidget {
     final localizations = AppLocalizations.of(context);
     final hasQuery = query.trim().isNotEmpty;
     final hasSectionFilter = selectedSectionLabels.isNotEmpty;
-    final title = hasQuery || hasSectionFilter
-        ? localizations.catalogFound(totalCount, visibleCount)
-        : localizations.catalogGuideCount(totalCount);
+    final isFiltered = hasQuery || hasSectionFilter;
     final readCount =
         int.tryParse(
           RegExp(r'\d+').firstMatch(completedLabel)?.group(0) ?? '',
         ) ??
         0;
-    final subtitle = !hasSectionFilter
+    final readSummary = !hasSectionFilter
         ? localizations.catalogReadCount(readCount, totalCount)
         : selectedSectionLabels.length == 1
         ? localizations.catalogSection(readCount, selectedSectionLabels.first, totalCount)
         : localizations.catalogSections(selectedSectionLabels.length, readCount, totalCount);
+    // Unfiltered, "N topics" and "read X of N topics" said the same total
+    // twice, so the read progress becomes the title on its own.
+    final title = isFiltered
+        ? localizations.catalogFound(totalCount, visibleCount)
+        : readSummary;
+    final String? subtitle = isFiltered ? readSummary : null;
 
     return AnimatedContainer(
       duration: const Duration(milliseconds: 220),
@@ -88,13 +92,14 @@ class GuideSearchCard extends StatelessWidget {
                         fontWeight: FontWeight.w800,
                       ),
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      subtitle,
-                      style: Theme.of(
-                        context,
-                      ).textTheme.bodyMedium?.copyWith(color: tokens.mutedText),
-                    ),
+                    if (subtitle != null) ...[
+                      const SizedBox(height: 4),
+                      Text(
+                        subtitle,
+                        style: Theme.of(context).textTheme.bodyMedium
+                            ?.copyWith(color: tokens.mutedText),
+                      ),
+                    ],
                   ],
                 ),
               ),

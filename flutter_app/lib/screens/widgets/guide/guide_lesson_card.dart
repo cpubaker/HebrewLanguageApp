@@ -105,44 +105,26 @@ class GuideLessonCard extends StatelessWidget {
                       ),
                     ],
                     const SizedBox(height: 10),
-                    Row(
-                      children: [
-                        Icon(
-                          statusTheme.icon,
-                          size: 18,
-                          color: statusTheme.color,
-                        ),
-                        const SizedBox(width: 6),
-                        Text(
-                          statusTheme.label,
-                          style: Theme.of(context).textTheme.bodyMedium
-                              ?.copyWith(
-                                color: statusTheme.color,
-                                fontWeight: FontWeight.w600,
-                              ),
-                        ),
-                      ],
+                    // One status control: shows the status and changes it.
+                    LessonStatusToggleButton(
+                      status: status,
+                      dense: true,
+                      backgroundColor: tokens.accentSurface(statusTheme.color),
+                      onPressed: () {
+                        onStatusSelected(nextLessonProgressStatus(status));
+                      },
                     ),
                   ],
                 ),
               ),
               const SizedBox(width: 8),
-              Column(
-                children: [
-                  LessonStatusToggleButton(
-                    status: status,
-                    compact: true,
-                    onPressed: () {
-                      onStatusSelected(nextLessonProgressStatus(status));
-                    },
-                  ),
-                  const SizedBox(height: 18),
-                  Icon(
-                    Icons.arrow_forward_ios_rounded,
-                    size: 18,
-                    color: tokens.guideSecondaryAccent,
-                  ),
-                ],
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: Icon(
+                  Icons.arrow_forward_ios_rounded,
+                  size: 18,
+                  color: tokens.guideSecondaryAccent,
+                ),
               ),
             ],
           ),

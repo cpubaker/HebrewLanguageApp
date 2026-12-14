@@ -799,6 +799,11 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
+  String catalogReadingReadCount(int read, int total) {
+    return 'Прочитано $read із $total';
+  }
+
+  @override
   String catalogReadCount(Object read, Object total) {
     return 'Прочитано $read із $total тем';
   }

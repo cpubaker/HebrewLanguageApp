@@ -1508,6 +1508,12 @@ abstract class AppLocalizations {
   /// **'Уроків: {count}'**
   String catalogReadingCount(Object count);
 
+  /// No description provided for @catalogReadingReadCount.
+  ///
+  /// In uk, this message translates to:
+  /// **'Прочитано {read} із {total}'**
+  String catalogReadingReadCount(int read, int total);
+
   /// No description provided for @catalogReadCount.
   ///
   /// In uk, this message translates to:

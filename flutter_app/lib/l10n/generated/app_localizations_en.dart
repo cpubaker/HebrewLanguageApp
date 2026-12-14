@@ -799,6 +799,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String catalogReadingReadCount(int read, int total) {
+    return 'Read $read of $total';
+  }
+
+  @override
   String catalogReadCount(Object read, Object total) {
     return 'Read $read of $total topics';
   }

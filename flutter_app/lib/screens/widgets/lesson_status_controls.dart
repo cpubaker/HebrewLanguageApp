@@ -53,6 +53,7 @@ class LessonStatusToggleButton extends StatelessWidget {
     this.foregroundColor,
     this.backgroundColor,
     this.compact = false,
+    this.dense = false,
   });
 
   final GuideLessonStatus status;
@@ -60,6 +61,9 @@ class LessonStatusToggleButton extends StatelessWidget {
   final Color? foregroundColor;
   final Color? backgroundColor;
   final bool compact;
+
+  /// Smaller padding and icon, for status pills inside list cards.
+  final bool dense;
 
   @override
   Widget build(BuildContext context) {
@@ -81,6 +85,8 @@ class LessonStatusToggleButton extends StatelessWidget {
           child: Container(
             padding: compact
                 ? const EdgeInsets.all(6)
+                : dense
+                ? const EdgeInsets.symmetric(horizontal: 10, vertical: 4)
                 : const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
             decoration: BoxDecoration(
               color: backgroundColor ?? Colors.transparent,
@@ -91,7 +97,11 @@ class LessonStatusToggleButton extends StatelessWidget {
                 : Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Icon(visuals.icon, color: resolvedForegroundColor),
+                      Icon(
+                        visuals.icon,
+                        size: dense ? 16 : null,
+                        color: resolvedForegroundColor,
+                      ),
                       const SizedBox(width: 6),
                       Text(
                         visuals.label,
