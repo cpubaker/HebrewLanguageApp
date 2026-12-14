@@ -866,6 +866,12 @@ abstract class AppLocalizations {
   /// **'Остання спроба з помилкою'**
   String get repetitionLastMistake;
 
+  /// When the word was last practised, shown on a repetition card.
+  ///
+  /// In uk, this message translates to:
+  /// **'Востаннє: {date}'**
+  String repetitionLastReviewed(String date);
+
   /// No description provided for @repetitionReinforcementWord.
   ///
   /// In uk, this message translates to:

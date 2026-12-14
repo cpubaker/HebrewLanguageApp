@@ -448,7 +448,9 @@ class _RepetitionCard extends StatelessWidget {
                   if (reviewedAtLabel != null)
                     _MetaChip(
                       icon: Icons.schedule_rounded,
-                      label: reviewedAtLabel,
+                      label: AppLocalizations.of(
+                        context,
+                      ).repetitionLastReviewed(reviewedAtLabel),
                       accent: tokens.vocabularyAccent,
                       maxWidth: chipMaxWidth,
                     ),
@@ -528,6 +530,8 @@ class _MetaChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tokens = Theme.of(context).appTokens;
+    // Keep the icon in proportion with the label at large font sizes.
+    final iconSize = MediaQuery.textScalerOf(context).scale(16);
 
     return ConstrainedBox(
       constraints: BoxConstraints(maxWidth: maxWidth ?? double.infinity),
@@ -535,19 +539,19 @@ class _MetaChip extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
         decoration: BoxDecoration(
           color: tokens.accentMutedSurface(accent),
-          borderRadius: BorderRadius.circular(999),
+          borderRadius: BorderRadius.circular(16),
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(icon, size: 16, color: accent),
+            Icon(icon, size: iconSize, color: accent),
             const SizedBox(width: 6),
             Flexible(
+              // Wrap to a second line rather than cutting the reason off.
               child: Text(
                 label,
-                maxLines: 1,
+                maxLines: 2,
                 overflow: TextOverflow.ellipsis,
-                softWrap: false,
                 style: Theme.of(context).textTheme.labelLarge?.copyWith(
                   color: accent,
                   fontWeight: FontWeight.w700,
@@ -615,7 +619,7 @@ class _ContextPanel extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           Expanded(
-            child: SingleChildScrollView(
+            child: _VisibleScrollArea(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
@@ -653,6 +657,42 @@ class _ContextPanel extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Scrolls its child and shows a scrollbar whenever the content is taller
+/// than the area (for example at large font sizes), so it is clear that
+/// more text is below.
+class _VisibleScrollArea extends StatefulWidget {
+  const _VisibleScrollArea({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_VisibleScrollArea> createState() => _VisibleScrollAreaState();
+}
+
+class _VisibleScrollAreaState extends State<_VisibleScrollArea> {
+  final ScrollController _controller = ScrollController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scrollbar(
+      controller: _controller,
+      thumbVisibility: true,
+      child: SingleChildScrollView(
+        controller: _controller,
+        // Keep right-aligned Hebrew text clear of the scrollbar.
+        padding: const EdgeInsets.only(right: 12),
+        child: widget.child,
       ),
     );
   }

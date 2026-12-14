@@ -435,6 +435,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get repetitionLastMistake => 'Last attempt was incorrect';
 
   @override
+  String repetitionLastReviewed(String date) {
+    return 'Last seen: $date';
+  }
+
+  @override
   String get repetitionReinforcementWord => 'Word to reinforce';
 
   @override

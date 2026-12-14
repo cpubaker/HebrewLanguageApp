@@ -128,6 +128,7 @@
   "repetitionRestart": "Start again",
   "repetitionTranslation": "Translation",
   "repetitionLastMistake": "Last attempt was incorrect",
+  "repetitionLastReviewed": "Last seen: {date}",
   "repetitionReinforcementWord": "Word to reinforce",
   "repetitionContextEmpty": "A context has not been added for this word yet.",
   "repetitionContextTitle": "Context",
