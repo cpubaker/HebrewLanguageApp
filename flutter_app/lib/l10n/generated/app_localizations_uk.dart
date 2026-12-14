@@ -436,6 +436,11 @@ class AppLocalizationsUk extends AppLocalizations {
   String get repetitionLastMistake => 'Остання спроба з помилкою';
 
   @override
+  String repetitionLastReviewed(String date) {
+    return 'Востаннє: $date';
+  }
+
+  @override
   String get repetitionReinforcementWord => 'Слово для закріплення';
 
   @override

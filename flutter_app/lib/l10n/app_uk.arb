@@ -191,6 +191,15 @@
   "repetitionRestart": "Почати ще раз",
   "repetitionTranslation": "Переклад",
   "repetitionLastMistake": "Остання спроба з помилкою",
+  "repetitionLastReviewed": "Востаннє: {date}",
+  "@repetitionLastReviewed": {
+    "description": "When the word was last practised, shown on a repetition card.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "repetitionReinforcementWord": "Слово для закріплення",
   "repetitionContextEmpty": "Контекст для цього слова ще не додано.",
   "repetitionContextTitle": "Контекст",
