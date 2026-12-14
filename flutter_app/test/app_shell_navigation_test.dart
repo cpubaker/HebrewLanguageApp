@@ -74,6 +74,41 @@ void main() {
     expect(revealRequested, isTrue);
   });
 
+  testWidgets('bottom navigation labels fit at large font scales', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2.625;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(
+      MaterialApp(
+        locale: const Locale('en'),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        theme: buildLightAppTheme(),
+        home: MediaQuery(
+          data: const MediaQueryData(textScaler: TextScaler.linear(1.6)),
+          child: Scaffold(
+            body: Align(
+              alignment: Alignment.bottomCenter,
+              child: AppShellBottomNavigation(
+                isVisible: true,
+                duration: Duration.zero,
+                selectedIndex: AppRootArea.home.index,
+                onDestinationSelected: (_) {},
+                onRevealRequested: () {},
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+
+    expect(tester.takeException(), isNull);
+    expect(find.text('Home'), findsOneWidget);
+  });
+
   testWidgets('bottom navigation uses the selected locale', (tester) async {
     await tester.pumpWidget(
       MaterialApp(
