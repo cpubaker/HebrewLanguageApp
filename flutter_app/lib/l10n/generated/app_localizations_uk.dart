@@ -168,7 +168,7 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get homeActionGoToReview => 'До повторення';
+  String get homeActionGoToReview => 'До карток';
 
   @override
   String get homeActionNewWordsTitle => 'Готовий до нового?';

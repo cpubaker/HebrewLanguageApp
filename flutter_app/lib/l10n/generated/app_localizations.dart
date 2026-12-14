@@ -395,7 +395,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeActionGoToReview.
   ///
   /// In uk, this message translates to:
-  /// **'До повторення'**
+  /// **'До карток'**
   String get homeActionGoToReview;
 
   /// No description provided for @homeActionNewWordsTitle.

@@ -169,7 +169,7 @@ void main() {
     // Home should surface a single primary action card pointing at review,
     // since testWomanWord has a wrong attempt recorded.
     expect(find.text('Продовжити повторення'), findsOneWidget);
-    await tester.tap(find.widgetWithText(FilledButton, 'До повторення'));
+    await tester.tap(find.widgetWithText(FilledButton, 'До карток'));
     await tester.pumpAndSettle();
 
     expect(find.text('Знаю'), findsOneWidget);
