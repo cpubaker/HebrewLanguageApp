@@ -37,7 +37,10 @@ class GuideDetailHeader extends StatelessWidget {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(28),
         gradient: LinearGradient(
-          colors: [tokens.guideSecondaryAccent, tokens.guideAccent],
+          colors: tokens.accentHeroGradient(
+            tokens.guideSecondaryAccent,
+            tokens.guideAccent,
+          ),
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),

@@ -528,7 +528,10 @@ class _ReadingDetailScreenState extends State<ReadingDetailScreen> {
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(28),
                     gradient: LinearGradient(
-                      colors: [tokens.primaryAccent, tokens.readingAccent],
+                      colors: tokens.accentHeroGradient(
+                        tokens.primaryAccent,
+                        tokens.readingAccent,
+                      ),
                       begin: Alignment.topLeft,
                       end: Alignment.bottomRight,
                     ),

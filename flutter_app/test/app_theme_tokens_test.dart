@@ -20,6 +20,39 @@ void main() {
     );
   });
 
+  for (final entry in {
+    'light': buildLightAppTheme(),
+    'dark': buildDarkAppTheme(),
+  }.entries) {
+    test('${entry.key} section hero text is readable on its gradient', () {
+      final tokens = entry.value.appTokens;
+      final gradients = {
+        'guide': tokens.accentHeroGradient(
+          tokens.guideSecondaryAccent,
+          tokens.guideAccent,
+        ),
+        'reading': tokens.accentHeroGradient(
+          tokens.primaryAccent,
+          tokens.readingAccent,
+        ),
+        'verbs': tokens.accentHeroGradient(
+          tokens.verbAccentStrong,
+          tokens.verbAccent,
+        ),
+      };
+
+      for (final gradient in gradients.entries) {
+        for (final color in gradient.value) {
+          expect(
+            _contrast(tokens.heroText, color),
+            greaterThanOrEqualTo(4.5),
+            reason: '${gradient.key} hero, $color',
+          );
+        }
+      }
+    });
+  }
+
   test('light theme exposes semantic accent tokens', () {
     final tokens = buildLightAppTheme().appTokens;
 
@@ -60,4 +93,12 @@ void main() {
 
 double _contrastWithBlack(Color color) {
   return (color.computeLuminance() + 0.05) / 0.05;
+}
+
+double _contrast(Color a, Color b) {
+  final la = a.computeLuminance();
+  final lb = b.computeLuminance();
+  final lighter = la > lb ? la : lb;
+  final darker = la > lb ? lb : la;
+  return (lighter + 0.05) / (darker + 0.05);
 }

@@ -695,7 +695,10 @@ class _VerbHeroCardState extends State<_VerbHeroCard> {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(28),
         gradient: LinearGradient(
-          colors: [tokens.verbAccentStrong, tokens.verbAccent],
+          colors: tokens.accentHeroGradient(
+            tokens.verbAccentStrong,
+            tokens.verbAccent,
+          ),
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
