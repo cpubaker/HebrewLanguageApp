@@ -1,6 +1,7 @@
 import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 @immutable
 class AppThemeTokens extends ThemeExtension<AppThemeTokens> {
@@ -484,6 +485,15 @@ ThemeData buildLightAppTheme() => _buildAppTheme(_AppThemePalette.light());
 
 ThemeData buildDarkAppTheme() => _buildAppTheme(_AppThemePalette.dark());
 
+/// Status and navigation bar icon style for a theme brightness: dark icons
+/// on the light theme, light icons on the dark theme.
+SystemUiOverlayStyle appSystemOverlayStyleFor(Brightness brightness) {
+  final base = brightness == Brightness.dark
+      ? SystemUiOverlayStyle.light
+      : SystemUiOverlayStyle.dark;
+  return base.copyWith(statusBarColor: Colors.transparent);
+}
+
 class _AppThemePalette {
   const _AppThemePalette({
     required this.brightness,
@@ -669,9 +679,12 @@ ThemeData _buildAppTheme(_AppThemePalette palette) {
         color: colorScheme.onSurface,
       ),
     ),
-    appBarTheme: const AppBarTheme(
+    appBarTheme: AppBarTheme(
       backgroundColor: Colors.transparent,
       surfaceTintColor: Colors.transparent,
+      // A transparent AppBar would otherwise guess a dark background and
+      // switch the status bar to light icons, even on the light theme.
+      systemOverlayStyle: appSystemOverlayStyleFor(palette.brightness),
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: palette.tokens.navBarBackground,

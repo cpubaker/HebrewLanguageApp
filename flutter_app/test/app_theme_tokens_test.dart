@@ -3,6 +3,23 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hebrew_language_flutter/theme/app_theme.dart';
 
 void main() {
+  test('app bars keep status bar icons readable on each theme', () {
+    expect(
+      buildLightAppTheme()
+          .appBarTheme
+          .systemOverlayStyle
+          ?.statusBarIconBrightness,
+      Brightness.dark,
+    );
+    expect(
+      buildDarkAppTheme()
+          .appBarTheme
+          .systemOverlayStyle
+          ?.statusBarIconBrightness,
+      Brightness.light,
+    );
+  });
+
   test('light theme exposes semantic accent tokens', () {
     final tokens = buildLightAppTheme().appTokens;
 
