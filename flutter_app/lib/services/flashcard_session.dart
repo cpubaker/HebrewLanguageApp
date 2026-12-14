@@ -2,7 +2,6 @@ import 'dart:math';
 
 import '../models/learning_context.dart';
 import '../models/learning_word.dart';
-import 'practice_word_stats.dart';
 import 'progress_snapshot.dart';
 
 enum FlashcardDeckMode { allWords, withContexts, needsReview }
@@ -45,6 +44,7 @@ class FlashcardSession {
   final Map<String, String> _lastContextIds = <String, String>{};
   final List<LearningWord> _sourceWords;
   final Set<String> _seenWordIds = <String>{};
+  final List<LearningWord> _repeatWords = <LearningWord>[];
   List<LearningWord> _words = <LearningWord>[];
 
   FlashcardDeckMode deckMode;
@@ -61,6 +61,10 @@ class FlashcardSession {
   int repeatAnswers = 0;
   int get currentCardNumber => seenCount == 0 ? 1 : seenCount;
   int get remainingCount => max(0, wordCount - seenCount);
+
+  /// Words answered with "again" in the current pass, in answer order.
+  List<LearningWord> get repeatWords =>
+      List<LearningWord>.unmodifiable(_repeatWords);
 
   int get wordsWithContextsCount {
     return _words.where((word) => word.contexts.isNotEmpty).length;
@@ -137,26 +141,13 @@ class FlashcardSession {
       correctAnswers += 1;
     } else {
       repeatAnswers += 1;
+      _repeatWords.add(updatedWord);
     }
 
     return FlashcardAnswerResult(
       known: known,
       word: updatedWord,
       context: currentContext,
-    );
-  }
-
-  PracticeWordStats currentWordStats() {
-    final activeWord = currentWord;
-    if (activeWord == null) {
-      return PracticeWordStats.empty;
-    }
-
-    return PracticeWordStats(
-      correct: activeWord.correct,
-      wrong: activeWord.wrong,
-      total: activeWord.correct + activeWord.wrong,
-      lastCorrect: activeWord.lastCorrect,
     );
   }
 
@@ -193,6 +184,7 @@ class FlashcardSession {
     answeredCount = 0;
     correctAnswers = 0;
     repeatAnswers = 0;
+    _repeatWords.clear();
     _lastContextIds.clear();
     _seenWordIds.clear();
   }

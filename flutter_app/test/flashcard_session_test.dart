@@ -213,28 +213,34 @@ void main() {
     expect(result.word.lastCorrect, isNull);
   });
 
-  test('currentWordStats returns the active word progress snapshot', () {
-    final session = FlashcardSession(
-      const [
-        LearningWord(
-          wordId: 'word_man',
-          hebrew: 'ish',
-          english: 'man',
-          transcription: 'ish',
-          correct: 2,
-          wrong: 1,
-          lastCorrect: '2026-03-25T11:15:00Z',
-        ),
-      ],
-      rng: Random(8),
-    );
+  test('repeatWords lists the words answered with again in this pass', () {
+    final session = FlashcardSession(const [
+      LearningWord(
+        wordId: 'word_sun',
+        hebrew: 'שמש',
+        english: 'sun',
+        transcription: 'shemesh',
+        correct: 0,
+        wrong: 0,
+      ),
+      LearningWord(
+        wordId: 'word_moon',
+        hebrew: 'ירח',
+        english: 'moon',
+        transcription: 'yareakh',
+        correct: 0,
+        wrong: 0,
+      ),
+    ], rng: Random(6));
 
+    final first = session.nextCard()!;
+    session.answerCard(false);
     session.nextCard();
-    final stats = session.currentWordStats();
+    session.answerCard(true);
 
-    expect(stats.correct, 2);
-    expect(stats.wrong, 1);
-    expect(stats.total, 3);
-    expect(stats.lastCorrect, '2026-03-25T11:15:00Z');
+    expect(session.repeatWords.map((word) => word.wordId), [first.word.wordId]);
+
+    session.resetDeck();
+    expect(session.repeatWords, isEmpty);
   });
 }

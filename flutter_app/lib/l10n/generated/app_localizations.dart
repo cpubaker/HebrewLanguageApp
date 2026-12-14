@@ -701,7 +701,7 @@ abstract class AppLocalizations {
   /// No description provided for @flashcardsCompletedTitle.
   ///
   /// In uk, this message translates to:
-  /// **'{count} карток пройдено'**
+  /// **'{count, plural, one{{count} картку пройдено} few{{count} картки пройдено} other{{count} карток пройдено}}'**
   String flashcardsCompletedTitle(int count);
 
   /// No description provided for @flashcardsRepeat.
@@ -709,6 +709,36 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Ще раз'**
   String get flashcardsRepeat;
+
+  /// No description provided for @flashcardsRepeatWordsTitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Варто повторити: {count}'**
+  String flashcardsRepeatWordsTitle(int count);
+
+  /// No description provided for @flashcardsFinish.
+  ///
+  /// In uk, this message translates to:
+  /// **'Завершити'**
+  String get flashcardsFinish;
+
+  /// No description provided for @flashcardsContinue.
+  ///
+  /// In uk, this message translates to:
+  /// **'Продовжити'**
+  String get flashcardsContinue;
+
+  /// No description provided for @flashcardsEndedSubtitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Прогрес збережено. Можна продовжити з того ж місця.'**
+  String get flashcardsEndedSubtitle;
+
+  /// No description provided for @flashcardsEndedRemaining.
+  ///
+  /// In uk, this message translates to:
+  /// **'{count, plural, one{Ще {count} картка в цій колоді.} few{Ще {count} картки в цій колоді.} other{Ще {count} карток у цій колоді.}}'**
+  String flashcardsEndedRemaining(int count);
 
   /// No description provided for @flashcardsRestart.
   ///
