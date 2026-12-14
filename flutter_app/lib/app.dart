@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'app_dependencies.dart';
@@ -219,6 +220,12 @@ class _HebrewFlutterAppState extends State<HebrewFlutterApp> {
       theme: buildLightAppTheme(),
       darkTheme: buildDarkAppTheme(),
       themeMode: _effectiveThemeMode(),
+      // Screens without an AppBar (the main shell) still need status bar
+      // icons that match the active theme, including after a theme switch.
+      builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
+        value: appSystemOverlayStyleFor(Theme.of(context).brightness),
+        child: child ?? const SizedBox.shrink(),
+      ),
       home: AppShellScreen(
         progressRepository: _progressRepository,
         documentLoader: _documentLoaderForLocale(),
