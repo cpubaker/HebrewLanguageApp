@@ -190,12 +190,17 @@ class _BottomNavigationDestinationButton extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 3),
-              FittedBox(
-                fit: BoxFit.scaleDown,
-                child: Text(
-                  item.label,
-                  maxLines: 1,
-                  style: labelStyle?.copyWith(height: 1.1),
+              // The bar has a fixed height, so the label must be able to
+              // shrink when the system font scale is large; Flexible gives
+              // FittedBox a bounded height to scale against.
+              Flexible(
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    item.label,
+                    maxLines: 1,
+                    style: labelStyle?.copyWith(height: 1.1),
+                  ),
                 ),
               ),
             ],
