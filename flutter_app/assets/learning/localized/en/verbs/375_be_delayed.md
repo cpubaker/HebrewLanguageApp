@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): הִתְעַכַּבְתִּי (hitakavti)
-- I (f.): הִתְעַכַּבְתִּי (hitakavti)
-- you (m. sg.): הִתְעַכַּבְתָּ (hitakavta)
-- you (f. sg.): הִתְעַכַּבְתְּ (hitakavt)
+- I (m.): הִתְעַכַּבְתִּי (hitakávti)
+- I (f.): הִתְעַכַּבְתִּי (hitakávti)
+- you (m. sg.): הִתְעַכַּבְתָּ (hitakávta)
+- you (f. sg.): הִתְעַכַּבְתְּ (hitakávt)
 - he: הִתְעַכֵּב (hitakév)
 - she: הִתְעַכְּבָה (hitakvá)
-- we: הִתְעַכַּבְנוּ (hitakavnu)
+- we: הִתְעַכַּבְנוּ (hitakávnu)
 - you (m./mixed pl.): הִתְעַכַּבְתֶּם (hitakavtém)
 - you (f. pl.): הִתְעַכַּבְתֶּן (hitakavtén)
 - they: הִתְעַכְּבוּ (hitakvú)

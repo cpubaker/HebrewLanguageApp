@@ -26,7 +26,7 @@
 
 ## Future tense
 
-- I: אֶעֱלֶה (eéle)
+- I: אֶעֱלֶה (eelé)
 - you (m. sg.): תַּעֲלֶה (taalé)
 - you (f. sg.): תַּעֲלִי (taalí)
 - he: יַעֲלֶה (yaalé)

@@ -18,26 +18,26 @@
 - you (m. sg.): הִבְרַשְׁתָּ (hivráshta)
 - you (f. sg.): הִבְרַשְׁתְּ (hivrásht)
 - he: הִבְרִישׁ (hivrísh)
-- she: הִבְרִישָׁה (hivrishá)
+- she: הִבְרִישָׁה (hivrísha)
 - we: הִבְרַשְׁנוּ (hivráshnu)
 - you (m./mixed pl.): הִבְרַשְׁתֶּם (hivrashtém)
 - you (f. pl.): הִבְרַשְׁתֶּן (hivrashtén)
-- they: הִבְרִישׁוּ (hivrishú)
+- they: הִבְרִישׁוּ (hivríshu)
 
 ## Future tense
 
 - I: אַבְרִישׁ (avrísh)
 - you (m. sg.): תַּבְרִישׁ (tavrísh)
-- you (f. sg.): תַּבְרִישִׁי (tavrishí)
+- you (f. sg.): תַּבְרִישִׁי (tavríshi)
 - he: יַבְרִישׁ (yavrísh)
 - she: תַּבְרִישׁ (tavrísh)
 - we: נַבְרִישׁ (navrísh)
-- you (m./mixed pl.): תַּבְרִישׁוּ (tavrishú)
+- you (m./mixed pl.): תַּבְרִישׁוּ (tavríshu)
 - you (f. pl.): תַּבְרֵשְׁנָה (tavréshna)
-- they: יַבְרִישׁוּ (yavrishú)
+- they: יַבְרִישׁוּ (yavríshu)
 
 ## Imperative
 
 - (you, m. sg.): הַבְרֵשׁ (havrésh)
-- (you, f. sg.): הַבְרִישִׁי (havrishí)
-- (you, pl.): הַבְרִישׁוּ (havrishú)
+- (you, f. sg.): הַבְרִישִׁי (havríshi)
+- (you, pl.): הַבְרִישׁוּ (havríshu)

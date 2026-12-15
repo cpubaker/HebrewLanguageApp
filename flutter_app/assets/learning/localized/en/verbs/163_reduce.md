@@ -18,26 +18,26 @@
 - you (m. sg.): הִפְחַתָּ (hifkhátta)
 - you (f. sg.): הִפְחַתְּ (hifkhátt)
 - he: הִפְחִית (hifkhít)
-- she: הִפְחִיתָה (hifkhitá)
+- she: הִפְחִיתָה (hifkhíta)
 - we: הִפְחַתְנוּ (hifkhátnu)
 - you (m./mixed pl.): הִפְחַתֶּם (hifkhattém)
 - you (f. pl.): הִפְחַתֶּן (hifkhattén)
-- they: הִפְחִיתוּ (hifkhitú)
+- they: הִפְחִיתוּ (hifkhítu)
 
 ## Future tense
 
 - I: אַפְחִית (afkhít)
 - you (m. sg.): תַּפְחִית (tafkhít)
-- you (f. sg.): תַּפְחִיתִי (tafkhití)
+- you (f. sg.): תַּפְחִיתִי (tafkhíti)
 - he: יַפְחִית (yafkhít)
 - she: תַּפְחִית (tafkhít)
 - we: נַפְחִית (nafkhít)
-- you (m./mixed pl.): תַּפְחִיתוּ (tafkhitú)
+- you (m./mixed pl.): תַּפְחִיתוּ (tafkhítu)
 - you (f. pl.): תַּפְחֵתְנָה (tafkhétna)
-- they: יַפְחִיתוּ (yafkhitú)
+- they: יַפְחִיתוּ (yafkhítu)
 
 ## Imperative
 
 - (you, m. sg.): הַפְחֵת (hafkhét)
-- (you, f. sg.): הַפְחִיתִי (hafkhití)
-- (you, pl.): הַפְחִיתוּ (hafkhitú)
+- (you, f. sg.): הַפְחִיתִי (hafkhíti)
+- (you, pl.): הַפְחִיתוּ (hafkhítu)

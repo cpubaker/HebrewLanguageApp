@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): עֲנֵה (ané)
-- (you, f. sg.): עֲנִי (ani)
+- (you, f. sg.): עֲנִי (aní)
 - (you, pl.): עֲנוּ (anú)

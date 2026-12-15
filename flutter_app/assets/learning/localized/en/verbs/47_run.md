@@ -18,26 +18,26 @@
 - you (m. sg.): רַצְתָּ (rátsta)
 - you (f. sg.): רַצְתְּ (rátst)
 - he: רָץ (rats)
-- she: רָצָה (ratsá)
-- we: רַצְנוּ (ratsnú)
+- she: רָצָה (rátsa)
+- we: רַצְנוּ (rátsnu)
 - you (m./mixed pl.): רַצְתֶּם (ratstém)
 - you (f. pl.): רַצְתֶּן (ratstén)
-- they: רָצוּ (ratsú)
+- they: רָצוּ (rátsu)
 
 ## Future tense
 
 - I: אָרוּץ (arúts)
 - you (m. sg.): תָּרוּץ (tarúts)
-- you (f. sg.): תָּרוּצִי (tarutsí)
+- you (f. sg.): תָּרוּצִי (tarútsi)
 - he: יָרוּץ (yarúts)
 - she: תָּרוּץ (tarúts)
 - we: נָרוּץ (narúts)
-- you (m./mixed pl.): תָּרוּצוּ (tarutsú)
+- you (m./mixed pl.): תָּרוּצוּ (tarútsu)
 - you (f. pl.): תָּרֹצְנָה (tarótsna)
-- they: יָרוּצוּ (yarutsú)
+- they: יָרוּצוּ (yarútsu)
 
 ## Imperative
 
 - (you, m. sg.): רוּץ (ruts)
-- (you, f. sg.): רוּצִי (rutsí)
-- (you, pl.): רוּצוּ (rutsú)
+- (you, f. sg.): רוּצִי (rútsi)
+- (you, pl.): רוּצוּ (rútsu)

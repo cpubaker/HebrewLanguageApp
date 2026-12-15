@@ -18,26 +18,26 @@
 - you (m. sg.): הִבְטַחְתָּ (hivtákhta)
 - you (f. sg.): הִבְטַחְתְּ (hivtákht)
 - he: הִבְטִיחַ (hivtíakh)
-- she: הִבְטִיחָה (hivtikhá)
+- she: הִבְטִיחָה (hivtíkha)
 - we: הִבְטַחְנוּ (hivtákhnu)
 - you (m./mixed pl.): הִבְטַחְתֶּם (hivtakhtém)
 - you (f. pl.): הִבְטַחְתֶּן (hivtakhtén)
-- they: הִבְטִיחוּ (hivtikhú)
+- they: הִבְטִיחוּ (hivtíkhu)
 
 ## Future tense
 
 - I: אַבְטִיחַ (avtíakh)
 - you (m. sg.): תַּבְטִיחַ (tavtíakh)
-- you (f. sg.): תַּבְטִיחִי (tavtikhí)
+- you (f. sg.): תַּבְטִיחִי (tavtíkhi)
 - he: יַבְטִיחַ (yavtíakh)
 - she: תַּבְטִיחַ (tavtíakh)
 - we: נַבְטִיחַ (navtíakh)
-- you (m./mixed pl.): תַּבְטִיחוּ (tavtikhú)
+- you (m./mixed pl.): תַּבְטִיחוּ (tavtíkhu)
 - you (f. pl.): תַּבְטַחְנָה (tavtákhna)
-- they: יַבְטִיחוּ (yavtikhú)
+- they: יַבְטִיחוּ (yavtíkhu)
 
 ## Imperative
 
 - (you, m. sg.): הַבְטֵחַ (havtéakh)
-- (you, f. sg.): הַבְטִיחִי (havtikhí)
-- (you, pl.): הַבְטִיחוּ (havtikhú)
+- (you, f. sg.): הַבְטִיחִי (havtíkhi)
+- (you, pl.): הַבְטִיחוּ (havtíkhu)

@@ -18,26 +18,26 @@
 - you (m. sg.): הֶאֱמַנְתָּ (heemánta)
 - you (f. sg.): הֶאֱמַנְתְּ (heemánt)
 - he: הֶאֱמִין (heemín)
-- she: הֶאֱמִינָה (heeminá)
+- she: הֶאֱמִינָה (heemína)
 - we: הֶאֱמַנּוּ (heemánu)
 - you (m./mixed pl.): הֶאֱמַנְתֶּם (heemantém)
 - you (f. pl.): הֶאֱמַנְתֶּן (heemantén)
-- they: הֶאֱמִינוּ (heeminú)
+- they: הֶאֱמִינוּ (heemínu)
 
 ## Future tense
 
 - I: אַאֲמִין (aamín)
 - you (m. sg.): תַּאֲמִין (taamín)
-- you (f. sg.): תַּאֲמִינִי (taaminí)
+- you (f. sg.): תַּאֲמִינִי (taamíni)
 - he: יַאֲמִין (yaamín)
 - she: תַּאֲמִין (taamín)
 - we: נַאֲמִין (naamín)
-- you (m./mixed pl.): תַּאֲמִינוּ (taaminú)
+- you (m./mixed pl.): תַּאֲמִינוּ (taamínu)
 - you (f. pl.): תַּאֲמֵנָּה (taaména)
-- they: יַאֲמִינוּ (yaaminú)
+- they: יַאֲמִינוּ (yaamínu)
 
 ## Imperative
 
 - (you, m. sg.): הַאֲמֵן (haamén)
-- (you, f. sg.): הַאֲמִינִי (haaminí)
-- (you, pl.): הַאֲמִינוּ (haaminú)
+- (you, f. sg.): הַאֲמִינִי (haamíni)
+- (you, pl.): הַאֲמִינוּ (haamínu)

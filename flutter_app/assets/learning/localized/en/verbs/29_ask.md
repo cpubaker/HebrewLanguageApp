@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁאַל (sheal)
+- (you, m. sg.): שְׁאַל (sheál)
 - (you, f. sg.): שַׁאֲלִי (shaalí)
 - (you, pl.): שַׁאֲלוּ (shaalú)

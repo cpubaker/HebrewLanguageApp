@@ -18,10 +18,10 @@
 - you (m. sg.): הִגַּדְתָּ (higádta)
 - you (f. sg.): הִגַּדְתְּ (higádt)
 - he: הִגִּיד (higíd)
-- she: הִגִּידָה (higidá)
+- she: הִגִּידָה (higída)
 - we: הִגַּדְנוּ (higádnu)
-- you (m./mixed pl.): הִגַּדְתֶּם (higádtem)
-- you (f. pl.): הִגַּדְתֶּן (higádten)
+- you (m./mixed pl.): הִגַּדְתֶּם (higadtém)
+- you (f. pl.): הִגַּדְתֶּן (higadtén)
 - they: הִגִּידוּ (higídu)
 
 ## Future tense

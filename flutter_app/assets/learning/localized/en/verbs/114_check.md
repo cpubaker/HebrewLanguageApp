@@ -13,10 +13,10 @@
 
 ## Past tense
 
-- I (m.): בָּדַקְתִּי (badakti)
-- I (f.): בָּדַקְתִּי (badakti)
-- you (m. sg.): בָּדַקְתָּ (badakta)
-- you (f. sg.): בָּדַקְתְּ (badakt)
+- I (m.): בָּדַקְתִּי (badákti)
+- I (f.): בָּדַקְתִּי (badákti)
+- you (m. sg.): בָּדַקְתָּ (badákta)
+- you (f. sg.): בָּדַקְתְּ (badákt)
 - he: בָּדַק (badák)
 - she: בָּדְקָה (badká)
 - we: בָּדַקְנוּ (badáknu)

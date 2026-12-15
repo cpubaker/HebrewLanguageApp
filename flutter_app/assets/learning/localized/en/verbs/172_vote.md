@@ -18,26 +18,26 @@
 - you (m. sg.): הִצְבַּעְתָּ (hitsbáta)
 - you (f. sg.): הִצְבַּעְתְּ (hitsbát)
 - he: הִצְבִּיעַ (hitsbía)
-- she: הִצְבִּיעָה (hitsbiá)
+- she: הִצְבִּיעָה (hitsbía)
 - we: הִצְבַּעְנוּ (hitsbánu)
 - you (m./mixed pl.): הִצְבַּעְתֶּם (hitsbatém)
 - you (f. pl.): הִצְבַּעְתֶּן (hitsbatén)
-- they: הִצְבִּיעוּ (hitsbiú)
+- they: הִצְבִּיעוּ (hitsbíu)
 
 ## Future tense
 
 - I: אַצְבִּיעַ (atsbía)
 - you (m. sg.): תַּצְבִּיעַ (tatsbía)
-- you (f. sg.): תַּצְבִּיעִי (tatsbií)
+- you (f. sg.): תַּצְבִּיעִי (tatsbíi)
 - he: יַצְבִּיעַ (yatsbía)
 - she: תַּצְבִּיעַ (tatsbía)
 - we: נַצְבִּיעַ (natsbía)
-- you (m./mixed pl.): תַּצְבִּיעוּ (tatsbiú)
+- you (m./mixed pl.): תַּצְבִּיעוּ (tatsbíu)
 - you (f. pl.): תַּצְבַּעְנָה (tatsbána)
-- they: יַצְבִּיעוּ (yatsbiú)
+- they: יַצְבִּיעוּ (yatsbíu)
 
 ## Imperative
 
 - (you, m. sg.): הַצְבֵּעַ (hatsbéa)
-- (you, f. sg.): הַצְבִּיעִי (hatsbií)
-- (you, pl.): הַצְבִּיעוּ (hatsbiú)
+- (you, f. sg.): הַצְבִּיעִי (hatsbíi)
+- (you, pl.): הַצְבִּיעוּ (hatsbíu)

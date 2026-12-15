@@ -18,26 +18,26 @@
 - you (m. sg.): הֵסַרְתָּ (hesárta)
 - you (f. sg.): הֵסַרְתְּ (hesárt)
 - he: הֵסִיר (hesír)
-- she: הֵסִירָה (hesirá)
+- she: הֵסִירָה (hesíra)
 - we: הֵסַרְנוּ (hesárnu)
 - you (m./mixed pl.): הֵסַרְתֶּם (hesartém)
 - you (f. pl.): הֵסַרְתֶּן (hesartén)
-- they: הֵסִירוּ (hesirú)
+- they: הֵסִירוּ (hesíru)
 
 ## Future tense
 
 - I: אָסִיר (asír)
 - you (m. sg.): תָּסִיר (tasír)
-- you (f. sg.): תָּסִירִי (tasirí)
+- you (f. sg.): תָּסִירִי (tasíri)
 - he: יָסִיר (yasír)
 - she: תָּסִיר (tasír)
 - we: נָסִיר (nasír)
-- you (m./mixed pl.): תָּסִירוּ (tasirú)
+- you (m./mixed pl.): תָּסִירוּ (tasíru)
 - you (f. pl.): תָּסֵרְנָה (tasérna)
-- they: יָסִירוּ (yasirú)
+- they: יָסִירוּ (yasíru)
 
 ## Imperative
 
 - (you, m. sg.): הָסֵר (hasér)
-- (you, f. sg.): הָסִירִי (hasirí)
-- (you, pl.): הָסִירוּ (hasirú)
+- (you, f. sg.): הָסִירִי (hasíri)
+- (you, pl.): הָסִירוּ (hasíru)

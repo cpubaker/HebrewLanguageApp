@@ -18,26 +18,26 @@
 - you (m. sg.): הֵנַחְתָּ (henákhta)
 - you (f. sg.): הֵנַחְתְּ (henákht)
 - he: הֵנִיחַ (heníakh)
-- she: הֵנִיחָה (henikhá)
+- she: הֵנִיחָה (heníkha)
 - we: הֵנַחְנוּ (henákhnu)
 - you (m./mixed pl.): הֵנַחְתֶּם (henakhtém)
 - you (f. pl.): הֵנַחְתֶּן (henakhtén)
-- they: הֵנִיחוּ (henikhú)
+- they: הֵנִיחוּ (heníkhu)
 
 ## Future tense
 
 - I: אָנִיחַ (aníakh)
 - you (m. sg.): תָּנִיחַ (taníakh)
-- you (f. sg.): תָּנִיחִי (tanikhí)
+- you (f. sg.): תָּנִיחִי (taníkhi)
 - he: יָנִיחַ (yaníakh)
 - she: תָּנִיחַ (taníakh)
 - we: נָנִיחַ (naníakh)
-- you (m./mixed pl.): תָּנִיחוּ (tanikhú)
+- you (m./mixed pl.): תָּנִיחוּ (taníkhu)
 - you (f. pl.): תָּנַחְנָה (tanákhna)
-- they: יָנִיחוּ (yanikhú)
+- they: יָנִיחוּ (yaníkhu)
 
 ## Imperative
 
 - (you, m. sg.): הָנֵחַ (hanéakh)
-- (you, f. sg.): הָנִיחִי (hanikhí)
-- (you, pl.): הָנִיחוּ (hanikhú)
+- (you, f. sg.): הָנִיחִי (haníkhi)
+- (you, pl.): הָנִיחוּ (haníkhu)

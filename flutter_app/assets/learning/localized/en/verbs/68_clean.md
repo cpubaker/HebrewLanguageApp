@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): נִקִּיתִי (nikiti)
-- I (f.): נִקִּיתִי (nikiti)
-- you (m. sg.): נִקִּיתָ (nikita)
-- you (f. sg.): נִקִּית (nikit)
+- I (m.): נִקִּיתִי (nikíti)
+- I (f.): נִקִּיתִי (nikíti)
+- you (m. sg.): נִקִּיתָ (nikíta)
+- you (f. sg.): נִקִּית (nikít)
 - he: נִקָּה (niká)
 - she: נִקְּתָה (niktá)
-- we: נִקִּינוּ (nikinu)
+- we: נִקִּינוּ (nikínu)
 - you (m./mixed pl.): נִקִּיתֶם (nikitém)
 - you (f. pl.): נִקִּיתֶן (nikitén)
 - they: נִקּוּ (nikú)

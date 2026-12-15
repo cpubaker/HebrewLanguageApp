@@ -18,26 +18,26 @@
 - you (m. sg.): הִצְלַחְתָּ (hitslákhta)
 - you (f. sg.): הִצְלַחְתְּ (hitslákht)
 - he: הִצְלִיחַ (hitslíakh)
-- she: הִצְלִיחָה (hitslikhá)
+- she: הִצְלִיחָה (hitslíkha)
 - we: הִצְלַחְנוּ (hitslákhnu)
 - you (m./mixed pl.): הִצְלַחְתֶּם (hitslakhtém)
 - you (f. pl.): הִצְלַחְתֶּן (hitslakhtén)
-- they: הִצְלִיחוּ (hitslikhú)
+- they: הִצְלִיחוּ (hitslíkhu)
 
 ## Future tense
 
 - I: אַצְלִיחַ (atslíakh)
 - you (m. sg.): תַּצְלִיחַ (tatslíakh)
-- you (f. sg.): תַּצְלִיחִי (tatslikhí)
+- you (f. sg.): תַּצְלִיחִי (tatslíkhi)
 - he: יַצְלִיחַ (yatslíakh)
 - she: תַּצְלִיחַ (tatslíakh)
 - we: נַצְלִיחַ (natslíakh)
-- you (m./mixed pl.): תַּצְלִיחוּ (tatslikhú)
+- you (m./mixed pl.): תַּצְלִיחוּ (tatslíkhu)
 - you (f. pl.): תַּצְלַחְנָה (tatslákhna)
-- they: יַצְלִיחוּ (yatslikhú)
+- they: יַצְלִיחוּ (yatslíkhu)
 
 ## Imperative
 
 - (you, m. sg.): הַצְלֵחַ (hatsléakh)
-- (you, f. sg.): הַצְלִיחִי (hatslikhí)
-- (you, pl.): הַצְלִיחוּ (hatslikhú)
+- (you, f. sg.): הַצְלִיחִי (hatslíkhi)
+- (you, pl.): הַצְלִיחוּ (hatslíkhu)

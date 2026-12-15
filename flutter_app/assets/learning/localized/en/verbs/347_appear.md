@@ -8,7 +8,7 @@
 
 - masculine singular: מוֹפִיעַ (mofía)
 - feminine singular: מוֹפִיעָה (mofiá)
-- masculine plural: מוֹפִיעִים (mofiyim)
+- masculine plural: מוֹפִיעִים (mofiyím)
 - feminine plural: מוֹפִיעוֹת (mofiyót)
 
 ## Past tense
@@ -18,7 +18,7 @@
 - you (m. sg.): הוֹפַעְתָּ (hofáta)
 - you (f. sg.): הוֹפַעְתְּ (hofát)
 - he: הוֹפִיעַ (hofía)
-- she: הוֹפִיעָה (hofiá)
+- she: הוֹפִיעָה (hofía)
 - we: הוֹפַעְנוּ (hofánu)
 - you (m./mixed pl.): הוֹפַעְתֶּם (hofaatém)
 - you (f. pl.): הוֹפַעְתֶּן (hofaatén)
@@ -28,7 +28,7 @@
 
 - I: אוֹפִיעַ (ofía)
 - you (m. sg.): תּוֹפִיעַ (tofía)
-- you (f. sg.): תּוֹפִיעִי (tofiyi)
+- you (f. sg.): תּוֹפִיעִי (tofíyi)
 - he: יוֹפִיעַ (yofía)
 - she: תּוֹפִיעַ (tofía)
 - we: נוֹפִיעַ (nofía)

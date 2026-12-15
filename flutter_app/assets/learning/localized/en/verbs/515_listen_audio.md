@@ -18,26 +18,26 @@
 - you (m. sg.): הֶאֱזַנְתָּ (heezánta)
 - you (f. sg.): הֶאֱזַנְתְּ (heezánt)
 - he: הֶאֱזִין (heezín)
-- she: הֶאֱזִינָה (heeziná)
+- she: הֶאֱזִינָה (heezína)
 - we: הֶאֱזַנּוּ (heezánu)
 - you (m./mixed pl.): הֶאֱזַנְתֶּם (heezantém)
 - you (f. pl.): הֶאֱזַנְתֶּן (heezantén)
-- they: הֶאֱזִינוּ (heezinú)
+- they: הֶאֱזִינוּ (heezínu)
 
 ## Future tense
 
 - I: אַאֲזִין (aazín)
 - you (m. sg.): תַּאֲזִין (taazín)
-- you (f. sg.): תַּאֲזִינִי (taaziní)
+- you (f. sg.): תַּאֲזִינִי (taazíni)
 - he: יַאֲזִין (yaazín)
 - she: תַּאֲזִין (taazín)
 - we: נַאֲזִין (naazín)
-- you (m./mixed pl.): תַּאֲזִינוּ (taazinú)
+- you (m./mixed pl.): תַּאֲזִינוּ (taazínu)
 - you (f. pl.): תַּאֲזֵנָּה (taazéna)
-- they: יַאֲזִינוּ (yaazinú)
+- they: יַאֲזִינוּ (yaazínu)
 
 ## Imperative
 
 - (you, m. sg.): הַאֲזֵן (haazén)
-- (you, f. sg.): הַאֲזִינִי (haaziní)
-- (you, pl.): הַאֲזִינוּ (haazinú)
+- (you, f. sg.): הַאֲזִינִי (haazíni)
+- (you, pl.): הַאֲזִינוּ (haazínu)

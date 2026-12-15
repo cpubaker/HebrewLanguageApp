@@ -20,8 +20,8 @@
 - he: רָאָה (raá)
 - she: רָאֲתָה (raatá)
 - we: רָאִינוּ (raínu)
-- you (m./mixed pl.): רְאִיתֶם (reítem)
-- you (f. pl.): רְאִיתֶן (reíten)
+- you (m./mixed pl.): רְאִיתֶם (reitém)
+- you (f. pl.): רְאִיתֶן (reitén)
 - they: רָאוּ (raú)
 
 ## Future tense

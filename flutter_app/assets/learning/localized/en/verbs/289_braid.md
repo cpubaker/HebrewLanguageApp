@@ -7,7 +7,7 @@
 ## Present tense
 
 - masculine singular: קוֹלֵעַ (koléa)
-- feminine singular: קוֹלַעַת (kolaát)
+- feminine singular: קוֹלַעַת (koláat)
 - masculine plural: קוֹלְעִים (kol'ím)
 - feminine plural: קוֹלְעוֹת (kol'ót)
 

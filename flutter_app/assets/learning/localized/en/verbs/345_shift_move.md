@@ -18,26 +18,26 @@
 - you (m. sg.): הֵזַזְתָּ (hezázta)
 - you (f. sg.): הֵזַזְתְּ (hezázt)
 - he: הֵזִיז (hezíz)
-- she: הֵזִיזָה (hezizá)
+- she: הֵזִיזָה (hezíza)
 - we: הֵזַזְנוּ (hezáznu)
 - you (m./mixed pl.): הֵזַזְתֶּם (hezaztém)
 - you (f. pl.): הֵזַזְתֶּן (hezaztén)
-- they: הֵזִיזוּ (hezizú)
+- they: הֵזִיזוּ (hezízu)
 
 ## Future tense
 
 - I: אָזִיז (azíz)
 - you (m. sg.): תָּזִיז (tazíz)
-- you (f. sg.): תָּזִיזִי (tazizí)
+- you (f. sg.): תָּזִיזִי (tazízi)
 - he: יָזִיז (yazíz)
 - she: תָּזִיז (tazíz)
 - we: נָזִיז (nazíz)
-- you (m./mixed pl.): תָּזִיזוּ (tazizú)
+- you (m./mixed pl.): תָּזִיזוּ (tazízu)
 - you (f. pl.): תָּזֵזְנָה (tazézna)
-- they: יָזִיזוּ (yazizú)
+- they: יָזִיזוּ (yazízu)
 
 ## Imperative
 
 - (you, m. sg.): הָזֵז (hazéz)
-- (you, f. sg.): הָזִיזִי (hazizí)
-- (you, pl.): הָזִיזוּ (hazizú)
+- (you, f. sg.): הָזִיזִי (hazízi)
+- (you, pl.): הָזִיזוּ (hazízu)

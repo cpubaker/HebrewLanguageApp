@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): נְשֹׁם (neshóm)
-- (you, f. sg.): נִשְׁמִי (nishmi)
+- (you, f. sg.): נִשְׁמִי (nishmí)
 - (you, pl.): נִשְׁמוּ (nishmú)

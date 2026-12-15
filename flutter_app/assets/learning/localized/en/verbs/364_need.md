@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): הִזְדַּקַּקְתִּי (hizdakakti)
-- I (f.): הִזְדַּקַּקְתִּי (hizdakakti)
-- you (m. sg.): הִזְדַּקַּקְתָּ (hizdakakta)
-- you (f. sg.): הִזְדַּקַּקְתְּ (hizdakakt)
+- I (m.): הִזְדַּקַּקְתִּי (hizdakákti)
+- I (f.): הִזְדַּקַּקְתִּי (hizdakákti)
+- you (m. sg.): הִזְדַּקַּקְתָּ (hizdakákta)
+- you (f. sg.): הִזְדַּקַּקְתְּ (hizdakákt)
 - he: הִזְדַּקֵּק (hizdakék)
 - she: הִזְדַּקְּקָה (hizdakeká)
-- we: הִזְדַּקַּקְנוּ (hizdakaknu)
+- we: הִזְדַּקַּקְנוּ (hizdakáknu)
 - you (m./mixed pl.): הִזְדַּקַּקְתֶּם (hizdakaktém)
 - you (f. pl.): הִזְדַּקַּקְתֶּן (hizdakaktén)
 - they: הִזְדַּקְּקוּ (hizdakekú)

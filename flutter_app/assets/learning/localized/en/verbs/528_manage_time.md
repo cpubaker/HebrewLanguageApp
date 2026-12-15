@@ -18,26 +18,26 @@
 - you (m. sg.): הִסְפַּקְתָּ (hispákta)
 - you (f. sg.): הִסְפַּקְתְּ (hispákt)
 - he: הִסְפִּיק (hispík)
-- she: הִסְפִּיקָה (hispiká)
+- she: הִסְפִּיקָה (hispíka)
 - we: הִסְפַּקְנוּ (hispáknu)
 - you (m./mixed pl.): הִסְפַּקְתֶּם (hispaktém)
 - you (f. pl.): הִסְפַּקְתֶּן (hispaktén)
-- they: הִסְפִּיקוּ (hispikú)
+- they: הִסְפִּיקוּ (hispíku)
 
 ## Future tense
 
 - I: אַסְפִּיק (aspík)
 - you (m. sg.): תַּסְפִּיק (taspík)
-- you (f. sg.): תַּסְפִּיקִי (taspikí)
+- you (f. sg.): תַּסְפִּיקִי (taspíki)
 - he: יַסְפִּיק (yaspík)
 - she: תַּסְפִּיק (taspík)
 - we: נַסְפִּיק (naspík)
-- you (m./mixed pl.): תַּסְפִּיקוּ (taspikú)
+- you (m./mixed pl.): תַּסְפִּיקוּ (taspíku)
 - you (f. pl.): תַּסְפֵּקְנָה (taspékna)
-- they: יַסְפִּיקוּ (yaspikú)
+- they: יַסְפִּיקוּ (yaspíku)
 
 ## Imperative
 
 - (you, m. sg.): הַסְפֵּק (haspék)
-- (you, f. sg.): הַסְפִּיקִי (haspikí)
-- (you, pl.): הַסְפִּיקוּ (haspikú)
+- (you, f. sg.): הַסְפִּיקִי (haspíki)
+- (you, pl.): הַסְפִּיקוּ (haspíku)

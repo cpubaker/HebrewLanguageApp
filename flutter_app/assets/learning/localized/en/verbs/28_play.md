@@ -20,8 +20,8 @@
 - he: שִׂחֵק (sikhék)
 - she: שִׂחֲקָה (sikhaká)
 - we: שִׂחַקְנוּ (sikháknu)
-- you (m./mixed pl.): שִׂחַקְתֶּם (sikháktem)
-- you (f. pl.): שִׂחַקְתֶּן (sikhákten)
+- you (m./mixed pl.): שִׂחַקְתֶּם (sikhaktém)
+- you (f. pl.): שִׂחַקְתֶּן (sikhaktén)
 - they: שִׂחֲקוּ (sikhakú)
 
 ## Future tense

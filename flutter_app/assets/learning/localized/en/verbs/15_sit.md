@@ -20,8 +20,8 @@
 - he: יָשַׁב (yasháv)
 - she: יָשְׁבָה (yashvá)
 - we: יָשַׁבְנוּ (yashávnu)
-- you (m./mixed pl.): יְשַׁבְתֶּם (yashávtem)
-- you (f. pl.): יְשַׁבְתֶּן (yashávten)
+- you (m./mixed pl.): יְשַׁבְתֶּם (yashavtém)
+- you (f. pl.): יְשַׁבְתֶּן (yashavtén)
 - they: יָשְׁבוּ (yashvú)
 
 ## Future tense

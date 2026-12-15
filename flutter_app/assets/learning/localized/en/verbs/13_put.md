@@ -18,11 +18,11 @@
 - you (m. sg.): שַׂמְתָּ (sámta)
 - you (f. sg.): שַׂמְתְּ (sámt)
 - he: שָׂם (sam)
-- she: שָׂמָה (samá)
+- she: שָׂמָה (sáma)
 - we: שַׂמְנוּ (sámnu)
-- you (m./mixed pl.): שַׂמְתֶּם (sámtem)
-- you (f. pl.): שַׂמְתֶּן (sámten)
-- they: שָׂמוּ (samú)
+- you (m./mixed pl.): שַׂמְתֶּם (samtém)
+- you (f. pl.): שַׂמְתֶּן (samtén)
+- they: שָׂמוּ (sámu)
 
 ## Future tense
 

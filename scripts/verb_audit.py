@@ -4,7 +4,8 @@ Subcommands:
   templates         classify lessons by template (full/compact/other/empty)
   duplicates        find duplicate titles and infinitives
   transliterations  find UTF-8 BOM and suspicious apostrophe usage
-  all               run all three audits in sequence
+  stress            find missing or misplaced stress marks
+  all               run all audits in sequence
 
 Each subcommand supports --strict to return a non-zero exit code on findings.
 """
@@ -233,6 +234,109 @@ def run_transliterations(args: argparse.Namespace) -> int:
     return 0
 
 
+# ---------- stress ----------
+
+
+STRESS_MARK = "\u0301"
+# Latin letters appear in Cyrillic transliterations as stressed vowels.
+TRANSLIT_VOWELS = set("аеиіоуєїюяaeiouy")
+FORM_LINE_RE = re.compile(
+    r"^- (?:.*?: )?([\u0590-\u05ff][^()]*?) \(([^()]+)\)\s*$"
+)
+HEBREW_LETTER_RE = re.compile(r"[\u05d0-\u05ea][\u0591-\u05c7]*")
+PAST, FUTURE, IMPERATIVE = 2, 3, 4
+HE_PAST = 4
+# Forms with a vowel suffix, as (section index, form index) in canonical order.
+VOWEL_SUFFIX_FORMS = {
+    (PAST, 5), (PAST, 9),
+    (FUTURE, 2), (FUTURE, 6), (FUTURE, 8),
+    (IMPERATIVE, 1), (IMPERATIVE, 2),
+}
+
+# Normative stress in the past plural "you" forms falls on -tem/-ten.
+PAST_YOU_PLURAL_FORMS = {(PAST, 7), (PAST, 8)}
+
+
+def _stressed_positions(translit: str) -> tuple[list[int], int]:
+    """Return stressed vowel positions counted from the end, and vowel count."""
+    vowels: list[bool] = []
+    on_vowel = False
+    for char in unicodedata.normalize("NFD", translit.lower()):
+        if char == STRESS_MARK and on_vowel:
+            vowels[-1] = True
+        elif not unicodedata.combining(char):
+            on_vowel = char in TRANSLIT_VOWELS
+            if on_vowel:
+                vowels.append(False)
+    positions = [i for i, hit in enumerate(reversed(vowels)) if hit]
+    return positions, len(vowels)
+
+
+def _has_long_vowel_stem(hebrew: str, he_past: str) -> bool:
+    """True for hif'il and hollow stems, which keep stress off the suffix."""
+    he_letters = HEBREW_LETTER_RE.findall(unicodedata.normalize("NFD", he_past))
+    if he_letters and he_letters[-1] == "ה":
+        return False  # final-he verbs drop the stem ending: תִּירִי, הוֹדוּ
+    if len(he_letters) == 2:
+        return True
+    letters = HEBREW_LETTER_RE.findall(unicodedata.normalize("NFD", hebrew))
+    if len(letters) < 4:
+        return False
+    before, vowel_letter = letters[-4], letters[-3]
+    return vowel_letter == "י" and "\u05b4" in before
+
+
+def audit_stress(verbs_dir: Path = VERBS_DIR) -> dict[str, list[str]]:
+    unmarked: list[str] = []
+    on_suffix: list[str] = []
+    off_you_plural: list[str] = []
+
+    for path in iter_verb_files(verbs_dir):
+        sections: list[list[tuple[str, str]]] = []
+        for line in path.read_text(encoding="utf-8-sig").splitlines():
+            if line.startswith("## "):
+                sections.append([])
+            elif sections and (match := FORM_LINE_RE.match(line)):
+                sections[-1].append((match[1], match[2]))
+
+        he_past = ""
+        if len(sections) > PAST and len(sections[PAST]) > HE_PAST:
+            he_past = sections[PAST][HE_PAST][0]
+        for section_index, section in enumerate(sections):
+            for form_index, (hebrew, translit) in enumerate(section):
+                positions, vowel_count = _stressed_positions(translit)
+                label = f"{path.name}: {hebrew} ({translit})"
+                if vowel_count > 1 and len(positions) != 1:
+                    unmarked.append(label)
+                elif (
+                    (section_index, form_index) in VOWEL_SUFFIX_FORMS
+                    and positions == [0]
+                    and _has_long_vowel_stem(hebrew, he_past)
+                ):
+                    on_suffix.append(label)
+                elif (
+                    section_index,
+                    form_index,
+                ) in PAST_YOU_PLURAL_FORMS and positions != [0]:
+                    off_you_plural.append(label)
+
+    return {
+        "missing_or_multiple": unmarked,
+        "stress_on_suffix": on_suffix,
+        "you_plural_not_final": off_you_plural,
+    }
+
+
+def run_stress(args: argparse.Namespace) -> int:
+    result = audit_stress(VERBS_DIR)
+    for label, cases in result.items():
+        print(f"- {label}: {len(cases)}")
+        if args.show_files:
+            for case in cases:
+                print(f"  - {case}")
+    return 1 if args.strict and any(result.values()) else 0
+
+
 # ---------- all ----------
 
 
@@ -248,6 +352,9 @@ def run_all(args: argparse.Namespace) -> int:
     print()
     print("=== Transliterations ===")
     exit_codes.append(run_transliterations(inner))
+    print()
+    print("=== Stress ===")
+    exit_codes.append(run_stress(inner))
 
     return max(exit_codes) if args.strict else 0
 
@@ -286,8 +393,15 @@ def build_parser() -> argparse.ArgumentParser:
     translits_parser.add_argument("--show-files", action="store_true")
     translits_parser.set_defaults(func=run_transliterations)
 
+    stress_parser = subparsers.add_parser(
+        "stress", help="Find missing or misplaced stress marks."
+    )
+    stress_parser.add_argument("--strict", action="store_true")
+    stress_parser.add_argument("--show-files", action="store_true")
+    stress_parser.set_defaults(func=run_stress)
+
     all_parser = subparsers.add_parser(
-        "all", help="Run templates, duplicates, and transliterations in sequence."
+        "all", help="Run every audit in sequence."
     )
     all_parser.add_argument("--strict", action="store_true")
     all_parser.add_argument("--show-files", action="store_true")

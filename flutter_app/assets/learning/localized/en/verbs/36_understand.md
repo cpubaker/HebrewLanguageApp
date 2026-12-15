@@ -18,7 +18,7 @@
 - you (m. sg.): הֵבַנְתָּ (hevánta)
 - you (f. sg.): הֵבַנְתְּ (hevánt)
 - he: הֵבִין (hevín)
-- she: הֵבִינָה (heviná)
+- she: הֵבִינָה (hevína)
 - we: הֵבַנּוּ (hevánu)
 - you (m./mixed pl.): הֲבַנְתֶּם (hevantém)
 - you (f. pl.): הֲבַנְתֶּן (hevantén)

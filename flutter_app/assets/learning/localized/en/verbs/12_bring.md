@@ -18,10 +18,10 @@
 - you (m. sg.): הֵבֵאתָ (hevéta)
 - you (f. sg.): הֵבֵאת (hevét)
 - he: הֵבִיא (heví)
-- she: הֵבִיאָה (heviá)
+- she: הֵבִיאָה (hevía)
 - we: הֵבֵאנוּ (hevénu)
-- you (m./mixed pl.): הֲבֵאתֶם (hevétem)
-- you (f. pl.): הֲבֵאתֶן (hevéten)
+- you (m./mixed pl.): הֲבֵאתֶם (hevetém)
+- you (f. pl.): הֲבֵאתֶן (hevetén)
 - they: הֵבִיאוּ (hevíu)
 
 ## Future tense

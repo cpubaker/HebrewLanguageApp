@@ -18,26 +18,26 @@
 - you (m. sg.): הִרְגַּשְׁתָּ (hirgáshta)
 - you (f. sg.): הִרְגַּשְׁתְּ (hirgásht)
 - he: הִרְגִּישׁ (hirgísh)
-- she: הִרְגִּישָׁה (hirgishá)
+- she: הִרְגִּישָׁה (hirgísha)
 - we: הִרְגַּשְׁנוּ (hirgáshnu)
 - you (m./mixed pl.): הִרְגַּשְׁתֶּם (hirgashtém)
 - you (f. pl.): הִרְגַּשְׁתֶּן (hirgashtén)
-- they: הִרְגִּישׁוּ (hirgishú)
+- they: הִרְגִּישׁוּ (hirgíshu)
 
 ## Future tense
 
 - I: אַרְגִּישׁ (argísh)
 - you (m. sg.): תַּרְגִּישׁ (targísh)
-- you (f. sg.): תַּרְגִּישִׁי (targishí)
+- you (f. sg.): תַּרְגִּישִׁי (targíshi)
 - he: יַרְגִּישׁ (yargísh)
 - she: תַּרְגִּישׁ (targísh)
 - we: נַרְגִּישׁ (nargísh)
-- you (m./mixed pl.): תַּרְגִּישׁוּ (targishú)
+- you (m./mixed pl.): תַּרְגִּישׁוּ (targíshu)
 - you (f. pl.): תַּרְגֵּשְׁנָה (targéshna)
-- they: יַרְגִּישׁוּ (yargishú)
+- they: יַרְגִּישׁוּ (yargíshu)
 
 ## Imperative
 
 - (you, m. sg.): הַרְגֵּשׁ (hargésh)
-- (you, f. sg.): הַרְגִּישִׁי (hargishí)
-- (you, pl.): הַרְגִּישׁוּ (hargishú)
+- (you, f. sg.): הַרְגִּישִׁי (hargíshi)
+- (you, pl.): הַרְגִּישׁוּ (hargíshu)

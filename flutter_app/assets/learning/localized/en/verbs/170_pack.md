@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): אָרַזְתִּי (arazti)
-- I (f.): אָרַזְתִּי (arazti)
-- you (m. sg.): אָרַזְתָּ (arazta)
-- you (f. sg.): אָרַזְתְּ (arazt)
-- he: אָרַז (araz)
+- I (m.): אָרַזְתִּי (arázti)
+- I (f.): אָרַזְתִּי (arázti)
+- you (m. sg.): אָרַזְתָּ (arázta)
+- you (f. sg.): אָרַזְתְּ (arázt)
+- he: אָרַז (aráz)
 - she: אָרְזָה (arzá)
-- we: אָרַזְנוּ (araznu)
+- we: אָרַזְנוּ (aráznu)
 - you (m./mixed pl.): אֲרַזְתֶּם (araztém)
 - you (f. pl.): אֲרַזְתֶּן (araztén)
 - they: אָרְזוּ (arzú)

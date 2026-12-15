@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): בָּזַקְתִּי (bazakti)
-- I (f.): בָּזַקְתִּי (bazakti)
-- you (m. sg.): בָּזַקְתָּ (bazakta)
-- you (f. sg.): בָּזַקְתְּ (bazakt)
+- I (m.): בָּזַקְתִּי (bazákti)
+- I (f.): בָּזַקְתִּי (bazákti)
+- you (m. sg.): בָּזַקְתָּ (bazákta)
+- you (f. sg.): בָּזַקְתְּ (bazákt)
 - he: בָּזַק (bazák)
 - she: בָּזְקָה (bazká)
-- we: בָּזַקְנוּ (bazaknu)
+- we: בָּזַקְנוּ (bazáknu)
 - you (m./mixed pl.): בְּזַקְתֶּם (bzaktém)
 - you (f. pl.): בְּזַקְתֶּן (bzaktén)
 - they: בָּזְקוּ (bazkú)

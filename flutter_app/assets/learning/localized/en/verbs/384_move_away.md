@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): הִתְרַחַקְתִּי (hitrakhakti)
-- I (f.): הִתְרַחַקְתִּי (hitrakhakti)
-- you (m. sg.): הִתְרַחַקְתָּ (hitrakhakta)
-- you (f. sg.): הִתְרַחַקְתְּ (hitrakhakt)
+- I (m.): הִתְרַחַקְתִּי (hitrakhákti)
+- I (f.): הִתְרַחַקְתִּי (hitrakhákti)
+- you (m. sg.): הִתְרַחַקְתָּ (hitrakhákta)
+- you (f. sg.): הִתְרַחַקְתְּ (hitrakhákt)
 - he: הִתְרַחֵק (hitrakhék)
 - she: הִתְרַחֲקָה (hitrakhaká)
-- we: הִתְרַחַקְנוּ (hitrakhaknu)
+- we: הִתְרַחַקְנוּ (hitrakháknu)
 - you (m./mixed pl.): הִתְרַחַקְתֶּם (hitrakhaktém)
 - you (f. pl.): הִתְרַחַקְתֶּן (hitrakhaktén)
 - they: הִתְרַחֲקוּ (hitrakhakú)

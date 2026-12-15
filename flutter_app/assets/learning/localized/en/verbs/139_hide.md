@@ -18,26 +18,26 @@
 - you (m. sg.): הִסְתַּרְתָּ (histárta)
 - you (f. sg.): הִסְתַּרְתְּ (histárt)
 - he: הִסְתִּיר (histír)
-- she: הִסְתִּירָה (histirá)
+- she: הִסְתִּירָה (histíra)
 - we: הִסְתַּרְנוּ (histárnu)
 - you (m./mixed pl.): הִסְתַּרְתֶּם (histartém)
 - you (f. pl.): הִסְתַּרְתֶּן (histartén)
-- they: הִסְתִּירוּ (histirú)
+- they: הִסְתִּירוּ (histíru)
 
 ## Future tense
 
 - I: אַסְתִּיר (astír)
 - you (m. sg.): תַּסְתִּיר (tastír)
-- you (f. sg.): תַּסְתִּירִי (tastirí)
+- you (f. sg.): תַּסְתִּירִי (tastíri)
 - he: יַסְתִּיר (yastír)
 - she: תַּסְתִּיר (tastír)
 - we: נַסְתִּיר (nastír)
-- you (m./mixed pl.): תַּסְתִּירוּ (tastirú)
+- you (m./mixed pl.): תַּסְתִּירוּ (tastíru)
 - you (f. pl.): תַּסְתֵּרְנָה (tastérna)
-- they: יַסְתִּירוּ (yastirú)
+- they: יַסְתִּירוּ (yastíru)
 
 ## Imperative
 
 - (you, m. sg.): הַסְתֵּר (hastér)
-- (you, f. sg.): הַסְתִּירִי (hastirí)
-- (you, pl.): הַסְתִּירוּ (hastirú)
+- (you, f. sg.): הַסְתִּירִי (hastíri)
+- (you, pl.): הַסְתִּירוּ (hastíru)

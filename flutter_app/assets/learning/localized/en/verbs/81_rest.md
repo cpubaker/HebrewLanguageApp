@@ -18,11 +18,11 @@
 - you (m. sg.): נַחְתָּ (nákhta)
 - you (f. sg.): נַחְתְּ (nákht)
 - he: נָח (nakh)
-- she: נָחָה (nakhá)
+- she: נָחָה (nákha)
 - we: נַחְנוּ (nákhnu)
 - you (m./mixed pl.): נַחְתֶּם (nakhtém)
 - you (f. pl.): נַחְתֶּן (nakhtén)
-- they: נָחוּ (nakhú)
+- they: נָחוּ (nákhu)
 
 ## Future tense
 

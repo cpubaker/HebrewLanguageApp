@@ -18,11 +18,11 @@
 - you (m. sg.): הִתְחַלְתָּ (hitkhálta)
 - you (f. sg.): הִתְחַלְתְּ (hitkhált)
 - he: הִתְחִיל (hitkhíl)
-- she: הִתְחִילָה (hitkhilá)
+- she: הִתְחִילָה (hitkhíla)
 - we: הִתְחַלְנוּ (hitkhálnu)
 - you (m./mixed pl.): הִתְחַלְתֶּם (hitkhaltém)
 - you (f. pl.): הִתְחַלְתֶּן (hitkhaltén)
-- they: הִתְחִילוּ (hitkhilú)
+- they: הִתְחִילוּ (hitkhílu)
 
 ## Future tense
 
@@ -32,12 +32,12 @@
 - he: יַתְחִיל (yatkhíl)
 - she: תַּתְחִיל (tatkhíl)
 - we: נַתְחִיל (natkhíl)
-- you (m./mixed pl.): תַּתְחִילוּ (tatkhilú)
+- you (m./mixed pl.): תַּתְחִילוּ (tatkhílu)
 - you (f. pl.): תַּתְחֵלְנָה (tatkhélna)
-- they: יַתְחִילוּ (yatkhilú)
+- they: יַתְחִילוּ (yatkhílu)
 
 ## Imperative
 
 - (you, m. sg.): הַתְחֵל (hatkhél)
 - (you, f. sg.): הַתְחִילִי (hatkhíli)
-- (you, pl.): הַתְחִילוּ (hatkhilú)
+- (you, pl.): הַתְחִילוּ (hatkhílu)

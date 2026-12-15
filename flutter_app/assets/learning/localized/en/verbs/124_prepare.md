@@ -18,26 +18,26 @@
 - you (m. sg.): הֵכַנְתָּ (hekhánta)
 - you (f. sg.): הֵכַנְתְּ (hekhánt)
 - he: הֵכִין (hekhín)
-- she: הֵכִינָה (hekhiná)
+- she: הֵכִינָה (hekhína)
 - we: הֵכַנּוּ (hekhánu)
 - you (m./mixed pl.): הֵכַנְתֶּם (hekhantém)
 - you (f. pl.): הֵכַנְתֶּן (hekhantén)
-- they: הֵכִינוּ (hekhinú)
+- they: הֵכִינוּ (hekhínu)
 
 ## Future tense
 
 - I: אָכִין (akhín)
 - you (m. sg.): תָּכִין (takhín)
-- you (f. sg.): תָּכִינִי (takhiní)
+- you (f. sg.): תָּכִינִי (takhíni)
 - he: יָכִין (yakhín)
 - she: תָּכִין (takhín)
 - we: נָכִין (nakhín)
-- you (m./mixed pl.): תָּכִינוּ (takhinú)
+- you (m./mixed pl.): תָּכִינוּ (takhínu)
 - you (f. pl.): תָּכֵנָּה (takhéna)
-- they: יָכִינוּ (yakhinú)
+- they: יָכִינוּ (yakhínu)
 
 ## Imperative
 
 - (you, m. sg.): הָכֵן (hakhén)
-- (you, f. sg.): הָכִינִי (hakhiní)
-- (you, pl.): הָכִינוּ (hakhinú)
+- (you, f. sg.): הָכִינִי (hakhíni)
+- (you, pl.): הָכִינוּ (hakhínu)

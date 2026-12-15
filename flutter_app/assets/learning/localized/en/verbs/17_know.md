@@ -20,8 +20,8 @@
 - he: יָדַע (yadá)
 - she: יָדְעָה (yad'á)
 - we: יָדַעְנוּ (yadánu)
-- you (m./mixed pl.): יְדַעְתֶּם (yadátem)
-- you (f. pl.): יְדַעְתֶּן (yadáten)
+- you (m./mixed pl.): יְדַעְתֶּם (yadatém)
+- you (f. pl.): יְדַעְתֶּן (yadatén)
 - they: יָדְעוּ (yad'ú)
 
 ## Future tense

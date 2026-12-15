@@ -17,7 +17,7 @@
 - I (f.): יָרַדְתִּי (yaradéti)
 - you (m. sg.): יָרַדְתָּ (yaradéta)
 - you (f. sg.): יָרַדְתְּ (yaradét)
-- he: יָרַד (yarad)
+- he: יָרַד (yarád)
 - she: יָרְדָה (yardá)
 - we: יָרַדְנוּ (yaradénu)
 - you (m./mixed pl.): יְרַדְתֶּם (yeradetém)
@@ -28,7 +28,7 @@
 
 - I: אֵרֵד (eréd)
 - you (m. sg.): תֵּרֵד (teréd)
-- you (f. sg.): תֵּרְדִי (terdi)
+- you (f. sg.): תֵּרְדִי (terdí)
 - he: יֵרֵד (yeréd)
 - she: תֵּרֵד (teréd)
 - we: נֵרֵד (neréd)

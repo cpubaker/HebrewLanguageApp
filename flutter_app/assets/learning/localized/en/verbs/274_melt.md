@@ -18,26 +18,26 @@
 - you (m. sg.): הֵמַסְתָּ (hemásta)
 - you (f. sg.): הֵמַסְתְּ (hemást)
 - he: הֵמִיס (hemís)
-- she: הֵמִיסָה (hemisá)
+- she: הֵמִיסָה (hemísa)
 - we: הֵמַסְנוּ (hemásnu)
 - you (m./mixed pl.): הֵמַסְתֶּם (hemastém)
 - you (f. pl.): הֵמַסְתֶּן (hemastén)
-- they: הֵמִיסוּ (hemisú)
+- they: הֵמִיסוּ (hemísu)
 
 ## Future tense
 
 - I: אָמִיס (amís)
 - you (m. sg.): תָּמִיס (tamís)
-- you (f. sg.): תָּמִיסִי (tamisí)
+- you (f. sg.): תָּמִיסִי (tamísi)
 - he: יָמִיס (yamís)
 - she: תָּמִיס (tamís)
 - we: נָמִיס (namís)
-- you (m./mixed pl.): תָּמִיסוּ (tamisú)
+- you (m./mixed pl.): תָּמִיסוּ (tamísu)
 - you (f. pl.): תְּמִיסֶינָה (temiséyna)
-- they: יָמִיסוּ (yamisú)
+- they: יָמִיסוּ (yamísu)
 
 ## Imperative
 
 - (you, m. sg.): הָמֵס (hamés)
-- (you, f. sg.): הָמִיסִי (hamisí)
-- (you, pl.): הָמִיסוּ (hamisú)
+- (you, f. sg.): הָמִיסִי (hamísi)
+- (you, pl.): הָמִיסוּ (hamísu)

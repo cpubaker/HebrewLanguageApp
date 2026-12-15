@@ -20,8 +20,8 @@
 - he: הָלַךְ (halákh)
 - she: הָלְכָה (halkhá)
 - we: הָלַכְנוּ (halákhnu)
-- you (m./mixed pl.): הֲלַכְתֶּם (halákhtem)
-- you (f. pl.): הֲלַכְתֶּן (halákhten)
+- you (m./mixed pl.): הֲלַכְתֶּם (halakhtém)
+- you (f. pl.): הֲלַכְתֶּן (halakhtén)
 - they: הָלְכוּ (halkhú)
 
 ## Future tense

@@ -18,26 +18,26 @@
 - you (m. sg.): הִשְׂכַּרְתָּ (hiskárta)
 - you (f. sg.): הִשְׂכַּרְתְּ (hiskárt)
 - he: הִשְׂכִּיר (hiskír)
-- she: הִשְׂכִּירָה (hiskirá)
+- she: הִשְׂכִּירָה (hiskíra)
 - we: הִשְׂכַּרְנוּ (hiskárnu)
 - you (m./mixed pl.): הִשְׂכַּרְתֶּם (hiskartém)
 - you (f. pl.): הִשְׂכַּרְתֶּן (hiskartén)
-- they: הִשְׂכִּירוּ (hiskirú)
+- they: הִשְׂכִּירוּ (hiskíru)
 
 ## Future tense
 
 - I: אַשְׂכִּיר (askír)
 - you (m. sg.): תַּשְׂכִּיר (taskír)
-- you (f. sg.): תַּשְׂכִּירִי (taskirí)
+- you (f. sg.): תַּשְׂכִּירִי (taskíri)
 - he: יַשְׂכִּיר (yaskír)
 - she: תַּשְׂכִּיר (taskír)
 - we: נַשְׂכִּיר (naskír)
-- you (m./mixed pl.): תַּשְׂכִּירוּ (taskirú)
+- you (m./mixed pl.): תַּשְׂכִּירוּ (taskíru)
 - you (f. pl.): תַּשְׂכֵּרְנָה (taskérna)
-- they: יַשְׂכִּירוּ (yaskirú)
+- they: יַשְׂכִּירוּ (yaskíru)
 
 ## Imperative
 
 - (you, m. sg.): הַשְׂכֵּר (haskér)
-- (you, f. sg.): הַשְׂכִּירִי (haskirí)
-- (you, pl.): הַשְׂכִּירוּ (haskirú)
+- (you, f. sg.): הַשְׂכִּירִי (haskíri)
+- (you, pl.): הַשְׂכִּירוּ (haskíru)

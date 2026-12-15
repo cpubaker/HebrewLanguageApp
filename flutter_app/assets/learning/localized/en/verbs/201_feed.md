@@ -18,26 +18,26 @@
 - you (m. sg.): הֶאֱכַלְתָּ (heekhálta)
 - you (f. sg.): הֶאֱכַלְתְּ (heekhált)
 - he: הֶאֱכִיל (heekhíl)
-- she: הֶאֱכִילָה (heekhilá)
+- she: הֶאֱכִילָה (heekhíla)
 - we: הֶאֱכַלְנוּ (heekhálnu)
 - you (m./mixed pl.): הֶאֱכַלְתֶּם (heekhaltém)
 - you (f. pl.): הֶאֱכַלְתֶּן (heekhaltén)
-- they: הֶאֱכִילוּ (heekhilú)
+- they: הֶאֱכִילוּ (heekhílu)
 
 ## Future tense
 
 - I: אַאֲכִיל (aakhíl)
 - you (m. sg.): תַּאֲכִיל (taakhíl)
-- you (f. sg.): תַּאֲכִילִי (taakhilí)
+- you (f. sg.): תַּאֲכִילִי (taakhíli)
 - he: יַאֲכִיל (yaakhíl)
 - she: תַּאֲכִיל (taakhíl)
 - we: נַאֲכִיל (naakhíl)
-- you (m./mixed pl.): תַּאֲכִילוּ (taakhilú)
+- you (m./mixed pl.): תַּאֲכִילוּ (taakhílu)
 - you (f. pl.): תַּאֲכֵלְנָה (taakhélna)
-- they: יַאֲכִילוּ (yaakhilú)
+- they: יַאֲכִילוּ (yaakhílu)
 
 ## Imperative
 
 - (you, m. sg.): הַאֲכֵל (haakhél)
-- (you, f. sg.): הַאֲכִילִי (haakhilí)
-- (you, pl.): הַאֲכִילוּ (haakhilú)
+- (you, f. sg.): הַאֲכִילִי (haakhíli)
+- (you, pl.): הַאֲכִילוּ (haakhílu)

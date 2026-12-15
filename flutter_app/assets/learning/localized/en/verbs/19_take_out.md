@@ -18,10 +18,10 @@
 - you (m. sg.): הוֹצֵאתָ (hotséta)
 - you (f. sg.): הוֹצֵאת (hotsét)
 - he: הוֹצִיא (hotsí)
-- she: הוֹצִיאָה (hotsiá)
+- she: הוֹצִיאָה (hotsía)
 - we: הוֹצֵאנוּ (hotsénu)
-- you (m./mixed pl.): הוֹצֵאתֶם (hotsétem)
-- you (f. pl.): הוֹצֵאתֶן (hotséten)
+- you (m./mixed pl.): הוֹצֵאתֶם (hotsetém)
+- you (f. pl.): הוֹצֵאתֶן (hotsetén)
 - they: הוֹצִיאוּ (hotsíu)
 
 ## Future tense

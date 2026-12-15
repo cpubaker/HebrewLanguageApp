@@ -18,7 +18,7 @@
 - you (m. sg.): בָּלַעְתָּ (baláta)
 - you (f. sg.): בָּלַעְתְּ (balát)
 - he: בָּלַע (balá)
-- she: בָּלְעָה (bal'a)
+- she: בָּלְעָה (bal'á)
 - we: בָּלַעְנוּ (balánu)
 - you (m./mixed pl.): בְּלַעְתֶּם (blaatém)
 - you (f. pl.): בְּלַעְתֶּן (blaatén)

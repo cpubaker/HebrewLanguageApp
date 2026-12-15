@@ -7,7 +7,7 @@
 ## Present tense
 
 - masculine singular: קוֹרֵעַ (koréa)
-- feminine singular: קוֹרַעַת (koraát)
+- feminine singular: קוֹרַעַת (koráat)
 - masculine plural: קוֹרְעִים (kor'ím)
 - feminine plural: קוֹרְעוֹת (kor'ót)
 

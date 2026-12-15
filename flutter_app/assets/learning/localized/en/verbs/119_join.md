@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): הִצְטָרַפְתִּי (hitstarafti)
-- I (f.): הִצְטָרַפְתִּי (hitstarafti)
-- you (m. sg.): הִצְטָרַפְתָּ (hitstarafta)
-- you (f. sg.): הִצְטָרַפְתְּ (hitstaraft)
+- I (m.): הִצְטָרַפְתִּי (hitstaráfti)
+- I (f.): הִצְטָרַפְתִּי (hitstaráfti)
+- you (m. sg.): הִצְטָרַפְתָּ (hitstaráfta)
+- you (f. sg.): הִצְטָרַפְתְּ (hitstaráft)
 - he: הִצְטָרֵף (hitstaréf)
 - she: הִצְטָרְפָה (hitstarfá)
-- we: הִצְטָרַפְנוּ (hitstarafnu)
+- we: הִצְטָרַפְנוּ (hitstaráfnu)
 - you (m./mixed pl.): הִצְטָרַפְתֶּם (hitstaraftém)
 - you (f. pl.): הִצְטָרַפְתֶּן (hitstaraftén)
 - they: הִצְטָרְפוּ (hitstarfú)

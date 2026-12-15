@@ -18,26 +18,26 @@
 - you (m. sg.): הִזְהַרְתָּ (hizhárta)
 - you (f. sg.): הִזְהַרְתְּ (hizhárt)
 - he: הִזְהִיר (hizhír)
-- she: הִזְהִירָה (hizhirá)
+- she: הִזְהִירָה (hizhíra)
 - we: הִזְהַרְנוּ (hizhárnu)
 - you (m./mixed pl.): הִזְהַרְתֶּם (hizhartém)
 - you (f. pl.): הִזְהַרְתֶּן (hizhartén)
-- they: הִזְהִירוּ (hizhirú)
+- they: הִזְהִירוּ (hizhíru)
 
 ## Future tense
 
 - I: אַזְהִיר (azhír)
 - you (m. sg.): תַּזְהִיר (tazhír)
-- you (f. sg.): תַּזְהִירִי (tazhirí)
+- you (f. sg.): תַּזְהִירִי (tazhíri)
 - he: יַזְהִיר (yazhír)
 - she: תַּזְהִיר (tazhír)
 - we: נַזְהִיר (nazhír)
-- you (m./mixed pl.): תַּזְהִירוּ (tazhirú)
+- you (m./mixed pl.): תַּזְהִירוּ (tazhíru)
 - you (f. pl.): תַּזְהֵרְנָה (tazhérna)
-- they: יַזְהִירוּ (yazhirú)
+- they: יַזְהִירוּ (yazhíru)
 
 ## Imperative
 
 - (you, m. sg.): הַזְהֵר (hazhér)
-- (you, f. sg.): הַזְהִירִי (hazhirí)
-- (you, pl.): הַזְהִירוּ (hazhirú)
+- (you, f. sg.): הַזְהִירִי (hazhíri)
+- (you, pl.): הַזְהִירוּ (hazhíru)

@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): פָּרַסְתִּי (parasti)
-- I (f.): פָּרַסְתִּי (parasti)
-- you (m. sg.): פָּרַסְתָּ (parasta)
-- you (f. sg.): פָּרַסְתְּ (parast)
+- I (m.): פָּרַסְתִּי (parásti)
+- I (f.): פָּרַסְתִּי (parásti)
+- you (m. sg.): פָּרַסְתָּ (parásta)
+- you (f. sg.): פָּרַסְתְּ (parást)
 - he: פָּרַס (parás)
 - she: פָּרְסָה (parsá)
-- we: פָּרַסְנוּ (parasnu)
+- we: פָּרַסְנוּ (parásnu)
 - you (m./mixed pl.): פְּרַסְתֶּם (prastém)
 - you (f. pl.): פְּרַסְתֶּן (prastén)
 - they: פָּרְסוּ (parsú)

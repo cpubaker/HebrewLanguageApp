@@ -13,10 +13,10 @@
 
 ## Past tense
 
-- I (m.): נִפִּיתִי (nipiti)
-- I (f.): נִפִּיתִי (nipiti)
-- you (m. sg.): נִפִּיתָ (nipita)
-- you (f. sg.): נִפִּית (nipit)
+- I (m.): נִפִּיתִי (nipíti)
+- I (f.): נִפִּיתִי (nipíti)
+- you (m. sg.): נִפִּיתָ (nipíta)
+- you (f. sg.): נִפִּית (nipít)
 - he: נִפָּה (nipá)
 - she: נִפְּתָה (niptá)
 - we: נִפִּינוּ (nipínu)

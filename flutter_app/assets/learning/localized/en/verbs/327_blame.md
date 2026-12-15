@@ -18,26 +18,26 @@
 - you (m. sg.): הֶאֱשַׁמְתָּ (heeshámta)
 - you (f. sg.): הֶאֱשַׁמְתְּ (heeshámt)
 - he: הֶאֱשִׁים (heeshím)
-- she: הֶאֱשִׁימָה (heeshimá)
+- she: הֶאֱשִׁימָה (heeshíma)
 - we: הֶאֱשַׁמְנוּ (heeshámnu)
 - you (m./mixed pl.): הֶאֱשַׁמְתֶּם (heeshamtém)
 - you (f. pl.): הֶאֱשַׁמְתֶּן (heeshamtén)
-- they: הֶאֱשִׁימוּ (heeshimú)
+- they: הֶאֱשִׁימוּ (heeshímu)
 
 ## Future tense
 
 - I: אַאֲשִׁים (aashím)
 - you (m. sg.): תַּאֲשִׁים (taashím)
-- you (f. sg.): תַּאֲשִׁימִי (taashimí)
+- you (f. sg.): תַּאֲשִׁימִי (taashími)
 - he: יַאֲשִׁים (yaashím)
 - she: תַּאֲשִׁים (taashím)
 - we: נַאֲשִׁים (naashím)
-- you (m./mixed pl.): תַּאֲשִׁימוּ (taashimú)
+- you (m./mixed pl.): תַּאֲשִׁימוּ (taashímu)
 - you (f. pl.): תַּאֲשֵׁמְנָה (taashémna)
-- they: יַאֲשִׁימוּ (yaashimú)
+- they: יַאֲשִׁימוּ (yaashímu)
 
 ## Imperative
 
 - (you, m. sg.): הַאֲשֵׁם (haashém)
-- (you, f. sg.): הַאֲשִׁימִי (haashimí)
-- (you, pl.): הַאֲשִׁימוּ (haashimú)
+- (you, f. sg.): הַאֲשִׁימִי (haashími)
+- (you, pl.): הַאֲשִׁימוּ (haashímu)

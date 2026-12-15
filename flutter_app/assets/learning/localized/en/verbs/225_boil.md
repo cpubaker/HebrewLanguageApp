@@ -13,31 +13,31 @@
 
 ## Past tense
 
-- I (m.): הִרְתַּחְתִּי (hirtakhti)
-- I (f.): הִרְתַּחְתִּי (hirtakhti)
-- you (m. sg.): הִרְתַּחְתָּ (hirtakhta)
-- you (f. sg.): הִרְתַּחְתְּ (hirtakht)
+- I (m.): הִרְתַּחְתִּי (hirtákhti)
+- I (f.): הִרְתַּחְתִּי (hirtákhti)
+- you (m. sg.): הִרְתַּחְתָּ (hirtákhta)
+- you (f. sg.): הִרְתַּחְתְּ (hirtákht)
 - he: הִרְתִּיחַ (hirtíakh)
-- she: הִרְתִּיחָה (hirtikhá)
-- we: הִרְתַּחְנוּ (hirtakhnu)
+- she: הִרְתִּיחָה (hirtíkha)
+- we: הִרְתַּחְנוּ (hirtákhnu)
 - you (m./mixed pl.): הִרְתַּחְתֶּם (hirtakhtém)
 - you (f. pl.): הִרְתַּחְתֶּן (hirtakhtén)
-- they: הִרְתִּיחוּ (hirtikhú)
+- they: הִרְתִּיחוּ (hirtíkhu)
 
 ## Future tense
 
 - I: אַרְתִּיחַ (artíakh)
 - you (m. sg.): תַּרְתִּיחַ (tartíakh)
-- you (f. sg.): תַּרְתִּיחִי (tartikhí)
+- you (f. sg.): תַּרְתִּיחִי (tartíkhi)
 - he: יַרְתִּיחַ (yartíakh)
 - she: תַּרְתִּיחַ (tartíakh)
 - we: נַרְתִּיחַ (nartíakh)
-- you (m./mixed pl.): תַּרְתִּיחוּ (tartikhú)
+- you (m./mixed pl.): תַּרְתִּיחוּ (tartíkhu)
 - you (f. pl.): תַּרְתַּחְנָה (tartákhna)
-- they: יַרְתִּיחוּ (yartikhú)
+- they: יַרְתִּיחוּ (yartíkhu)
 
 ## Imperative
 
 - (you, m. sg.): הַרְתֵּחַ (hartéakh)
-- (you, f. sg.): הַרְתִּיחִי (hartikhí)
-- (you, pl.): הַרְתִּיחוּ (hartikhú)
+- (you, f. sg.): הַרְתִּיחִי (hartíkhi)
+- (you, pl.): הַרְתִּיחוּ (hartíkhu)

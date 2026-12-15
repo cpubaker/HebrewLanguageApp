@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): קִלַּפְתִּי (kilafti)
-- I (f.): קִלַּפְתִּי (kilafti)
-- you (m. sg.): קִלַּפְתָּ (kilafta)
-- you (f. sg.): קִלַּפְתְּ (kilaft)
+- I (m.): קִלַּפְתִּי (kiláfti)
+- I (f.): קִלַּפְתִּי (kiláfti)
+- you (m. sg.): קִלַּפְתָּ (kiláfta)
+- you (f. sg.): קִלַּפְתְּ (kiláft)
 - he: קִלֵּף (kiléf)
 - she: קִלְּפָה (kilfá)
-- we: קִלַּפְנוּ (kilafnu)
+- we: קִלַּפְנוּ (kiláfnu)
 - you (m./mixed pl.): קִלַּפְתֶּם (kilaftém)
 - you (f. pl.): קִלַּפְתֶּן (kilaftén)
 - they: קִלְּפוּ (kilfú)

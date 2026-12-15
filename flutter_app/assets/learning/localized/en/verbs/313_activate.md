@@ -18,26 +18,26 @@
 - you (m. sg.): הִפְעַלְתָּ (hif'álta)
 - you (f. sg.): הִפְעַלְתְּ (hif'ált)
 - he: הִפְעִיל (hif'íl)
-- she: הִפְעִילָה (hif'ilá)
+- she: הִפְעִילָה (hif'íla)
 - we: הִפְעַלְנוּ (hif'álnu)
 - you (m./mixed pl.): הִפְעַלְתֶּם (hif'altém)
 - you (f. pl.): הִפְעַלְתֶּן (hif'altén)
-- they: הִפְעִילוּ (hif'ilú)
+- they: הִפְעִילוּ (hif'ílu)
 
 ## Future tense
 
 - I: אַפְעִיל (af'íl)
 - you (m. sg.): תַּפְעִיל (taf'íl)
-- you (f. sg.): תַּפְעִילִי (taf'ilí)
+- you (f. sg.): תַּפְעִילִי (taf'íli)
 - he: יַפְעִיל (yaf'íl)
 - she: תַּפְעִיל (taf'íl)
 - we: נַפְעִיל (naf'íl)
-- you (m./mixed pl.): תַּפְעִילוּ (taf'ilú)
+- you (m./mixed pl.): תַּפְעִילוּ (taf'ílu)
 - you (f. pl.): תַּפְעֵלְנָה (taf'élna)
-- they: יַפְעִילוּ (yaf'ilú)
+- they: יַפְעִילוּ (yaf'ílu)
 
 ## Imperative
 
 - (you, m. sg.): הַפְעֵל (haf'él)
-- (you, f. sg.): הַפְעִילִי (haf'ilí)
-- (you, pl.): הַפְעִילוּ (haf'ilú)
+- (you, f. sg.): הַפְעִילִי (haf'íli)
+- (you, pl.): הַפְעִילוּ (haf'ílu)

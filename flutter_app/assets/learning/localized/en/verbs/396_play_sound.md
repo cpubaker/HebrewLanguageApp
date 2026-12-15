@@ -18,7 +18,7 @@
 - you (m. sg.): הִשְׁמַעְתָּ (hishmáta)
 - you (f. sg.): הִשְׁמַעְתְּ (hishmát)
 - he: הִשְׁמִיעַ (hishmía)
-- she: הִשְׁמִיעָה (hishmiá)
+- she: הִשְׁמִיעָה (hishmía)
 - we: הִשְׁמַעְנוּ (hishmánu)
 - you (m./mixed pl.): הִשְׁמַעְתֶּם (hishmaatém)
 - you (f. pl.): הִשְׁמַעְתֶּן (hishmaatén)
@@ -28,7 +28,7 @@
 
 - I: אַשְׁמִיעַ (ashmía)
 - you (m. sg.): תַּשְׁמִיעַ (tashmía)
-- you (f. sg.): תַּשְׁמִיעִי (tashmií)
+- you (f. sg.): תַּשְׁמִיעִי (tashmíi)
 - he: יַשְׁמִיעַ (yashmía)
 - she: תַּשְׁמִיעַ (tashmía)
 - we: נַשְׁמִיעַ (nashmía)
@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): הַשְׁמֵעַ (hashméa)
-- (you, f. sg.): הַשְׁמִיעִי (hashmií)
+- (you, f. sg.): הַשְׁמִיעִי (hashmíi)
 - (you, pl.): הַשְׁמִיעוּ (hashmíu)

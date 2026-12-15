@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): גִּלַּחְתִּי (gilakhti)
-- I (f.): גִּלַּחְתִּי (gilakhti)
-- you (m. sg.): גִּלַּחְתָּ (gilakhta)
-- you (f. sg.): גִּלַּחְתְּ (gilakht)
+- I (m.): גִּלַּחְתִּי (gilákhti)
+- I (f.): גִּלַּחְתִּי (gilákhti)
+- you (m. sg.): גִּלַּחְתָּ (gilákhta)
+- you (f. sg.): גִּלַּחְתְּ (gilákht)
 - he: גִּלֵּחַ (giléakh)
 - she: גִּלְּחָה (gilkhá)
-- we: גִּלַּחְנוּ (gilakhnu)
+- we: גִּלַּחְנוּ (gilákhnu)
 - you (m./mixed pl.): גִּלַּחְתֶּם (gilakhtém)
 - you (f. pl.): גִּלַּחְתֶּן (gilakhtén)
 - they: גִּלְּחוּ (gilkhú)

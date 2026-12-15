@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): צָלִיתִי (tsaliti)
-- I (f.): צָלִיתִי (tsaliti)
-- you (m. sg.): צָלִיתָ (tsalita)
-- you (f. sg.): צָלִית (tsalit)
+- I (m.): צָלִיתִי (tsalíti)
+- I (f.): צָלִיתִי (tsalíti)
+- you (m. sg.): צָלִיתָ (tsalíta)
+- you (f. sg.): צָלִית (tsalít)
 - he: צָלָה (tsalá)
 - she: צָלְתָה (tsaltá)
-- we: צָלִינוּ (tsalinu)
+- we: צָלִינוּ (tsalínu)
 - you (m./mixed pl.): צְלִיתֶם (tslitém)
 - you (f. pl.): צְלִיתֶן (tslitén)
 - they: צָלוּ (tsalú)
