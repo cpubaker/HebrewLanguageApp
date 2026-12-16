@@ -20,8 +20,8 @@
 - he: שָׁבַר (shavár)
 - she: שָׁבְרָה (shavrá)
 - we: שָׁבַרְנוּ (shavárnu)
-- you (m./mixed pl.): שָׁבַרְתֶּם (shavartém)
-- you (f. pl.): שָׁבַרְתֶּן (shavartén)
+- you (m./mixed pl.): שְׁבַרְתֶּם (shvartém)
+- you (f. pl.): שְׁבַרְתֶּן (shvartén)
 - they: שָׁבְרוּ (shavrú)
 
 ## Future tense

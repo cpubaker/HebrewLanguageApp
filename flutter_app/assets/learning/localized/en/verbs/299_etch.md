@@ -20,8 +20,8 @@
 - he: חָרַט (kharát)
 - she: חָרְטָה (khartá)
 - we: חָרַטְנוּ (kharátnu)
-- you (m./mixed pl.): חָרַטְתֶּם (kharatetém)
-- you (f. pl.): חָרַטְתֶּן (kharatetén)
+- you (m./mixed pl.): חֲרַטְתֶּם (kharatetém)
+- you (f. pl.): חֲרַטְתֶּן (kharatetén)
 - they: חָרְטוּ (khartú)
 
 ## Future tense

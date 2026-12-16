@@ -20,8 +20,8 @@
 - he: קָלַע (kalá)
 - she: קָלְעָה (kal'á)
 - we: קָלַעְנוּ (kalánu)
-- you (m./mixed pl.): קָלַעְתֶּם (kalatém)
-- you (f. pl.): קָלַעְתֶּן (kalatén)
+- you (m./mixed pl.): קְלַעְתֶּם (klatém)
+- you (f. pl.): קְלַעְתֶּן (klatén)
 - they: קָלְעוּ (kal'ú)
 
 ## Future tense

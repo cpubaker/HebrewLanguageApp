@@ -20,8 +20,8 @@
 - he: רָכַשׁ (rakhásh)
 - she: רָכְשָׁה (rakhshá)
 - we: רָכַשְׁנוּ (rakháshnu)
-- you (m./mixed pl.): רָכַשְׁתֶּם (rakhashtém)
-- you (f. pl.): רָכַשְׁתֶּן (rakhashtén)
+- you (m./mixed pl.): רְכַשְׁתֶּם (rekhashtém)
+- you (f. pl.): רְכַשְׁתֶּן (rekhashtén)
 - they: רָכְשׁוּ (rakhshú)
 
 ## Future tense

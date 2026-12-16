@@ -20,8 +20,8 @@
 - he: שָׁמַר (shamár)
 - she: שָׁמְרָה (shamrá)
 - we: שָׁמַרְנוּ (shamárnu)
-- you (m./mixed pl.): שָׁמַרְתֶּם (shamartém)
-- you (f. pl.): שָׁמַרְתֶּן (shamartén)
+- you (m./mixed pl.): שְׁמַרְתֶּם (shmartém)
+- you (f. pl.): שְׁמַרְתֶּן (shmartén)
 - they: שָׁמְרוּ (shamrú)
 
 ## Future tense

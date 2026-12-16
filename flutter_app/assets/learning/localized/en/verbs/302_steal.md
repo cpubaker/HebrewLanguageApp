@@ -20,8 +20,8 @@
 - he: גָּנַב (ganáv)
 - she: גָּנְבָה (ganvá)
 - we: גָּנַבְנוּ (ganávnu)
-- you (m./mixed pl.): גָּנַבְתֶּם (ganavtém)
-- you (f. pl.): גָּנַבְתֶּן (ganavtén)
+- you (m./mixed pl.): גְּנַבְתֶּם (gnavtém)
+- you (f. pl.): גְּנַבְתֶּן (gnavtén)
 - they: גָּנְבוּ (ganvú)
 
 ## Future tense

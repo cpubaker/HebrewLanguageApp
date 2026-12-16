@@ -20,8 +20,8 @@
 - he: בָּחַר (bakhár)
 - she: בָּחֲרָה (bakhará)
 - we: בָּחַרְנוּ (bakhárnu)
-- you (m./mixed pl.): בָּחַרְתֶּם (bakhartém)
-- you (f. pl.): בָּחַרְתֶּן (bakhartén)
+- you (m./mixed pl.): בְּחַרְתֶּם (bkhartém)
+- you (f. pl.): בְּחַרְתֶּן (bkhartén)
 - they: בָּחֲרוּ (bakharú)
 
 ## Future tense

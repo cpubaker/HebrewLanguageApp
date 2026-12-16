@@ -20,8 +20,8 @@
 - he: נָגַע (nagá)
 - she: נָגְעָה (nagaá)
 - we: נָגַעְנוּ (nagánu)
-- you (m./mixed pl.): נָגַעְתֶּם (nagatém)
-- you (f. pl.): נָגַעְתֶּן (nagatén)
+- you (m./mixed pl.): נְגַעְתֶּם (negatém)
+- you (f. pl.): נְגַעְתֶּן (negatén)
 - they: נָגְעוּ (nag'ú)
 
 ## Future tense

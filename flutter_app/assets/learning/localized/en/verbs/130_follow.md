@@ -20,8 +20,8 @@
 - he: עָקַב (akáv)
 - she: עָקְבָה (akvá)
 - we: עָקַבְנוּ (akávnu)
-- you (m./mixed pl.): עָקַבְתֶּם (akavtém)
-- you (f. pl.): עָקַבְתֶּן (akavtén)
+- you (m./mixed pl.): עֲקַבְתֶּם (akavtém)
+- you (f. pl.): עֲקַבְתֶּן (akavtén)
 - they: עָקְבוּ (akvú)
 
 ## Future tense

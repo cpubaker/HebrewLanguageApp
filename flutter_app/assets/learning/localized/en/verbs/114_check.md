@@ -20,8 +20,8 @@
 - he: בָּדַק (badák)
 - she: בָּדְקָה (badká)
 - we: בָּדַקְנוּ (badáknu)
-- you (m./mixed pl.): בָּדַקְתֶּם (badaktém)
-- you (f. pl.): בָּדַקְתֶּן (badaktén)
+- you (m./mixed pl.): בְּדַקְתֶּם (bdaktém)
+- you (f. pl.): בְּדַקְתֶּן (bdaktén)
 - they: בָּדְקוּ (badkú)
 
 ## Future tense

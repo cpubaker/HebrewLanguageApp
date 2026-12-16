@@ -20,8 +20,8 @@
 - he: דָּפַק (dafák)
 - she: דָּפְקָה (dafká)
 - we: דָּפַקְנוּ (dafáknu)
-- you (m./mixed pl.): דָּפַקְתֶּם (dafaktém)
-- you (f. pl.): דָּפַקְתֶּן (dafaktén)
+- you (m./mixed pl.): דְּפַקְתֶּם (dfaktém)
+- you (f. pl.): דְּפַקְתֶּן (dfaktén)
 - they: דָּפְקוּ (dafkú)
 
 ## Future tense

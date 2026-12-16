@@ -20,8 +20,8 @@
 - he: בָּנָה (baná)
 - she: בָּנְתָה (bantá)
 - we: בָּנִינוּ (banínu)
-- you (m./mixed pl.): בָּנִיתֶם (banitém)
-- you (f. pl.): בָּנִיתֶן (banitén)
+- you (m./mixed pl.): בְּנִיתֶם (bnitém)
+- you (f. pl.): בְּנִיתֶן (bnitén)
 - they: בָּנוּ (banú)
 
 ## Future tense

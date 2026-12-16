@@ -20,8 +20,8 @@
 - he: תָּפַס (tafás)
 - she: תָּפְסָה (tafsá)
 - we: תָּפַסְנוּ (tafásnu)
-- you (m./mixed pl.): תָּפַסְתֶּם (tafastém)
-- you (f. pl.): תָּפַסְתֶּן (tafastén)
+- you (m./mixed pl.): תְּפַסְתֶּם (tfastém)
+- you (f. pl.): תְּפַסְתֶּן (tfastén)
 - they: תָּפְסוּ (tafsú)
 
 ## Future tense

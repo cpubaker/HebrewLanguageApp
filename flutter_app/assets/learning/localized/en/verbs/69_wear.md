@@ -20,8 +20,8 @@
 - he: לָבַשׁ (lavásh)
 - she: לָבְשָׁה (lavshá)
 - we: לָבַשְׁנוּ (laváshnu)
-- you (m./mixed pl.): לָבַשְׁתֶּם (lavashtém)
-- you (f. pl.): לָבַשְׁתֶּן (lavashtén)
+- you (m./mixed pl.): לְבַשְׁתֶּם (levashtém)
+- you (f. pl.): לְבַשְׁתֶּן (levashtén)
 - they: לָבְשׁוּ (lavshú)
 
 ## Future tense

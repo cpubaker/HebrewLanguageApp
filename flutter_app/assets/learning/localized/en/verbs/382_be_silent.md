@@ -20,8 +20,8 @@
 - he: שָׁתַק (shaták)
 - she: שָׁתְקָה (shatká)
 - we: שָׁתַקְנוּ (shatáknu)
-- you (m./mixed pl.): שָׁתַקְתֶּם (shataktém)
-- you (f. pl.): שָׁתַקְתֶּן (shataktén)
+- you (m./mixed pl.): שְׁתַקְתֶּם (shtaktém)
+- you (f. pl.): שְׁתַקְתֶּן (shtaktén)
 - they: שָׁתְקוּ (shatkú)
 
 ## Future tense

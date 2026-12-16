@@ -20,8 +20,8 @@
 - he: עָבַר (avár)
 - she: עָבְרָה (avrá)
 - we: עָבַרְנוּ (avárnu)
-- you (m./mixed pl.): עָבַרְתֶּם (avartém)
-- you (f. pl.): עָבַרְתֶּן (avartén)
+- you (m./mixed pl.): עֲבַרְתֶּם (avartém)
+- you (f. pl.): עֲבַרְתֶּן (avartén)
 - they: עָבְרוּ (avrú)
 
 ## Future tense

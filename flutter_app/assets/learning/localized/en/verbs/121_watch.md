@@ -20,8 +20,8 @@
 - he: צָפָה (tsafá)
 - she: צָפְתָה (tsaftá)
 - we: צָפִינוּ (tsafínu)
-- you (m./mixed pl.): צָפִיתֶם (tsafitém)
-- you (f. pl.): צָפִיתֶן (tsafitén)
+- you (m./mixed pl.): צְפִיתֶם (tsfitém)
+- you (f. pl.): צְפִיתֶן (tsfitén)
 - they: צָפוּ (tsafú)
 
 ## Future tense

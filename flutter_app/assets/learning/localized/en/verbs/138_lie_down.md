@@ -20,8 +20,8 @@
 - he: שָׁכַב (shakháv)
 - she: שָׁכְבָה (shakhvá)
 - we: שָׁכַבְנוּ (shakhávnu)
-- you (m./mixed pl.): שָׁכַבְתֶּם (shakhavtém)
-- you (f. pl.): שָׁכַבְתֶּן (shakhavtén)
+- you (m./mixed pl.): שְׁכַבְתֶּם (shkhavtém)
+- you (f. pl.): שְׁכַבְתֶּן (shkhavtén)
 - they: שָׁכְבוּ (shakhvú)
 
 ## Future tense

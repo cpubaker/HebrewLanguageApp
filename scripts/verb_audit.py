@@ -286,10 +286,23 @@ def _has_long_vowel_stem(hebrew: str, he_past: str) -> bool:
     return vowel_letter == "י" and "\u05b4" in before
 
 
+def _keeps_spoken_qamats(hebrew: str, he_past: str) -> bool:
+    """True for qal "you" plural forms like שָׁכַחְתֶּם; the norm is שְׁכַחְתֶּם."""
+    he_letters = HEBREW_LETTER_RE.findall(unicodedata.normalize("NFD", he_past))
+    letters = HEBREW_LETTER_RE.findall(unicodedata.normalize("NFD", hebrew))
+    return (
+        len(he_letters) == 3
+        and "\u05b8" in he_letters[0]
+        and bool(letters)
+        and "\u05b8" in letters[0]
+    )
+
+
 def audit_stress(verbs_dir: Path = VERBS_DIR) -> dict[str, list[str]]:
     unmarked: list[str] = []
     on_suffix: list[str] = []
     off_you_plural: list[str] = []
+    spoken_qamats: list[str] = []
 
     for path in iter_verb_files(verbs_dir):
         sections: list[list[tuple[str, str]]] = []
@@ -306,6 +319,13 @@ def audit_stress(verbs_dir: Path = VERBS_DIR) -> dict[str, list[str]]:
             for form_index, (hebrew, translit) in enumerate(section):
                 positions, vowel_count = _stressed_positions(translit)
                 label = f"{path.name}: {hebrew} ({translit})"
+                if (
+                    section_index,
+                    form_index,
+                ) in PAST_YOU_PLURAL_FORMS and _keeps_spoken_qamats(
+                    hebrew, he_past
+                ):
+                    spoken_qamats.append(label)
                 if vowel_count > 1 and len(positions) != 1:
                     unmarked.append(label)
                 elif (
@@ -324,6 +344,7 @@ def audit_stress(verbs_dir: Path = VERBS_DIR) -> dict[str, list[str]]:
         "missing_or_multiple": unmarked,
         "stress_on_suffix": on_suffix,
         "you_plural_not_final": off_you_plural,
+        "you_plural_spoken_qamats": spoken_qamats,
     }
 
 

@@ -2107,7 +2107,7 @@
   },
   {
     "id": "ctx_summer_auto_01",
-    "hebrew": "קַיִץ חם בישראל.",
+    "hebrew": "הקיץ בישראל חם.",
     "translation": "Літо в Ізраїлі спекотне.",
     "translation_en": "Summer in Israel is hot."
   },
@@ -2455,7 +2455,7 @@
   },
   {
     "id": "ctx_failure_auto_01",
-    "hebrew": "כִּשָּׁלוֹן הוא חלק מלימוד.",
+    "hebrew": "כִּשָּׁלוֹן הוא חלק מתהליך הלמידה.",
     "translation": "Невдача є частиною навчання.",
     "translation_en": "Failure is part of learning."
   },
@@ -2641,8 +2641,8 @@
   },
   {
     "id": "ctx_popular_auto_01",
-    "hebrew": "השיר הפוֹפּוּלָרִי מתנגן בכל רדיו.",
-    "translation": "Популярна пісня звучить на кожному радіо.",
+    "hebrew": "השיר הפוֹפּוּלָרִי מתנגן בכל תחנות הרדיו.",
+    "translation": "Популярна пісня звучить на всіх радіостанціях.",
     "translation_en": "The popular song is playing on every radio station."
   },
   {
@@ -3175,9 +3175,9 @@
   },
   {
     "id": "ctx_recent_auto_01",
-    "hebrew": "המידע העדכני עודכן באתר בבוקר.",
-    "translation": "Свіжу інформацію оновили на сайті вранці.",
-    "translation_en": "The latest information was updated on the website in the morning."
+    "hebrew": "המידע העדכני פורסם באתר בבוקר.",
+    "translation": "Свіжу інформацію опублікували на сайті вранці.",
+    "translation_en": "The latest information was published on the website in the morning."
   },
   {
     "id": "ctx_early_auto_01",
@@ -7015,7 +7015,7 @@
   },
   {
     "id": "ctx_unknown_183_auto_01",
-    "hebrew": "השבלול השאיר פס כסף על האבן.",
+    "hebrew": "השבלול השאיר פס כסוף על האבן.",
     "translation": "Слимак залишив срібну смугу на камені.",
     "translation_en": "The snail left a silver trail on the stone."
   },
@@ -7255,7 +7255,7 @@
   },
   {
     "id": "ctx_unknown_223_auto_01",
-    "hebrew": "הילדים ספרו את הנרות בחנוכייה ולמדו איזה ערב של חנוכה הגיע.",
+    "hebrew": "הילדים ספרו את הנרות בחנוכייה וידעו איזה נר של חנוכה היום.",
     "translation": "Діти порахували свічки в ханукії й зрозуміли, який вечір Хануки настав.",
     "translation_en": "The children counted the candles in the hanukkiah and worked out which night of Hanukkah it was."
   },

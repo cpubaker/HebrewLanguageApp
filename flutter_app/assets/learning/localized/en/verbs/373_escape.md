@@ -20,8 +20,8 @@
 - he: בָּרַח (barákh)
 - she: בָּרְחָה (barkhá)
 - we: בָּרַחְנוּ (barákhnu)
-- you (m./mixed pl.): בָּרַחְתֶּם (barakhtém)
-- you (f. pl.): בָּרַחְתֶּן (barakhtén)
+- you (m./mixed pl.): בְּרַחְתֶּם (brakhtém)
+- you (f. pl.): בְּרַחְתֶּן (brakhtén)
 - they: בָּרְחוּ (barkhú)
 
 ## Future tense

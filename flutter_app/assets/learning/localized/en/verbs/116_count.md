@@ -20,8 +20,8 @@
 - he: סָפַר (safár)
 - she: סָפְרָה (safrá)
 - we: סָפַרְנוּ (safárnu)
-- you (m./mixed pl.): סָפַרְתֶּם (safartém)
-- you (f. pl.): סָפַרְתֶּן (safartén)
+- you (m./mixed pl.): סְפַרְתֶּם (sfartém)
+- you (f. pl.): סְפַרְתֶּן (sfartén)
 - they: סָפְרוּ (safrú)
 
 ## Future tense

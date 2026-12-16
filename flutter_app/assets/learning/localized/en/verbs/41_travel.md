@@ -20,8 +20,8 @@
 - he: נָסַע (nasá)
 - she: נָסְעָה (nas'á)
 - we: נָסַעְנוּ (nasánu)
-- you (m./mixed pl.): נָסַעְתֶּם (nasatém)
-- you (f. pl.): נָסַעְתֶּן (nasatén)
+- you (m./mixed pl.): נְסַעְתֶּם (nesatém)
+- you (f. pl.): נְסַעְתֶּן (nesatén)
 - they: נָסְעוּ (nas'ú)
 
 ## Future tense

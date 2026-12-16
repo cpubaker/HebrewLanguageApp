@@ -181,6 +181,29 @@ class StressAuditTests(unittest.TestCase):
             ["01_invite.md: הִזְמַנְתֶּם (гізмáнтем)"],
         )
 
+    def test_detects_spoken_qamats_in_you_plural(self):
+        past = ["שָׁכַחְתִּי (шахáхті)"] * 4 + [
+            "שָׁכַח (шахáх)",
+            "שָׁכְחָה (шаххá)",
+            "שָׁכַחְנוּ (шахáхну)",
+            "שָׁכַחְתֶּם (шахахтéм)",
+            "שְׁכַחְתֶּן (шхахтéн)",
+        ]
+        content = "\n".join(
+            ["## Інфінітив", "## Теперішній час", "## Минулий час"]
+            + [f"- форма: {form}" for form in past]
+        )
+        with tempfile.TemporaryDirectory() as raw_dir:
+            tmp = Path(raw_dir)
+            (tmp / "01_forget.md").write_text(content, encoding="utf-8")
+
+            result = audit_stress(tmp)
+
+        self.assertEqual(
+            result["you_plural_spoken_qamats"],
+            ["01_forget.md: שָׁכַחְתֶּם (шахахтéм)"],
+        )
+
     def test_lessons_have_valid_stress(self):
         english = PROJECT_ROOT.joinpath(
             "flutter_app", "assets", "learning", "localized", "en", "verbs"

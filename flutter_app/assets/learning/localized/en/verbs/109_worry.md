@@ -20,8 +20,8 @@
 - he: דָּאַג (daág)
 - she: דָּאֲגָה (daagá)
 - we: דָּאַגְנוּ (daágnu)
-- you (m./mixed pl.): דָּאַגְתֶּם (daagtém)
-- you (f. pl.): דָּאַגְתֶּן (daagtén)
+- you (m./mixed pl.): דְּאַגְתֶּם (deagtém)
+- you (f. pl.): דְּאַגְתֶּן (deagtén)
 - they: דָּאֲגוּ (daagú)
 
 ## Future tense

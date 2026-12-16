@@ -20,8 +20,8 @@
 - he: מָנַע (maná)
 - she: מָנְעָה (man'á)
 - we: מָנַעְנוּ (manánu)
-- you (m./mixed pl.): מָנַעְתֶּם (manatém)
-- you (f. pl.): מָנַעְתֶּן (manatén)
+- you (m./mixed pl.): מְנַעְתֶּם (menatém)
+- you (f. pl.): מְנַעְתֶּן (menatén)
 - they: מָנְעוּ (man'ú)
 
 ## Future tense

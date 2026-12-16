@@ -20,8 +20,8 @@
 - he: שָׂנֵא (sané)
 - she: שָׂנְאָה (san'á)
 - we: שָׂנֵאנוּ (sanénu)
-- you (m./mixed pl.): שָׂנֵאתֶם (sanetém)
-- you (f. pl.): שָׂנֵאתֶן (sanetén)
+- you (m./mixed pl.): שְׂנֵאתֶם (snetém)
+- you (f. pl.): שְׂנֵאתֶן (snetén)
 - they: שָׂנְאוּ (san'ú)
 
 ## Future tense

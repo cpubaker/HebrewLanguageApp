@@ -20,8 +20,8 @@
 - he: צָחַק (tsakhák)
 - she: צָחֲקָה (tsakhaká)
 - we: צָחַקְנוּ (tsakháknu)
-- you (m./mixed pl.): צָחַקְתֶּם (tsakhaktém)
-- you (f. pl.): צָחַקְתֶּן (tsakhaktén)
+- you (m./mixed pl.): צְחַקְתֶּם (tskhaktém)
+- you (f. pl.): צְחַקְתֶּן (tskhaktén)
 - they: צָחֲקוּ (tsakhakú)
 
 ## Future tense

@@ -20,8 +20,8 @@
 - he: רָקַד (rakád)
 - she: רָקְדָה (rakdá)
 - we: רָקַדְנוּ (rakádnu)
-- you (m./mixed pl.): רָקַדְתֶּם (rakadtém)
-- you (f. pl.): רָקַדְתֶּן (rakadtén)
+- you (m./mixed pl.): רְקַדְתֶּם (rekadtém)
+- you (f. pl.): רְקַדְתֶּן (rekadtén)
 - they: רָקְדוּ (rakdú)
 
 ## Future tense

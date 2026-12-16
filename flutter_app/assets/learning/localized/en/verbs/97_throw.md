@@ -20,8 +20,8 @@
 - he: זָרַק (zarák)
 - she: זָרְקָה (zarká)
 - we: זָרַקְנוּ (zaráknu)
-- you (m./mixed pl.): זָרַקְתֶּם (zaraktém)
-- you (f. pl.): זָרַקְתֶּן (zaraktén)
+- you (m./mixed pl.): זְרַקְתֶּם (zraktém)
+- you (f. pl.): זְרַקְתֶּן (zraktén)
 - they: זָרְקוּ (zarkú)
 
 ## Future tense
