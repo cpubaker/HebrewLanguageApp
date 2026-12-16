@@ -14,6 +14,48 @@ When adding a frequency-batch entry to `hebrew_words.json`:
 
 | Batch | Date added | word_id | Hebrew | Transcription |
 |---|---|---|---|---|
+| 6 | 2026-12-16 | word_freq2k_avenue | שְׂדֵרָה | sdera |
+| 6 | 2026-12-16 | word_freq2k_mall | קַנְיוֹן | kanyon |
+| 6 | 2026-12-16 | word_freq2k_cafe | בֵּית קָפֶה | beit kafe |
+| 6 | 2026-12-16 | word_freq2k_cinema | קוֹלְנוֹעַ | kolnoa |
+| 6 | 2026-12-16 | word_freq2k_stadium | אִצְטַדְיוֹן | itztadyon |
+| 6 | 2026-12-16 | word_freq2k_workplace | מְקוֹם עֲבוֹדָה | mekom avoda |
+| 6 | 2026-12-16 | word_freq2k_bus_stop | תַּחֲנַת אוֹטוֹבּוּס | tachanat otobus |
+| 6 | 2026-12-16 | word_freq2k_firefighters | מְכַבֵּי אֵשׁ | mekhabei esh |
+| 6 | 2026-12-16 | word_freq2k_mosque | מִסְגָּד | misgad |
+| 6 | 2026-12-16 | word_freq2k_email | דֹּאַר אֶלֶקְטְרוֹנִי | do'ar elektroni |
+| 6 | 2026-12-16 | word_freq2k_website | אֲתָר | atar |
+| 6 | 2026-12-16 | word_freq2k_advertisement | פִּרְסוּם | pirsum |
+| 6 | 2026-12-16 | word_freq2k_broadcast | שִׁדּוּר | shidur |
+| 6 | 2026-12-16 | word_freq2k_series | סִדְרָה | sidra |
+| 6 | 2026-12-16 | word_freq2k_recording | הַקְלָטָה | haklata |
+| 6 | 2026-12-16 | word_freq2k_testimony | עֵדוּת | edut |
+| 6 | 2026-12-16 | word_freq2k_opinion | דֵּעָה | de'a |
+| 6 | 2026-12-16 | word_freq2k_public_opinion | דַּעַת קָהָל | da'at kahal |
+| 6 | 2026-12-16 | word_freq2k_thought | מַחְשָׁבָה | machshava |
+| 6 | 2026-12-16 | word_freq2k_study | לִמּוּד | limud |
+| 6 | 2026-12-16 | word_freq2k_exam | בְּחִינָה | bechina |
+| 6 | 2026-12-16 | word_freq2k_student_f | תַּלְמִידָה | talmida |
+| 6 | 2026-12-16 | word_freq2k_uni_student | סְטוּדֶנְט | student |
+| 6 | 2026-12-16 | word_freq2k_ability | יְכֹלֶת | yekholet |
+| 6 | 2026-12-16 | word_freq2k_knowledge_item | יְדִיעָה | yedi'a |
+| 6 | 2026-12-16 | word_freq2k_wisdom | חָכְמָה | chokhma |
+| 6 | 2026-12-16 | word_freq2k_grammar | דִּקְדּוּק | dikduk |
+| 6 | 2026-12-16 | word_freq2k_eraser | מַחַק | machak |
+| 6 | 2026-12-16 | word_freq2k_private_lesson | שִׁעוּר פְּרָטִי | shi'ur prati |
+| 6 | 2026-12-16 | word_freq2k_lecturer | מַרְצֶה | martze |
+| 6 | 2026-12-16 | word_freq2k_costs | עוֹלֶה | ole |
+| 6 | 2026-12-16 | word_freq2k_discount | הֲנָחָה | hanacha |
+| 6 | 2026-12-16 | word_freq2k_sale | מִבְצָע | mivtza |
+| 6 | 2026-12-16 | word_freq2k_banknote | שְׁטָר | shtar |
+| 6 | 2026-12-16 | word_freq2k_change_money | עֹדֶף | odef |
+| 6 | 2026-12-16 | word_freq2k_credit | אַשְׁרַאי | ashrai |
+| 6 | 2026-12-16 | word_freq2k_business | עֵסֶק | esek |
+| 6 | 2026-12-16 | word_freq2k_transition | מַעֲבָר | ma'avar |
+| 6 | 2026-12-16 | word_freq2k_small_change | כֶּסֶף קָטָן | kesef katan |
+| 6 | 2026-12-16 | word_freq2k_promissory_note | שְׁטַר חוֹב | shtar chov |
+| 6 | 2026-12-16 | word_freq2k_deal | עִסְקָה | iska |
+| 6 | 2026-12-16 | word_freq2k_savings | חִסָּכוֹן | chisakhon |
 
 ## Done
 

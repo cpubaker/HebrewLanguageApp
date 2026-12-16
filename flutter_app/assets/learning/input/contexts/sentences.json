@@ -116,7 +116,7 @@
   {
     "id": "ctx_school_teacher_student_01",
     "hebrew": "בבית הספר המורה מדבר עם התלמיד.",
-    "translation": "У школі вчитель розмовляє зі студентом.",
+    "translation": "У школі вчитель розмовляє з учнем.",
     "translation_en": "At school the teacher is talking with the pupil."
   },
   {
@@ -194,7 +194,7 @@
   {
     "id": "ctx_bizchut_teacher_01",
     "hebrew": "בזכות המורה התלמיד מצליח.",
-    "translation": "Завдяки вчителю студент досягає успіху.",
+    "translation": "Завдяки вчителю учень досягає успіху.",
     "translation_en": "Thanks to the teacher, the pupil is succeeding."
   },
   {
@@ -9142,5 +9142,257 @@
     "hebrew": "בפרק החמישי הכול משתנה.",
     "translation": "У п’ятому розділі все змінюється.",
     "translation_en": "In the fifth chapter everything changes."
+  },
+  {
+    "id": "ctx_freq2k_avenue_01",
+    "hebrew": "טיילנו בשדרה בצל העצים.",
+    "translation": "Ми гуляли проспектом у затінку дерев.",
+    "translation_en": "We walked along the avenue in the shade of the trees."
+  },
+  {
+    "id": "ctx_freq2k_mall_01",
+    "hebrew": "הקניון נסגר בעשר בערב.",
+    "translation": "Торговий центр зачиняється о десятій вечора.",
+    "translation_en": "The mall closes at ten in the evening."
+  },
+  {
+    "id": "ctx_freq2k_cafe_01",
+    "hebrew": "קבענו להיפגש בבית קפה קטן ליד הים.",
+    "translation": "Ми домовилися зустрітися в маленькій кав’ярні біля моря.",
+    "translation_en": "We agreed to meet at a small café by the sea."
+  },
+  {
+    "id": "ctx_freq2k_cinema_01",
+    "hebrew": "בשבת הלכנו לקולנוע עם הילדים.",
+    "translation": "У суботу ми ходили в кіно з дітьми.",
+    "translation_en": "On Saturday we went to the cinema with the children."
+  },
+  {
+    "id": "ctx_freq2k_stadium_01",
+    "hebrew": "האצטדיון היה מלא באוהדים.",
+    "translation": "Стадіон був повний уболівальників.",
+    "translation_en": "The stadium was full of fans."
+  },
+  {
+    "id": "ctx_freq2k_workplace_01",
+    "hebrew": "מקום העבודה שלי קרוב לבית.",
+    "translation": "Моє місце роботи недалеко від дому.",
+    "translation_en": "My workplace is close to home."
+  },
+  {
+    "id": "ctx_freq2k_bus_stop_01",
+    "hebrew": "אני מחכה לך בתחנת האוטובוס.",
+    "translation": "Я чекаю на тебе на автобусній зупинці.",
+    "translation_en": "I am waiting for you at the bus stop."
+  },
+  {
+    "id": "ctx_freq2k_firefighters_01",
+    "hebrew": "מכבי האש הגיעו תוך חמש דקות.",
+    "translation": "Пожежники приїхали за п’ять хвилин.",
+    "translation_en": "The firefighters arrived within five minutes."
+  },
+  {
+    "id": "ctx_freq2k_mosque_01",
+    "hebrew": "המסגד הישן נמצא במרכז העיר.",
+    "translation": "Стара мечеть розташована в центрі міста.",
+    "translation_en": "The old mosque is in the city centre."
+  },
+  {
+    "id": "ctx_freq2k_email_01",
+    "hebrew": "שלחתי לך את המסמך בדואר אלקטרוני.",
+    "translation": "Я надіслав тобі документ електронною поштою.",
+    "translation_en": "I sent you the document by email."
+  },
+  {
+    "id": "ctx_freq2k_website_01",
+    "hebrew": "מצאתי את הכתובת באתר של המסעדה.",
+    "translation": "Я знайшов адресу на сайті ресторану.",
+    "translation_en": "I found the address on the restaurant's website."
+  },
+  {
+    "id": "ctx_freq2k_advertisement_01",
+    "hebrew": "החברה משקיעה הרבה כסף בפרסום.",
+    "translation": "Компанія вкладає багато грошей у рекламу.",
+    "translation_en": "The company invests a lot of money in advertising."
+  },
+  {
+    "id": "ctx_freq2k_broadcast_01",
+    "hebrew": "השידור מתחיל בשמונה בערב.",
+    "translation": "Трансляція починається о восьмій вечора.",
+    "translation_en": "The broadcast starts at eight in the evening."
+  },
+  {
+    "id": "ctx_freq2k_series_01",
+    "hebrew": "ראינו סדרה חדשה בטלוויזיה.",
+    "translation": "Ми подивилися новий серіал по телевізору.",
+    "translation_en": "We watched a new series on television."
+  },
+  {
+    "id": "ctx_freq2k_recording_01",
+    "hebrew": "שמעתי את ההקלטה פעמיים.",
+    "translation": "Я прослухав запис двічі.",
+    "translation_en": "I listened to the recording twice."
+  },
+  {
+    "id": "ctx_freq2k_testimony_01",
+    "hebrew": "השופט שמע את העדות שלה.",
+    "translation": "Суддя вислухав її свідчення.",
+    "translation_en": "The judge heard her testimony."
+  },
+  {
+    "id": "ctx_freq2k_opinion_01",
+    "hebrew": "יש לי דעה אחרת בנושא הזה.",
+    "translation": "У мене інша думка щодо цього.",
+    "translation_en": "I have a different opinion on this matter."
+  },
+  {
+    "id": "ctx_freq2k_public_opinion_01",
+    "hebrew": "דעת הקהל השתנתה אחרי הבחירות.",
+    "translation": "Громадська думка змінилася після виборів.",
+    "translation_en": "Public opinion changed after the election."
+  },
+  {
+    "id": "ctx_freq2k_thought_01",
+    "hebrew": "פתאום עלתה לי מחשבה מעניינת.",
+    "translation": "Раптом мені спала на думку цікава ідея.",
+    "translation_en": "An interesting thought suddenly came to me."
+  },
+  {
+    "id": "ctx_freq2k_study_01",
+    "hebrew": "לימוד שפה חדשה דורש סבלנות.",
+    "translation": "Вивчення нової мови потребує терпіння.",
+    "translation_en": "Learning a new language takes patience."
+  },
+  {
+    "id": "ctx_freq2k_exam_01",
+    "hebrew": "מחר יש לנו בחינה בהיסטוריה.",
+    "translation": "Завтра в нас іспит з історії.",
+    "translation_en": "Tomorrow we have a history examination."
+  },
+  {
+    "id": "ctx_freq2k_student_f_01",
+    "hebrew": "התלמידה שאלה את המורה שאלה טובה.",
+    "translation": "Учениця поставила вчителеві гарне запитання.",
+    "translation_en": "The pupil asked the teacher a good question."
+  },
+  {
+    "id": "ctx_freq2k_uni_student_01",
+    "hebrew": "הסטודנט לומד בספרייה עד הלילה.",
+    "translation": "Студент навчається в бібліотеці до ночі.",
+    "translation_en": "The student studies in the library until night."
+  },
+  {
+    "id": "ctx_freq2k_ability_01",
+    "hebrew": "יש לה יכולת ללמוד מהר.",
+    "translation": "Вона має здатність швидко вчитися.",
+    "translation_en": "She has the ability to learn quickly."
+  },
+  {
+    "id": "ctx_freq2k_knowledge_item_01",
+    "hebrew": "קראתי ידיעה מעניינת בעיתון.",
+    "translation": "Я прочитав цікаву новину в газеті.",
+    "translation_en": "I read an interesting news item in the paper."
+  },
+  {
+    "id": "ctx_freq2k_wisdom_01",
+    "hebrew": "סבא שלי היה איש של חוכמה וסבלנות.",
+    "translation": "Мій дідусь був людиною мудрою й терплячою.",
+    "translation_en": "My grandfather was a man of wisdom and patience."
+  },
+  {
+    "id": "ctx_freq2k_grammar_01",
+    "hebrew": "הדקדוק בעברית לא תמיד קל.",
+    "translation": "Граматика івриту не завжди проста.",
+    "translation_en": "Hebrew grammar is not always easy."
+  },
+  {
+    "id": "ctx_freq2k_eraser_01",
+    "hebrew": "אפשר לקבל ממך מחק לרגע?",
+    "translation": "Можна взяти в тебе гумку на хвилинку?",
+    "translation_en": "Can I borrow your eraser for a moment?"
+  },
+  {
+    "id": "ctx_freq2k_private_lesson_01",
+    "hebrew": "פעם בשבוע יש לו שיעור פרטי במתמטיקה.",
+    "translation": "Раз на тиждень у нього приватний урок з математики.",
+    "translation_en": "Once a week he has a private maths lesson."
+  },
+  {
+    "id": "ctx_freq2k_lecturer_01",
+    "hebrew": "המרצה הסביר את הנושא בסבלנות.",
+    "translation": "Лектор терпляче пояснив тему.",
+    "translation_en": "The lecturer explained the topic patiently."
+  },
+  {
+    "id": "ctx_freq2k_costs_01",
+    "hebrew": "כמה עולה הכרטיס?",
+    "translation": "Скільки коштує квиток?",
+    "translation_en": "How much does the ticket cost?"
+  },
+  {
+    "id": "ctx_freq2k_discount_01",
+    "hebrew": "קיבלתי הנחה של עשרים אחוז.",
+    "translation": "Я отримав знижку двадцять відсотків.",
+    "translation_en": "I got a twenty percent discount."
+  },
+  {
+    "id": "ctx_freq2k_sale_01",
+    "hebrew": "יש היום מבצע על גבינות.",
+    "translation": "Сьогодні акція на сири.",
+    "translation_en": "There is a special offer on cheese today."
+  },
+  {
+    "id": "ctx_freq2k_banknote_01",
+    "hebrew": "מצאתי שטר של חמישים שקלים בכיס.",
+    "translation": "Я знайшов у кишені купюру в п’ятдесят шекелів.",
+    "translation_en": "I found a fifty-shekel note in my pocket."
+  },
+  {
+    "id": "ctx_freq2k_change_money_01",
+    "hebrew": "המוכר נתן לי עודף.",
+    "translation": "Продавець дав мені решту.",
+    "translation_en": "The shopkeeper gave me change."
+  },
+  {
+    "id": "ctx_freq2k_credit_01",
+    "hebrew": "אפשר לשלם בכרטיס אשראי?",
+    "translation": "Можна заплатити кредитною карткою?",
+    "translation_en": "Can I pay by credit card?"
+  },
+  {
+    "id": "ctx_freq2k_business_01",
+    "hebrew": "היא פתחה עסק קטן בבית.",
+    "translation": "Вона відкрила вдома невеликий бізнес.",
+    "translation_en": "She started a small business at home."
+  },
+  {
+    "id": "ctx_freq2k_transition_01",
+    "hebrew": "המעבר לעיר חדשה היה קשה לילדים.",
+    "translation": "Переїзд до нового міста був важким для дітей.",
+    "translation_en": "The move to a new city was hard for the children."
+  },
+  {
+    "id": "ctx_freq2k_small_change_01",
+    "hebrew": "אין לי כסף קטן לאוטובוס.",
+    "translation": "У мене немає дрібних грошей на автобус.",
+    "translation_en": "I have no small change for the bus."
+  },
+  {
+    "id": "ctx_freq2k_promissory_note_01",
+    "hebrew": "הוא חתם על שטר חוב בבנק.",
+    "translation": "Він підписав вексель у банку.",
+    "translation_en": "He signed a promissory note at the bank."
+  },
+  {
+    "id": "ctx_freq2k_deal_01",
+    "hebrew": "שתי החברות חתמו על עסקה גדולה.",
+    "translation": "Дві компанії підписали велику угоду.",
+    "translation_en": "The two companies signed a big deal."
+  },
+  {
+    "id": "ctx_freq2k_savings_01",
+    "hebrew": "החיסכון שלנו מספיק לטיול ארוך.",
+    "translation": "Наших заощаджень вистачить на довгу подорож.",
+    "translation_en": "Our savings are enough for a long trip."
   }
 ]

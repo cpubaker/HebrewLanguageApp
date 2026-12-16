@@ -154,7 +154,6 @@
   ],
   "word_student": [
     "ctx_school_teacher_student_01",
-    "ctx_university_student_computer_01",
     "ctx_bizchut_teacher_01",
     "ctx_bemaamad_teacher_01",
     "ctx_bifnei_teacher_01",
@@ -4715,5 +4714,132 @@
   ],
   "word_top625_5th": [
     "ctx_top625_5th_auto_01"
+  ],
+  "word_freq2k_avenue": [
+    "ctx_freq2k_avenue_01"
+  ],
+  "word_freq2k_mall": [
+    "ctx_freq2k_mall_01"
+  ],
+  "word_freq2k_cafe": [
+    "ctx_freq2k_cafe_01"
+  ],
+  "word_freq2k_cinema": [
+    "ctx_freq2k_cinema_01"
+  ],
+  "word_freq2k_stadium": [
+    "ctx_freq2k_stadium_01"
+  ],
+  "word_freq2k_workplace": [
+    "ctx_freq2k_workplace_01"
+  ],
+  "word_freq2k_bus_stop": [
+    "ctx_freq2k_bus_stop_01"
+  ],
+  "word_freq2k_firefighters": [
+    "ctx_freq2k_firefighters_01"
+  ],
+  "word_freq2k_mosque": [
+    "ctx_freq2k_mosque_01"
+  ],
+  "word_freq2k_email": [
+    "ctx_freq2k_email_01"
+  ],
+  "word_freq2k_website": [
+    "ctx_freq2k_website_01"
+  ],
+  "word_freq2k_advertisement": [
+    "ctx_freq2k_advertisement_01"
+  ],
+  "word_freq2k_broadcast": [
+    "ctx_freq2k_broadcast_01"
+  ],
+  "word_freq2k_series": [
+    "ctx_freq2k_series_01"
+  ],
+  "word_freq2k_recording": [
+    "ctx_freq2k_recording_01"
+  ],
+  "word_freq2k_testimony": [
+    "ctx_freq2k_testimony_01"
+  ],
+  "word_freq2k_opinion": [
+    "ctx_freq2k_opinion_01"
+  ],
+  "word_freq2k_public_opinion": [
+    "ctx_freq2k_public_opinion_01"
+  ],
+  "word_freq2k_thought": [
+    "ctx_freq2k_thought_01"
+  ],
+  "word_freq2k_study": [
+    "ctx_freq2k_study_01"
+  ],
+  "word_freq2k_exam": [
+    "ctx_freq2k_exam_01"
+  ],
+  "word_freq2k_student_f": [
+    "ctx_freq2k_student_f_01"
+  ],
+  "word_freq2k_uni_student": [
+    "ctx_university_student_computer_01",
+    "ctx_freq2k_uni_student_01"
+  ],
+  "word_freq2k_ability": [
+    "ctx_freq2k_ability_01"
+  ],
+  "word_freq2k_knowledge_item": [
+    "ctx_freq2k_knowledge_item_01"
+  ],
+  "word_freq2k_wisdom": [
+    "ctx_freq2k_wisdom_01"
+  ],
+  "word_freq2k_grammar": [
+    "ctx_freq2k_grammar_01"
+  ],
+  "word_freq2k_eraser": [
+    "ctx_freq2k_eraser_01"
+  ],
+  "word_freq2k_private_lesson": [
+    "ctx_freq2k_private_lesson_01"
+  ],
+  "word_freq2k_lecturer": [
+    "ctx_freq2k_lecturer_01"
+  ],
+  "word_freq2k_costs": [
+    "ctx_freq2k_costs_01"
+  ],
+  "word_freq2k_discount": [
+    "ctx_freq2k_discount_01"
+  ],
+  "word_freq2k_sale": [
+    "ctx_freq2k_sale_01"
+  ],
+  "word_freq2k_banknote": [
+    "ctx_freq2k_banknote_01"
+  ],
+  "word_freq2k_change_money": [
+    "ctx_freq2k_change_money_01"
+  ],
+  "word_freq2k_credit": [
+    "ctx_freq2k_credit_01"
+  ],
+  "word_freq2k_business": [
+    "ctx_freq2k_business_01"
+  ],
+  "word_freq2k_transition": [
+    "ctx_freq2k_transition_01"
+  ],
+  "word_freq2k_small_change": [
+    "ctx_freq2k_small_change_01"
+  ],
+  "word_freq2k_promissory_note": [
+    "ctx_freq2k_promissory_note_01"
+  ],
+  "word_freq2k_deal": [
+    "ctx_freq2k_deal_01"
+  ],
+  "word_freq2k_savings": [
+    "ctx_freq2k_savings_01"
   ]
 }
