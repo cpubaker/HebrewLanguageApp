@@ -535,9 +535,9 @@
   },
   {
     "id": "ctx_day_auto_01",
-    "hebrew": "היום החם מילא את הרחוב באור חזק.",
-    "translation": "Теплий день наповнив вулицю яскравим світлом.",
-    "translation_en": "The hot day filled the street with strong light."
+    "hebrew": "היה לי יום ארוך בעבודה.",
+    "translation": "У мене був довгий день на роботі.",
+    "translation_en": "I had a long day at work."
   },
   {
     "id": "ctx_night_auto_01",
@@ -3097,9 +3097,9 @@
   },
   {
     "id": "ctx_curved_auto_01",
-    "hebrew": "השביל העָקוֹם מוביל לים.",
-    "translation": "Звивиста стежка веде до моря.",
-    "translation_en": "The winding path leads to the sea."
+    "hebrew": "הקו שציירתי יצא עָקוֹם.",
+    "translation": "Лінія, яку я намалював, вийшла кривою.",
+    "translation_en": "The line I drew came out crooked."
   },
   {
     "id": "ctx_correct_adjective_auto_01",
@@ -7003,9 +7003,9 @@
   },
   {
     "id": "ctx_unknown_181_auto_01",
-    "hebrew": "המסגר פותח את הדלת בלי לשבור אותה.",
-    "translation": "Слюсар відчиняє двері, не ламаючи їх.",
-    "translation_en": "The locksmith opens the door without breaking it."
+    "hebrew": "המסגר החליף את המנעול בדלת.",
+    "translation": "Слюсар замінив замок на дверях.",
+    "translation_en": "The locksmith replaced the lock on the door."
   },
   {
     "id": "ctx_unknown_182_auto_01",

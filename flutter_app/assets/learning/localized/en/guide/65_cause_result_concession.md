@@ -69,7 +69,7 @@ The English “but” or “on the other hand” does not always have one fixed 
 - לעומת זאת – by contrast; on the other hand
 - מצד שני – on the other hand
 - אבל – but, when the contrast is simpler and more direct
-- בסך הכל – all in all; overall, for a soft compromise
+- בסך הכול – all in all; overall, for a soft compromise
 
 Examples:
 
