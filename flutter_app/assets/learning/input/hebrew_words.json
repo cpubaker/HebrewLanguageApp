@@ -282,8 +282,8 @@
     {
         "word_id": "word_student",
         "hebrew": "תַּלְמִיד",
-        "english": "student",
-        "ukrainian": "студент",
+        "english": "pupil; student",
+        "ukrainian": "учень",
         "transcription": "talmid",
         "audio_file": "words/word_student.mp3"
     },
@@ -14374,5 +14374,299 @@
         "ukrainian": "супермаркет",
         "transcription": "supermarket",
         "audio_file": "words/word_freq2k_supermarket.mp3"
+    },
+    {
+        "word_id": "word_freq2k_avenue",
+        "hebrew": "שְׂדֵרָה",
+        "english": "avenue; boulevard",
+        "ukrainian": "проспект; бульвар",
+        "transcription": "sdera"
+    },
+    {
+        "word_id": "word_freq2k_mall",
+        "hebrew": "קַנְיוֹן",
+        "english": "mall",
+        "ukrainian": "торговий центр",
+        "transcription": "kanyon"
+    },
+    {
+        "word_id": "word_freq2k_cafe",
+        "hebrew": "בֵּית קָפֶה",
+        "english": "café",
+        "ukrainian": "кав'ярня",
+        "transcription": "beit kafe"
+    },
+    {
+        "word_id": "word_freq2k_cinema",
+        "hebrew": "קוֹלְנוֹעַ",
+        "english": "cinema",
+        "ukrainian": "кіно",
+        "transcription": "kolnoa"
+    },
+    {
+        "word_id": "word_freq2k_stadium",
+        "hebrew": "אִצְטַדְיוֹן",
+        "english": "stadium",
+        "ukrainian": "стадіон",
+        "transcription": "itztadyon"
+    },
+    {
+        "word_id": "word_freq2k_workplace",
+        "hebrew": "מְקוֹם עֲבוֹדָה",
+        "english": "workplace",
+        "ukrainian": "робоче місце",
+        "transcription": "mekom avoda"
+    },
+    {
+        "word_id": "word_freq2k_bus_stop",
+        "hebrew": "תַּחֲנַת אוֹטוֹבּוּס",
+        "english": "bus stop",
+        "ukrainian": "автобусна зупинка",
+        "transcription": "tachanat otobus"
+    },
+    {
+        "word_id": "word_freq2k_firefighters",
+        "hebrew": "מְכַבֵּי אֵשׁ",
+        "english": "fire brigade; firefighters",
+        "ukrainian": "пожежна служба; пожежники",
+        "transcription": "mekhabei esh"
+    },
+    {
+        "word_id": "word_freq2k_mosque",
+        "hebrew": "מִסְגָּד",
+        "english": "mosque",
+        "ukrainian": "мечеть",
+        "transcription": "misgad"
+    },
+    {
+        "word_id": "word_freq2k_email",
+        "hebrew": "דֹּאַר אֶלֶקְטְרוֹנִי",
+        "english": "email",
+        "ukrainian": "електронна пошта",
+        "transcription": "do'ar elektroni"
+    },
+    {
+        "word_id": "word_freq2k_website",
+        "hebrew": "אֲתָר",
+        "english": "website; site",
+        "ukrainian": "сайт; місце",
+        "transcription": "atar"
+    },
+    {
+        "word_id": "word_freq2k_advertisement",
+        "hebrew": "פִּרְסוּם",
+        "english": "advertising; publication",
+        "ukrainian": "реклама; публікація",
+        "transcription": "pirsum"
+    },
+    {
+        "word_id": "word_freq2k_broadcast",
+        "hebrew": "שִׁדּוּר",
+        "english": "broadcast",
+        "ukrainian": "трансляція",
+        "transcription": "shidur"
+    },
+    {
+        "word_id": "word_freq2k_series",
+        "hebrew": "סִדְרָה",
+        "english": "series",
+        "ukrainian": "серіал; серія",
+        "transcription": "sidra"
+    },
+    {
+        "word_id": "word_freq2k_recording",
+        "hebrew": "הַקְלָטָה",
+        "english": "recording",
+        "ukrainian": "запис (аудіо, відео)",
+        "transcription": "haklata"
+    },
+    {
+        "word_id": "word_freq2k_testimony",
+        "hebrew": "עֵדוּת",
+        "english": "testimony",
+        "ukrainian": "свідчення",
+        "transcription": "edut"
+    },
+    {
+        "word_id": "word_freq2k_opinion",
+        "hebrew": "דֵּעָה",
+        "english": "opinion",
+        "ukrainian": "думка (погляд)",
+        "transcription": "de'a"
+    },
+    {
+        "word_id": "word_freq2k_public_opinion",
+        "hebrew": "דַּעַת קָהָל",
+        "english": "public opinion",
+        "ukrainian": "громадська думка",
+        "transcription": "da'at kahal"
+    },
+    {
+        "word_id": "word_freq2k_thought",
+        "hebrew": "מַחְשָׁבָה",
+        "english": "thought",
+        "ukrainian": "думка (роздум)",
+        "transcription": "machshava"
+    },
+    {
+        "word_id": "word_freq2k_study",
+        "hebrew": "לִמּוּד",
+        "english": "study; learning",
+        "ukrainian": "навчання; вивчення",
+        "transcription": "limud"
+    },
+    {
+        "word_id": "word_freq2k_exam",
+        "hebrew": "בְּחִינָה",
+        "english": "examination",
+        "ukrainian": "іспит (синонім до מִבְחָן)",
+        "transcription": "bechina"
+    },
+    {
+        "word_id": "word_freq2k_student_f",
+        "hebrew": "תַּלְמִידָה",
+        "english": "pupil (f)",
+        "ukrainian": "учениця",
+        "transcription": "talmida"
+    },
+    {
+        "word_id": "word_freq2k_uni_student",
+        "hebrew": "סְטוּדֶנְט",
+        "english": "university student",
+        "ukrainian": "студент",
+        "transcription": "student"
+    },
+    {
+        "word_id": "word_freq2k_ability",
+        "hebrew": "יְכֹלֶת",
+        "english": "ability",
+        "ukrainian": "здатність",
+        "transcription": "yekholet"
+    },
+    {
+        "word_id": "word_freq2k_knowledge_item",
+        "hebrew": "יְדִיעָה",
+        "english": "news item; knowledge",
+        "ukrainian": "звістка; знання",
+        "transcription": "yedi'a"
+    },
+    {
+        "word_id": "word_freq2k_wisdom",
+        "hebrew": "חָכְמָה",
+        "english": "wisdom",
+        "ukrainian": "мудрість",
+        "transcription": "chokhma"
+    },
+    {
+        "word_id": "word_freq2k_grammar",
+        "hebrew": "דִּקְדּוּק",
+        "english": "grammar",
+        "ukrainian": "граматика",
+        "transcription": "dikduk"
+    },
+    {
+        "word_id": "word_freq2k_eraser",
+        "hebrew": "מַחַק",
+        "english": "eraser",
+        "ukrainian": "гумка",
+        "transcription": "machak"
+    },
+    {
+        "word_id": "word_freq2k_private_lesson",
+        "hebrew": "שִׁעוּר פְּרָטִי",
+        "english": "private lesson",
+        "ukrainian": "приватний урок",
+        "transcription": "shi'ur prati"
+    },
+    {
+        "word_id": "word_freq2k_lecturer",
+        "hebrew": "מַרְצֶה",
+        "english": "lecturer",
+        "ukrainian": "лектор; викладач",
+        "transcription": "martze"
+    },
+    {
+        "word_id": "word_freq2k_costs",
+        "hebrew": "עוֹלֶה",
+        "english": "costs; goes up",
+        "ukrainian": "коштує; підіймається",
+        "transcription": "ole"
+    },
+    {
+        "word_id": "word_freq2k_discount",
+        "hebrew": "הֲנָחָה",
+        "english": "discount",
+        "ukrainian": "знижка",
+        "transcription": "hanacha"
+    },
+    {
+        "word_id": "word_freq2k_sale",
+        "hebrew": "מִבְצָע",
+        "english": "special offer; operation",
+        "ukrainian": "акція; операція",
+        "transcription": "mivtza"
+    },
+    {
+        "word_id": "word_freq2k_banknote",
+        "hebrew": "שְׁטָר",
+        "english": "banknote",
+        "ukrainian": "купюра",
+        "transcription": "shtar"
+    },
+    {
+        "word_id": "word_freq2k_change_money",
+        "hebrew": "עֹדֶף",
+        "english": "change (money)",
+        "ukrainian": "решта",
+        "transcription": "odef"
+    },
+    {
+        "word_id": "word_freq2k_credit",
+        "hebrew": "אַשְׁרַאי",
+        "english": "credit",
+        "ukrainian": "кредит",
+        "transcription": "ashrai"
+    },
+    {
+        "word_id": "word_freq2k_business",
+        "hebrew": "עֵסֶק",
+        "english": "business",
+        "ukrainian": "бізнес; справа",
+        "transcription": "esek"
+    },
+    {
+        "word_id": "word_freq2k_transition",
+        "hebrew": "מַעֲבָר",
+        "english": "transition; crossing",
+        "ukrainian": "перехід",
+        "transcription": "ma'avar"
+    },
+    {
+        "word_id": "word_freq2k_small_change",
+        "hebrew": "כֶּסֶף קָטָן",
+        "english": "small change",
+        "ukrainian": "дрібні гроші",
+        "transcription": "kesef katan"
+    },
+    {
+        "word_id": "word_freq2k_promissory_note",
+        "hebrew": "שְׁטַר חוֹב",
+        "english": "promissory note",
+        "ukrainian": "боргова розписка; вексель",
+        "transcription": "shtar chov"
+    },
+    {
+        "word_id": "word_freq2k_deal",
+        "hebrew": "עִסְקָה",
+        "english": "deal; transaction",
+        "ukrainian": "ділова угода",
+        "transcription": "iska"
+    },
+    {
+        "word_id": "word_freq2k_savings",
+        "hebrew": "חִסָּכוֹן",
+        "english": "savings",
+        "ukrainian": "заощадження",
+        "transcription": "chisakhon"
     }
 ]

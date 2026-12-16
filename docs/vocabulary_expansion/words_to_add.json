@@ -84,31 +84,10 @@
     "category": "home"
   },
   {
-    "hebrew": "שְׂדֵרָה",
-    "transcription": "sdera",
-    "english": "avenue",
-    "ukrainian": "проспект",
-    "category": "city_places"
-  },
-  {
     "hebrew": "גִּשְׁרוֹן",
     "transcription": "gishron",
     "english": "small bridge",
     "ukrainian": "місточок",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "קַנְיוֹן",
-    "transcription": "kanyon",
-    "english": "mall",
-    "ukrainian": "торговий центр",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "בֵּית קָפֶה",
-    "transcription": "beit kafe",
-    "english": "café",
-    "ukrainian": "кав'ярня",
     "category": "city_places"
   },
   {
@@ -119,52 +98,10 @@
     "category": "city_places"
   },
   {
-    "hebrew": "קוֹלְנוֹעַ",
-    "transcription": "kolnoa",
-    "english": "cinema",
-    "ukrainian": "кіно",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "אִצְטַדְיוֹן",
-    "transcription": "itztadyon",
-    "english": "stadium",
-    "ukrainian": "стадіон",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "מְקוֹם עֲבוֹדָה",
-    "transcription": "mekom avoda",
-    "english": "workplace",
-    "ukrainian": "робоче місце",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "תַּחֲנַת אוֹטוֹבּוּס",
-    "transcription": "tachanat otobus",
-    "english": "bus stop",
-    "ukrainian": "автобусна зупинка",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "מַכַּבֵּי אֵשׁ",
-    "transcription": "mekabei esh",
-    "english": "firefighters",
-    "ukrainian": "пожежники",
-    "category": "city_places"
-  },
-  {
     "hebrew": "בֵּית כְּנֶסֶת",
     "transcription": "beit knesset",
     "english": "synagogue",
     "ukrainian": "синагога",
-    "category": "city_places"
-  },
-  {
-    "hebrew": "מִסְגָּד",
-    "transcription": "misgad",
-    "english": "mosque",
-    "ukrainian": "мечеть",
     "category": "city_places"
   },
   {
@@ -252,13 +189,6 @@
     "category": "work"
   },
   {
-    "hebrew": "מַרְצֶה",
-    "transcription": "martze",
-    "english": "lecturer",
-    "ukrainian": "лектор",
-    "category": "work"
-  },
-  {
     "hebrew": "מֶלְצָרִית",
     "transcription": "meltzarit",
     "english": "waitress",
@@ -266,38 +196,10 @@
     "category": "work"
   },
   {
-    "hebrew": "לִמּוּד",
-    "transcription": "limud",
-    "english": "study; learning",
-    "ukrainian": "навчання",
-    "category": "education"
-  },
-  {
     "hebrew": "שִׁעוּר",
     "transcription": "shi'ur",
     "english": "lesson",
     "ukrainian": "урок",
-    "category": "education"
-  },
-  {
-    "hebrew": "בְּחִינָה",
-    "transcription": "bechina",
-    "english": "exam",
-    "ukrainian": "іспит",
-    "category": "education"
-  },
-  {
-    "hebrew": "תַּלְמִידָה",
-    "transcription": "talmida",
-    "english": "student (f)",
-    "ukrainian": "учениця",
-    "category": "education"
-  },
-  {
-    "hebrew": "סְטוּדֶנְט",
-    "transcription": "student",
-    "english": "university student",
-    "ukrainian": "студент",
     "category": "education"
   },
   {
@@ -308,27 +210,6 @@
     "category": "education"
   },
   {
-    "hebrew": "יְדִיעָה",
-    "transcription": "yedi'a",
-    "english": "knowledge item; news item",
-    "ukrainian": "знання; повідомлення",
-    "category": "education"
-  },
-  {
-    "hebrew": "חָכְמָה",
-    "transcription": "chokhma",
-    "english": "wisdom",
-    "ukrainian": "мудрість",
-    "category": "education"
-  },
-  {
-    "hebrew": "דִּקְדּוּק",
-    "transcription": "dikduk",
-    "english": "grammar",
-    "ukrainian": "граматика",
-    "category": "education"
-  },
-  {
     "hebrew": "מִלָּה",
     "transcription": "mila",
     "english": "word",
@@ -336,66 +217,10 @@
     "category": "education"
   },
   {
-    "hebrew": "מַחַק",
-    "transcription": "machak",
-    "english": "eraser",
-    "ukrainian": "гумка",
-    "category": "education"
-  },
-  {
-    "hebrew": "שִׁעוּר פְּרָטִי",
-    "transcription": "shi'ur prati",
-    "english": "private lesson",
-    "ukrainian": "приватний урок",
-    "category": "education"
-  },
-  {
-    "hebrew": "מַרְצֶה",
-    "transcription": "martze",
-    "english": "lecturer",
-    "ukrainian": "лектор",
-    "category": "education"
-  },
-  {
-    "hebrew": "עוֹלֶה",
-    "transcription": "oleh",
-    "english": "costs; rises",
-    "ukrainian": "коштує",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "הַנְחָה",
-    "transcription": "hanacha",
-    "english": "discount",
-    "ukrainian": "знижка",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "מִבְצָע",
-    "transcription": "mivtza",
-    "english": "sale; operation",
-    "ukrainian": "акція",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "שֶׁטָר",
-    "transcription": "shetar",
-    "english": "banknote",
-    "ukrainian": "купюра",
-    "category": "shopping_money"
-  },
-  {
     "hebrew": "עוֹדֶף",
     "transcription": "odef",
     "english": "change (money)",
     "ukrainian": "решта",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "אַשְׁרַאי",
-    "transcription": "ashrai",
-    "english": "credit",
-    "ukrainian": "кредит",
     "category": "shopping_money"
   },
   {
@@ -406,52 +231,10 @@
     "category": "shopping_money"
   },
   {
-    "hebrew": "עֵסֶק",
-    "transcription": "esek",
-    "english": "business",
-    "ukrainian": "бізнес",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "מַעֲבָר",
-    "transcription": "ma'avar",
-    "english": "transition; crossing",
-    "ukrainian": "перехід",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "כֶּסֶף קָטָן",
-    "transcription": "kesef katan",
-    "english": "small change",
-    "ukrainian": "дрібні гроші",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "שְׁטָר חוֹב",
-    "transcription": "shtar chov",
-    "english": "promissory note",
-    "ukrainian": "вексель",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "עִסְקָה",
-    "transcription": "iska",
-    "english": "deal; transaction",
-    "ukrainian": "угода",
-    "category": "shopping_money"
-  },
-  {
     "hebrew": "הוֹצָאוֹת",
     "transcription": "hotza'ot",
     "english": "expenses",
     "ukrainian": "витрати",
-    "category": "shopping_money"
-  },
-  {
-    "hebrew": "חִסָּכוֹן",
-    "transcription": "chisachon",
-    "english": "savings",
-    "ukrainian": "заощадження",
     "category": "shopping_money"
   },
   {
@@ -560,20 +343,6 @@
     "category": "transport_travel"
   },
   {
-    "hebrew": "דֹּאַר אֶלֶקְטְרוֹנִי",
-    "transcription": "do'ar elektroni",
-    "english": "email",
-    "ukrainian": "електронна пошта",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "אֲתָר",
-    "transcription": "atar",
-    "english": "website; site",
-    "ukrainian": "сайт",
-    "category": "communication_media"
-  },
-  {
     "hebrew": "עִתּוֹן",
     "transcription": "iton",
     "english": "newspaper",
@@ -581,58 +350,9 @@
     "category": "communication_media"
   },
   {
-    "hebrew": "פִּרְסוּם",
-    "transcription": "pirsum",
-    "english": "advertisement; publication",
-    "ukrainian": "реклама",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "שִׁדּוּר",
-    "transcription": "shidur",
-    "english": "broadcast",
-    "ukrainian": "трансляція",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "סִדְרָה",
-    "transcription": "sidra",
-    "english": "series",
-    "ukrainian": "серіал",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "הַקְלָטָה",
-    "transcription": "haklata",
-    "english": "recording",
-    "ukrainian": "запис",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "עֵדוּת",
-    "transcription": "edut",
-    "english": "testimony",
-    "ukrainian": "свідчення",
-    "category": "communication_media"
-  },
-  {
     "hebrew": "דַּעַת",
     "transcription": "da'at",
     "english": "opinion",
-    "ukrainian": "думка",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "דַּעַת קָהָל",
-    "transcription": "da'at kahal",
-    "english": "public opinion",
-    "ukrainian": "громадська думка",
-    "category": "communication_media"
-  },
-  {
-    "hebrew": "מַחֲשָׁבָה",
-    "transcription": "machshava",
-    "english": "thought",
     "ukrainian": "думка",
     "category": "communication_media"
   }

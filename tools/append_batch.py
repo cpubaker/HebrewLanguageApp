@@ -14,68 +14,63 @@ ROOT = Path(__file__).resolve().parent.parent
 TARGET = ROOT / "flutter_app" / "assets" / "learning" / "input" / "hebrew_words.json"
 PENDING_AUDIO = ROOT / "docs" / "vocabulary_expansion" / "pending_audio.md"
 
-BATCH_NUMBER = 5
-BATCH_DATE = "2026-06-03"
+BATCH_NUMBER = 6
+BATCH_DATE = "2026-12-16"
 
-# 16 food + 16 animals + 11 nature_weather + 6 abstract_common + 1 city = 50.
-# Skipped from food: פֵּרֵר (not a standard Hebrew word for "berry") and
-# קוּלִי (non-standard spelling for "kohlrabi"). Replaced with one city_places
-# entry to keep the batch at 50.
+# Batch 6 covers city_places, communication_media, education and shopping_money.
+# Candidates left out:
+#   - already in the deck under another spelling: post, synagogue, newspaper,
+#     lesson, word, cash
+#   - expenses (plural of the existing word_expense), small bridge (too rare)
+# Corrected candidates: "abilities" became the singular "ability", and "opinion"
+# uses the everyday noun instead of the one that means "knowledge, mind".
 ENTRIES = [
-    # food (16 of 17 — see header note)
-    ("word_freq2k_sour_cream", "שַׁמֶּנֶת", "sour cream", "сметана", "shamenet"),
-    ("word_freq2k_rice", "אֹרֶז", "rice", "рис", "orez"),
-    ("word_freq2k_chicken", "עוֹף", "chicken", "курка", "of"),
-    ("word_freq2k_lamb", "בְּשַׂר טָלֶה", "lamb", "ягнятина", "bsar tale"),
-    ("word_freq2k_sausage", "נַקְנִיק", "sausage", "ковбаса", "naknik"),
-    ("word_freq2k_salted_fish", "דָּג מָלוּחַ", "salted fish", "солона риба", "dag maluach"),
-    ("word_freq2k_fruits", "פֵּרוֹת", "fruits", "фрукти", "perot"),
-    ("word_freq2k_vegetables", "יְרָקוֹת", "vegetables", "овочі", "yerakot"),
-    ("word_freq2k_grapes", "עֲנָבִים", "grapes", "виноград", "anavim"),
-    ("word_freq2k_cherry", "דֻּבְדְּבָן", "cherry", "вишня", "duvdevan"),
-    ("word_freq2k_strawberry", "תּוּת", "strawberry", "полуниця", "tut"),
-    ("word_freq2k_lettuce", "חַסָּה", "lettuce", "салат-латук", "chasa"),
-    ("word_freq2k_green_pepper", "פִּלְפֵּל יָרֹק", "green pepper", "зелений перець", "pilpel yarok"),
-    ("word_freq2k_meal", "אֲרוּחָה", "meal", "трапеза", "arucha"),
-    ("word_freq2k_napkin", "מַפִּית", "napkin", "серветка", "mapit"),
-    # animals (clears category)
-    ("word_freq2k_ox", "שׁוֹר", "ox", "бик", "shor"),
-    ("word_freq2k_sheep", "כֶּבֶשׂ", "sheep", "вівця", "keves"),
-    ("word_freq2k_donkey", "חֲמוֹר", "donkey", "осел", "chamor"),
-    ("word_freq2k_rabbit", "ארנב", "rabbit", "кролик", "arnav"),
-    ("word_freq2k_rat", "חֻלְדָּה", "rat", "щур", "chulda"),
-    ("word_freq2k_eagle", "נֶשֶׁר", "eagle", "орел", "nesher"),
-    ("word_freq2k_fowl", "עוֹף", "fowl", "птиця", "of"),
-    ("word_freq2k_rooster", "תַּרְנְגוֹל", "rooster", "півень", "tarnegol"),
-    ("word_freq2k_hen", "תַּרְנְגֹלֶת", "hen", "курка", "tarnegolet"),
-    ("word_freq2k_fish_pl", "דָּגִים", "fish (pl.)", "риби", "dagim"),
-    ("word_freq2k_snake", "נָחָשׁ", "snake", "змія", "nachash"),
-    ("word_freq2k_mosquito", "יַתּוּשׁ", "mosquito", "комар", "yatush"),
-    ("word_freq2k_fly", "זְבוּב", "fly", "муха", "zvuv"),
-    ("word_freq2k_spider", "עַכָּבִישׁ", "spider", "павук", "akavish"),
-    ("word_freq2k_turtle", "צָב", "turtle", "черепаха", "tzav"),
-    ("word_freq2k_leopard", "נָמֵר", "leopard", "леопард", "namer"),
-    # nature_weather (clears category)
-    ("word_freq2k_clouds", "עָנָנִים", "clouds", "хмари", "ananim"),
-    ("word_freq2k_hail", "בָּרָד", "hail", "град", "barad"),
-    ("word_freq2k_degree", "מַעֲלָה", "degree", "градус", "ma'ala"),
-    ("word_freq2k_electricity", "חַשְׁמַל", "electricity", "електрика", "chashmal"),
-    ("word_freq2k_root", "שֹׁרֶשׁ", "root", "корінь", "shoresh"),
-    ("word_freq2k_green", "יָרֹק", "green", "зелений", "yarok"),
-    ("word_freq2k_landscape", "נוֹף", "landscape; view", "пейзаж", "nof"),
-    ("word_freq2k_inanimate", "דּוֹמֵם", "inanimate", "неживий", "domem"),
-    ("word_freq2k_darkness", "חֹשֶׁךְ", "darkness", "темрява", "choshekh"),
-    ("word_freq2k_spring_water", "מַעְיָן", "spring (water)", "джерело", "ma'ayan"),
-    ("word_freq2k_flow", "שֶׁטֶף", "flow; flood", "потік", "shetef"),
-    # abstract_common (clears category)
-    ("word_freq2k_imagination", "דִּמְיוֹן", "imagination; similarity", "уява; схожість", "dimyon"),
-    ("word_freq2k_column", "טוּר", "column; row", "колонка", "tur"),
-    ("word_freq2k_dispute", "מַחְלוֹקֶת", "dispute", "суперечка", "machloket"),
-    ("word_freq2k_importance", "חֲשִׁיבוּת", "importance", "важливість", "chashivut"),
-    ("word_freq2k_continuation", "הֶמְשֵׁךְ", "continuation", "продовження", "hemshekh"),
-    ("word_freq2k_progress", "הִתְקַדְּמוּת", "progress", "прогрес", "hitkadmut"),
-    # city_places (1 entry to round to 50)
-    ("word_freq2k_supermarket", "סוּפֶּרְמַרְקֶט", "supermarket", "супермаркет", "supermarket"),
+    # city_places
+    ("word_freq2k_avenue", "שְׂדֵרָה", "avenue; boulevard", "проспект; бульвар", "sdera"),
+    ("word_freq2k_mall", "קַנְיוֹן", "mall", "торговий центр", "kanyon"),
+    ("word_freq2k_cafe", "בֵּית קָפֶה", "café", "кав'ярня", "beit kafe"),
+    ("word_freq2k_cinema", "קוֹלְנוֹעַ", "cinema", "кіно", "kolnoa"),
+    ("word_freq2k_stadium", "אִצְטַדְיוֹן", "stadium", "стадіон", "itztadyon"),
+    ("word_freq2k_workplace", "מְקוֹם עֲבוֹדָה", "workplace", "робоче місце", "mekom avoda"),
+    ("word_freq2k_bus_stop", "תַּחֲנַת אוֹטוֹבּוּס", "bus stop", "автобусна зупинка", "tachanat otobus"),
+    ("word_freq2k_firefighters", "מְכַבֵּי אֵשׁ", "fire brigade; firefighters", "пожежна служба; пожежники", "mekhabei esh"),
+    ("word_freq2k_mosque", "מִסְגָּד", "mosque", "мечеть", "misgad"),
+    # communication_media
+    ("word_freq2k_email", "דֹּאַר אֶלֶקְטְרוֹנִי", "email", "електронна пошта", "do'ar elektroni"),
+    ("word_freq2k_website", "אֲתָר", "website; site", "сайт; місце", "atar"),
+    ("word_freq2k_advertisement", "פִּרְסוּם", "advertising; publication", "реклама; публікація", "pirsum"),
+    ("word_freq2k_broadcast", "שִׁדּוּר", "broadcast", "трансляція", "shidur"),
+    ("word_freq2k_series", "סִדְרָה", "series", "серіал; серія", "sidra"),
+    ("word_freq2k_recording", "הַקְלָטָה", "recording", "запис (аудіо, відео)", "haklata"),
+    ("word_freq2k_testimony", "עֵדוּת", "testimony", "свідчення", "edut"),
+    ("word_freq2k_opinion", "דֵּעָה", "opinion", "думка (погляд)", "de'a"),
+    ("word_freq2k_public_opinion", "דַּעַת קָהָל", "public opinion", "громадська думка", "da'at kahal"),
+    ("word_freq2k_thought", "מַחְשָׁבָה", "thought", "думка (роздум)", "machshava"),
+    # education
+    ("word_freq2k_study", "לִמּוּד", "study; learning", "навчання; вивчення", "limud"),
+    ("word_freq2k_exam", "בְּחִינָה", "examination", "іспит (синонім до מִבְחָן)", "bechina"),
+    ("word_freq2k_student_f", "תַּלְמִידָה", "pupil (f)", "учениця", "talmida"),
+    ("word_freq2k_uni_student", "סְטוּדֶנְט", "university student", "студент", "student"),
+    ("word_freq2k_ability", "יְכֹלֶת", "ability", "здатність", "yekholet"),
+    ("word_freq2k_knowledge_item", "יְדִיעָה", "news item; knowledge", "звістка; знання", "yedi'a"),
+    ("word_freq2k_wisdom", "חָכְמָה", "wisdom", "мудрість", "chokhma"),
+    ("word_freq2k_grammar", "דִּקְדּוּק", "grammar", "граматика", "dikduk"),
+    ("word_freq2k_eraser", "מַחַק", "eraser", "гумка", "machak"),
+    ("word_freq2k_private_lesson", "שִׁעוּר פְּרָטִי", "private lesson", "приватний урок", "shi'ur prati"),
+    ("word_freq2k_lecturer", "מַרְצֶה", "lecturer", "лектор; викладач", "martze"),
+    # shopping_money
+    ("word_freq2k_costs", "עוֹלֶה", "costs; goes up", "коштує; підіймається", "ole"),
+    ("word_freq2k_discount", "הֲנָחָה", "discount", "знижка", "hanacha"),
+    ("word_freq2k_sale", "מִבְצָע", "special offer; operation", "акція; операція", "mivtza"),
+    ("word_freq2k_banknote", "שְׁטָר", "banknote", "купюра", "shtar"),
+    ("word_freq2k_change_money", "עֹדֶף", "change (money)", "решта", "odef"),
+    ("word_freq2k_credit", "אַשְׁרַאי", "credit", "кредит", "ashrai"),
+    ("word_freq2k_business", "עֵסֶק", "business", "бізнес; справа", "esek"),
+    ("word_freq2k_transition", "מַעֲבָר", "transition; crossing", "перехід", "ma'avar"),
+    ("word_freq2k_small_change", "כֶּסֶף קָטָן", "small change", "дрібні гроші", "kesef katan"),
+    ("word_freq2k_promissory_note", "שְׁטַר חוֹב", "promissory note", "боргова розписка; вексель", "shtar chov"),
+    ("word_freq2k_deal", "עִסְקָה", "deal; transaction", "ділова угода", "iska"),
+    ("word_freq2k_savings", "חִסָּכוֹן", "savings", "заощадження", "chisakhon"),
 ]
 
 

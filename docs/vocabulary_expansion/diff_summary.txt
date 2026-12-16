@@ -1,15 +1,15 @@
-Existing entries: 1799 unique stripped Hebrew forms
+Existing entries: 1840 unique stripped Hebrew forms
 Candidates evaluated: 1068
 Excluded (in separate modules, e.g. verbs): 145
-Already present: 832
-Missing (to add): 91
+Already present: 872
+Missing (to add): 51
 
 Missing per category:
-  city_places: 12
-  communication_media: 11
-  education: 13
+  city_places: 3
+  communication_media: 2
+  education: 3
   food: 2
   home: 10
-  shopping_money: 14
+  shopping_money: 3
   transport_travel: 15
-  work: 14
+  work: 13
