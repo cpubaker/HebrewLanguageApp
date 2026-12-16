@@ -18,26 +18,26 @@
 - you (m. sg.): הִבְחַנְתָּ (hivkhánta)
 - you (f. sg.): הִבְחַנְתְּ (hivkhánt)
 - he: הִבְחִין (hivkhín)
-- she: הִבְחִינָה (hivkhiná)
+- she: הִבְחִינָה (hivkhína)
 - we: הִבְחַנּוּ (hivkhánnu)
 - you (m./mixed pl.): הִבְחַנְתֶּם (hivkhantém)
 - you (f. pl.): הִבְחַנְתֶּן (hivkhantén)
-- they: הִבְחִינוּ (hivkhinú)
+- they: הִבְחִינוּ (hivkhínu)
 
 ## Future tense
 
 - I: אַבְחִין (avkhín)
 - you (m. sg.): תַּבְחִין (tavkhín)
-- you (f. sg.): תַּבְחִינִי (tavkhiní)
+- you (f. sg.): תַּבְחִינִי (tavkhíni)
 - he: יַבְחִין (yavkhín)
 - she: תַּבְחִין (tavkhín)
 - we: נַבְחִין (navkhín)
-- you (m./mixed pl.): תַּבְחִינוּ (tavkhinú)
+- you (m./mixed pl.): תַּבְחִינוּ (tavkhínu)
 - you (f. pl.): תַּבְחֵנָּה (tavkhénna)
-- they: יַבְחִינוּ (yavkhinú)
+- they: יַבְחִינוּ (yavkhínu)
 
 ## Imperative
 
 - (you, m. sg.): הַבְחֵן (havkhén)
-- (you, f. sg.): הַבְחִינִי (havkhiní)
-- (you, pl.): הַבְחִינוּ (havkhinú)
+- (you, f. sg.): הַבְחִינִי (havkhíni)
+- (you, pl.): הַבְחִינוּ (havkhínu)

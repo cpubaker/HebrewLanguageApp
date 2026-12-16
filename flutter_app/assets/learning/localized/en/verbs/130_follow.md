@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): עָקַבְתִּי (akavti)
-- I (f.): עָקַבְתִּי (akavti)
-- you (m. sg.): עָקַבְתָּ (akavta)
-- you (f. sg.): עָקַבְתְּ (akavt)
-- he: עָקַב (akav)
+- I (m.): עָקַבְתִּי (akávti)
+- I (f.): עָקַבְתִּי (akávti)
+- you (m. sg.): עָקַבְתָּ (akávta)
+- you (f. sg.): עָקַבְתְּ (akávt)
+- he: עָקַב (akáv)
 - she: עָקְבָה (akvá)
-- we: עָקַבְנוּ (akavnu)
-- you (m./mixed pl.): עָקַבְתֶּם (akavtém)
-- you (f. pl.): עָקַבְתֶּן (akavtén)
+- we: עָקַבְנוּ (akávnu)
+- you (m./mixed pl.): עֲקַבְתֶּם (akavtém)
+- you (f. pl.): עֲקַבְתֶּן (akavtén)
 - they: עָקְבוּ (akvú)
 
 ## Future tense

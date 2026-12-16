@@ -13,31 +13,31 @@
 
 ## Past tense
 
-- I (m.): הֵרַחְתִּי (herakhti)
-- I (f.): הֵרַחְתִּי (herakhti)
-- you (m. sg.): הֵרַחְתָּ (herakhta)
-- you (f. sg.): הֵרַחְתְּ (herakht)
+- I (m.): הֵרַחְתִּי (herákhti)
+- I (f.): הֵרַחְתִּי (herákhti)
+- you (m. sg.): הֵרַחְתָּ (herákhta)
+- you (f. sg.): הֵרַחְתְּ (herákht)
 - he: הֵרִיחַ (heríakh)
-- she: הֵרִיחָה (herikhá)
-- we: הֵרַחְנוּ (herakhnu)
+- she: הֵרִיחָה (heríkha)
+- we: הֵרַחְנוּ (herákhnu)
 - you (m./mixed pl.): הֵרַחְתֶּם (herakhtém)
 - you (f. pl.): הֵרַחְתֶּן (herakhtén)
-- they: הֵרִיחוּ (herikhú)
+- they: הֵרִיחוּ (heríkhu)
 
 ## Future tense
 
 - I: אָרִיחַ (aríakh)
 - you (m. sg.): תָּרִיחַ (taríakh)
-- you (f. sg.): תָּרִיחִי (tarikhí)
+- you (f. sg.): תָּרִיחִי (taríkhi)
 - he: יָרִיחַ (yaríakh)
 - she: תָּרִיחַ (taríakh)
 - we: נָרִיחַ (naríakh)
-- you (m./mixed pl.): תָּרִיחוּ (tarikhú)
-- you (f. pl.): תָּרַחְנָה (tarakhna)
-- they: יָרִיחוּ (yarikhú)
+- you (m./mixed pl.): תָּרִיחוּ (taríkhu)
+- you (f. pl.): תָּרַחְנָה (tarákhna)
+- they: יָרִיחוּ (yaríkhu)
 
 ## Imperative
 
 - (you, m. sg.): הָרֵחַ (haréakh)
-- (you, f. sg.): הָרִיחִי (harikhí)
-- (you, pl.): הָרִיחוּ (harikhú)
+- (you, f. sg.): הָרִיחִי (haríkhi)
+- (you, pl.): הָרִיחוּ (haríkhu)

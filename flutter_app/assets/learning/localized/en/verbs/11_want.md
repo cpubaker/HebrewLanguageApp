@@ -20,8 +20,8 @@
 - he: רָצָה (ratsá)
 - she: רָצְתָה (ratstá)
 - we: רָצִינוּ (ratsínu)
-- you (m./mixed pl.): רְצִיתֶם (retsítem)
-- you (f. pl.): רְצִיתֶן (retsíten)
+- you (m./mixed pl.): רְצִיתֶם (retsitém)
+- you (f. pl.): רְצִיתֶן (retsitén)
 - they: רָצוּ (ratsú)
 
 ## Future tense

@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): רִסַּקְתִּי (risakti)
-- I (f.): רִסַּקְתִּי (risakti)
-- you (m. sg.): רִסַּקְתָּ (risakta)
-- you (f. sg.): רִסַּקְתְּ (risakt)
+- I (m.): רִסַּקְתִּי (risákti)
+- I (f.): רִסַּקְתִּי (risákti)
+- you (m. sg.): רִסַּקְתָּ (risákta)
+- you (f. sg.): רִסַּקְתְּ (risákt)
 - he: רִסֵּק (risék)
 - she: רִסְּקָה (riská)
-- we: רִסַּקְנוּ (risaknu)
+- we: רִסַּקְנוּ (risáknu)
 - you (m./mixed pl.): רִסַּקְתֶּם (risaktém)
 - you (f. pl.): רִסַּקְתֶּן (risaktén)
 - they: רִסְּקוּ (riskú)

@@ -20,8 +20,8 @@
 - he: נָפַל (nafál)
 - she: נָפְלָה (naflá)
 - we: נָפַלְנוּ (nafálnu)
-- you (m./mixed pl.): נָפַלְתֶּם (nafaltém)
-- you (f. pl.): נָפַלְתֶּן (nafaltén)
+- you (m./mixed pl.): נְפַלְתֶּם (nefaltém)
+- you (f. pl.): נְפַלְתֶּן (nefaltén)
 - they: נָפְלוּ (naflú)
 
 ## Future tense

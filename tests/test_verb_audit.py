@@ -3,6 +3,9 @@ import unittest
 from pathlib import Path
 
 from scripts.verb_audit import (
+    PROJECT_ROOT,
+    VERBS_DIR,
+    audit_stress,
     audit_templates,
     audit_transliterations,
     classify_template,
@@ -146,6 +149,69 @@ class TransliterationAuditTests(unittest.TestCase):
 
             self.assertEqual(result["utf8_bom"], ["01_bom.md"])
             self.assertEqual(result["apostrophe_translits"], ["02_apos.md"])
+
+
+class StressAuditTests(unittest.TestCase):
+    def test_detects_unmarked_and_suffix_stress(self):
+        past = ["הִזְמַנְתִּי (гізмáнті)"] * 4 + [
+            "הִזְמִין (гізмíн)",
+            "הִזְמִינָה (гізмінá)",
+            "הִזְמַנּוּ (гізману)",
+            "הִזְמַנְתֶּם (гізмáнтем)",
+        ]
+        content = "\n".join(
+            ["## Інфінітив", "## Теперішній час", "## Минулий час"]
+            + [f"- форма: {form}" for form in past]
+        )
+        with tempfile.TemporaryDirectory() as raw_dir:
+            tmp = Path(raw_dir)
+            (tmp / "01_invite.md").write_text(content, encoding="utf-8")
+
+            result = audit_stress(tmp)
+
+        self.assertEqual(
+            result["stress_on_suffix"], ["01_invite.md: הִזְמִינָה (гізмінá)"]
+        )
+        self.assertEqual(
+            result["missing_or_multiple"],
+            ["01_invite.md: הִזְמַנּוּ (гізману)"],
+        )
+        self.assertEqual(
+            result["you_plural_not_final"],
+            ["01_invite.md: הִזְמַנְתֶּם (гізмáнтем)"],
+        )
+
+    def test_detects_spoken_qamats_in_you_plural(self):
+        past = ["שָׁכַחְתִּי (шахáхті)"] * 4 + [
+            "שָׁכַח (шахáх)",
+            "שָׁכְחָה (шаххá)",
+            "שָׁכַחְנוּ (шахáхну)",
+            "שָׁכַחְתֶּם (шахахтéм)",
+            "שְׁכַחְתֶּן (шхахтéн)",
+        ]
+        content = "\n".join(
+            ["## Інфінітив", "## Теперішній час", "## Минулий час"]
+            + [f"- форма: {form}" for form in past]
+        )
+        with tempfile.TemporaryDirectory() as raw_dir:
+            tmp = Path(raw_dir)
+            (tmp / "01_forget.md").write_text(content, encoding="utf-8")
+
+            result = audit_stress(tmp)
+
+        self.assertEqual(
+            result["you_plural_spoken_qamats"],
+            ["01_forget.md: שָׁכַחְתֶּם (шахахтéм)"],
+        )
+
+    def test_lessons_have_valid_stress(self):
+        english = PROJECT_ROOT.joinpath(
+            "flutter_app", "assets", "learning", "localized", "en", "verbs"
+        )
+        for verbs_dir in (VERBS_DIR, english):
+            with self.subTest(verbs_dir=verbs_dir):
+                for label, cases in audit_stress(verbs_dir).items():
+                    self.assertEqual(cases, [], label)
 
 
 if __name__ == "__main__":

@@ -13,10 +13,10 @@
 
 ## Past tense
 
-- I (m.): חִכִּיתִי (khikiti)
-- I (f.): חִכִּיתִי (khikiti)
-- you (m. sg.): חִכִּיתָ (khikita)
-- you (f. sg.): חִכִּית (khikit)
+- I (m.): חִכִּיתִי (khikíti)
+- I (f.): חִכִּיתִי (khikíti)
+- you (m. sg.): חִכִּיתָ (khikíta)
+- you (f. sg.): חִכִּית (khikít)
 - he: חִכָּה (khiká)
 - she: חִכְּתָה (khiktá)
 - we: חִכִּינוּ (khikínu)

@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לְגַרְגֵּר (legarger)
+- לְגַרְגֵּר (legargér)
 
 ## Present tense
 
@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): גִּרְגַּרְתִּי (girgarti)
-- I (f.): גִּרְגַּרְתִּי (girgarti)
-- you (m. sg.): גִּרְגַּרְתָּ (girgarta)
-- you (f. sg.): גִּרְגַּרְתְּ (girgart)
+- I (m.): גִּרְגַּרְתִּי (girgárti)
+- I (f.): גִּרְגַּרְתִּי (girgárti)
+- you (m. sg.): גִּרְגַּרְתָּ (girgárta)
+- you (f. sg.): גִּרְגַּרְתְּ (girgárt)
 - he: גִּרְגֵּר (girgér)
 - she: גִּרְגְּרָה (girgerá)
-- we: גִּרְגַּרְנוּ (girgarnu)
+- we: גִּרְגַּרְנוּ (girgárnu)
 - you (m./mixed pl.): גִּרְגַּרְתֶּם (girgartém)
 - you (f. pl.): גִּרְגַּרְתֶּן (girgartén)
 - they: גִּרְגְּרוּ (girgerú)

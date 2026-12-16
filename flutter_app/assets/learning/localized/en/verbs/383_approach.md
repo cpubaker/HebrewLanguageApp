@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): הִתְקָרַבְתִּי (hitkaravti)
-- I (f.): הִתְקָרַבְתִּי (hitkaravti)
-- you (m. sg.): הִתְקָרַבְתָּ (hitkaravta)
-- you (f. sg.): הִתְקָרַבְתְּ (hitkaravt)
+- I (m.): הִתְקָרַבְתִּי (hitkarávti)
+- I (f.): הִתְקָרַבְתִּי (hitkarávti)
+- you (m. sg.): הִתְקָרַבְתָּ (hitkarávta)
+- you (f. sg.): הִתְקָרַבְתְּ (hitkarávt)
 - he: הִתְקָרֵב (hitkarév)
 - she: הִתְקָרְבָה (hitkarvá)
-- we: הִתְקָרַבְנוּ (hitkaravnu)
+- we: הִתְקָרַבְנוּ (hitkarávnu)
 - you (m./mixed pl.): הִתְקָרַבְתֶּם (hitkaravtém)
 - you (f. pl.): הִתְקָרַבְתֶּן (hitkaravtén)
 - they: הִתְקָרְבוּ (hitkarvú)

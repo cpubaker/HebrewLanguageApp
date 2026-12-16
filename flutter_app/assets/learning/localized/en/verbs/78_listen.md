@@ -18,26 +18,26 @@
 - you (m. sg.): הִקְשַׁבְתָּ (hikshávta)
 - you (f. sg.): הִקְשַׁבְתְּ (hikshávt)
 - he: הִקְשִׁיב (hikshív)
-- she: הִקְשִׁיבָה (hikshivá)
+- she: הִקְשִׁיבָה (hikshíva)
 - we: הִקְשַׁבְנוּ (hikshávnu)
 - you (m./mixed pl.): הִקְשַׁבְתֶּם (hikshavtém)
 - you (f. pl.): הִקְשַׁבְתֶּן (hikshavtén)
-- they: הִקְשִׁיבוּ (hikshivú)
+- they: הִקְשִׁיבוּ (hikshívu)
 
 ## Future tense
 
 - I: אַקְשִׁיב (akshív)
 - you (m. sg.): תַּקְשִׁיב (takshív)
-- you (f. sg.): תַּקְשִׁיבִי (takshiví)
+- you (f. sg.): תַּקְשִׁיבִי (takshívi)
 - he: יַקְשִׁיב (yakshív)
 - she: תַּקְשִׁיב (takshív)
 - we: נַקְשִׁיב (nakshív)
-- you (m./mixed pl.): תַּקְשִׁיבוּ (takshivú)
+- you (m./mixed pl.): תַּקְשִׁיבוּ (takshívu)
 - you (f. pl.): תַּקְשֵׁבְנָה (takshévna)
-- they: יַקְשִׁיבוּ (yakshivú)
+- they: יַקְשִׁיבוּ (yakshívu)
 
 ## Imperative
 
 - (you, m. sg.): הַקְשֵׁב (hakshév)
-- (you, f. sg.): הַקְשִׁיבִי (hakshiví)
-- (you, pl.): הַקְשִׁיבוּ (hakshivú)
+- (you, f. sg.): הַקְשִׁיבִי (hakshívi)
+- (you, pl.): הַקְשִׁיבוּ (hakshívu)

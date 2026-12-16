@@ -20,8 +20,8 @@
 - he: קָפַץ (kafáts)
 - she: קָפְצָה (kaftsá)
 - we: קָפַצְנוּ (kafátsnu)
-- you (m./mixed pl.): קָפַצְתֶּם (kafatstém)
-- you (f. pl.): קָפַצְתֶּן (kafatstén)
+- you (m./mixed pl.): קְפַצְתֶּם (kfatstém)
+- you (f. pl.): קְפַצְתֶּן (kfatstén)
 - they: קָפְצוּ (kaftsú)
 
 ## Future tense

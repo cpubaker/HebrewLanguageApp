@@ -20,8 +20,8 @@
 - he: דָּרַשׁ (darásh)
 - she: דָּרְשָׁה (darshá)
 - we: דָּרַשְׁנוּ (daráshnu)
-- you (m./mixed pl.): דָּרַשְׁתֶּם (darashtém)
-- you (f. pl.): דָּרַשְׁתֶּן (darashtén)
+- you (m./mixed pl.): דְּרַשְׁתֶּם (drashtém)
+- you (f. pl.): דְּרַשְׁתֶּן (drashtén)
 - they: דָּרְשׁוּ (darshú)
 
 ## Future tense

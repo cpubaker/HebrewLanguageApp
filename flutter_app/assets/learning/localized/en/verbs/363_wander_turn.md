@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): הִסְתּוֹבַבְתִּי (histovavti)
-- I (f.): הִסְתּוֹבַבְתִּי (histovavti)
-- you (m. sg.): הִסְתּוֹבַבְתָּ (histovavta)
-- you (f. sg.): הִסְתּוֹבַבְתְּ (histovavt)
+- I (m.): הִסְתּוֹבַבְתִּי (histovávti)
+- I (f.): הִסְתּוֹבַבְתִּי (histovávti)
+- you (m. sg.): הִסְתּוֹבַבְתָּ (histovávta)
+- you (f. sg.): הִסְתּוֹבַבְתְּ (histovávt)
 - he: הִסְתּוֹבֵב (histovév)
 - she: הִסְתּוֹבְבָה (histovevá)
-- we: הִסְתּוֹבַבְנוּ (histovavnu)
+- we: הִסְתּוֹבַבְנוּ (histovávnu)
 - you (m./mixed pl.): הִסְתּוֹבַבְתֶּם (histovavtém)
 - you (f. pl.): הִסְתּוֹבַבְתֶּן (histovavtén)
 - they: הִסְתּוֹבְבוּ (histovevú)

@@ -18,26 +18,26 @@
 - you (m. sg.): הֶעֱדַפְתָּ (heedáfta)
 - you (f. sg.): הֶעֱדַפְתְּ (heedáft)
 - he: הֶעֱדִיף (heedíf)
-- she: הֶעֱדִיפָה (heedifá)
+- she: הֶעֱדִיפָה (heedífa)
 - we: הֶעֱדַפְנוּ (heedáfnu)
 - you (m./mixed pl.): הֶעֱדַפְתֶּם (heedaftém)
 - you (f. pl.): הֶעֱדַפְתֶּן (heedaftén)
-- they: הֶעֱדִיפוּ (heedifú)
+- they: הֶעֱדִיפוּ (heedífu)
 
 ## Future tense
 
 - I: אַעֲדִיף (aadíf)
 - you (m. sg.): תַּעֲדִיף (taadíf)
-- you (f. sg.): תַּעֲדִיפִי (taadifí)
+- you (f. sg.): תַּעֲדִיפִי (taadífi)
 - he: יַעֲדִיף (yaadíf)
 - she: תַּעֲדִיף (taadíf)
 - we: נַעֲדִיף (naadíf)
-- you (m./mixed pl.): תַּעֲדִיפוּ (taadifú)
+- you (m./mixed pl.): תַּעֲדִיפוּ (taadífu)
 - you (f. pl.): תַּעֲדֵפְנָה (taadéfna)
-- they: יַעֲדִיפוּ (yaadifú)
+- they: יַעֲדִיפוּ (yaadífu)
 
 ## Imperative
 
 - (you, m. sg.): הַעֲדֵף (haadéf)
-- (you, f. sg.): הַעֲדִיפִי (haadifí)
-- (you, pl.): הַעֲדִיפוּ (haadifú)
+- (you, f. sg.): הַעֲדִיפִי (haadífi)
+- (you, pl.): הַעֲדִיפוּ (haadífu)

@@ -20,8 +20,8 @@
 - he: שָׁטַף (shatáf)
 - she: שָׁטְפָה (shatfá)
 - we: שָׁטַפְנוּ (shatáfnu)
-- you (m./mixed pl.): שָׁטַפְתֶּם (shataftém)
-- you (f. pl.): שָׁטַפְתֶּן (shataftén)
+- you (m./mixed pl.): שְׁטַפְתֶּם (shtaftém)
+- you (f. pl.): שְׁטַפְתֶּן (shtaftén)
 - they: שָׁטְפוּ (shatfú)
 
 ## Future tense

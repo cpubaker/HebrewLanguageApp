@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): קָצַצְתִּי (katsatsti)
-- I (f.): קָצַצְתִּי (katsatsti)
-- you (m. sg.): קָצַצְתָּ (katsatsta)
-- you (f. sg.): קָצַצְתְּ (katsatst)
+- I (m.): קָצַצְתִּי (katsátsti)
+- I (f.): קָצַצְתִּי (katsátsti)
+- you (m. sg.): קָצַצְתָּ (katsátsta)
+- you (f. sg.): קָצַצְתְּ (katsátst)
 - he: קָצַץ (katsáts)
 - she: קָצְצָה (katsetsá)
-- we: קָצַצְנוּ (katsatsnu)
+- we: קָצַצְנוּ (katsátsnu)
 - you (m./mixed pl.): קְצַצְתֶּם (ktsatstém)
 - you (f. pl.): קְצַצְתֶּן (ktsatstén)
 - they: קָצְצוּ (katsetsú)

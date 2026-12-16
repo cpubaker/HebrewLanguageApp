@@ -20,8 +20,8 @@
 - he: אָסַף (asáf)
 - she: אָסְפָה (asfá)
 - we: אָסַפְנוּ (asáfnu)
-- you (m./mixed pl.): אָסַפְתֶּם (asaftém)
-- you (f. pl.): אָסַפְתֶּן (asaftén)
+- you (m./mixed pl.): אֲסַפְתֶּם (asaftém)
+- you (f. pl.): אֲסַפְתֶּן (asaftén)
 - they: אָסְפוּ (asfú)
 
 ## Future tense

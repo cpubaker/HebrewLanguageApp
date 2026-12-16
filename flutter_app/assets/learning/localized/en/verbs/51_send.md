@@ -20,8 +20,8 @@
 - he: שָׁלַח (shalákh)
 - she: שָׁלְחָה (shalkhá)
 - we: שָׁלַחְנוּ (shalákhnu)
-- you (m./mixed pl.): שָׁלַחְתֶּם (shalakhtém)
-- you (f. pl.): שָׁלַחְתֶּן (shalakhtén)
+- you (m./mixed pl.): שְׁלַחְתֶּם (shlakhtém)
+- you (f. pl.): שְׁלַחְתֶּן (shlakhtén)
 - they: שָׁלְחוּ (shalkhú)
 
 ## Future tense

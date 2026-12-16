@@ -18,26 +18,26 @@
 - you (m. sg.): זַזְתָּ (zázta)
 - you (f. sg.): זַזְתְּ (zázt)
 - he: זָז (zaz)
-- she: זָזָה (zazá)
+- she: זָזָה (záza)
 - we: זַזְנוּ (záznu)
 - you (m./mixed pl.): זַזְתֶּם (zaztém)
 - you (f. pl.): זַזְתֶּן (zaztén)
-- they: זָזוּ (zazú)
+- they: זָזוּ (zázu)
 
 ## Future tense
 
 - I: אָזוּז (azúz)
 - you (m. sg.): תָּזוּז (tazúz)
-- you (f. sg.): תָּזוּזִי (tazuzí)
+- you (f. sg.): תָּזוּזִי (tazúzi)
 - he: יָזוּז (yazúz)
 - she: תָּזוּז (tazúz)
 - we: נָזוּז (nazúz)
-- you (m./mixed pl.): תָּזוּזוּ (tazuzú)
+- you (m./mixed pl.): תָּזוּזוּ (tazúzu)
 - you (f. pl.): תְּזוּזֶינָה (tezuzéyna)
-- they: יָזוּזוּ (yazuzú)
+- they: יָזוּזוּ (yazúzu)
 
 ## Imperative
 
 - (you, m. sg.): זוּז (zuz)
-- (you, f. sg.): זוּזִי (zuzí)
-- (you, pl.): זוּזוּ (zuzú)
+- (you, f. sg.): זוּזִי (zúzi)
+- (you, pl.): זוּזוּ (zúzu)

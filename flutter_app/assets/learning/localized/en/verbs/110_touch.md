@@ -18,10 +18,10 @@
 - you (m. sg.): נָגַעְתָּ (nagáta)
 - you (f. sg.): נָגַעְתְּ (nagát)
 - he: נָגַע (nagá)
-- she: נָגְעָה (nagáa)
+- she: נָגְעָה (nagaá)
 - we: נָגַעְנוּ (nagánu)
-- you (m./mixed pl.): נָגַעְתֶּם (nagátem)
-- you (f. pl.): נָגַעְתֶּן (nagáten)
+- you (m./mixed pl.): נְגַעְתֶּם (negatém)
+- you (f. pl.): נְגַעְתֶּן (negatén)
 - they: נָגְעוּ (nag'ú)
 
 ## Future tense

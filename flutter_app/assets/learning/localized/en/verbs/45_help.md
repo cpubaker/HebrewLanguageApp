@@ -20,8 +20,8 @@
 - he: עָזַר (azár)
 - she: עָזְרָה (azrá)
 - we: עָזַרְנוּ (azárnu)
-- you (m./mixed pl.): עָזַרְתֶּם (azartém)
-- you (f. pl.): עָזַרְתֶּן (azartén)
+- you (m./mixed pl.): עֲזַרְתֶּם (azartém)
+- you (f. pl.): עֲזַרְתֶּן (azartén)
 - they: עָזְרוּ (azrú)
 
 ## Future tense

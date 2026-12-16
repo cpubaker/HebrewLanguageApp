@@ -20,8 +20,8 @@
 - he: אָכַל (akhál)
 - she: אָכְלָה (akhlá)
 - we: אָכַלְנוּ (akhálnu)
-- you (m./mixed pl.): אֲכַלְתֶּם (akháltem)
-- you (f. pl.): אֲכַלְתֶּן (akhálten)
+- you (m./mixed pl.): אֲכַלְתֶּם (akhaltém)
+- you (f. pl.): אֲכַלְתֶּן (akhaltén)
 - they: אָכְלוּ (akhlú)
 
 ## Future tense

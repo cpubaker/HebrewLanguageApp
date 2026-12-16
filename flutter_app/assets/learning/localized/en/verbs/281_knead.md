@@ -13,16 +13,16 @@
 
 ## Past tense
 
-- I (m.): לַשְׁתִּי (lashti)
-- I (f.): לַשְׁתִּי (lashti)
-- you (m. sg.): לַשְׁתָּ (lashta)
+- I (m.): לַשְׁתִּי (láshti)
+- I (f.): לַשְׁתִּי (láshti)
+- you (m. sg.): לַשְׁתָּ (láshta)
 - you (f. sg.): לַשְׁתְּ (lasht)
 - he: לָשׁ (lash)
-- she: לָשָׁה (lashá)
-- we: לַשְׁנוּ (lashnú)
+- she: לָשָׁה (lásha)
+- we: לַשְׁנוּ (láshnu)
 - you (m./mixed pl.): לַשְׁתֶּם (lashtém)
 - you (f. pl.): לַשְׁתֶּן (lashtén)
-- they: לָשׁוּ (lashú)
+- they: לָשׁוּ (láshu)
 
 ## Future tense
 

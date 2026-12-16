@@ -20,8 +20,8 @@
 - he: עָצַר (atsár)
 - she: עָצְרָה (atsrá)
 - we: עָצַרְנוּ (atsárnu)
-- you (m./mixed pl.): עָצַרְתֶּם (atsartém)
-- you (f. pl.): עָצַרְתֶּן (atsartén)
+- you (m./mixed pl.): עֲצַרְתֶּם (atsartém)
+- you (f. pl.): עֲצַרְתֶּן (atsartén)
 - they: עָצְרוּ (atsrú)
 
 ## Future tense

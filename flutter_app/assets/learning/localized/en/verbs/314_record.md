@@ -18,26 +18,26 @@
 - you (m. sg.): הִקְלַטְתָּ (hiklátta)
 - you (f. sg.): הִקְלַטְתְּ (hiklátt)
 - he: הִקְלִיט (hiklít)
-- she: הִקְלִיטָה (hiklitá)
+- she: הִקְלִיטָה (hiklíta)
 - we: הִקְלַטְנוּ (hiklátnu)
 - you (m./mixed pl.): הִקְלַטְתֶּם (hiklattém)
 - you (f. pl.): הִקְלַטְתֶּן (hiklattén)
-- they: הִקְלִיטוּ (hiklitú)
+- they: הִקְלִיטוּ (hiklítu)
 
 ## Future tense
 
 - I: אַקְלִיט (aklít)
 - you (m. sg.): תַּקְלִיט (taklít)
-- you (f. sg.): תַּקְלִיטִי (taklití)
+- you (f. sg.): תַּקְלִיטִי (taklíti)
 - he: יַקְלִיט (yaklít)
 - she: תַּקְלִיט (taklít)
 - we: נַקְלִיט (naklít)
-- you (m./mixed pl.): תַּקְלִיטוּ (taklitú)
+- you (m./mixed pl.): תַּקְלִיטוּ (taklítu)
 - you (f. pl.): תַּקְלֵטְנָה (taklétna)
-- they: יַקְלִיטוּ (yaklitú)
+- they: יַקְלִיטוּ (yaklítu)
 
 ## Imperative
 
 - (you, m. sg.): הַקְלֵט (haklét)
-- (you, f. sg.): הַקְלִיטִי (haklití)
-- (you, pl.): הַקְלִיטוּ (haklitú)
+- (you, f. sg.): הַקְלִיטִי (haklíti)
+- (you, pl.): הַקְלִיטוּ (haklítu)

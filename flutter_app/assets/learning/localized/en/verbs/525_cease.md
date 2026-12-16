@@ -18,26 +18,26 @@
 - you (m. sg.): הִפְסַקְתָּ (hifsákta)
 - you (f. sg.): הִפְסַקְתְּ (hifsákt)
 - he: הִפְסִיק (hifsík)
-- she: הִפְסִיקָה (hifsiká)
+- she: הִפְסִיקָה (hifsíka)
 - we: הִפְסַקְנוּ (hifsáknu)
 - you (m./mixed pl.): הִפְסַקְתֶּם (hifsaktém)
 - you (f. pl.): הִפְסַקְתֶּן (hifsaktén)
-- they: הִפְסִיקוּ (hifsikú)
+- they: הִפְסִיקוּ (hifsíku)
 
 ## Future tense
 
 - I: אַפְסִיק (afsík)
 - you (m. sg.): תַּפְסִיק (tafsík)
-- you (f. sg.): תַּפְסִיקִי (tafsikí)
+- you (f. sg.): תַּפְסִיקִי (tafsíki)
 - he: יַפְסִיק (yafsík)
 - she: תַּפְסִיק (tafsík)
 - we: נַפְסִיק (nafsík)
-- you (m./mixed pl.): תַּפְסִיקוּ (tafsikú)
+- you (m./mixed pl.): תַּפְסִיקוּ (tafsíku)
 - you (f. pl.): תַּפְסֵקְנָה (tafsékna)
-- they: יַפְסִיקוּ (yafsikú)
+- they: יַפְסִיקוּ (yafsíku)
 
 ## Imperative
 
 - (you, m. sg.): הַפְסֵק (hafsék)
-- (you, f. sg.): הַפְסִיקִי (hafsikí)
-- (you, pl.): הַפְסִיקוּ (hafsikú)
+- (you, f. sg.): הַפְסִיקִי (hafsíki)
+- (you, pl.): הַפְסִיקוּ (hafsíku)

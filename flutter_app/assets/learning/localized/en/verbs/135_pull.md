@@ -20,8 +20,8 @@
 - he: מָשַׁךְ (mashákh)
 - she: מָשְׁכָה (mashkhá)
 - we: מָשַׁכְנוּ (mashákhnu)
-- you (m./mixed pl.): מָשַׁכְתֶּם (mashakhtém)
-- you (f. pl.): מָשַׁכְתֶּן (mashakhtén)
+- you (m./mixed pl.): מְשַׁכְתֶּם (meshakhtém)
+- you (f. pl.): מְשַׁכְתֶּן (meshakhtén)
 - they: מָשְׁכוּ (mashkhú)
 
 ## Future tense

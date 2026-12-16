@@ -18,7 +18,7 @@
 - you (m. sg.): הִשְׁפַּעְתָּ (hishpáta)
 - you (f. sg.): הִשְׁפַּעְתְּ (hishpát)
 - he: הִשְׁפִּיעַ (hishpía)
-- she: הִשְׁפִּיעָה (hishpiá)
+- she: הִשְׁפִּיעָה (hishpía)
 - we: הִשְׁפַּעְנוּ (hishpánu)
 - you (m./mixed pl.): הִשְׁפַּעְתֶּם (hishpaatém)
 - you (f. pl.): הִשְׁפַּעְתֶּן (hishpaatén)
@@ -28,7 +28,7 @@
 
 - I: אַשְׁפִּיעַ (ashpía)
 - you (m. sg.): תַּשְׁפִּיעַ (tashpía)
-- you (f. sg.): תַּשְׁפִּיעִי (tashpií)
+- you (f. sg.): תַּשְׁפִּיעִי (tashpíi)
 - he: יַשְׁפִּיעַ (yashpía)
 - she: תַּשְׁפִּיעַ (tashpía)
 - we: נַשְׁפִּיעַ (nashpía)
@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): הַשְׁפֵּעַ (hashpéa)
-- (you, f. sg.): הַשְׁפִּיעִי (hashpií)
+- (you, f. sg.): הַשְׁפִּיעִי (hashpíi)
 - (you, pl.): הַשְׁפִּיעוּ (hashpíu)

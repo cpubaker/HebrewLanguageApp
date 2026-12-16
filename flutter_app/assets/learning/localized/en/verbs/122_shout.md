@@ -20,8 +20,8 @@
 - he: צָעַק (tsaák)
 - she: צָעֲקָה (tsaaká)
 - we: צָעַקְנוּ (tsaáknu)
-- you (m./mixed pl.): צָעַקְתֶּם (tsaaktém)
-- you (f. pl.): צָעַקְתֶּן (tsaaktén)
+- you (m./mixed pl.): צְעַקְתֶּם (tseaktém)
+- you (f. pl.): צְעַקְתֶּן (tseaktén)
 - they: צָעֲקוּ (tsaakú)
 
 ## Future tense

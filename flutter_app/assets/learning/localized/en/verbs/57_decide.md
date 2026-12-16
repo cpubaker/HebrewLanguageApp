@@ -18,26 +18,26 @@
 - you (m. sg.): הֶחְלַטְתָּ (hekhlátta)
 - you (f. sg.): הֶחְלַטְתְּ (hekhlátt)
 - he: הֶחְלִיט (hekhlít)
-- she: הֶחְלִיטָה (hekhlitá)
+- she: הֶחְלִיטָה (hekhlíta)
 - we: הֶחְלַטְנוּ (hekhlátnu)
 - you (m./mixed pl.): הֶחְלַטְתֶּם (hekhlattém)
 - you (f. pl.): הֶחְלַטְתֶּן (hekhlattén)
-- they: הֶחְלִיטוּ (hekhlitú)
+- they: הֶחְלִיטוּ (hekhlítu)
 
 ## Future tense
 
 - I: אַחְלִיט (akhlít)
 - you (m. sg.): תַּחְלִיט (takhlít)
-- you (f. sg.): תַּחְלִיטִי (takhlití)
+- you (f. sg.): תַּחְלִיטִי (takhlíti)
 - he: יַחְלִיט (yakhlít)
 - she: תַּחְלִיט (takhlít)
 - we: נַחְלִיט (nakhlít)
-- you (m./mixed pl.): תַּחְלִיטוּ (takhlitú)
+- you (m./mixed pl.): תַּחְלִיטוּ (takhlítu)
 - you (f. pl.): תַּחְלֵטְנָה (takhlétna)
-- they: יַחְלִיטוּ (yakhlitú)
+- they: יַחְלִיטוּ (yakhlítu)
 
 ## Imperative
 
 - (you, m. sg.): הַחְלֵט (hakhlét)
-- (you, f. sg.): הַחְלִיטִי (hakhlití)
-- (you, pl.): הַחְלִיטוּ (hakhlitú)
+- (you, f. sg.): הַחְלִיטִי (hakhlíti)
+- (you, pl.): הַחְלִיטוּ (hakhlítu)

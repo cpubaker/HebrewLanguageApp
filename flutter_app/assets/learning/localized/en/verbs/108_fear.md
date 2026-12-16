@@ -20,8 +20,8 @@
 - he: פָּחַד (pakhád)
 - she: פָּחֲדָה (pakhadá)
 - we: פָּחַדְנוּ (pakhádnu)
-- you (m./mixed pl.): פָּחַדְתֶּם (pakhadtém)
-- you (f. pl.): פָּחַדְתֶּן (pakhadtén)
+- you (m./mixed pl.): פְּחַדְתֶּם (pkhadtém)
+- you (f. pl.): פְּחַדְתֶּן (pkhadtén)
 - they: פָּחֲדוּ (pakhadú)
 
 ## Future tense

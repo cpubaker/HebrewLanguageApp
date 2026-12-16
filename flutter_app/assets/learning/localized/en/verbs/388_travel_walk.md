@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): טִיַּלְתִּי (tiyalti)
-- I (f.): טִיַּלְתִּי (tiyalti)
-- you (m. sg.): טִיַּלְתָּ (tiyalta)
-- you (f. sg.): טִיַּלְתְּ (tiyalt)
+- I (m.): טִיַּלְתִּי (tiyálti)
+- I (f.): טִיַּלְתִּי (tiyálti)
+- you (m. sg.): טִיַּלְתָּ (tiyálta)
+- you (f. sg.): טִיַּלְתְּ (tiyált)
 - he: טִיֵּל (tiyél)
 - she: טִיְּלָה (tiylá)
-- we: טִיַּלְנוּ (tiyalnu)
+- we: טִיַּלְנוּ (tiyálnu)
 - you (m./mixed pl.): טִיַּלְתֶּם (tiyaltém)
 - you (f. pl.): טִיַּלְתֶּן (tiyaltén)
 - they: טִיְּלוּ (tiylú)

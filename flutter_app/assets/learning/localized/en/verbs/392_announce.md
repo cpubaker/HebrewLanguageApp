@@ -18,26 +18,26 @@
 - you (m. sg.): הִכְרַזְתָּ (hikhrázta)
 - you (f. sg.): הִכְרַזְתְּ (hikhrázt)
 - he: הִכְרִיז (hikhríz)
-- she: הִכְרִיזָה (hikhrizá)
+- she: הִכְרִיזָה (hikhríza)
 - we: הִכְרַזְנוּ (hikhráznu)
 - you (m./mixed pl.): הִכְרַזְתֶּם (hikhraztém)
 - you (f. pl.): הִכְרַזְתֶּן (hikhraztén)
-- they: הִכְרִיזוּ (hikhrizú)
+- they: הִכְרִיזוּ (hikhrízu)
 
 ## Future tense
 
 - I: אַכְרִיז (akhríz)
 - you (m. sg.): תַּכְרִיז (takhríz)
-- you (f. sg.): תַּכְרִיזִי (takhrizí)
+- you (f. sg.): תַּכְרִיזִי (takhrízi)
 - he: יַכְרִיז (yakhríz)
 - she: תַּכְרִיז (takhríz)
 - we: נַכְרִיז (nakhríz)
-- you (m./mixed pl.): תַּכְרִיזוּ (takhrizú)
+- you (m./mixed pl.): תַּכְרִיזוּ (takhrízu)
 - you (f. pl.): תַּכְרֵזְנָה (takhrézna)
-- they: יַכְרִיזוּ (yakhrizú)
+- they: יַכְרִיזוּ (yakhrízu)
 
 ## Imperative
 
 - (you, m. sg.): הַכְרֵז (hakhréz)
-- (you, f. sg.): הַכְרִיזִי (hakhrizí)
-- (you, pl.): הַכְרִיזוּ (hakhrizú)
+- (you, f. sg.): הַכְרִיזִי (hakhrízi)
+- (you, pl.): הַכְרִיזוּ (hakhrízu)

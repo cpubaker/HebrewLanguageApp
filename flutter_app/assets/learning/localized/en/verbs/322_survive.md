@@ -20,8 +20,8 @@
 - he: שָׂרַד (sarád)
 - she: שָׂרְדָה (sardá)
 - we: שָׂרַדְנוּ (sarádnu)
-- you (m./mixed pl.): שָׂרַדְתֶּם (saradtém)
-- you (f. pl.): שָׂרַדְתֶּן (saradtén)
+- you (m./mixed pl.): שְׂרַדְתֶּם (sradtém)
+- you (f. pl.): שְׂרַדְתֶּן (sradtén)
 - they: שָׂרְדוּ (sardú)
 
 ## Future tense

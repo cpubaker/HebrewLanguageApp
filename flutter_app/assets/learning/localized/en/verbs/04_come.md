@@ -18,10 +18,10 @@
 - you (m. sg.): בָּאתָ (báta)
 - you (f. sg.): בָּאתְּ (bát)
 - he: בָּא (ba)
-- she: בָּאָה (baá)
+- she: בָּאָה (báa)
 - we: בָּאנוּ (bánu)
-- you (m./mixed pl.): בָּאתֶם (bátem)
-- you (f. pl.): בָּאתֶן (báten)
+- you (m./mixed pl.): בָּאתֶם (batém)
+- you (f. pl.): בָּאתֶן (batén)
 - they: בָּאוּ (báu)
 
 ## Future tense

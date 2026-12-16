@@ -20,8 +20,8 @@
 - he: תָּמַךְ (tamákh)
 - she: תָּמְכָה (tamkhá)
 - we: תָּמַכְנוּ (tamákhnu)
-- you (m./mixed pl.): תָּמַכְתֶּם (tamakhtém)
-- you (f. pl.): תָּמַכְתֶּן (tamakhtén)
+- you (m./mixed pl.): תְּמַכְתֶּם (tmakhtém)
+- you (f. pl.): תְּמַכְתֶּן (tmakhtén)
 - they: תָּמְכוּ (tamkhú)
 
 ## Future tense

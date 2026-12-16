@@ -20,8 +20,8 @@
 - he: פָּתַר (patár)
 - she: פָּתְרָה (patrá)
 - we: פָּתַרְנוּ (patárnu)
-- you (m./mixed pl.): פָּתַרְתֶּם (patartém)
-- you (f. pl.): פָּתַרְתֶּן (patartén)
+- you (m./mixed pl.): פְּתַרְתֶּם (ptartém)
+- you (f. pl.): פְּתַרְתֶּן (ptartén)
 - they: פָּתְרוּ (patrú)
 
 ## Future tense

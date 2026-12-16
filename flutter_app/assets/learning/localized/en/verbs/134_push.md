@@ -20,8 +20,8 @@
 - he: דָּחַף (dakháf)
 - she: דָּחֲפָה (dakhafá)
 - we: דָּחַפְנוּ (dakháfnu)
-- you (m./mixed pl.): דָּחַפְתֶּם (dakhaftém)
-- you (f. pl.): דָּחַפְתֶּן (dakhaftén)
+- you (m./mixed pl.): דְּחַפְתֶּם (dkhaftém)
+- you (f. pl.): דְּחַפְתֶּן (dkhaftén)
 - they: דָּחֲפוּ (dakhafú)
 
 ## Future tense

@@ -20,8 +20,8 @@
 - he: פָּגַשׁ (pagásh)
 - she: פָּגְשָׁה (pagshá)
 - we: פָּגַשְׁנוּ (pagáshnu)
-- you (m./mixed pl.): פָּגַשְׁתֶּם (pagashtém)
-- you (f. pl.): פָּגַשְׁתֶּן (pagashtén)
+- you (m./mixed pl.): פְּגַשְׁתֶּם (pgashtém)
+- you (f. pl.): פְּגַשְׁתֶּן (pgashtén)
 - they: פָּגְשׁוּ (pagshú)
 
 ## Future tense

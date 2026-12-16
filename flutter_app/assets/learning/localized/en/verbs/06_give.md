@@ -33,7 +33,7 @@
 - she: תִּתֵּן (titén)
 - we: נִתֵּן (nitén)
 - you (m./mixed pl.): תִּתְּנוּ (titnú)
-- you (f. pl.): תִּתֵּנָה (titená)
+- you (f. pl.): תִּתֵּנָה (titéna)
 - they: יִתְּנוּ (yitnú)
 
 ## Imperative

@@ -19,7 +19,7 @@
 - you (f. sg.): חִדַּדְתְּ (khidadét)
 - he: חִדֵּד (khidéd)
 - she: חִדְּדָה (khidedá)
-- we: חִדַּדְנוּ (khidadnú)
+- we: חִדַּדְנוּ (khidádnu)
 - you (m./mixed pl.): חִדַּדְתֶּם (khidadetém)
 - you (f. pl.): חִדַּדְתֶּן (khidadetén)
 - they: חִדְּדוּ (khidedú)

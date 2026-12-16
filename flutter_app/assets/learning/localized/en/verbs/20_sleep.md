@@ -20,8 +20,8 @@
 - he: יָשַׁן (yashán)
 - she: יָשְׁנָה (yashná)
 - we: יָשַׁנּוּ (yashánnu)
-- you (m./mixed pl.): יְשַׁנְתֶּם (yashántem)
-- you (f. pl.): יְשַׁנְתֶּן (yashánten)
+- you (m./mixed pl.): יְשַׁנְתֶּם (yashantém)
+- you (f. pl.): יְשַׁנְתֶּן (yashantén)
 - they: יָשְׁנוּ (yashnú)
 
 ## Future tense

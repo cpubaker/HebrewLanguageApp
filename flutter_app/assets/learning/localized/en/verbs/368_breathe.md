@@ -20,8 +20,8 @@
 - he: נָשַׁם (nashám)
 - she: נָשְׁמָה (nashmá)
 - we: נָשַׁמְנוּ (nashámnu)
-- you (m./mixed pl.): נָשַׁמְתֶּם (nashamtém)
-- you (f. pl.): נָשַׁמְתֶּן (nashamtén)
+- you (m./mixed pl.): נְשַׁמְתֶּם (neshamtém)
+- you (f. pl.): נְשַׁמְתֶּן (neshamtén)
 - they: נָשְׁמוּ (nashmú)
 
 ## Future tense
@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): נְשֹׁם (neshóm)
-- (you, f. sg.): נִשְׁמִי (nishmi)
+- (you, f. sg.): נִשְׁמִי (nishmí)
 - (you, pl.): נִשְׁמוּ (nishmú)

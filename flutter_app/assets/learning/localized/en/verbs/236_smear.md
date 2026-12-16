@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): מְרַח (merakh)
+- (you, m. sg.): מְרַח (merákh)
 - (you, f. sg.): מִרְחִי (mirkhí)
 - (you, pl.): מִרְחוּ (mirkhú)

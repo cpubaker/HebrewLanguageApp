@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): גִּלְגַּלְתִּי (gilgalti)
-- I (f.): גִּלְגַּלְתִּי (gilgalti)
-- you (m. sg.): גִּלְגַּלְתָּ (gilgalta)
-- you (f. sg.): גִּלְגַּלְתְּ (gilgalt)
+- I (m.): גִּלְגַּלְתִּי (gilgálti)
+- I (f.): גִּלְגַּלְתִּי (gilgálti)
+- you (m. sg.): גִּלְגַּלְתָּ (gilgálta)
+- you (f. sg.): גִּלְגַּלְתְּ (gilgált)
 - he: גִּלְגֵּל (gilgél)
 - she: גִּלְגְּלָה (gilgelá)
-- we: גִּלְגַּלְנוּ (gilgalnu)
+- we: גִּלְגַּלְנוּ (gilgálnu)
 - you (m./mixed pl.): גִּלְגַּלְתֶּם (gilgaltém)
 - you (f. pl.): גִּלְגַּלְתֶּן (gilgaltén)
 - they: גִּלְגְּלוּ (gilgelú)

@@ -18,26 +18,26 @@
 - you (m. sg.): הִדְבַּקְתָּ (hidbákta)
 - you (f. sg.): הִדְבַּקְתְּ (hidbákt)
 - he: הִדְבִּיק (hidbík)
-- she: הִדְבִּיקָה (hidbiká)
+- she: הִדְבִּיקָה (hidbíka)
 - we: הִדְבַּקְנוּ (hidbáknu)
 - you (m./mixed pl.): הִדְבַּקְתֶּם (hidbaktém)
 - you (f. pl.): הִדְבַּקְתֶּן (hidbaktén)
-- they: הִדְבִּיקוּ (hidbikú)
+- they: הִדְבִּיקוּ (hidbíku)
 
 ## Future tense
 
 - I: אַדְבִּיק (adbík)
 - you (m. sg.): תַּדְבִּיק (tadbík)
-- you (f. sg.): תַּדְבִּיקִי (tadbikí)
+- you (f. sg.): תַּדְבִּיקִי (tadbíki)
 - he: יַדְבִּיק (yadbík)
 - she: תַּדְבִּיק (tadbík)
 - we: נַדְבִּיק (nadbík)
-- you (m./mixed pl.): תַּדְבִּיקוּ (tadbikú)
+- you (m./mixed pl.): תַּדְבִּיקוּ (tadbíku)
 - you (f. pl.): תַּדְבֵּקְנָה (tadbékna)
-- they: יַדְבִּיקוּ (yadbikú)
+- they: יַדְבִּיקוּ (yadbíku)
 
 ## Imperative
 
 - (you, m. sg.): הַדְבֵּק (hadbék)
-- (you, f. sg.): הַדְבִּיקִי (hadbikí)
-- (you, pl.): הַדְבִּיקוּ (hadbikú)
+- (you, f. sg.): הַדְבִּיקִי (hadbíki)
+- (you, pl.): הַדְבִּיקוּ (hadbíku)

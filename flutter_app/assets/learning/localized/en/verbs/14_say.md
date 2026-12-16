@@ -20,8 +20,8 @@
 - he: אָמַר (amár)
 - she: אָמְרָה (amrá)
 - we: אָמַרְנוּ (amárnu)
-- you (m./mixed pl.): אֲמַרְתֶּם (amártem)
-- you (f. pl.): אֲמַרְתֶּן (amárten)
+- you (m./mixed pl.): אֲמַרְתֶּם (amartém)
+- you (f. pl.): אֲמַרְתֶּן (amartén)
 - they: אָמְרוּ (amrú)
 
 ## Future tense

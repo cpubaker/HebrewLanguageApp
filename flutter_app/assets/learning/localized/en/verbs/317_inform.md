@@ -18,26 +18,26 @@
 - you (m. sg.): הוֹדַעְתָּ (hodáta)
 - you (f. sg.): הוֹדַעְתְּ (hodát)
 - he: הוֹדִיעַ (hodía)
-- she: הוֹדִיעָה (hodiá)
+- she: הוֹדִיעָה (hodía)
 - we: הוֹדַעְנוּ (hodánu)
 - you (m./mixed pl.): הוֹדַעְתֶּם (hodatém)
 - you (f. pl.): הוֹדַעְתֶּן (hodatén)
-- they: הוֹדִיעוּ (hodiú)
+- they: הוֹדִיעוּ (hodíu)
 
 ## Future tense
 
 - I: אוֹדִיעַ (odía)
 - you (m. sg.): תּוֹדִיעַ (todía)
-- you (f. sg.): תּוֹדִיעִי (todií)
+- you (f. sg.): תּוֹדִיעִי (todíi)
 - he: יוֹדִיעַ (yodía)
 - she: תּוֹדִיעַ (todía)
 - we: נוֹדִיעַ (nodía)
-- you (m./mixed pl.): תּוֹדִיעוּ (todiú)
+- you (m./mixed pl.): תּוֹדִיעוּ (todíu)
 - you (f. pl.): תּוֹדַעְנָה (todána)
-- they: יוֹדִיעוּ (yodiú)
+- they: יוֹדִיעוּ (yodíu)
 
 ## Imperative
 
 - (you, m. sg.): הוֹדֵעַ (hodéa)
-- (you, f. sg.): הוֹדִיעִי (hodií)
-- (you, pl.): הוֹדִיעוּ (hodiú)
+- (you, f. sg.): הוֹדִיעִי (hodíi)
+- (you, pl.): הוֹדִיעוּ (hodíu)

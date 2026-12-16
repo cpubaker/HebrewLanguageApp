@@ -20,8 +20,8 @@
 - he: שָׁמַע (shamá)
 - she: שָׁמְעָה (sham'á)
 - we: שָׁמַעְנוּ (shamánu)
-- you (m./mixed pl.): שְׁמַעְתֶּם (shmátem)
-- you (f. pl.): שְׁמַעְתֶּן (shmáten)
+- you (m./mixed pl.): שְׁמַעְתֶּם (shmatém)
+- you (f. pl.): שְׁמַעְתֶּן (shmatén)
 - they: שָׁמְעוּ (sham'ú)
 
 ## Future tense

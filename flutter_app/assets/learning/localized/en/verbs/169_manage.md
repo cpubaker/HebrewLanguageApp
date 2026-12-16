@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): נִהַלְתִּי (nihalti)
-- I (f.): נִהַלְתִּי (nihalti)
-- you (m. sg.): נִהַלְתָּ (nihalta)
-- you (f. sg.): נִהַלְתְּ (nihalt)
+- I (m.): נִהַלְתִּי (nihálti)
+- I (f.): נִהַלְתִּי (nihálti)
+- you (m. sg.): נִהַלְתָּ (nihálta)
+- you (f. sg.): נִהַלְתְּ (nihált)
 - he: נִהֵל (nihél)
 - she: נִהֲלָה (nihalá)
-- we: נִהַלְנוּ (nihalnu)
+- we: נִהַלְנוּ (nihálnu)
 - you (m./mixed pl.): נִהַלְתֶּם (nihaltém)
 - you (f. pl.): נִהַלְתֶּן (nihaltén)
 - they: נִהֲלוּ (nihalú)

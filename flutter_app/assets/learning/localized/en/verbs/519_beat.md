@@ -18,26 +18,26 @@
 - you (m. sg.): הִרְבַּצְתָּ (hirbátsta)
 - you (f. sg.): הִרְבַּצְתְּ (hirbátst)
 - he: הִרְבִּיץ (hirbíts)
-- she: הִרְבִּיצָה (hirbitsá)
+- she: הִרְבִּיצָה (hirbítsa)
 - we: הִרְבַּצְנוּ (hirbátsnu)
 - you (m./mixed pl.): הִרְבַּצְתֶּם (hirbatstém)
 - you (f. pl.): הִרְבַּצְתֶּן (hirbatstén)
-- they: הִרְבִּיצוּ (hirbitsú)
+- they: הִרְבִּיצוּ (hirbítsu)
 
 ## Future tense
 
 - I: אַרְבִּיץ (arbíts)
 - you (m. sg.): תַּרְבִּיץ (tarbíts)
-- you (f. sg.): תַּרְבִּיצִי (tarbitsí)
+- you (f. sg.): תַּרְבִּיצִי (tarbítsi)
 - he: יַרְבִּיץ (yarbíts)
 - she: תַּרְבִּיץ (tarbíts)
 - we: נַרְבִּיץ (narbíts)
-- you (m./mixed pl.): תַּרְבִּיצוּ (tarbitsú)
+- you (m./mixed pl.): תַּרְבִּיצוּ (tarbítsu)
 - you (f. pl.): תַּרְבֵּצְנָה (tarbétsna)
-- they: יַרְבִּיצוּ (yarbitsú)
+- they: יַרְבִּיצוּ (yarbítsu)
 
 ## Imperative
 
 - (you, m. sg.): הַרְבֵּץ (harbéts)
-- (you, f. sg.): הַרְבִּיצִי (harbitsí)
-- (you, pl.): הַרְבִּיצוּ (harbitsú)
+- (you, f. sg.): הַרְבִּיצִי (harbítsi)
+- (you, pl.): הַרְבִּיצוּ (harbítsu)

@@ -18,26 +18,26 @@
 - you (m. sg.): הִצַּגְתָּ (hitságta)
 - you (f. sg.): הִצַּגְתְּ (hitságt)
 - he: הִצִּיג (hitsíg)
-- she: הִצִּיגָה (hitsigá)
+- she: הִצִּיגָה (hitsíga)
 - we: הִצַּגְנוּ (hitságnu)
 - you (m./mixed pl.): הִצַּגְתֶּם (hitsagtém)
 - you (f. pl.): הִצַּגְתֶּן (hitsagtén)
-- they: הִצִּיגוּ (hitsigú)
+- they: הִצִּיגוּ (hitsígu)
 
 ## Future tense
 
 - I: אַצִּיג (atsíg)
 - you (m. sg.): תַּצִּיג (tatsíg)
-- you (f. sg.): תַּצִּיגִי (tatsigí)
+- you (f. sg.): תַּצִּיגִי (tatsígi)
 - he: יַצִּיג (yatsíg)
 - she: תַּצִּיג (tatsíg)
 - we: נַצִּיג (natsíg)
-- you (m./mixed pl.): תַּצִּיגוּ (tatsigú)
+- you (m./mixed pl.): תַּצִּיגוּ (tatsígu)
 - you (f. pl.): תַּצֵּגְנָה (tatségna)
-- they: יַצִּיגוּ (yatsigú)
+- they: יַצִּיגוּ (yatsígu)
 
 ## Imperative
 
 - (you, m. sg.): הַצֵּג (hatség)
-- (you, f. sg.): הַצִּיגִי (hatsigí)
-- (you, pl.): הַצִּיגוּ (hatsigú)
+- (you, f. sg.): הַצִּיגִי (hatsígi)
+- (you, pl.): הַצִּיגוּ (hatsígu)

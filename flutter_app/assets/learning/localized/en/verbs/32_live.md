@@ -18,26 +18,26 @@
 - you (m. sg.): גַּרְתָּ (gárta)
 - you (f. sg.): גַּרְתְּ (gárt)
 - he: גָּר (gar)
-- she: גָּרָה (gará)
+- she: גָּרָה (gára)
 - we: גַּרְנוּ (gárnu)
 - you (m./mixed pl.): גַּרְתֶּם (gartém)
 - you (f. pl.): גַּרְתֶּן (gartén)
-- they: גָּרוּ (garú)
+- they: גָּרוּ (gáru)
 
 ## Future tense
 
 - I: אָגוּר (agúr)
 - you (m. sg.): תָּגוּר (tagúr)
-- you (f. sg.): תָּגוּרִי (tagurí)
+- you (f. sg.): תָּגוּרִי (tagúri)
 - he: יָגוּר (yagúr)
 - she: תָּגוּר (tagúr)
 - we: נָגוּר (nagúr)
-- you (m./mixed pl.): תָּגוּרוּ (tagurú)
+- you (m./mixed pl.): תָּגוּרוּ (tagúru)
 - you (f. pl.): תָּגֹרְנָה (tagórna)
-- they: יָגוּרוּ (yagurú)
+- they: יָגוּרוּ (yagúru)
 
 ## Imperative
 
 - (you, m. sg.): גּוּר (gur)
-- (you, f. sg.): גּוּרִי (gurí)
-- (you, pl.): גּוּרוּ (gurú)
+- (you, f. sg.): גּוּרִי (gúri)
+- (you, pl.): גּוּרוּ (gúru)

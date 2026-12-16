@@ -18,26 +18,26 @@
 - you (m. sg.): הוֹרַדְתָּ (horadéta)
 - you (f. sg.): הוֹרַדְתְּ (horadét)
 - he: הוֹרִיד (horíd)
-- she: הוֹרִידָה (horidá)
+- she: הוֹרִידָה (horída)
 - we: הוֹרַדְנוּ (horadénu)
 - you (m./mixed pl.): הוֹרַדְתֶּם (horadetém)
 - you (f. pl.): הוֹרַדְתֶּן (horadetén)
-- they: הוֹרִידוּ (horidú)
+- they: הוֹרִידוּ (horídu)
 
 ## Future tense
 
 - I: אוֹרִיד (oríd)
 - you (m. sg.): תּוֹרִיד (toríd)
-- you (f. sg.): תּוֹרִידִי (toridí)
+- you (f. sg.): תּוֹרִידִי (torídi)
 - he: יוֹרִיד (yoríd)
 - she: תּוֹרִיד (toríd)
 - we: נוֹרִיד (noríd)
-- you (m./mixed pl.): תּוֹרִידוּ (toridú)
+- you (m./mixed pl.): תּוֹרִידוּ (torídu)
 - you (f. pl.): תּוֹרֵדְנָה (torédna)
-- they: יוֹרִידוּ (yoridú)
+- they: יוֹרִידוּ (yorídu)
 
 ## Imperative
 
 - (you, m. sg.): הוֹרֵד (horéd)
-- (you, f. sg.): הוֹרִידִי (horidí)
-- (you, pl.): הוֹרִידוּ (horidú)
+- (you, f. sg.): הוֹרִידִי (horídi)
+- (you, pl.): הוֹרִידוּ (horídu)

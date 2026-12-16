@@ -20,8 +20,8 @@
 - he: לָקַח (lakákh)
 - she: לָקְחָה (lakkhá)
 - we: לָקַחְנוּ (lakákhnu)
-- you (m./mixed pl.): לְקַחְתֶּם (lekákhtem)
-- you (f. pl.): לְקַחְתֶּן (lekákhten)
+- you (m./mixed pl.): לְקַחְתֶּם (lekakhtém)
+- you (f. pl.): לְקַחְתֶּן (lekakhtén)
 - they: לָקְחוּ (lakkhú)
 
 ## Future tense

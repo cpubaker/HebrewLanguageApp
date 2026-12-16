@@ -20,8 +20,8 @@
 - he: זָכַר (zakhár)
 - she: זָכְרָה (zakhrá)
 - we: זָכַרְנוּ (zakhárnu)
-- you (m./mixed pl.): זָכַרְתֶּם (zakhartém)
-- you (f. pl.): זָכַרְתֶּן (zakhartén)
+- you (m./mixed pl.): זְכַרְתֶּם (zkhartém)
+- you (f. pl.): זְכַרְתֶּן (zkhartén)
 - they: זָכְרוּ (zakhrú)
 
 ## Future tense

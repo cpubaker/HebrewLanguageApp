@@ -20,8 +20,8 @@
 - he: עָזַב (azáv)
 - she: עָזְבָה (azvá)
 - we: עָזַבְנוּ (azávnu)
-- you (m./mixed pl.): עָזַבְתֶּם (azavtém)
-- you (f. pl.): עָזַבְתֶּן (azavtén)
+- you (m./mixed pl.): עֲזַבְתֶּם (azavtém)
+- you (f. pl.): עֲזַבְתֶּן (azavtén)
 - they: עָזְבוּ (azvú)
 
 ## Future tense

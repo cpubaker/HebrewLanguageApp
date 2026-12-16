@@ -18,26 +18,26 @@
 - you (m. sg.): הֶחְזַרְתָּ (hekhzárta)
 - you (f. sg.): הֶחְזַרְתְּ (hekhzárt)
 - he: הֶחְזִיר (hekhzír)
-- she: הֶחְזִירָה (hekhzirá)
+- she: הֶחְזִירָה (hekhzíra)
 - we: הֶחְזַרְנוּ (hekhzárnu)
 - you (m./mixed pl.): הֶחְזַרְתֶּם (hekhzartém)
 - you (f. pl.): הֶחְזַרְתֶּן (hekhzartén)
-- they: הֶחְזִירוּ (hekhzirú)
+- they: הֶחְזִירוּ (hekhzíru)
 
 ## Future tense
 
 - I: אַחְזִיר (akhzír)
 - you (m. sg.): תַּחְזִיר (takhzír)
-- you (f. sg.): תַּחְזִירִי (takhzirí)
+- you (f. sg.): תַּחְזִירִי (takhzíri)
 - he: יַחְזִיר (yakhzír)
 - she: תַּחְזִיר (takhzír)
 - we: נַחְזִיר (nakhzír)
-- you (m./mixed pl.): תַּחְזִירוּ (takhzirú)
+- you (m./mixed pl.): תַּחְזִירוּ (takhzíru)
 - you (f. pl.): תַּחְזֵרְנָה (takhzérna)
-- they: יַחְזִירוּ (yakhzirú)
+- they: יַחְזִירוּ (yakhzíru)
 
 ## Imperative
 
 - (you, m. sg.): הַחְזֵר (hakhzér)
-- (you, f. sg.): הַחְזִירִי (hakhzirí)
-- (you, pl.): הַחְזִירוּ (hakhzirú)
+- (you, f. sg.): הַחְזִירִי (hakhzíri)
+- (you, pl.): הַחְזִירוּ (hakhzíru)

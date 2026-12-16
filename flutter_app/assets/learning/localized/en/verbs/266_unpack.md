@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): פָּרַקְתִּי (parakti)
-- I (f.): פָּרַקְתִּי (parakti)
-- you (m. sg.): פָּרַקְתָּ (parakta)
-- you (f. sg.): פָּרַקְתְּ (parakt)
+- I (m.): פָּרַקְתִּי (parákti)
+- I (f.): פָּרַקְתִּי (parákti)
+- you (m. sg.): פָּרַקְתָּ (parákta)
+- you (f. sg.): פָּרַקְתְּ (parákt)
 - he: פָּרַק (parák)
 - she: פָּרְקָה (parká)
-- we: פָּרַקְנוּ (paraknu)
+- we: פָּרַקְנוּ (paráknu)
 - you (m./mixed pl.): פְּרַקְתֶּם (praktém)
 - you (f. pl.): פְּרַקְתֶּן (praktén)
 - they: פָּרְקוּ (parkú)

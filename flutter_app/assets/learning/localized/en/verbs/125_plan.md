@@ -33,7 +33,7 @@
 - she: תְּתַכְנֵן (tetakhnén)
 - we: נְתַכְנֵן (netakhnén)
 - you (m./mixed pl.): תְּתַכְנְנוּ (tetakhnenú)
-- you (f. pl.): תְּתַכְנֵנָה (tetakhnená)
+- you (f. pl.): תְּתַכְנֵנָה (tetakhnéna)
 - they: יְתַכְנְנוּ (yetakhnenú)
 
 ## Imperative

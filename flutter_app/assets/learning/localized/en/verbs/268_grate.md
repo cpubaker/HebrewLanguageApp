@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): גֵּרַרְתִּי (gerarti)
-- I (f.): גֵּרַרְתִּי (gerarti)
-- you (m. sg.): גֵּרַרְתָּ (gerarta)
-- you (f. sg.): גֵּרַרְתְּ (gerart)
+- I (m.): גֵּרַרְתִּי (gerárti)
+- I (f.): גֵּרַרְתִּי (gerárti)
+- you (m. sg.): גֵּרַרְתָּ (gerárta)
+- you (f. sg.): גֵּרַרְתְּ (gerárt)
 - he: גֵּרֵר (gerér)
 - she: גֵּרְרָה (gererá)
-- we: גֵּרַרְנוּ (gerarnu)
+- we: גֵּרַרְנוּ (gerárnu)
 - you (m./mixed pl.): גֵּרַרְתֶּם (gerartém)
 - you (f. pl.): גֵּרַרְתֶּן (gerartén)
 - they: גֵּרְרוּ (gererú)

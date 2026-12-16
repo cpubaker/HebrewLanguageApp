@@ -20,8 +20,8 @@
 - he: שָׁתָה (shatá)
 - she: שָׁתְתָה (shattá)
 - we: שָׁתִינוּ (shatínu)
-- you (m./mixed pl.): שְׁתִיתֶם (shtítem)
-- you (f. pl.): שְׁתִיתֶן (shtíten)
+- you (m./mixed pl.): שְׁתִיתֶם (shtitém)
+- you (f. pl.): שְׁתִיתֶן (shtitén)
 - they: שָׁתוּ (shatú)
 
 ## Future tense

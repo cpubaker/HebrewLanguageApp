@@ -20,8 +20,8 @@
 - he: שָׁאַב (shaáv)
 - she: שָׁאֲבָה (shaavá)
 - we: שָׁאַבְנוּ (shaávnu)
-- you (m./mixed pl.): שָׁאַבְתֶּם (shaavtém)
-- you (f. pl.): שָׁאַבְתֶּן (shaavtén)
+- you (m./mixed pl.): שְׁאַבְתֶּם (sheavtém)
+- you (f. pl.): שְׁאַבְתֶּן (sheavtén)
 - they: שָׁאֲבוּ (shaavú)
 
 ## Future tense

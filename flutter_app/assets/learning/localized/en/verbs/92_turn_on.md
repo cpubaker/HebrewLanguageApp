@@ -8,7 +8,7 @@
 
 - masculine singular: מַדְלִיק (madlík)
 - feminine singular: מַדְלִיקָה (madliká)
-- masculine plural: מַדְלִיקִים (madlikim)
+- masculine plural: מַדְלִיקִים (madlikím)
 - feminine plural: מַדְלִיקוֹת (madlikót)
 
 ## Past tense
@@ -18,26 +18,26 @@
 - you (m. sg.): הִדְלַקְתָּ (hidlákta)
 - you (f. sg.): הִדְלַקְתְּ (hidlákt)
 - he: הִדְלִיק (hidlík)
-- she: הִדְלִיקָה (hidliká)
+- she: הִדְלִיקָה (hidlíka)
 - we: הִדְלַקְנוּ (hidláknu)
 - you (m./mixed pl.): הִדְלַקְתֶּם (hidlaktém)
 - you (f. pl.): הִדְלַקְתֶּן (hidlaktén)
-- they: הִדְלִיקוּ (hidlikú)
+- they: הִדְלִיקוּ (hidlíku)
 
 ## Future tense
 
 - I: אַדְלִיק (adlík)
 - you (m. sg.): תַּדְלִיק (tadlík)
-- you (f. sg.): תַּדְלִיקִי (tadlikí)
+- you (f. sg.): תַּדְלִיקִי (tadlíki)
 - he: יַדְלִיק (yadlík)
 - she: תַּדְלִיק (tadlík)
 - we: נַדְלִיק (nadlík)
-- you (m./mixed pl.): תַּדְלִיקוּ (tadlikú)
+- you (m./mixed pl.): תַּדְלִיקוּ (tadlíku)
 - you (f. pl.): תַּדְלֵקְנָה (tadlékna)
-- they: יַדְלִיקוּ (yadlikú)
+- they: יַדְלִיקוּ (yadlíku)
 
 ## Imperative
 
 - (you, m. sg.): הַדְלֵק (hadlék)
-- (you, f. sg.): הַדְלִיקִי (hadlikí)
-- (you, pl.): הַדְלִיקוּ (hadlikú)
+- (you, f. sg.): הַדְלִיקִי (hadlíki)
+- (you, pl.): הַדְלִיקוּ (hadlíku)

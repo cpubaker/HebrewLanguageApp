@@ -18,26 +18,26 @@
 - you (m. sg.): הִמְלַצְתָּ (himlátsta)
 - you (f. sg.): הִמְלַצְתְּ (himlátst)
 - he: הִמְלִיץ (himlíts)
-- she: הִמְלִיצָה (himlitsá)
+- she: הִמְלִיצָה (himlítsa)
 - we: הִמְלַצְנוּ (himlátsnu)
 - you (m./mixed pl.): הִמְלַצְתֶּם (himlatstém)
 - you (f. pl.): הִמְלַצְתֶּן (himlatstén)
-- they: הִמְלִיצוּ (himlitsú)
+- they: הִמְלִיצוּ (himlítsu)
 
 ## Future tense
 
 - I: אַמְלִיץ (amlíts)
 - you (m. sg.): תַּמְלִיץ (tamlíts)
-- you (f. sg.): תַּמְלִיצִי (tamlitsí)
+- you (f. sg.): תַּמְלִיצִי (tamlítsi)
 - he: יַמְלִיץ (yamlíts)
 - she: תַּמְלִיץ (tamlíts)
 - we: נַמְלִיץ (namlíts)
-- you (m./mixed pl.): תַּמְלִיצוּ (tamlitsú)
+- you (m./mixed pl.): תַּמְלִיצוּ (tamlítsu)
 - you (f. pl.): תַּמְלֵצְנָה (tamlétsna)
-- they: יַמְלִיצוּ (yamlitsú)
+- they: יַמְלִיצוּ (yamlítsu)
 
 ## Imperative
 
 - (you, m. sg.): הַמְלֵץ (hamléts)
-- (you, f. sg.): הַמְלִיצִי (hamlitsí)
-- (you, pl.): הַמְלִיצוּ (hamlitsú)
+- (you, f. sg.): הַמְלִיצִי (hamlítsi)
+- (you, pl.): הַמְלִיצוּ (hamlítsu)

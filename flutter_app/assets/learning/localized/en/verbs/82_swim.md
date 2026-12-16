@@ -20,8 +20,8 @@
 - he: שָׂחָה (sakhá)
 - she: שָׂחֲתָה (sakhatá)
 - we: שָׂחִינוּ (sakhínu)
-- you (m./mixed pl.): שָׂחִיתֶם (sakhitém)
-- you (f. pl.): שָׂחִיתֶן (sakhitén)
+- you (m./mixed pl.): שְׂחִיתֶם (skhitém)
+- you (f. pl.): שְׂחִיתֶן (skhitén)
 - they: שָׂחוּ (sakhú)
 
 ## Future tense

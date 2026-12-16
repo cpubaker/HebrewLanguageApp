@@ -18,26 +18,26 @@
 - you (m. sg.): הִכַּרְתָּ (hikárta)
 - you (f. sg.): הִכַּרְתְּ (hikárt)
 - he: הִכִּיר (hikír)
-- she: הִכִּירָה (hikirá)
+- she: הִכִּירָה (hikíra)
 - we: הִכַּרְנוּ (hikárnu)
 - you (m./mixed pl.): הִכַּרְתֶּם (hikartém)
 - you (f. pl.): הִכַּרְתֶּן (hikartén)
-- they: הִכִּירוּ (hikirú)
+- they: הִכִּירוּ (hikíru)
 
 ## Future tense
 
 - I: אַכִּיר (akír)
 - you (m. sg.): תַּכִּיר (takír)
-- you (f. sg.): תַּכִּירִי (takirí)
+- you (f. sg.): תַּכִּירִי (takíri)
 - he: יַכִּיר (yakír)
 - she: תַּכִּיר (takír)
 - we: נַכִּיר (nakír)
-- you (m./mixed pl.): תַּכִּירוּ (takirú)
+- you (m./mixed pl.): תַּכִּירוּ (takíru)
 - you (f. pl.): תַּכֵּרְנָה (takérna)
-- they: יַכִּירוּ (yakirú)
+- they: יַכִּירוּ (yakíru)
 
 ## Imperative
 
 - (you, m. sg.): הַכֵּר (hakér)
-- (you, f. sg.): הַכִּירִי (hakirí)
-- (you, pl.): הַכִּירוּ (hakirú)
+- (you, f. sg.): הַכִּירִי (hakíri)
+- (you, pl.): הַכִּירוּ (hakíru)

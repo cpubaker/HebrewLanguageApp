@@ -20,8 +20,8 @@
 - he: פָּנָה (paná)
 - she: פָּנְתָה (pantá)
 - we: פָּנִינוּ (panínu)
-- you (m./mixed pl.): פָּנִיתֶם (panitém)
-- you (f. pl.): פָּנִיתֶן (panitén)
+- you (m./mixed pl.): פְּנִיתֶם (pnitém)
+- you (f. pl.): פְּנִיתֶן (pnitén)
 - they: פָּנוּ (panú)
 
 ## Future tense

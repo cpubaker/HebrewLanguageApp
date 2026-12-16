@@ -18,26 +18,26 @@
 - you (m. sg.): הֶעֱרַכְתָּ (heerákhta)
 - you (f. sg.): הֶעֱרַכְתְּ (heerákht)
 - he: הֶעֱרִיךְ (heeríkh)
-- she: הֶעֱרִיכָה (heerikhá)
+- she: הֶעֱרִיכָה (heeríkha)
 - we: הֶעֱרַכְנוּ (heerákhnu)
 - you (m./mixed pl.): הֶעֱרַכְתֶּם (heerakhtém)
 - you (f. pl.): הֶעֱרַכְתֶּן (heerakhtén)
-- they: הֶעֱרִיכוּ (heerikhú)
+- they: הֶעֱרִיכוּ (heeríkhu)
 
 ## Future tense
 
 - I: אַעֲרִיךְ (aaríkh)
 - you (m. sg.): תַּעֲרִיךְ (taaríkh)
-- you (f. sg.): תַּעֲרִיכִי (taarikhí)
+- you (f. sg.): תַּעֲרִיכִי (taaríkhi)
 - he: יַעֲרִיךְ (yaaríkh)
 - she: תַּעֲרִיךְ (taaríkh)
 - we: נַעֲרִיךְ (naaríkh)
-- you (m./mixed pl.): תַּעֲרִיכוּ (taarikhú)
+- you (m./mixed pl.): תַּעֲרִיכוּ (taaríkhu)
 - you (f. pl.): תַּעֲרֵכְנָה (taarékhna)
-- they: יַעֲרִיכוּ (yaarikhú)
+- they: יַעֲרִיכוּ (yaaríkhu)
 
 ## Imperative
 
 - (you, m. sg.): הַעֲרֵךְ (haarékh)
-- (you, f. sg.): הַעֲרִיכִי (haarikhí)
-- (you, pl.): הַעֲרִיכוּ (haarikhú)
+- (you, f. sg.): הַעֲרִיכִי (haaríkhi)
+- (you, pl.): הַעֲרִיכוּ (haaríkhu)

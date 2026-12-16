@@ -19,7 +19,7 @@
 - you (f. sg.): גֵּרַדְתְּ (geradét)
 - he: גֵּרֵד (geréd)
 - she: גֵּרְדָה (gerdá)
-- we: גֵּרַדְנוּ (geradnú)
+- we: גֵּרַדְנוּ (gerádnu)
 - you (m./mixed pl.): גֵּרַדְתֶּם (geradetém)
 - you (f. pl.): גֵּרַדְתֶּן (geradetén)
 - they: גֵּרְדוּ (gerdú)

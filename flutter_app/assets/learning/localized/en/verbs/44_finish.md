@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): סִיַּמְתִּי (siyamti)
-- I (f.): סִיַּמְתִּי (siyamti)
-- you (m. sg.): סִיַּמְתָּ (siyamta)
-- you (f. sg.): סִיַּמְתְּ (siyamt)
-- he: סִיֵּם (siyem)
+- I (m.): סִיַּמְתִּי (siyámti)
+- I (f.): סִיַּמְתִּי (siyámti)
+- you (m. sg.): סִיַּמְתָּ (siyámta)
+- you (f. sg.): סִיַּמְתְּ (siyámt)
+- he: סִיֵּם (siyém)
 - she: סִיְּמָה (siymá)
-- we: סִיַּמְנוּ (siyamnu)
+- we: סִיַּמְנוּ (siyámnu)
 - you (m./mixed pl.): סִיַּמְתֶּם (siyamtém)
 - you (f. pl.): סִיַּמְתֶּן (siyamtén)
 - they: סִיְּמוּ (siymú)

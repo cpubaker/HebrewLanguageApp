@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): פִּתַּחְתִּי (pitakhti)
-- I (f.): פִּתַּחְתִּי (pitakhti)
-- you (m. sg.): פִּתַּחְתָּ (pitakhta)
-- you (f. sg.): פִּתַּחְתְּ (pitakht)
+- I (m.): פִּתַּחְתִּי (pitákhti)
+- I (f.): פִּתַּחְתִּי (pitákhti)
+- you (m. sg.): פִּתַּחְתָּ (pitákhta)
+- you (f. sg.): פִּתַּחְתְּ (pitákht)
 - he: פִּתֵּחַ (pitéakh)
 - she: פִּתְּחָה (pitkhá)
-- we: פִּתַּחְנוּ (pitakhnu)
+- we: פִּתַּחְנוּ (pitákhnu)
 - you (m./mixed pl.): פִּתַּחְתֶּם (pitakhtém)
 - you (f. pl.): פִּתַּחְתֶּן (pitakhtén)
 - they: פִּתְּחוּ (pitkhú)

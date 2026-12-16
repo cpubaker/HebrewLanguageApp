@@ -20,8 +20,8 @@
 - he: כָּלַל (kalál)
 - she: כָּלְלָה (kallá)
 - we: כָּלַלְנוּ (kalálnu)
-- you (m./mixed pl.): כָּלַלְתֶּם (kalaltém)
-- you (f. pl.): כָּלַלְתֶּן (kalaltén)
+- you (m./mixed pl.): כְּלַלְתֶּם (klaltém)
+- you (f. pl.): כְּלַלְתֶּן (klaltén)
 - they: כָּלְלוּ (kallú)
 
 ## Future tense

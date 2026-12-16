@@ -13,16 +13,16 @@
 
 ## Past tense
 
-- I (m.): צַפְתִּי (tsaftí)
-- I (f.): צַפְתִּי (tsaftí)
-- you (m. sg.): צַפְתָּ (tsaftá)
+- I (m.): צַפְתִּי (tsáfti)
+- I (f.): צַפְתִּי (tsáfti)
+- you (m. sg.): צַפְתָּ (tsáfta)
 - you (f. sg.): צַפְתְּ (tsaft)
 - he: צָף (tsaf)
-- she: צָפָה (tsafá)
-- we: צַפְנוּ (tsafnú)
+- she: צָפָה (tsáfa)
+- we: צַפְנוּ (tsáfnu)
 - you (m./mixed pl.): צַפְתֶּם (tsaftém)
 - you (f. pl.): צַפְתֶּן (tsaftén)
-- they: צָפוּ (tsafú)
+- they: צָפוּ (tsáfu)
 
 ## Future tense
 

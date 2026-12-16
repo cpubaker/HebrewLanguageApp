@@ -8,7 +8,7 @@
 
 - masculine singular: מַחְזִיק (makhzík)
 - feminine singular: מַחְזִיקָה (makhziká)
-- masculine plural: מַחְזִיקִים (makhzikim)
+- masculine plural: מַחְזִיקִים (makhzikím)
 - feminine plural: מַחְזִיקוֹת (makhzikót)
 
 ## Past tense
@@ -18,26 +18,26 @@
 - you (m. sg.): הֶחְזַקְתָּ (hekhzákta)
 - you (f. sg.): הֶחְזַקְתְּ (hekhzákt)
 - he: הֶחְזִיק (hekhzík)
-- she: הֶחְזִיקָה (hekhziká)
+- she: הֶחְזִיקָה (hekhzíka)
 - we: הֶחְזַקְנוּ (hekhzáknu)
 - you (m./mixed pl.): הֶחְזַקְתֶּם (hekhzaktém)
 - you (f. pl.): הֶחְזַקְתֶּן (hekhzaktén)
-- they: הֶחְזִיקוּ (hekhzikú)
+- they: הֶחְזִיקוּ (hekhzíku)
 
 ## Future tense
 
 - I: אַחְזִיק (akhzík)
 - you (m. sg.): תַּחְזִיק (takhzík)
-- you (f. sg.): תַּחְזִיקִי (takhzikí)
+- you (f. sg.): תַּחְזִיקִי (takhzíki)
 - he: יַחְזִיק (yakhzík)
 - she: תַּחְזִיק (takhzík)
 - we: נַחְזִיק (nakhzík)
-- you (m./mixed pl.): תַּחְזִיקוּ (takhzikú)
+- you (m./mixed pl.): תַּחְזִיקוּ (takhzíku)
 - you (f. pl.): תַּחְזֵקְנָה (takhzékna)
-- they: יַחְזִיקוּ (yakhzikú)
+- they: יַחְזִיקוּ (yakhzíku)
 
 ## Imperative
 
 - (you, m. sg.): הַחְזֵק (hakhzék)
-- (you, f. sg.): הַחְזִיקִי (hakhzikí)
-- (you, pl.): הַחְזִיקוּ (hakhzikú)
+- (you, f. sg.): הַחְזִיקִי (hakhzíki)
+- (you, pl.): הַחְזִיקוּ (hakhzíku)

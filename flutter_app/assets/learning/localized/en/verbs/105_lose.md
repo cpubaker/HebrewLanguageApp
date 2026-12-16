@@ -18,26 +18,26 @@
 - you (m. sg.): הִפְסַדְתָּ (hifsádta)
 - you (f. sg.): הִפְסַדְתְּ (hifsádt)
 - he: הִפְסִיד (hifsíd)
-- she: הִפְסִידָה (hifsidá)
+- she: הִפְסִידָה (hifsída)
 - we: הִפְסַדְנוּ (hifsádnu)
 - you (m./mixed pl.): הִפְסַדְתֶּם (hifsadtém)
 - you (f. pl.): הִפְסַדְתֶּן (hifsadtén)
-- they: הִפְסִידוּ (hifsidú)
+- they: הִפְסִידוּ (hifsídu)
 
 ## Future tense
 
 - I: אַפְסִיד (afsíd)
 - you (m. sg.): תַּפְסִיד (tafsíd)
-- you (f. sg.): תַּפְסִידִי (tafsidí)
+- you (f. sg.): תַּפְסִידִי (tafsídi)
 - he: יַפְסִיד (yafsíd)
 - she: תַּפְסִיד (tafsíd)
 - we: נַפְסִיד (nafsíd)
-- you (m./mixed pl.): תַּפְסִידוּ (tafsidú)
+- you (m./mixed pl.): תַּפְסִידוּ (tafsídu)
 - you (f. pl.): תַּפְסֵדְנָה (tafsédna)
-- they: יַפְסִידוּ (yafsidú)
+- they: יַפְסִידוּ (yafsídu)
 
 ## Imperative
 
 - (you, m. sg.): הַפְסֵד (hafséd)
-- (you, f. sg.): הַפְסִידִי (hafsidí)
-- (you, pl.): הַפְסִידוּ (hafsidú)
+- (you, f. sg.): הַפְסִידִי (hafsídi)
+- (you, pl.): הַפְסִידוּ (hafsídu)

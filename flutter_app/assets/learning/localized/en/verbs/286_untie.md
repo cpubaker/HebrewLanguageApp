@@ -18,26 +18,26 @@
 - you (m. sg.): הִתַּרְתָּ (hitárta)
 - you (f. sg.): הִתַּרְתְּ (hitárt)
 - he: הִתִּיר (hitír)
-- she: הִתִּירָה (hitirá)
+- she: הִתִּירָה (hitíra)
 - we: הִתַּרְנוּ (hitárnu)
 - you (m./mixed pl.): הִתַּרְתֶּם (hitartém)
 - you (f. pl.): הִתַּרְתֶּן (hitartén)
-- they: הִתִּירוּ (hitirú)
+- they: הִתִּירוּ (hitíru)
 
 ## Future tense
 
 - I: אַתִּיר (atír)
 - you (m. sg.): תַּתִּיר (tatír)
-- you (f. sg.): תַּתִּירִי (tatirí)
+- you (f. sg.): תַּתִּירִי (tatíri)
 - he: יַתִּיר (yatír)
 - she: תַּתִּיר (tatír)
 - we: נַתִּיר (natír)
-- you (m./mixed pl.): תַּתִּירוּ (tatirú)
+- you (m./mixed pl.): תַּתִּירוּ (tatíru)
 - you (f. pl.): תַּתֵּרְנָה (tatérna)
-- they: יַתִּירוּ (yatirú)
+- they: יַתִּירוּ (yatíru)
 
 ## Imperative
 
 - (you, m. sg.): הַתֵּר (hatér)
-- (you, f. sg.): הַתִּירִי (hatirí)
-- (you, pl.): הַתִּירוּ (hatirú)
+- (you, f. sg.): הַתִּירִי (hatíri)
+- (you, pl.): הַתִּירוּ (hatíru)

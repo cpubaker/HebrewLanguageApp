@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): גִּלַּפְתִּי (gilafti)
-- I (f.): גִּלַּפְתִּי (gilafti)
-- you (m. sg.): גִּלַּפְתָּ (gilafta)
-- you (f. sg.): גִּלַּפְתְּ (gilaft)
+- I (m.): גִּלַּפְתִּי (giláfti)
+- I (f.): גִּלַּפְתִּי (giláfti)
+- you (m. sg.): גִּלַּפְתָּ (giláfta)
+- you (f. sg.): גִּלַּפְתְּ (giláft)
 - he: גִּלֵּף (giléf)
 - she: גִּלְּפָה (gilfá)
-- we: גִּלַּפְנוּ (gilafnu)
+- we: גִּלַּפְנוּ (giláfnu)
 - you (m./mixed pl.): גִּלַּפְתֶּם (gilaftém)
 - you (f. pl.): גִּלַּפְתֶּן (gilaftén)
 - they: גִּלְּפוּ (gilfú)

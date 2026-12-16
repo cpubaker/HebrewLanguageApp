@@ -20,8 +20,8 @@
 - he: שָׁתַל (shatál)
 - she: שָׁתְלָה (shatlá)
 - we: שָׁתַלְנוּ (shatálnu)
-- you (m./mixed pl.): שָׁתַלְתֶּם (shataltém)
-- you (f. pl.): שָׁתַלְתֶּן (shataltén)
+- you (m./mixed pl.): שְׁתַלְתֶּם (shtaltém)
+- you (f. pl.): שְׁתַלְתֶּן (shtaltén)
 - they: שָׁתְלוּ (shatlú)
 
 ## Future tense

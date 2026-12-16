@@ -18,26 +18,26 @@
 - you (m. sg.): הִרְוַחְתָּ (hirvákhta)
 - you (f. sg.): הִרְוַחְתְּ (hirvákht)
 - he: הִרְוִיחַ (hirvíakh)
-- she: הִרְוִיחָה (hirvikhá)
+- she: הִרְוִיחָה (hirvíkha)
 - we: הִרְוַחְנוּ (hirvákhnu)
 - you (m./mixed pl.): הִרְוַחְתֶּם (hirvakhtém)
 - you (f. pl.): הִרְוַחְתֶּן (hirvakhtén)
-- they: הִרְוִיחוּ (hirvikhú)
+- they: הִרְוִיחוּ (hirvíkhu)
 
 ## Future tense
 
 - I: אַרְוִיחַ (arvíakh)
 - you (m. sg.): תַּרְוִיחַ (tarvíakh)
-- you (f. sg.): תַּרְוִיחִי (tarvikhí)
+- you (f. sg.): תַּרְוִיחִי (tarvíkhi)
 - he: יַרְוִיחַ (yarvíakh)
 - she: תַּרְוִיחַ (tarvíakh)
 - we: נַרְוִיחַ (narvíakh)
-- you (m./mixed pl.): תַּרְוִיחוּ (tarvikhú)
+- you (m./mixed pl.): תַּרְוִיחוּ (tarvíkhu)
 - you (f. pl.): תַּרְוַחְנָה (tarvákhna)
-- they: יַרְוִיחוּ (yarvikhú)
+- they: יַרְוִיחוּ (yarvíkhu)
 
 ## Imperative
 
 - (you, m. sg.): הַרְוֵחַ (harvéakh)
-- (you, f. sg.): הַרְוִיחִי (harvikhí)
-- (you, pl.): הַרְוִיחוּ (harvikhú)
+- (you, f. sg.): הַרְוִיחִי (harvíkhi)
+- (you, pl.): הַרְוִיחוּ (harvíkhu)

@@ -13,13 +13,13 @@
 
 ## Past tense
 
-- I (m.): גִּהַצְתִּי (gihatsti)
-- I (f.): גִּהַצְתִּי (gihatsti)
-- you (m. sg.): גִּהַצְתָּ (gihatsta)
-- you (f. sg.): גִּהַצְתְּ (gihatst)
+- I (m.): גִּהַצְתִּי (gihátsti)
+- I (f.): גִּהַצְתִּי (gihátsti)
+- you (m. sg.): גִּהַצְתָּ (gihátsta)
+- you (f. sg.): גִּהַצְתְּ (gihátst)
 - he: גִּהֵץ (gihéts)
 - she: גִּהֲצָה (gihatsá)
-- we: גִּהַצְנוּ (gihatsnu)
+- we: גִּהַצְנוּ (gihátsnu)
 - you (m./mixed pl.): גִּהַצְתֶּם (gihatstém)
 - you (f. pl.): גִּהַצְתֶּן (gihatstén)
 - they: גִּהֲצוּ (gihatsú)

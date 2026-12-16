@@ -20,8 +20,8 @@
 - he: קָרָא (kará)
 - she: קָרְאָה (kar'á)
 - we: קָרָאנוּ (karánu)
-- you (m./mixed pl.): קְרָאתֶם (karátem)
-- you (f. pl.): קְרָאתֶן (karáten)
+- you (m./mixed pl.): קְרָאתֶם (karatém)
+- you (f. pl.): קְרָאתֶן (karatén)
 - they: קָרְאוּ (kar'ú)
 
 ## Future tense

@@ -20,8 +20,8 @@
 - he: חָגַג (khagág)
 - she: חָגְגָה (khaggá)
 - we: חָגַגְנוּ (khagágnu)
-- you (m./mixed pl.): חָגַגְתֶּם (khagagtém)
-- you (f. pl.): חָגַגְתֶּן (khagagtén)
+- you (m./mixed pl.): חֲגַגְתֶּם (khagagtém)
+- you (f. pl.): חֲגַגְתֶּן (khagagtén)
 - they: חָגְגוּ (khaggú)
 
 ## Future tense
