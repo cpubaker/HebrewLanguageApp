@@ -34,3 +34,9 @@ flutter_app/upload-keystore.jks
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Local conference drafts (contain personal contact details)
+docs/conference/
+
+# Generated audio tail previews
+tools/audio_tail/preview/
