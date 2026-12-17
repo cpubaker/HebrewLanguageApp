@@ -26,4 +26,4 @@
 - לְקַבֵּל - to receive
 - לִקְנוֹת - to buy
 - לְהָבִין - to understand
-- לַחְזוֹר - to return
+- לַחֲזוֹר - to return

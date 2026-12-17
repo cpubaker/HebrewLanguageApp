@@ -28,7 +28,7 @@
 - חִיּוּךְ בְּקִצּוּר - brief smile
 - תְּנוּעוֹת נֶחְמָדוֹת - kind movements
 - אָדָם זָר - stranger
-- לְהַחֲזִיק מָקוֹם - to hold the space
+- לְהַחְזִיק מָקוֹם - to hold the space
 - בְּאֶמְצַע לַיְלָה - in the middle of the night
 - מַקְלַחַת חַמָּה - hot shower
 - סוּגֵי עֲיֵפוּת - kinds of tiredness

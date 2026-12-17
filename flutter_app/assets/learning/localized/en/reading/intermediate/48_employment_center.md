@@ -16,7 +16,7 @@
 - תַּעֲסוּקָה - employment
 - לְחַפֵּשׂ - to look for
 - מְהַנְדֵּס - engineer
-- לְהִיתָּקַע - to get stuck
+- לְהִיתָּקֵעַ - to get stuck
 - מַדְפֶּסֶת - printer
 - בְּעָיָה - problem
 - לְתַקֵּן - to fix

@@ -14,7 +14,7 @@
 - מַדָּע - science
 - שְׁאֵלָה - question
 - כּוֹכָב - star
-- שָׁמַיִים - sky
+- שָׁמַייִם - sky
 - מִייָּד - at once
 - תּוֹר - turn, queue
 - דַּקָּה - minute

@@ -26,4 +26,4 @@
 - לִכְתּוֹב - to write
 - לִמְחוֹק - to delete
 - לָרֶדֶת - to go down
-- לְהִתְבַּיֵּישׁ - to be embarrassed
+- לְהִתְבַּייֵּשׁ - to be embarrassed

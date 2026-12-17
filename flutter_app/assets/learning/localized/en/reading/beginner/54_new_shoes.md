@@ -14,7 +14,7 @@
 - חֲנוּת - shop; store
 - זוּג - pair
 - נוֹחַ - comfortable
-- קֻּפְסָה - box
+- קֻפְסָה - box
 - שַׂקִּית - bag
 
 ## Basic verbs

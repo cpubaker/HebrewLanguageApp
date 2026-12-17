@@ -27,7 +27,7 @@
 - כָּרִית - pillow
 - מַחֲלִיפִים תַּפְקִידִים - swapping roles
 - נָשָׂאתִי אוֹתְךָ בַּיָּדַיִם - I carried you in my arms
-- לְהַחֲזִיק אֶת הַיָּד - to hold hands
+- לְהַחְזִיק אֶת הַיָּד - to hold hands
 - בְּלִי מִילִּים - without words
 - דְּאָגָה לַזּוּלַת - caring for others
 - נֵטֶל - burden

@@ -22,4 +22,4 @@
 - חוֹף - shore
 - עוּגִייָּה - cookie
 - נֶכֶד - grandson
-- לְצַיֵּיר - to draw
+- לְצַייֵּר - to draw

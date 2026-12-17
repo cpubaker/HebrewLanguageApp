@@ -25,5 +25,5 @@
 - לִנְסוֹעַ - to drive, to travel
 - לְהוֹרִיד - to take down, to unload
 - לָקַחַת - to take
-- לַחְזוֹר - to return
+- לַחֲזוֹר - to return
 - לִסְגּוֹר - to close

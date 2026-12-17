@@ -24,6 +24,6 @@
 
 - לֶאֱכוֹל - to eat
 - לְהָכִין - to prepare
-- לְהֵיאָנַח - to sigh
+- לְהֵיאָנֵחַ - to sigh
 - לִשְׁמוֹעַ - to hear
 - לְסַפֵּר - to tell

@@ -18,7 +18,7 @@
 - תַּחֲנָה - stop
 - נֶהָג - driver
 - פֶּרֶק - chapter
-- לְסַיֵּים - to finish
+- לְסַייֵּם - to finish
 - חֲצוֹת - midnight
 - לְהַסִּיעַ - to drive someone
 - רֵיק - empty

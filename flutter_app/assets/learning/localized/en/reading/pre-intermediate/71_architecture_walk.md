@@ -24,6 +24,6 @@
 
 - לְדַבֵּר - to talk
 - לְהַסְבִּיר - to explain
-- לְחַיֵּיךְ - to smile
+- לְחַייֵּךְ - to smile
 - לִישׁוֹן - to sleep
 - לִסְגּוֹר - to close

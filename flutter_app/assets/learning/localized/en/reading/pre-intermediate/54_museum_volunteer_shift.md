@@ -25,5 +25,5 @@
 - לְהִתְנַדֵּב - to volunteer
 - לִלְמוֹד - to learn
 - לִשְׁאוֹל - to ask
-- לְהַחֲזִיק - to hold
+- לְהַחְזִיק - to hold
 - לְדַבֵּר - to talk

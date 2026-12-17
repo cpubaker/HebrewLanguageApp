@@ -18,7 +18,7 @@
 - לִרְכּוֹב - to ride
 - שְׁבִיל - path
 - נַחַל - stream
-- לְהַחֲזִיק - to hold
+- לְהַחְזִיק - to hold
 - לַעֲזוֹב - to let go
 - גֶּשֶׁר - bridge
 - שִׂיחַ - bush

@@ -26,4 +26,4 @@
 - לִצְחוֹק - to laugh
 - לְכַבּוֹת - to switch off
 - לִקְנוֹת - to buy
-- לַחְזוֹר - to return
+- לַחֲזוֹר - to return

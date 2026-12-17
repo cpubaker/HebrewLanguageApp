@@ -28,7 +28,7 @@
 
 - לָלֶכֶת - to go; to walk
 - לִרְאוֹת - to see
-- לְהַחֲזִיק - to hold
+- לְהַחְזִיק - to hold
 - לְהַגִּיעַ - to arrive; to get to
 - לָשֶׁבֶת - to sit
 - לָקוּם - to get up

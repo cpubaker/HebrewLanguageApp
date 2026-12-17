@@ -21,5 +21,5 @@
 - לִטְעוֹם - to taste
 - רָעֵב - hungry
 - שׁוּם - garlic
-- סִינָר - apron
+- סִינָּר - apron
 - מַפְתֵּחַ - key

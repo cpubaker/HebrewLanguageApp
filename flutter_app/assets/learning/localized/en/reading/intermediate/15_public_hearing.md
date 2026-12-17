@@ -21,5 +21,5 @@
 - תּוֹכְנִית - plan
 - סַפְסָל - bench
 - זָקֵן - old man
-- שַׁח - chess
+- שָׁח - chess
 - לְהַפְסִיד - to lose

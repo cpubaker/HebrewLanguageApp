@@ -25,5 +25,5 @@
 - לָשִׁיר - to sing
 - לְהַמְשִׁיךְ - to continue
 - לְהַקְשִׁיב - to listen
-- לַחְזוֹר - to return
+- לַחֲזוֹר - to return
 - לְכַבּוֹת - to switch off

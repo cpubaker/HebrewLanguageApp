@@ -26,4 +26,4 @@
 - לָגַעַת - to touch
 - לָרֶדֶת - to get off
 - לָדַעַת - to know
-- לְהַחֲזִיק - to hold
+- לְהַחְזִיק - to hold

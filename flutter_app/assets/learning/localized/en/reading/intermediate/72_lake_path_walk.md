@@ -15,7 +15,7 @@
 
 - אֲגַם - lake
 - סְבִיב - around
-- יְמִינָה - to the right
+- יָמִינָה - to the right
 - שְׂמֹאלָה - to the left
 - פַּעֲמַיִים - twice
 - גֶּשֶׁר - bridge
