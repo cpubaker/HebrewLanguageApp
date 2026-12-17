@@ -16,8 +16,7 @@
     "ctx_book_house_01"
   ],
   "word_house": [
-    "ctx_dog_house_01",
-    "ctx_television_house_01"
+    "ctx_dog_house_01"
   ],
   "word_car": [
     "ctx_car_street_01",
@@ -27,7 +26,7 @@
     "ctx_star_city_01"
   ],
   "word_country": [
-    "ctx_weather_country_01"
+    "ctx_country_small_01"
   ],
   "word_fish": [
     "ctx_fish_water_01"
@@ -54,7 +53,6 @@
   ],
   "word_table": [
     "ctx_computer_table_chair_01",
-    "ctx_newspaper_table_01",
     "ctx_ben_ball_01",
     "ctx_mitachat_table_01"
   ],
@@ -83,7 +81,6 @@
   "word_newspaper": [
     "ctx_newspaper_table_01",
     "ctx_et_newspaper_01",
-    "ctx_kmot_newspaper_01",
     "ctx_lefi_newspaper_01",
     "ctx_al_gav_chair_01",
     "ctx_al_pi_newspaper_01"
@@ -142,7 +139,6 @@
     "ctx_school_teacher_student_01",
     "ctx_etzel_teacher_01",
     "ctx_bizchut_teacher_01",
-    "ctx_bemaamad_teacher_01",
     "ctx_bifnei_teacher_01",
     "ctx_zulat_teacher_01",
     "ctx_ke_teacher_01",
@@ -155,7 +151,6 @@
   "word_student": [
     "ctx_school_teacher_student_01",
     "ctx_bizchut_teacher_01",
-    "ctx_bemaamad_teacher_01",
     "ctx_bifnei_teacher_01",
     "ctx_bekerev_students_01",
     "ctx_klapei_student_01",
@@ -203,10 +198,9 @@
     "ctx_time_after_01"
   ],
   "word_second": [
-    "ctx_time_after_01"
+    "ctx_second_wait_01"
   ],
   "word_year": [
-    "ctx_sun_moon_year_01",
     "ctx_bemahalach_year_01",
     "ctx_likrat_year_01",
     "ctx_leumat_year_01"
