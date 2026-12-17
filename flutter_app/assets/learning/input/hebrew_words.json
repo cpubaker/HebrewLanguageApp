@@ -2553,7 +2553,7 @@
     },
     {
         "word_id": "word_cucumber",
-        "hebrew": "מְלָפוֹן",
+        "hebrew": "מְלָפְפוֹן",
         "english": "cucumber",
         "ukrainian": "огірок",
         "transcription": "melafefon",
@@ -3977,7 +3977,7 @@
     },
     {
         "word_id": "word_physical",
-        "hebrew": "גוּפָנִי",
+        "hebrew": "גּוּפָנִי",
         "english": "physical",
         "ukrainian": "фізичний",
         "transcription": "gufani",
@@ -5065,7 +5065,7 @@
     },
     {
         "word_id": "word_license",
-        "hebrew": "רִשָׁיוֹן",
+        "hebrew": "רִשָּׁיוֹן",
         "english": "license",
         "ukrainian": "ліцензія",
         "transcription": "rishayon",
@@ -5225,10 +5225,10 @@
     },
     {
         "word_id": "word_tip",
-        "hebrew": "תֶּשׁוּרָה",
+        "hebrew": "תֶּשֶׁר",
         "english": "tip",
         "ukrainian": "чайові",
-        "transcription": "teshura",
+        "transcription": "tesher",
         "audio_file": "words/word_tip.mp3"
     },
     {
@@ -6073,7 +6073,7 @@
     },
     {
         "word_id": "word_farewell",
-        "hebrew": "פְּרֵדָה",
+        "hebrew": "פְּרֵידָה",
         "english": "farewell",
         "ukrainian": "прощання",
         "transcription": "preda",
@@ -9944,7 +9944,7 @@
         "audio_file": "words/word_unknown_244.mp3"
     },
     {
-        "hebrew": "כִּסֵּא-נַח",
+        "hebrew": "כִּסֵּא נוֹחַ",
         "english": "deck chair",
         "ukrainian": "шезлонг",
         "transcription": "kise noach",
@@ -10056,7 +10056,7 @@
         "audio_file": "words/word_unknown_258.mp3"
     },
     {
-        "hebrew": "פודקאסט",
+        "hebrew": "פּוֹדְקָאסְט",
         "english": "podcast",
         "ukrainian": "подкаст",
         "transcription": "podkast",
@@ -10064,7 +10064,7 @@
         "audio_file": "words/word_podcast.mp3"
     },
     {
-        "hebrew": "תור",
+        "hebrew": "תּוֹר",
         "english": "appointment",
         "ukrainian": "запис на прийом",
         "transcription": "tor",
@@ -10072,7 +10072,7 @@
         "audio_file": "words/word_appointment.mp3"
     },
     {
-        "hebrew": "מנוי",
+        "hebrew": "מָנוּי",
         "english": "subscription",
         "ukrainian": "підписка",
         "transcription": "manui",
@@ -10080,7 +10080,7 @@
         "audio_file": "words/word_subscription.mp3"
     },
     {
-        "hebrew": "החזר",
+        "hebrew": "הֶחְזֵר",
         "english": "refund",
         "ukrainian": "повернення коштів",
         "transcription": "hekhzer",
@@ -10088,7 +10088,7 @@
         "audio_file": "words/word_refund.mp3"
     },
     {
-        "hebrew": "פרטיות",
+        "hebrew": "פְּרָטִיּוּת",
         "english": "privacy",
         "ukrainian": "конфіденційність",
         "transcription": "pratiyut",
@@ -10096,7 +10096,7 @@
         "audio_file": "words/word_privacy.mp3"
     },
     {
-        "hebrew": "מועד אחרון",
+        "hebrew": "מוֹעֵד אַחֲרוֹן",
         "english": "deadline",
         "ukrainian": "кінцевий термін",
         "transcription": "moed akharon",
@@ -10104,7 +10104,7 @@
         "audio_file": "words/word_deadline.mp3"
     },
     {
-        "hebrew": "מחווה",
+        "hebrew": "מַחֲווָה",
         "english": "gesture",
         "ukrainian": "жест",
         "transcription": "machava",
@@ -10112,7 +10112,7 @@
         "audio_file": "words/word_gesture.mp3"
     },
     {
-        "hebrew": "ציון דרך",
+        "hebrew": "צִיּוּן דֶּרֶךְ",
         "english": "landmark",
         "ukrainian": "орієнтир",
         "transcription": "tsiyun derekh",
@@ -10120,7 +10120,7 @@
         "audio_file": "words/word_landmark.mp3"
     },
     {
-        "hebrew": "חשמלית",
+        "hebrew": "חַשְׁמַלִּית",
         "english": "tram",
         "ukrainian": "трамвай",
         "transcription": "khashmalit",
@@ -10128,7 +10128,7 @@
         "audio_file": "words/word_tram.mp3"
     },
     {
-        "hebrew": "מטרו",
+        "hebrew": "מֶטְרוֹ",
         "english": "metro",
         "ukrainian": "метро",
         "transcription": "metro",
@@ -10136,15 +10136,15 @@
         "audio_file": "words/word_metro.mp3"
     },
     {
-        "hebrew": "מעבורת",
+        "hebrew": "מַעְבּוֹרֶת",
         "english": "ferry",
         "ukrainian": "паром",
-        "transcription": "maborret",
+        "transcription": "ma'aboret",
         "word_id": "word_ferry",
         "audio_file": "words/word_ferry.mp3"
     },
     {
-        "hebrew": "מיחזור",
+        "hebrew": "מִיחְזוּר",
         "english": "recycling",
         "ukrainian": "переробка",
         "transcription": "michzur",
@@ -10273,10 +10273,10 @@
     },
     {
         "word_id": "word_top625_t_shirt",
-        "hebrew": "חֻלְצָה קְצָרָה/טִשָּׂרֵט",
+        "hebrew": "חֻלְצָה קְצָרָה/טִישֶׁרְט",
         "english": "T-shirt",
         "ukrainian": "футболка",
-        "transcription": "chuletzah ketzarah/tisaret",
+        "transcription": "chultza ktzara/tishert",
         "audio_file": "words/word_top625_t_shirt.mp3"
     },
     {

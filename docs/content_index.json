@@ -3,7 +3,7 @@
   "source_root": "flutter_app/assets/learning/input",
   "counts": {
     "vocabulary": 1839,
-    "context_sentences": 1566,
+    "context_sentences": 1568,
     "guide_lessons": 79,
     "reading_lessons": 502,
     "verb_lessons": 534
@@ -9636,7 +9636,7 @@
     },
     {
       "word_id": "word_cucumber",
-      "hebrew": "מְלָפוֹן",
+      "hebrew": "מְלָפְפוֹן",
       "ukrainian": "огірок",
       "transcription": "melafefon"
     },
@@ -10704,7 +10704,7 @@
     },
     {
       "word_id": "word_physical",
-      "hebrew": "גוּפָנִי",
+      "hebrew": "גּוּפָנִי",
       "ukrainian": "фізичний",
       "transcription": "gufani"
     },
@@ -11520,7 +11520,7 @@
     },
     {
       "word_id": "word_license",
-      "hebrew": "רִשָׁיוֹן",
+      "hebrew": "רִשָּׁיוֹן",
       "ukrainian": "ліцензія",
       "transcription": "rishayon"
     },
@@ -11640,9 +11640,9 @@
     },
     {
       "word_id": "word_tip",
-      "hebrew": "תֶּשׁוּרָה",
+      "hebrew": "תֶּשֶׁר",
       "ukrainian": "чайові",
-      "transcription": "teshura"
+      "transcription": "tesher"
     },
     {
       "word_id": "word_service",
@@ -12276,7 +12276,7 @@
     },
     {
       "word_id": "word_farewell",
-      "hebrew": "פְּרֵדָה",
+      "hebrew": "פְּרֵידָה",
       "ukrainian": "прощання",
       "transcription": "preda"
     },
@@ -15180,7 +15180,7 @@
     },
     {
       "word_id": "word_unknown_245",
-      "hebrew": "כִּסֵּא-נַח",
+      "hebrew": "כִּסֵּא נוֹחַ",
       "ukrainian": "шезлонг",
       "transcription": "kise noach"
     },
@@ -15264,73 +15264,73 @@
     },
     {
       "word_id": "word_podcast",
-      "hebrew": "פודקאסט",
+      "hebrew": "פּוֹדְקָאסְט",
       "ukrainian": "подкаст",
       "transcription": "podkast"
     },
     {
       "word_id": "word_appointment",
-      "hebrew": "תור",
+      "hebrew": "תּוֹר",
       "ukrainian": "запис на прийом",
       "transcription": "tor"
     },
     {
       "word_id": "word_subscription",
-      "hebrew": "מנוי",
+      "hebrew": "מָנוּי",
       "ukrainian": "підписка",
       "transcription": "manui"
     },
     {
       "word_id": "word_refund",
-      "hebrew": "החזר",
+      "hebrew": "הֶחְזֵר",
       "ukrainian": "повернення коштів",
       "transcription": "hekhzer"
     },
     {
       "word_id": "word_privacy",
-      "hebrew": "פרטיות",
+      "hebrew": "פְּרָטִיּוּת",
       "ukrainian": "конфіденційність",
       "transcription": "pratiyut"
     },
     {
       "word_id": "word_deadline",
-      "hebrew": "מועד אחרון",
+      "hebrew": "מוֹעֵד אַחֲרוֹן",
       "ukrainian": "кінцевий термін",
       "transcription": "moed akharon"
     },
     {
       "word_id": "word_gesture",
-      "hebrew": "מחווה",
+      "hebrew": "מַחֲווָה",
       "ukrainian": "жест",
       "transcription": "machava"
     },
     {
       "word_id": "word_landmark",
-      "hebrew": "ציון דרך",
+      "hebrew": "צִיּוּן דֶּרֶךְ",
       "ukrainian": "орієнтир",
       "transcription": "tsiyun derekh"
     },
     {
       "word_id": "word_tram",
-      "hebrew": "חשמלית",
+      "hebrew": "חַשְׁמַלִּית",
       "ukrainian": "трамвай",
       "transcription": "khashmalit"
     },
     {
       "word_id": "word_metro",
-      "hebrew": "מטרו",
+      "hebrew": "מֶטְרוֹ",
       "ukrainian": "метро",
       "transcription": "metro"
     },
     {
       "word_id": "word_ferry",
-      "hebrew": "מעבורת",
+      "hebrew": "מַעְבּוֹרֶת",
       "ukrainian": "паром",
-      "transcription": "maborret"
+      "transcription": "ma'aboret"
     },
     {
       "word_id": "word_recycling",
-      "hebrew": "מיחזור",
+      "hebrew": "מִיחְזוּר",
       "ukrainian": "переробка",
       "transcription": "michzur"
     },
@@ -15426,9 +15426,9 @@
     },
     {
       "word_id": "word_top625_t_shirt",
-      "hebrew": "חֻלְצָה קְצָרָה/טִשָּׂרֵט",
+      "hebrew": "חֻלְצָה קְצָרָה/טִישֶׁרְט",
       "ukrainian": "футболка",
-      "transcription": "chuletzah ketzarah/tisaret"
+      "transcription": "chultza ktzara/tishert"
     },
     {
       "word_id": "word_top625_shoes",
