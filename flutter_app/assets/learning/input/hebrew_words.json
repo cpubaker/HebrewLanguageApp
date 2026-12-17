@@ -402,8 +402,8 @@
     {
         "word_id": "word_boy",
         "hebrew": "בֵּן",
-        "english": "boy",
-        "ukrainian": "хлопець",
+        "english": "son",
+        "ukrainian": "син",
         "transcription": "ben",
         "audio_file": "words/word_boy.mp3"
     },
@@ -411,7 +411,7 @@
         "word_id": "word_girl",
         "hebrew": "יַלְדָּה",
         "english": "girl",
-        "ukrainian": "дівчина",
+        "ukrainian": "дівчинка",
         "transcription": "yalda",
         "audio_file": "words/word_girl.mp3"
     },
@@ -1537,10 +1537,10 @@
     },
     {
         "word_id": "word_dark",
-        "hebrew": "כָּהֶה",
+        "hebrew": "כֵּהֶה",
         "english": "dark",
         "ukrainian": "темний",
-        "transcription": "kahe",
+        "transcription": "kehe",
         "audio_file": "words/word_dark.mp3"
     },
     {
@@ -1844,7 +1844,7 @@
         "hebrew": "אוֹפַנּוֹעַ",
         "english": "motorcycle",
         "ukrainian": "мотоцикл",
-        "transcription": "ofnoa",
+        "transcription": "ofano'a",
         "audio_file": "words/word_motorcycle.mp3"
     },
     {
@@ -2020,7 +2020,7 @@
         "hebrew": "קוּפְסָה",
         "english": "box",
         "ukrainian": "коробка",
-        "transcription": "kupsa",
+        "transcription": "kufsa",
         "audio_file": "words/word_box.mp3"
     },
     {
@@ -2665,10 +2665,10 @@
     },
     {
         "word_id": "word_necklace",
-        "hebrew": "שַׂרְשֶׁרֶת",
+        "hebrew": "שַׁרְשֶׁרֶת",
         "english": "necklace",
         "ukrainian": "намисто",
-        "transcription": "sarsheret",
+        "transcription": "sharsheret",
         "audio_file": "words/word_necklace.mp3"
     },
     {
@@ -3065,7 +3065,7 @@
     },
     {
         "word_id": "word_artist",
-        "hebrew": "אֳמָּן",
+        "hebrew": "אָמָּן",
         "english": "artist",
         "ukrainian": "митець",
         "transcription": "oman",
@@ -3457,10 +3457,10 @@
     },
     {
         "word_id": "word_pan",
-        "hebrew": "מַחְבַּת",
+        "hebrew": "מַחֲבַת",
         "english": "pan",
         "ukrainian": "сковорода",
-        "transcription": "machbat",
+        "transcription": "machavat",
         "audio_file": "words/word_pan.mp3"
     },
     {
@@ -3633,7 +3633,7 @@
     },
     {
         "word_id": "word_circle",
-        "hebrew": "מַעְגָּל",
+        "hebrew": "מַעֲגָל",
         "english": "circle",
         "ukrainian": "коло",
         "transcription": "ma'agal",
@@ -3785,10 +3785,10 @@
     },
     {
         "word_id": "word_false",
-        "hebrew": "שֶׁקֶרִי",
+        "hebrew": "שִׁקְרִי",
         "english": "false",
         "ukrainian": "хибний",
-        "transcription": "shekri",
+        "transcription": "shikri",
         "audio_file": "words/word_false.mp3"
     },
     {
@@ -4161,10 +4161,10 @@
     },
     {
         "word_id": "word_section",
-        "hebrew": "סָעִיף",
+        "hebrew": "סְעִיף",
         "english": "section",
         "ukrainian": "секція",
-        "transcription": "sa'if",
+        "transcription": "se'if",
         "audio_file": "words/word_section.mp3"
     },
     {
@@ -5281,10 +5281,10 @@
     },
     {
         "word_id": "word_jar",
-        "hebrew": "צַנְצֶנֶת",
+        "hebrew": "צִנְצֶנֶת",
         "english": "jar",
         "ukrainian": "банка",
-        "transcription": "tsantsenet",
+        "transcription": "tsintsenet",
         "audio_file": "words/word_jar.mp3"
     },
     {
@@ -5705,10 +5705,10 @@
     },
     {
         "word_id": "word_basement",
-        "hebrew": "מֶרְתָּף",
+        "hebrew": "מַרְתֵּף",
         "english": "basement",
         "ukrainian": "підвал",
-        "transcription": "mertaf",
+        "transcription": "martef",
         "audio_file": "words/word_basement.mp3"
     },
     {
@@ -5737,7 +5737,7 @@
     },
     {
         "word_id": "word_laboratory",
-        "hebrew": "מַעֲבָדָה",
+        "hebrew": "מַעְבָּדָה",
         "english": "laboratory",
         "ukrainian": "лабораторія",
         "transcription": "ma'abada",
@@ -5937,10 +5937,10 @@
     },
     {
         "word_id": "word_relationship",
-        "hebrew": "יַחֲסִים",
+        "hebrew": "יְחָסִים",
         "english": "relationship",
         "ukrainian": "стосунки",
-        "transcription": "yachasim",
+        "transcription": "yechasim",
         "audio_file": "words/word_relationship.mp3"
     },
     {
@@ -6017,7 +6017,7 @@
     },
     {
         "word_id": "word_compliment",
-        "hebrew": "מַחֲמָאָה",
+        "hebrew": "מַחְמָאָה",
         "english": "compliment",
         "ukrainian": "комплімент",
         "transcription": "machma'a",
@@ -6097,10 +6097,10 @@
     },
     {
         "word_id": "word_grape",
-        "hebrew": "עֲנָבָה",
+        "hebrew": "עֵנָב",
         "english": "grape",
-        "ukrainian": "виноград",
-        "transcription": "anava",
+        "ukrainian": "виноградина",
+        "transcription": "enav",
         "audio_file": "words/word_grape.mp3"
     },
     {
@@ -6241,10 +6241,10 @@
     },
     {
         "word_id": "word_noodle",
-        "hebrew": "אַטְרִיָּה",
+        "hebrew": "אִטְרִיָּה",
         "english": "noodle",
         "ukrainian": "локшина",
-        "transcription": "atriya",
+        "transcription": "itriya",
         "audio_file": "words/word_noodle.mp3"
     },
     {
@@ -6266,7 +6266,7 @@
     {
         "word_id": "word_tolerant",
         "hebrew": "סַבְלָנִי",
-        "english": "tolerant",
+        "english": "patient",
         "ukrainian": "терплячий",
         "transcription": "savlani",
         "audio_file": "words/word_tolerant.mp3"
@@ -6761,10 +6761,10 @@
     },
     {
         "word_id": "word_lipstick",
-        "hebrew": "שִׂפְתוֹן",
+        "hebrew": "שְׂפָתוֹן",
         "english": "lipstick",
         "ukrainian": "помада",
-        "transcription": "sifton",
+        "transcription": "sfaton",
         "audio_file": "words/word_lipstick.mp3"
     },
     {
@@ -6812,7 +6812,7 @@
         "hebrew": "שְׁעוּעִית",
         "english": "bean",
         "ukrainian": "квасоля",
-        "transcription": "shu'it",
+        "transcription": "she'u'it",
         "audio_file": "words/word_bean.mp3"
     },
     {
@@ -7353,18 +7353,18 @@
     },
     {
         "word_id": "word_bookmark",
-        "hebrew": "סִימְנִיָּה",
+        "hebrew": "סִימָנִיָּה",
         "english": "bookmark",
         "ukrainian": "закладка",
-        "transcription": "simniya",
+        "transcription": "simaniya",
         "audio_file": "words/word_bookmark.mp3"
     },
     {
         "word_id": "word_clip",
-        "hebrew": "אַטָב",
+        "hebrew": "אֶטֶב",
         "english": "paper clip",
         "ukrainian": "скріпка",
-        "transcription": "atav",
+        "transcription": "etev",
         "audio_file": "words/word_clip.mp3"
     },
     {
@@ -7401,7 +7401,7 @@
     },
     {
         "word_id": "word_headphones",
-        "hebrew": "אֹזְנִיּוֹת",
+        "hebrew": "אָזְנִיּוֹת",
         "english": "headphones",
         "ukrainian": "навушники",
         "transcription": "ozniyot",
@@ -7425,7 +7425,7 @@
     },
     {
         "word_id": "word_router",
-        "hebrew": "נָתָב",
+        "hebrew": "נַתָּב",
         "english": "router",
         "ukrainian": "роутер",
         "transcription": "natav",
@@ -7620,7 +7620,7 @@
         "hebrew": "בֵּין",
         "english": "between, amongst",
         "ukrainian": "між, серед",
-        "transcription": "ben",
+        "transcription": "bein",
         "audio_file": "words/word_between_amongst.mp3"
     },
     {
@@ -8224,7 +8224,7 @@
         "audio_file": "words/word_unknown_29.mp3"
     },
     {
-        "hebrew": "כַּפָּפוֹת",
+        "hebrew": "כְּפָפוֹת",
         "english": "gloves",
         "ukrainian": "рукавиці",
         "transcription": "kfafot",
@@ -8392,7 +8392,7 @@
         "audio_file": "words/word_unknown_50.mp3"
     },
     {
-        "hebrew": "אַשְׁכּוֹלִית",
+        "hebrew": "אֶשְׁכּוֹלִית",
         "english": "grapefruit",
         "ukrainian": "грейпфрут",
         "transcription": "eshkolit",
@@ -9024,10 +9024,10 @@
         "audio_file": "words/word_unknown_129.mp3"
     },
     {
-        "hebrew": "רְהִיטִים",
+        "hebrew": "רָהִיטִים",
         "english": "furniture",
         "ukrainian": "меблі",
-        "transcription": "rehitim",
+        "transcription": "rahitim",
         "word_id": "word_unknown_130",
         "audio_file": "words/word_unknown_130.mp3"
     },
@@ -9440,10 +9440,10 @@
         "audio_file": "words/word_unknown_181.mp3"
     },
     {
-        "hebrew": "שָׁזִיף",
+        "hebrew": "שְׁזִיף",
         "english": "plum",
         "ukrainian": "слива",
-        "transcription": "shazif",
+        "transcription": "shezif",
         "word_id": "word_unknown_182",
         "audio_file": "words/word_unknown_182.mp3"
     },
@@ -9464,10 +9464,10 @@
         "audio_file": "words/word_unknown_184.mp3"
     },
     {
-        "hebrew": "מַלְחִיָּה",
+        "hebrew": "מִלְחִיָּה",
         "english": "salt shaker",
         "ukrainian": "сільничка",
-        "transcription": "malchiya",
+        "transcription": "milchiya",
         "word_id": "word_unknown_185",
         "audio_file": "words/word_unknown_185.mp3"
     },
@@ -9488,7 +9488,7 @@
         "audio_file": "words/word_unknown_187.mp3"
     },
     {
-        "hebrew": "שַׁרְפְּרַף",
+        "hebrew": "שְׁרַפְרַף",
         "english": "stool",
         "ukrainian": "табурет",
         "transcription": "shrafraf",
@@ -9512,10 +9512,10 @@
         "audio_file": "words/word_unknown_190.mp3"
     },
     {
-        "hebrew": "תַּקָּן",
+        "hebrew": "תִּיקָן",
         "english": "cockroach",
         "ukrainian": "тарган",
-        "transcription": "takan",
+        "transcription": "tikan",
         "word_id": "word_unknown_191",
         "audio_file": "words/word_unknown_191.mp3"
     },
@@ -9992,7 +9992,7 @@
         "audio_file": "words/word_unknown_250.mp3"
     },
     {
-        "hebrew": "תַּרְד",
+        "hebrew": "תֶּרֶד",
         "english": "spinach",
         "ukrainian": "шпинат",
         "transcription": "tered",
@@ -10164,7 +10164,7 @@
         "hebrew": "חַיָּה/בַּעַל חַיִּים",
         "english": "animal",
         "ukrainian": "тварина",
-        "transcription": "chayah/baal chaim",
+        "transcription": "chaya/ba'al chayim",
         "audio_file": "words/word_top625_animal.mp3"
     },
     {
@@ -10172,7 +10172,7 @@
         "hebrew": "סְפִינָה",
         "english": "ship",
         "ukrainian": "судно",
-        "transcription": "sefina",
+        "transcription": "sfina",
         "audio_file": "words/word_top625_ship.mp3"
     },
     {
@@ -10188,7 +10188,7 @@
         "hebrew": "דֶּלֶק/בֶּנְזִין",
         "english": "gasoline",
         "ukrainian": "бензин",
-        "transcription": "delek/benezin",
+        "transcription": "delek/benzin",
         "audio_file": "words/word_top625_gasoline.mp3"
     },
     {
@@ -10196,7 +10196,7 @@
         "hebrew": "כַּרְטִיס רַכֶּבֶת",
         "english": "(train) ticket",
         "ukrainian": "квиток на поїзд",
-        "transcription": "karetis rakevet",
+        "transcription": "kartis rakevet",
         "audio_file": "words/word_top625_train_ticket.mp3"
     },
     {
@@ -10204,7 +10204,7 @@
         "hebrew": "תַּעֲבוּרָה",
         "english": "transportation",
         "ukrainian": "транспорт",
-        "transcription": "taavura",
+        "transcription": "ta'avura",
         "audio_file": "words/word_top625_transportation.mp3"
     },
     {
@@ -10220,7 +10220,7 @@
         "hebrew": "בֵּית מִשְׁפָּט",
         "english": "court",
         "ukrainian": "суд",
-        "transcription": "bet mishepat",
+        "transcription": "beit mishpat",
         "audio_file": "words/word_top625_court.mp3"
     },
     {
@@ -10228,7 +10228,7 @@
         "hebrew": "יִשּׁוּב",
         "english": "town",
         "ukrainian": "населений пункт",
-        "transcription": "ishuv",
+        "transcription": "yishuv",
         "audio_file": "words/word_top625_town.mp3"
     },
     {
@@ -10252,7 +10252,7 @@
         "hebrew": "כְּנֵסִיָּה",
         "english": "church",
         "ukrainian": "церква",
-        "transcription": "kenesiya",
+        "transcription": "knesiya",
         "audio_file": "words/word_top625_church.mp3"
     },
     {
@@ -10284,7 +10284,7 @@
         "hebrew": "נַעֲלַיִם",
         "english": "shoes",
         "ukrainian": "взуття",
-        "transcription": "naalaim",
+        "transcription": "na'alayim",
         "audio_file": "words/word_top625_shoes.mp3"
     },
     {
@@ -10292,7 +10292,7 @@
         "hebrew": "גַּרְבַּיִם",
         "english": "socks",
         "ukrainian": "шкарпетки",
-        "transcription": "garebaim",
+        "transcription": "garbayim",
         "audio_file": "words/word_top625_socks.mp3"
     },
     {
@@ -10348,7 +10348,7 @@
         "hebrew": "רֹאשׁ מֶמְשָׁלָה",
         "english": "prime minister",
         "ukrainian": "прем’єр-міністр",
-        "transcription": "rosh memeshala",
+        "transcription": "rosh memshala",
         "audio_file": "words/word_top625_prime_minister.mp3"
     },
     {
@@ -10372,7 +10372,7 @@
         "hebrew": "קָרְבָּן",
         "english": "victim",
         "ukrainian": "жертва",
-        "transcription": "kareban",
+        "transcription": "korban",
         "audio_file": "words/word_top625_victim.mp3"
     },
     {
@@ -10388,7 +10388,7 @@
         "hebrew": "עוֹרֵךְ דִּין",
         "english": "lawyer",
         "ukrainian": "адвокат",
-        "transcription": "orekhe din",
+        "transcription": "orekh din",
         "audio_file": "words/word_top625_lawyer.mp3"
     },
     {
@@ -10436,7 +10436,7 @@
         "hebrew": "מִשְׂרָה",
         "english": "job",
         "ukrainian": "робота; посада",
-        "transcription": "misera",
+        "transcription": "misra",
         "audio_file": "words/word_top625_job.mp3"
     },
     {
@@ -10476,7 +10476,7 @@
         "hebrew": "רְפוּאָה",
         "english": "medicine (field of)",
         "ukrainian": "медицина",
-        "transcription": "refua",
+        "transcription": "refu'a",
         "audio_file": "words/word_top625_medicine_field_of.mp3"
     },
     {
@@ -10492,7 +10492,7 @@
         "hebrew": "שְׁטַר כֶּסֶף",
         "english": "bill",
         "ukrainian": "банкнота",
-        "transcription": "shetar kesef",
+        "transcription": "shtar kesef",
         "audio_file": "words/word_top625_bill.mp3"
     },
     {
@@ -10500,7 +10500,7 @@
         "hebrew": "נִשּׂוּאִים",
         "english": "marriage",
         "ukrainian": "шлюб",
-        "transcription": "nisuim",
+        "transcription": "nisu'im",
         "audio_file": "words/word_top625_marriage.mp3"
     },
     {
@@ -10516,7 +10516,7 @@
         "hebrew": "מוֹצָא אֶתְנִי/גֶּזַע/לְאֹם",
         "english": "ethnicity/race/nationality",
         "ukrainian": "етнічне походження; раса; національність",
-        "transcription": "motza eteni/geza/leom",
+        "transcription": "motza etni/geza/le'om",
         "audio_file": "words/word_top625_ethnicity_race_nationality.mp3"
     },
     {
@@ -10524,7 +10524,7 @@
         "hebrew": "יַחֲסֵי מִין, מִין, סֵקְס",
         "english": "sex (the act)",
         "ukrainian": "секс; статевий акт",
-        "transcription": "yachase min, min, sekes",
+        "transcription": "yachasei min, min, seks",
         "audio_file": "words/word_top625_sex_the_act.mp3"
     },
     {
@@ -10532,7 +10532,7 @@
         "hebrew": "מִין/מִגְדָּר",
         "english": "gender",
         "ukrainian": "стать; гендер",
-        "transcription": "min/migedar",
+        "transcription": "min/migdar",
         "audio_file": "words/word_top625_gender.mp3"
     },
     {
@@ -10556,7 +10556,7 @@
         "hebrew": "בֵּית כֶּלֶא",
         "english": "prison",
         "ukrainian": "в’язниця",
-        "transcription": "bet kele",
+        "transcription": "beit kele",
         "audio_file": "words/word_top625_prison.mp3"
     },
     {
@@ -10564,7 +10564,7 @@
         "hebrew": "תְּקִיפָה/לִתְקֹף",
         "english": "attack",
         "ukrainian": "напад",
-        "transcription": "tekifah/litekof",
+        "transcription": "tkifa/litkof",
         "audio_file": "words/word_top625_attack.mp3"
     },
     {
@@ -10572,7 +10572,7 @@
         "hebrew": "בְּחִירוֹת",
         "english": "election",
         "ukrainian": "вибори",
-        "transcription": "bechirot",
+        "transcription": "bchirot",
         "audio_file": "words/word_top625_election.mp3"
     },
     {
@@ -10580,7 +10580,7 @@
         "hebrew": "רַעַל",
         "english": "poison",
         "ukrainian": "отрута",
-        "transcription": "raal",
+        "transcription": "ra'al",
         "audio_file": "words/word_top625_poison.mp3"
     },
     {
@@ -10588,7 +10588,7 @@
         "hebrew": "אֶקְדָּח",
         "english": "gun",
         "ukrainian": "пістолет",
-        "transcription": "ekedach",
+        "transcription": "ekdach",
         "audio_file": "words/word_top625_gun.mp3"
     },
     {
@@ -10596,7 +10596,7 @@
         "hebrew": "הִתְעַמְּלוּת",
         "english": "exercise",
         "ukrainian": "фізична вправа",
-        "transcription": "hiteamelut",
+        "transcription": "hit'amlut",
         "audio_file": "words/word_top625_exercise.mp3"
     },
     {
@@ -10620,15 +10620,15 @@
         "hebrew": "כְּלֵי נְגִינָה",
         "english": "instrument (musical)",
         "ukrainian": "музичний інструмент",
-        "transcription": "kele negina",
+        "transcription": "klei negina",
         "audio_file": "words/word_top625_instrument_musical.mp3"
     },
     {
         "word_id": "word_top625_art",
-        "hebrew": "אֻמָּנוּת",
+        "hebrew": "אָמָּנוּת",
         "english": "art",
         "ukrainian": "мистецтво",
-        "transcription": "umanut",
+        "transcription": "omanut",
         "audio_file": "words/word_top625_art.mp3"
     },
     {
@@ -10644,7 +10644,7 @@
         "hebrew": "מַשְׁקֶה",
         "english": "beverage",
         "ukrainian": "напій",
-        "transcription": "masheke",
+        "transcription": "mashke",
         "audio_file": "words/word_top625_beverage.mp3"
     },
     {
@@ -10652,7 +10652,7 @@
         "hebrew": "בְּשַׂר עוֹף",
         "english": "chicken",
         "ukrainian": "курятина",
-        "transcription": "besar of",
+        "transcription": "bsar of",
         "audio_file": "words/word_top625_chicken.mp3"
     },
     {
@@ -10660,15 +10660,15 @@
         "hebrew": "בְּשַׂר חֲזִיר",
         "english": "pork",
         "ukrainian": "свинина",
-        "transcription": "besar chazir",
+        "transcription": "bsar chazir",
         "audio_file": "words/word_top625_pork.mp3"
     },
     {
         "word_id": "word_top625_beef",
-        "hebrew": "בָּשָׂר בָּקָר",
+        "hebrew": "בְּשַׂר בָּקָר",
         "english": "beef",
         "ukrainian": "яловичина",
-        "transcription": "basar bakar",
+        "transcription": "bsar bakar",
         "audio_file": "words/word_top625_beef.mp3"
     },
     {
@@ -10676,7 +10676,7 @@
         "hebrew": "תַּפּוּחֵי אֲדָמָה",
         "english": "potatoes",
         "ukrainian": "картопля",
-        "transcription": "tapuche adama",
+        "transcription": "tapuchei adama",
         "audio_file": "words/word_top625_potatoes.mp3"
     },
     {
@@ -10708,7 +10708,7 @@
         "hebrew": "הֶעָרָה",
         "english": "note",
         "ukrainian": "примітка",
-        "transcription": "heara",
+        "transcription": "he'ara",
         "audio_file": "words/word_top625_note.mp3"
     },
     {
@@ -10732,7 +10732,7 @@
         "hebrew": "קֻפְסָא",
         "english": "box",
         "ukrainian": "коробка",
-        "transcription": "kufesa",
+        "transcription": "kufsa",
         "audio_file": "words/word_top625_box.mp3"
     },
     {
@@ -10748,7 +10748,7 @@
         "hebrew": "מַחְשֵׁב נַיָּד/לֶפְּטוֹפּ",
         "english": "laptop",
         "ukrainian": "ноутбук",
-        "transcription": "macheshev nayad/lepetop",
+        "transcription": "machshev nayad/leptop",
         "audio_file": "words/word_top625_laptop.mp3"
     },
     {
@@ -10780,7 +10780,7 @@
         "hebrew": "זֵעָה",
         "english": "sweat",
         "ukrainian": "піт",
-        "transcription": "zea",
+        "transcription": "ze'a",
         "audio_file": "words/word_top625_sweat.mp3"
     },
     {
@@ -10788,7 +10788,7 @@
         "hebrew": "אוֹקְיָינוֹס",
         "english": "ocean",
         "ukrainian": "океан",
-        "transcription": "okeyaynos",
+        "transcription": "okyanos",
         "audio_file": "words/word_top625_ocean.mp3"
     },
     {
@@ -10796,7 +10796,7 @@
         "hebrew": "כַּדּוּר הָאָרֶץ",
         "english": "Earth",
         "ukrainian": "Земля",
-        "transcription": "kadur haaretz",
+        "transcription": "kadur ha'aretz",
         "audio_file": "words/word_top625_earth.mp3"
     },
     {
@@ -10860,7 +10860,7 @@
         "hebrew": "סַנְטִימֶטֶר",
         "english": "centimetre",
         "ukrainian": "сантиметр",
-        "transcription": "sanetimeter",
+        "transcription": "santimeter",
         "audio_file": "words/word_top625_centimetre.mp3"
     },
     {
@@ -10868,7 +10868,7 @@
         "hebrew": "קִילוֹגְרָם",
         "english": "kilogram",
         "ukrainian": "кілограм",
-        "transcription": "kilogeram",
+        "transcription": "kilogram",
         "audio_file": "words/word_top625_kilogram.mp3"
     },
     {
@@ -10884,7 +10884,7 @@
         "hebrew": "תַּאֲרִיךְ",
         "english": "date",
         "ukrainian": "дата",
-        "transcription": "taarikhe",
+        "transcription": "ta'arikh",
         "audio_file": "words/word_top625_date.mp3"
     },
     {
@@ -10892,7 +10892,7 @@
         "hebrew": "הַרְבֵּה",
         "english": "a lot",
         "ukrainian": "багато",
-        "transcription": "harebe",
+        "transcription": "harbe",
         "audio_file": "words/word_top625_a_lot.mp3"
     },
     {
@@ -10900,7 +10900,7 @@
         "hebrew": "קְצָת/מְעַט",
         "english": "a little",
         "ukrainian": "трохи",
-        "transcription": "ketzat/meat",
+        "transcription": "ktzat/me'at",
         "audio_file": "words/word_top625_a_little.mp3"
     },
     {
@@ -10916,7 +10916,7 @@
         "hebrew": "יֵשׁ/נִמְצָא",
         "english": "is/present",
         "ukrainian": "є; наявний",
-        "transcription": "yesh/nimetza",
+        "transcription": "yesh/nimtza",
         "audio_file": "words/word_top625_is_present.mp3"
     },
     {
@@ -10948,7 +10948,7 @@
         "hebrew": "פְּצִיעָה",
         "english": "injury",
         "ukrainian": "травма",
-        "transcription": "petzia",
+        "transcription": "ptzi'a",
         "audio_file": "words/word_top625_injury.mp3"
     },
     {
@@ -10964,7 +10964,7 @@
         "hebrew": "תַּבְנִית",
         "english": "pattern",
         "ukrainian": "шаблон",
-        "transcription": "tavenit",
+        "transcription": "tavnit",
         "audio_file": "words/word_top625_pattern.mp3"
     },
     {
@@ -10972,7 +10972,7 @@
         "hebrew": "מַשְׁמָעוּת/מוּבָן",
         "english": "meaning/sense",
         "ukrainian": "значення; сенс",
-        "transcription": "mashemaut/muvan",
+        "transcription": "mashma'ut/muvan",
         "audio_file": "words/word_top625_meaning_sense.mp3"
     },
     {
@@ -10985,10 +10985,10 @@
     },
     {
         "word_id": "word_top625_verb",
-        "hebrew": "פּוֹעֵל",
+        "hebrew": "פּוֹעַל",
         "english": "verb",
         "ukrainian": "дієслово",
-        "transcription": "poel",
+        "transcription": "po'al",
         "audio_file": "words/word_top625_verb.mp3"
     },
     {
@@ -11004,7 +11004,7 @@
         "hebrew": "לְמַעְלָה/חֵלֶק עֶלְיוֹן",
         "english": "top",
         "ukrainian": "верх; верхня частина",
-        "transcription": "lemaelah/chelek eleon",
+        "transcription": "lemala/chelek elyon",
         "audio_file": "words/word_top625_top.mp3"
     },
     {
@@ -11044,7 +11044,7 @@
         "hebrew": "לְמַעְלָה",
         "english": "up",
         "ukrainian": "вгору",
-        "transcription": "lemaela",
+        "transcription": "lemala",
         "audio_file": "words/word_top625_up.mp3"
     },
     {
@@ -11052,7 +11052,7 @@
         "hebrew": "מַטָּה/לְמַטָּה",
         "english": "down",
         "ukrainian": "вниз",
-        "transcription": "matah/lemata",
+        "transcription": "mata/lemata",
         "audio_file": "words/word_top625_down.mp3"
     },
     {
@@ -11060,7 +11060,7 @@
         "hebrew": "שְׂמֹאל/שְׂמֹאלָה",
         "english": "left",
         "ukrainian": "ліворуч; лівий",
-        "transcription": "semol/semola",
+        "transcription": "smol/smola",
         "audio_file": "words/word_top625_left.mp3"
     },
     {
@@ -11092,7 +11092,7 @@
         "hebrew": "מִזְרָח",
         "english": "east",
         "ukrainian": "схід",
-        "transcription": "mizerach",
+        "transcription": "mizrach",
         "audio_file": "words/word_top625_east.mp3"
     },
     {
@@ -11100,7 +11100,7 @@
         "hebrew": "מַעֲרָב",
         "english": "west",
         "ukrainian": "захід",
-        "transcription": "maarav",
+        "transcription": "ma'arav",
         "audio_file": "words/word_top625_west.mp3"
     },
     {
@@ -11116,7 +11116,7 @@
         "hebrew": "פֶבְּרוּאָר",
         "english": "February",
         "ukrainian": "лютий",
-        "transcription": "feberuar",
+        "transcription": "februar",
         "audio_file": "words/word_top625_february.mp3"
     },
     {
@@ -11124,7 +11124,7 @@
         "hebrew": "מֵרְץ",
         "english": "March",
         "ukrainian": "березень",
-        "transcription": "meretz",
+        "transcription": "mertz",
         "audio_file": "words/word_top625_march.mp3"
     },
     {
@@ -11132,7 +11132,7 @@
         "hebrew": "אַפְּרִיל",
         "english": "April",
         "ukrainian": "квітень",
-        "transcription": "aperil",
+        "transcription": "april",
         "audio_file": "words/word_top625_april.mp3"
     },
     {
@@ -11164,7 +11164,7 @@
         "hebrew": "אוֹגוּסְט",
         "english": "August",
         "ukrainian": "серпень",
-        "transcription": "oguset",
+        "transcription": "ogust",
         "audio_file": "words/word_top625_august.mp3"
     },
     {
@@ -11172,7 +11172,7 @@
         "hebrew": "סֶפְּטֶמְבֶּר",
         "english": "September",
         "ukrainian": "вересень",
-        "transcription": "sepetemeber",
+        "transcription": "september",
         "audio_file": "words/word_top625_september.mp3"
     },
     {
@@ -11180,7 +11180,7 @@
         "hebrew": "אוֹקְטוֹבֶּר",
         "english": "October",
         "ukrainian": "жовтень",
-        "transcription": "oketober",
+        "transcription": "oktober",
         "audio_file": "words/word_top625_october.mp3"
     },
     {
@@ -11188,7 +11188,7 @@
         "hebrew": "נוֹבֶמְבֶּר",
         "english": "November",
         "ukrainian": "листопад",
-        "transcription": "novemeber",
+        "transcription": "november",
         "audio_file": "words/word_top625_november.mp3"
     },
     {
@@ -11196,7 +11196,7 @@
         "hebrew": "דֵּצֶמְבֶּר",
         "english": "December",
         "ukrainian": "грудень",
-        "transcription": "detzemeber",
+        "transcription": "detzember",
         "audio_file": "words/word_top625_december.mp3"
     },
     {
@@ -11212,7 +11212,7 @@
         "hebrew": "יוֹם שְׁלִישִׁי",
         "english": "Tuesday",
         "ukrainian": "вівторок",
-        "transcription": "yom shelishi",
+        "transcription": "yom shlishi",
         "audio_file": "words/word_top625_tuesday.mp3"
     },
     {
@@ -11220,7 +11220,7 @@
         "hebrew": "יוֹם רְבִיעִי",
         "english": "Wednesday",
         "ukrainian": "середа",
-        "transcription": "yom revii",
+        "transcription": "yom revi'i",
         "audio_file": "words/word_top625_wednesday.mp3"
     },
     {
@@ -11260,7 +11260,7 @@
         "hebrew": "אַחֲרֵי הַצָּהֳרַיִם",
         "english": "afternoon",
         "ukrainian": "післяобідній час",
-        "transcription": "achare hatzahoraim",
+        "transcription": "acharei hatzohorayim",
         "audio_file": "words/word_top625_afternoon.mp3"
     },
     {
@@ -11276,7 +11276,7 @@
         "hebrew": "אַחֲרֵי",
         "english": "after",
         "ukrainian": "після",
-        "transcription": "achare",
+        "transcription": "acharei",
         "audio_file": "words/word_top625_after.mp3"
     },
     {
@@ -11284,7 +11284,7 @@
         "hebrew": "לְעִתִּים קְרוֹבוֹת",
         "english": "often",
         "ukrainian": "часто",
-        "transcription": "leitim kerovot",
+        "transcription": "le'itim krovot",
         "audio_file": "words/word_top625_often.mp3"
     },
     {
@@ -11292,7 +11292,7 @@
         "hebrew": "לְעִתִּים רְחוֹקוֹת",
         "english": "seldom",
         "ukrainian": "рідко",
-        "transcription": "leitim rechokot",
+        "transcription": "le'itim rechokot",
         "audio_file": "words/word_top625_seldom.mp3"
     },
     {
@@ -11300,7 +11300,7 @@
         "hebrew": "לִפְעָמִים/לְעִתִּים",
         "english": "sometimes",
         "ukrainian": "іноді",
-        "transcription": "lifeamim/leitim",
+        "transcription": "lif'amim/le'itim",
         "audio_file": "words/word_top625_sometimes.mp3"
     },
     {
@@ -11308,7 +11308,7 @@
         "hebrew": "בְּדֶרֶךְ כְּלָל",
         "english": "usually",
         "ukrainian": "зазвичай",
-        "transcription": "bederekhe kelal",
+        "transcription": "bederekh klal",
         "audio_file": "words/word_top625_usually.mp3"
     },
     {
@@ -11316,7 +11316,7 @@
         "hebrew": "כָּל הַזְּמַן",
         "english": "all the time",
         "ukrainian": "весь час",
-        "transcription": "kal hazeman",
+        "transcription": "kol hazman",
         "audio_file": "words/word_top625_all_the_time.mp3"
     },
     {
@@ -11332,7 +11332,7 @@
         "hebrew": "אַף פַּעַם",
         "english": "never",
         "ukrainian": "ніколи",
-        "transcription": "af paam",
+        "transcription": "af pa'am",
         "audio_file": "words/word_top625_never.mp3"
     },
     {
@@ -11356,7 +11356,7 @@
         "hebrew": "פַּעַם אַחַת",
         "english": "once",
         "ukrainian": "один раз",
-        "transcription": "paam achat",
+        "transcription": "pa'am achat",
         "audio_file": "words/word_top625_once.mp3"
     },
     {
@@ -11364,12 +11364,12 @@
         "hebrew": "פַּעֲמַיִם",
         "english": "twice",
         "ukrainian": "двічі",
-        "transcription": "paamaim",
+        "transcription": "pa'amayim",
         "audio_file": "words/word_top625_twice.mp3"
     },
     {
         "word_id": "word_top625_warm",
-        "hebrew": "חַמִּים",
+        "hebrew": "חָמִים",
         "english": "warm",
         "ukrainian": "теплий",
         "transcription": "chamim",
@@ -11386,7 +11386,7 @@
     {
         "word_id": "word_top625_old_young",
         "hebrew": "זָקֵן",
-        "english": "old (young)",
+        "english": "old (person)",
         "ukrainian": "старий",
         "transcription": "zaken",
         "audio_file": "words/word_top625_old_young.mp3"
@@ -11412,7 +11412,7 @@
         "hebrew": "נֶחְמָד",
         "english": "nice",
         "ukrainian": "приємний; милий",
-        "transcription": "nechemad",
+        "transcription": "nechmad",
         "audio_file": "words/word_top625_nice.mp3"
     },
     {
@@ -11444,7 +11444,7 @@
         "hebrew": "מְעֻקָּל",
         "english": "curved",
         "ukrainian": "вигнутий",
-        "transcription": "meukal",
+        "transcription": "me'ukal",
         "audio_file": "words/word_top625_curved.mp3"
     },
     {
@@ -11476,7 +11476,7 @@
         "hebrew": "מְשֻׁחְרָר/ רָפוּי",
         "english": "loose",
         "ukrainian": "вільний; нещільний",
-        "transcription": "meshucherar/ rafuy",
+        "transcription": "meshuchrar/rafuy",
         "audio_file": "words/word_top625_loose.mp3"
     },
     {
@@ -11500,7 +11500,7 @@
         "hebrew": "חַי/בַּחַיִּים",
         "english": "alive",
         "ukrainian": "живий",
-        "transcription": "chay/bachaim",
+        "transcription": "chai/bachayim",
         "audio_file": "words/word_top625_alive.mp3"
     },
     {
@@ -11508,7 +11508,7 @@
         "hebrew": "גַּרְעִינִי",
         "english": "nuclear",
         "ukrainian": "ядерний",
-        "transcription": "gareini",
+        "transcription": "gar'ini",
         "audio_file": "words/word_top625_nuclear.mp3"
     },
     {
@@ -11604,7 +11604,7 @@
         "hebrew": "אֵלֶּה/אֵלּוּ",
         "english": "these/those",
         "ukrainian": "ці; ті",
-        "transcription": "eleh/elu",
+        "transcription": "ele/elu",
         "audio_file": "words/word_top625_these_those.mp3"
     },
     {
@@ -11612,7 +11612,7 @@
         "hebrew": "עַכְשָׁו",
         "english": "now",
         "ukrainian": "зараз",
-        "transcription": "akheshav",
+        "transcription": "akhshav",
         "audio_file": "words/word_top625_now.mp3"
     },
     {
@@ -11636,7 +11636,7 @@
         "hebrew": "אֶתְמוֹל",
         "english": "yesterday",
         "ukrainian": "вчора",
-        "transcription": "etemol",
+        "transcription": "etmol",
         "audio_file": "words/word_top625_yesterday.mp3"
     },
     {
@@ -11660,7 +11660,7 @@
         "hebrew": "שֶׁלְּךָ",
         "english": "your/yours (singular m.)",
         "ukrainian": "твій; твоє (чол.)",
-        "transcription": "shelekha",
+        "transcription": "shelkha",
         "audio_file": "words/word_top625_your_yours_singular_m.mp3"
     },
     {
@@ -11668,7 +11668,7 @@
         "hebrew": "שֶׁלָּךְ",
         "english": "your/yours (singular f.)",
         "ukrainian": "твій; твоє (жін.)",
-        "transcription": "shelakhe",
+        "transcription": "shelakh",
         "audio_file": "words/word_top625_your_yours_singular_f.mp3"
     },
     {
@@ -11697,10 +11697,10 @@
     },
     {
         "word_id": "word_top625_your_yours_plural_m",
-        "hebrew": "שֶׁלְּכֵם",
+        "hebrew": "שֶׁלָּכֶם",
         "english": "your/yours (plural m.)",
         "ukrainian": "ваш; ваше (чол./зміш.)",
-        "transcription": "shelekhem",
+        "transcription": "shelakhem",
         "audio_file": "words/word_top625_your_yours_plural_m.mp3"
     },
     {
@@ -11739,7 +11739,7 @@
         "word_id": "word_top625_everyone_everybody",
         "hebrew": "כֻּלָּם",
         "english": "everyone/everybody",
-        "ukrainian": "усі; кожен",
+        "ukrainian": "усі",
         "transcription": "kulam",
         "audio_file": "words/word_top625_everyone_everybody.mp3"
     },
@@ -11756,7 +11756,7 @@
         "hebrew": "הַרְבֵּה/רַבִּים",
         "english": "many",
         "ukrainian": "багато",
-        "transcription": "harebeh/rabim",
+        "transcription": "harbe/rabim",
         "audio_file": "words/word_top625_many.mp3"
     },
     {
@@ -11772,7 +11772,7 @@
         "hebrew": "כָּל אֶחָד",
         "english": "each",
         "ukrainian": "кожен",
-        "transcription": "kal echad",
+        "transcription": "kol echad",
         "audio_file": "words/word_top625_each.mp3"
     },
     {
@@ -11780,7 +11780,7 @@
         "hebrew": "שְׁנֵיהֶם",
         "english": "both",
         "ukrainian": "обидва",
-        "transcription": "shenehem",
+        "transcription": "shneihem",
         "audio_file": "words/word_top625_both.mp3"
     },
     {
@@ -11804,7 +11804,7 @@
         "hebrew": "כָּל אֶחָד",
         "english": "anyone",
         "ukrainian": "будь-хто",
-        "transcription": "kal echad",
+        "transcription": "kol echad",
         "audio_file": "words/word_top625_anyone.mp3"
     },
     {
@@ -11828,7 +11828,7 @@
         "hebrew": "אֵיפֹה/הֵיכָן",
         "english": "where",
         "ukrainian": "де",
-        "transcription": "efoh/hekhan",
+        "transcription": "eifo/heikhan",
         "audio_file": "words/word_top625_where.mp3"
     },
     {
@@ -11844,7 +11844,7 @@
         "hebrew": "לָמָּה/מַדּוּעַ",
         "english": "why",
         "ukrainian": "чому",
-        "transcription": "lamah/madua",
+        "transcription": "lama/madu'a",
         "audio_file": "words/word_top625_why.mp3"
     },
     {
@@ -11852,7 +11852,7 @@
         "hebrew": "אֵיךְ/כֵּיצַד",
         "english": "how",
         "ukrainian": "як",
-        "transcription": "ekhe/ketzad",
+        "transcription": "eikh/keitzad",
         "audio_file": "words/word_top625_how.mp3"
     },
     {
@@ -11860,7 +11860,7 @@
         "hebrew": "אֵיזֶה",
         "english": "which",
         "ukrainian": "який; котрий",
-        "transcription": "eze",
+        "transcription": "eize",
         "audio_file": "words/word_top625_which.mp3"
     },
     {
@@ -11884,7 +11884,7 @@
         "hebrew": "מֵאֵיפֹה",
         "english": "from where",
         "ukrainian": "звідки",
-        "transcription": "meefo",
+        "transcription": "me'eifo",
         "audio_file": "words/word_top625_from_where.mp3"
     },
     {
@@ -11892,7 +11892,7 @@
         "hebrew": "לְאָן",
         "english": "where to",
         "ukrainian": "куди",
-        "transcription": "lean",
+        "transcription": "le'an",
         "audio_file": "words/word_top625_where_to.mp3"
     },
     {
@@ -11924,7 +11924,7 @@
         "hebrew": "שְׁנַיִם",
         "english": "2",
         "ukrainian": "два",
-        "transcription": "shenaim",
+        "transcription": "shnayim",
         "audio_file": "words/word_top625_2.mp3"
     },
     {
@@ -11940,7 +11940,7 @@
         "hebrew": "אַרְבַּע",
         "english": "4",
         "ukrainian": "чотири",
-        "transcription": "areba",
+        "transcription": "arba",
         "audio_file": "words/word_top625_4.mp3"
     },
     {
@@ -11972,7 +11972,7 @@
         "hebrew": "שְׁמוֹנֶה",
         "english": "8",
         "ukrainian": "вісім",
-        "transcription": "shemone",
+        "transcription": "shmone",
         "audio_file": "words/word_top625_8.mp3"
     },
     {
@@ -11996,7 +11996,7 @@
         "hebrew": "אַחַת עֶשְׂרֵה",
         "english": "11",
         "ukrainian": "одинадцять",
-        "transcription": "achat esere",
+        "transcription": "achat esre",
         "audio_file": "words/word_top625_11.mp3"
     },
     {
@@ -12004,7 +12004,7 @@
         "hebrew": "שְׁתֵּים עֶשְׂרֵה",
         "english": "12",
         "ukrainian": "дванадцять",
-        "transcription": "shetem esere",
+        "transcription": "shteim esre",
         "audio_file": "words/word_top625_12.mp3"
     },
     {
@@ -12012,7 +12012,7 @@
         "hebrew": "שְׁלוֹשׁ עֶשְׂרֵה",
         "english": "13",
         "ukrainian": "тринадцять",
-        "transcription": "shelosh esere",
+        "transcription": "shlosh esre",
         "audio_file": "words/word_top625_13.mp3"
     },
     {
@@ -12020,7 +12020,7 @@
         "hebrew": "אַרְבַּע עֶשְׂרֵה",
         "english": "14",
         "ukrainian": "чотирнадцять",
-        "transcription": "areba esere",
+        "transcription": "arba esre",
         "audio_file": "words/word_top625_14.mp3"
     },
     {
@@ -12028,7 +12028,7 @@
         "hebrew": "חֲמֵשׁ עֶשְׂרֵה",
         "english": "15",
         "ukrainian": "п’ятнадцять",
-        "transcription": "chamesh esere",
+        "transcription": "chamesh esre",
         "audio_file": "words/word_top625_15.mp3"
     },
     {
@@ -12036,7 +12036,7 @@
         "hebrew": "שֵׁשׁ עֶשְׂרֵה",
         "english": "16",
         "ukrainian": "шістнадцять",
-        "transcription": "shesh esere",
+        "transcription": "shesh esre",
         "audio_file": "words/word_top625_16.mp3"
     },
     {
@@ -12044,7 +12044,7 @@
         "hebrew": "שְׁבַע עֶשְׂרֵה",
         "english": "17",
         "ukrainian": "сімнадцять",
-        "transcription": "sheva esere",
+        "transcription": "shva esre",
         "audio_file": "words/word_top625_17.mp3"
     },
     {
@@ -12052,7 +12052,7 @@
         "hebrew": "שְׁמוֹנֶה עֶשְׂרֵה",
         "english": "18",
         "ukrainian": "вісімнадцять",
-        "transcription": "shemoneh esere",
+        "transcription": "shmone esre",
         "audio_file": "words/word_top625_18.mp3"
     },
     {
@@ -12060,7 +12060,7 @@
         "hebrew": "תֵּשַׁע עֶשְׂרֵה",
         "english": "19",
         "ukrainian": "дев’ятнадцять",
-        "transcription": "tesha esere",
+        "transcription": "tsha esre",
         "audio_file": "words/word_top625_19.mp3"
     },
     {
@@ -12068,7 +12068,7 @@
         "hebrew": "עֶשְׂרִים",
         "english": "20",
         "ukrainian": "двадцять",
-        "transcription": "eserim",
+        "transcription": "esrim",
         "audio_file": "words/word_top625_20.mp3"
     },
     {
@@ -12076,7 +12076,7 @@
         "hebrew": "עֶשְׂרִים וְאֶחָד",
         "english": "21",
         "ukrainian": "двадцять один",
-        "transcription": "eserim veechad",
+        "transcription": "esrim ve'echad",
         "audio_file": "words/word_top625_21.mp3"
     },
     {
@@ -12084,7 +12084,7 @@
         "hebrew": "עֶשְׂרִים וּשְׁנַיִם",
         "english": "22",
         "ukrainian": "двадцять два",
-        "transcription": "eserim ushenaim",
+        "transcription": "esrim ushnayim",
         "audio_file": "words/word_top625_22.mp3"
     },
     {
@@ -12092,7 +12092,7 @@
         "hebrew": "שְׁלוֹשִׁים",
         "english": "30",
         "ukrainian": "тридцять",
-        "transcription": "sheloshim",
+        "transcription": "shloshim",
         "audio_file": "words/word_top625_30.mp3"
     },
     {
@@ -12100,7 +12100,7 @@
         "hebrew": "שְׁלוֹשִׁים וְאֶחָד",
         "english": "31",
         "ukrainian": "тридцять один",
-        "transcription": "sheloshim veechad",
+        "transcription": "shloshim ve'echad",
         "audio_file": "words/word_top625_31.mp3"
     },
     {
@@ -12108,7 +12108,7 @@
         "hebrew": "שְׁלוֹשִׁים וּשְׁנַיִם",
         "english": "32",
         "ukrainian": "тридцять два",
-        "transcription": "sheloshim ushenaim",
+        "transcription": "shloshim ushnayim",
         "audio_file": "words/word_top625_32.mp3"
     },
     {
@@ -12116,7 +12116,7 @@
         "hebrew": "אַרְבָּעִים",
         "english": "40",
         "ukrainian": "сорок",
-        "transcription": "arebaim",
+        "transcription": "arba'im",
         "audio_file": "words/word_top625_40.mp3"
     },
     {
@@ -12124,7 +12124,7 @@
         "hebrew": "אַרְבָּעִים וְאֶחָד",
         "english": "41",
         "ukrainian": "сорок один",
-        "transcription": "arebaim veechad",
+        "transcription": "arba'im ve'echad",
         "audio_file": "words/word_top625_41.mp3"
     },
     {
@@ -12132,7 +12132,7 @@
         "hebrew": "אַרְבָּעִים וּשְׁנַיִם",
         "english": "42",
         "ukrainian": "сорок два",
-        "transcription": "arebaim ushenaim",
+        "transcription": "arba'im ushnayim",
         "audio_file": "words/word_top625_42.mp3"
     },
     {
@@ -12148,7 +12148,7 @@
         "hebrew": "חֲמִשִּׁים וְאֶחָד",
         "english": "51",
         "ukrainian": "п’ятдесят один",
-        "transcription": "chamishim veechad",
+        "transcription": "chamishim ve'echad",
         "audio_file": "words/word_top625_51.mp3"
     },
     {
@@ -12156,7 +12156,7 @@
         "hebrew": "חֲמִשִּׁים וּשְׁנַיִם",
         "english": "52",
         "ukrainian": "п’ятдесят два",
-        "transcription": "chamishim ushenaim",
+        "transcription": "chamishim ushnayim",
         "audio_file": "words/word_top625_52.mp3"
     },
     {
@@ -12172,7 +12172,7 @@
         "hebrew": "שִׁשִּׁים וְאֶחָד",
         "english": "61",
         "ukrainian": "шістдесят один",
-        "transcription": "shishim veechad",
+        "transcription": "shishim ve'echad",
         "audio_file": "words/word_top625_61.mp3"
     },
     {
@@ -12180,7 +12180,7 @@
         "hebrew": "שִׁשִּׁים וּשְׁנַיִם",
         "english": "62",
         "ukrainian": "шістдесят два",
-        "transcription": "shishim ushenaim",
+        "transcription": "shishim ushnayim",
         "audio_file": "words/word_top625_62.mp3"
     },
     {
@@ -12188,7 +12188,7 @@
         "hebrew": "שִׁבְעִים",
         "english": "70",
         "ukrainian": "сімдесят",
-        "transcription": "shiveim",
+        "transcription": "shiv'im",
         "audio_file": "words/word_top625_70.mp3"
     },
     {
@@ -12196,7 +12196,7 @@
         "hebrew": "שִׁבְעִים וְאֶחָד",
         "english": "71",
         "ukrainian": "сімдесят один",
-        "transcription": "shiveim veechad",
+        "transcription": "shiv'im ve'echad",
         "audio_file": "words/word_top625_71.mp3"
     },
     {
@@ -12204,7 +12204,7 @@
         "hebrew": "שִׁבְעִים וּשְׁנַיִם",
         "english": "72",
         "ukrainian": "сімдесят два",
-        "transcription": "shiveim ushenaim",
+        "transcription": "shiv'im ushnayim",
         "audio_file": "words/word_top625_72.mp3"
     },
     {
@@ -12212,7 +12212,7 @@
         "hebrew": "שְׁמוֹנִים",
         "english": "80",
         "ukrainian": "вісімдесят",
-        "transcription": "shemonim",
+        "transcription": "shmonim",
         "audio_file": "words/word_top625_80.mp3"
     },
     {
@@ -12220,7 +12220,7 @@
         "hebrew": "שְׁמוֹנִים וְאֶחָד",
         "english": "81",
         "ukrainian": "вісімдесят один",
-        "transcription": "shemonim veechad",
+        "transcription": "shmonim ve'echad",
         "audio_file": "words/word_top625_81.mp3"
     },
     {
@@ -12228,7 +12228,7 @@
         "hebrew": "שְׁמוֹנִים וּשְׁנַיִם",
         "english": "82",
         "ukrainian": "вісімдесят два",
-        "transcription": "shemonim ushenaim",
+        "transcription": "shmonim ushnayim",
         "audio_file": "words/word_top625_82.mp3"
     },
     {
@@ -12236,7 +12236,7 @@
         "hebrew": "תִּשְׁעִים",
         "english": "90",
         "ukrainian": "дев’яносто",
-        "transcription": "tisheim",
+        "transcription": "tish'im",
         "audio_file": "words/word_top625_90.mp3"
     },
     {
@@ -12244,7 +12244,7 @@
         "hebrew": "תִּשְׁעִים וְאֶחָד",
         "english": "91",
         "ukrainian": "дев’яносто один",
-        "transcription": "tisheim veechad",
+        "transcription": "tish'im ve'echad",
         "audio_file": "words/word_top625_91.mp3"
     },
     {
@@ -12252,7 +12252,7 @@
         "hebrew": "תִּשְׁעִים וּשְׁנַיִם",
         "english": "92",
         "ukrainian": "дев’яносто два",
-        "transcription": "tisheim ushenaim",
+        "transcription": "tish'im ushnayim",
         "audio_file": "words/word_top625_92.mp3"
     },
     {
@@ -12260,7 +12260,7 @@
         "hebrew": "מֵאָה",
         "english": "100",
         "ukrainian": "сто",
-        "transcription": "mea",
+        "transcription": "me'a",
         "audio_file": "words/word_top625_100.mp3"
     },
     {
@@ -12268,7 +12268,7 @@
         "hebrew": "מֵאָה וְאֶחָד",
         "english": "101",
         "ukrainian": "сто один",
-        "transcription": "meah veechad",
+        "transcription": "me'a ve'echad",
         "audio_file": "words/word_top625_101.mp3"
     },
     {
@@ -12276,7 +12276,7 @@
         "hebrew": "מֵאָה וּשְׁנַיִם",
         "english": "102",
         "ukrainian": "сто два",
-        "transcription": "meah ushenaim",
+        "transcription": "me'a ushnayim",
         "audio_file": "words/word_top625_102.mp3"
     },
     {
@@ -12284,7 +12284,7 @@
         "hebrew": "מֵאָה וַעֲשָׂרָה",
         "english": "110",
         "ukrainian": "сто десять",
-        "transcription": "meah vaasara",
+        "transcription": "me'a va'asara",
         "audio_file": "words/word_top625_110.mp3"
     },
     {
@@ -12292,7 +12292,7 @@
         "hebrew": "מֵאָה וְאַחַת עֶשְׂרֵה",
         "english": "111",
         "ukrainian": "сто одинадцять",
-        "transcription": "meah veachat esere",
+        "transcription": "me'a ve'achat esre",
         "audio_file": "words/word_top625_111.mp3"
     },
     {
@@ -12308,7 +12308,7 @@
         "hebrew": "אֶלֶף וְאֶחָד",
         "english": "1,001",
         "ukrainian": "тисяча один",
-        "transcription": "elef veechad",
+        "transcription": "elef ve'echad",
         "audio_file": "words/word_top625_1_001.mp3"
     },
     {
@@ -12324,7 +12324,7 @@
         "hebrew": "מֵאָה אֶלֶף",
         "english": "100,000",
         "ukrainian": "сто тисяч",
-        "transcription": "meah elef",
+        "transcription": "me'a elef",
         "audio_file": "words/word_top625_100_000.mp3"
     },
     {
@@ -12340,7 +12340,7 @@
         "hebrew": "מִילְיַרְד",
         "english": "billion",
         "ukrainian": "мільярд",
-        "transcription": "mileyared",
+        "transcription": "milyard",
         "audio_file": "words/word_top625_billion.mp3"
     },
     {
@@ -12364,7 +12364,7 @@
         "hebrew": "שְׁלִישִׁי",
         "english": "3rd",
         "ukrainian": "третій",
-        "transcription": "shelishi",
+        "transcription": "shlishi",
         "audio_file": "words/word_top625_3rd.mp3"
     },
     {
@@ -12372,7 +12372,7 @@
         "hebrew": "רְבִיעִי",
         "english": "4th",
         "ukrainian": "четвертий",
-        "transcription": "revii",
+        "transcription": "revi'i",
         "audio_file": "words/word_top625_4th.mp3"
     },
     {
@@ -13377,10 +13377,10 @@
     },
     {
         "word_id": "word_freq2k_stubborn",
-        "hebrew": "עָקֵב",
+        "hebrew": "עַקְשָׁן",
         "english": "stubborn",
         "ukrainian": "впертий",
-        "transcription": "aqev",
+        "transcription": "akshan",
         "audio_file": "words/word_freq2k_stubborn.mp3"
     },
     {
@@ -13529,10 +13529,10 @@
     },
     {
         "word_id": "word_freq2k_fatigue",
-        "hebrew": "יְגִיעוּת",
+        "hebrew": "עֲיֵיפוּת",
         "english": "fatigue",
         "ukrainian": "втома",
-        "transcription": "yegi'ut",
+        "transcription": "ayefut",
         "audio_file": "words/word_freq2k_fatigue.mp3"
     },
     {
@@ -13945,10 +13945,10 @@
     },
     {
         "word_id": "word_freq2k_wristwatch",
-        "hebrew": "שָׁעוֹן יָד",
+        "hebrew": "שְׁעוֹן יָד",
         "english": "wristwatch",
         "ukrainian": "наручний годинник",
-        "transcription": "sha'on yad",
+        "transcription": "she'on yad",
         "audio_file": "words/word_freq2k_wristwatch.mp3"
     },
     {
@@ -14129,7 +14129,7 @@
     },
     {
         "word_id": "word_freq2k_rabbit",
-        "hebrew": "ארנב",
+        "hebrew": "אַרְנָב",
         "english": "rabbit",
         "ukrainian": "кролик",
         "transcription": "arnav",
