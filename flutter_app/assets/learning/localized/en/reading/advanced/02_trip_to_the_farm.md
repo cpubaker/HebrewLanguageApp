@@ -22,7 +22,7 @@
 - מֵי גֶּשֶׁם - rainwater
 - הַשְׁקָיָה - irrigation
 - סוּגֵי הַגִּידּוּלִים - types of crops
-- חֲמָרִים מַזִּיקִים - harmful substances
+- חוֹמָרִים מַזִּיקִים - harmful substances
 - הַיְּבוּל - the harvest
 - לוּל - chicken coop
 - רֶפֶת - cowshed

@@ -127,7 +127,7 @@
 ### Також вичитати
 
 - [x] beginner: усі 100 текстів прочитано, зауваження в [hebrew_beginner_review.md](hebrew_beginner_review.md), виправлено
-- [ ] advanced: усі тексти, крім чотирьох із вибірки
+- [x] advanced: усі 100 текстів прочитано, зауваження в [hebrew_advanced_review.md](hebrew_advanced_review.md), виправлено
 - [ ] Контекстні речення поза вибіркою
 
 ## Рекомендований порядок

@@ -29,6 +29,6 @@
 - הָרֹאשׁ שֶׁאִיתּוֹ אֲנִי נִיגָּשׁ - the frame of mind I approach it with
 - מוּסִיקָה רוֹעֶשֶׁת - loud music
 - חֲדָשׁוֹת בְּקוֹל רָם - news on loud
-- כָּל אֶחָד יֵשׁ דֶּרֶךְ מִשֶּׁלּוֹ - everyone has their own way
+- לְכָל אֶחָד יֵשׁ דֶּרֶךְ מִשֶּׁלּוֹ - everyone has their own way
 - שְׁתִיקָה וְאֵדִים - silence and steam
 - הַדָּבָר הֲכִי חִיּוּנִי - the most essential thing

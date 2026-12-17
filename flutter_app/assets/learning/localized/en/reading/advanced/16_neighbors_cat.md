@@ -25,7 +25,7 @@
 - שַׁיָּךְ לִשְׁכֵנָה - belongs to a neighbour
 - קוֹמָה שְׁנִיָּה - second floor
 - הִתְרַגַּלְתִּי לַבִּיקּוּרִים - I got used to the visits
-- נֶעֱשֵׂיתִי תָּלוּי - I became attached
+- נַעֲשֵׂיתִי תָּלוּי - I became attached
 - לְבַקֵּר בְּלִי צִיפִּיּוֹת - to visit without expectations
 - בְּלִי לְדַבֵּר - without speaking
 - בְּלִי לִדְרוֹשׁ דָּבָר - without demanding anything
