@@ -20,6 +20,6 @@
 - מָהִיר - fast
 - גְּלִידָה - ice cream
 - סוֹד - secret
-- אֲוִויר - air
+- אֲווִיר - air
 - רֶכֶב - vehicle, car
 - לַחְמָנִייָּה - bread roll

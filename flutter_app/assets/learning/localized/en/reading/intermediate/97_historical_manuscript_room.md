@@ -14,7 +14,7 @@
 ## Key words
 
 - כְּתַב יָד - manuscript
-- לְהִשְׁתַּעֲמֵם - to be bored
+- לְהִשְׁתַּעְמֵם - to be bored
 - אוֹת - letter
 - צַד - side
 - לְהַעְתִּיק - to copy

@@ -17,7 +17,7 @@
 - גַּן יְלָדִים - nursery school
 - עָצוּב - sad
 - מִלְחָמָה - war
-- צַיָּיר - painter
+- צַייָּר - painter
 - רָעֵב - hungry
 - לְהַסְכִּים - to agree
 - לִשְׁתּוֹק - to be silent

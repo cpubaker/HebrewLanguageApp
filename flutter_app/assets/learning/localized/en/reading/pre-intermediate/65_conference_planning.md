@@ -25,5 +25,5 @@
 - לְאַרְגֵּן - to organise
 - לַעֲבוֹד - to work
 - לִבְדּוֹק - to check
-- לְהַחְוִויר - to turn pale
+- לְהַחֲווִיר - to turn pale
 - לִשְׁלוֹחַ - to send

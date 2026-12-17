@@ -25,5 +25,5 @@
 - לְמַהֵר - to hurry
 - לִסְפּוֹר - to count
 - לִנְסוֹעַ - to travel
-- לְהַחְוִויר - to turn pale
+- לְהַחֲווִיר - to turn pale
 - לְצַלְצֵל - to ring

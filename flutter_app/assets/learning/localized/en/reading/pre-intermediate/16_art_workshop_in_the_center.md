@@ -22,8 +22,8 @@
 
 ## New verbs
 
-- לְצַיֵּיר - to draw
+- לְצַייֵּר - to draw
 - לָצֵאת - to go out
-- לַחְזוֹר - to return
+- לַחֲזוֹר - to return
 - לְהִסְתַּכֵּל - to look
 - לִצְחוֹק - to laugh

@@ -24,6 +24,6 @@
 
 - לִרְצוֹת - to want
 - לִרְאוֹת - to see
-- לְהִיפָּתַח - to open up
+- לְהִיפָּתֵחַ - to open up
 - לְצַלֵּם - to photograph
 - לְהָרִיחַ - to smell

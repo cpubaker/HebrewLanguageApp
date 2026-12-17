@@ -16,7 +16,7 @@
 - עִירִייָּה - city council
 - רִישָׁיוֹן - permit
 - תּוֹכְנִית - plan
-- לְצַיֵּיר - to draw
+- לְצַייֵּר - to draw
 - סוּלָּם - ladder
 - בּוֹדֶקֶת - inspector (f)
 - קַסְדָּה - helmet

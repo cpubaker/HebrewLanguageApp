@@ -16,7 +16,7 @@
 - חֲדָשׁוֹת - news
 - שְׁכוּנָה - neighbourhood
 - צַלָּם - cameraman
-- מֶזֶג אֲוִויר - weather
+- מֶזֶג אֲווִיר - weather
 - בֶּרֶךְ - knee
 - לִכְאוֹב - to hurt
 - מַצְלֵמָה - camera

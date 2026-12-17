@@ -14,7 +14,7 @@
 ## Key words
 
 - סוֹפֵר - writer
-- יְרִיד - fair
+- יָרִיד - fair
 - קוֹרֵא - reader
 - תּוֹר - queue
 - פִּתְאוֹם - suddenly

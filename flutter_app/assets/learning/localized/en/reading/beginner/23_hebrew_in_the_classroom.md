@@ -14,7 +14,7 @@
 - עִבְרִית - Hebrew
 - מוֹרָה - teacher (female)
 - לוּחַ - board
-- סֵפֶר / סְּפָרִים - book / books
+- סֵפֶר / סְפָרִים - book / books
 - מִלָּה - word
 - חָדָשׁ / חֲדָשָׁה - new (masculine) / new (feminine)
 - תַּלְמִיד - pupil

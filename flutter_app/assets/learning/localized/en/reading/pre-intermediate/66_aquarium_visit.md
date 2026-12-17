@@ -13,7 +13,7 @@
 
 - דָּג - fish
 - שָׁמֵן - fat
-- יְמִינָה - to the right
+- יָמִינָה - to the right
 - לֶחִי - cheek
 - אַף - nose
 - זְכוּכִית - glass

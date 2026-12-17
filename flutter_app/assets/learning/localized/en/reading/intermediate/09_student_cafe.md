@@ -19,7 +19,7 @@
 - אוּנִיבֶרְסִיטָה - university
 - קָפֶה הָפוּךְ - latte
 - כָּרִיךְ עִם גְּבִינָה - cheese sandwich
-- מַחְבְּרוֹת - notebooks
+- מַחְבָּרוֹת - notebooks
 - עֲרֵמַת סְפָרִים - pile of books
 - חַלּוֹן - window
 - סִיכּוּם הַרְצָאָה - lecture notes

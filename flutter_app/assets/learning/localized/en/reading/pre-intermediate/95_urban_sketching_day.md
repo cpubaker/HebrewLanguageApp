@@ -11,7 +11,7 @@
 
 ## Key words
 
-- צַיָּיר - painter
+- צַייָּר - painter
 - כִּיכָּר - square
 - כּוֹבַע - hat
 - מוּל - opposite
@@ -22,7 +22,7 @@
 
 ## New verbs
 
-- לְצַיֵּיר - to draw
+- לְצַייֵּר - to draw
 - לָזוּז - to move
 - לְהוֹרִיד - to lower
 - לָקוּם - to get up

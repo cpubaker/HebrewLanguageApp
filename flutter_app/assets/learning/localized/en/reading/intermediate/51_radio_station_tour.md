@@ -13,7 +13,7 @@
 
 ## Key words
 
-- תַּחֲנַת רָדִיוֹ - radio station
+- תַּחֲנַת רַדְיוֹ - radio station
 - אוּלְפָּן - studio
 - כַּפְתּוֹר - button
 - מְנוֹרָה - lamp

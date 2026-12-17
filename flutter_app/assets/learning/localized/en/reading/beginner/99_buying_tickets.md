@@ -13,7 +13,7 @@
 - סֶרֶט - film
 - קוֹלְנוֹעַ - cinema
 - תּוֹר - queue
-- קֻּפָּה - ticket office
+- קֻפָּה - ticket office
 - כַּרְטִיס - ticket
 - עוֹדֶף - change
 

@@ -25,5 +25,5 @@
 - לְטַפֵּס - to climb
 - לִצְעוֹק - to shout
 - לְהַסְבִּיר - to explain
-- לַחְזוֹר - to come back
+- לַחֲזוֹר - to come back
 - לִפְתּוֹחַ - to open

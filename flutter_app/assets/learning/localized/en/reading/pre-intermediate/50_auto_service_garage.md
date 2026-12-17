@@ -24,6 +24,6 @@
 
 - לְהָבִיא - to bring
 - לְהַחְלִיף - to replace
-- לְהִתְבַּיֵּישׁ - to be ashamed
+- לְהִתְבַּייֵּשׁ - to be ashamed
 - לְנַקּוֹת - to clean
 - לִנְסוֹעַ - to drive, to travel

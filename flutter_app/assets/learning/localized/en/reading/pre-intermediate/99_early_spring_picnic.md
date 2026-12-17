@@ -25,5 +25,5 @@
 - לָעוּף - to fly
 - לְהַתְחִיל - to begin
 - לָרוּץ - to run
-- לְצַיֵּיר - to draw
+- לְצַייֵּר - to draw
 - לְהִיפָּסֵק - to stop

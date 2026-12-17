@@ -23,7 +23,7 @@
 ## New verbs
 
 - לְבַקֵּשׁ - to ask for
-- לְצַיֵּיר - to draw
+- לְצַייֵּר - to draw
 - לַחְשׁוֹב - to think
 - לִרְצוֹת - to want
 - לְהַצְבִּיעַ - to point

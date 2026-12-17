@@ -24,6 +24,6 @@
 
 - לִשְׁתּוֹל - to plant
 - לַעֲזוֹר - to help
-- לְחַיֵּיךְ - to smile
+- לְחַייֵּךְ - to smile
 - לְהַשְׁקוֹת - to water
 - לִישׁוֹן - to sleep

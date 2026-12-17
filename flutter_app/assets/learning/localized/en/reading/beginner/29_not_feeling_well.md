@@ -24,7 +24,7 @@
 ## Basic verbs
 
 - לְהַרְגִּישׁ - to feel
-- לָכְאוֹב - to hurt
+- לִכְאוֹב - to hurt
 - לָשֶׁבֶת - to sit
 - לִשְׁתּוֹת - to drink
 - לָתֵת - to give

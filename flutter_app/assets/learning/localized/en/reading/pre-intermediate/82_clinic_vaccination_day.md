@@ -25,5 +25,5 @@
 - לָבוֹא - to come
 - לְקַבֵּל - to receive
 - לִכְאוֹב - to hurt
-- לְהַחְוִויר - to turn pale
+- לְהַחֲווִיר - to turn pale
 - לָתֵת - to give

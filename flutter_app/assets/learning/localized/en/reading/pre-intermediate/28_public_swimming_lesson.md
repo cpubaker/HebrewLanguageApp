@@ -24,6 +24,6 @@
 
 - לִלְמוֹד - to learn
 - לִשְׂחוֹת - to swim
-- לְהַחֲזִיק - to hold
+- לְהַחְזִיק - to hold
 - לְהַגִּיעַ - to reach
 - לַעֲזוֹב - to let go

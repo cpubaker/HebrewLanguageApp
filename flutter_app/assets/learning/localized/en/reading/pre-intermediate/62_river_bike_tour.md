@@ -16,7 +16,7 @@
 - מֵאָחוֹר - at the back
 - עֲלִייָּה - uphill climb
 - קָשֶׁה - hard
-- אֲוִויר - air
+- אֲווִיר - air
 - אַחְרָאִי - responsible
 - נוֹף - view
 

@@ -17,9 +17,9 @@
 - בְּטָעוּת - by mistake
 - מַרְצָה - lecturer (f)
 - דְּבַשׁ - honey
-- לְהִתְבַּיֵּישׁ - to be embarrassed
+- לְהִתְבַּייֵּשׁ - to be embarrassed
 - דְּבוֹרָה - bee
 - רִיקּוּד - dance
 - לִטְעוֹם - to taste
-- כַּוֶּורֶת - beehive
+- כַּווֶּרֶת - beehive
 - גַּג - roof

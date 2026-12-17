@@ -21,5 +21,5 @@
 - דּוּכָן - stall
 - רָאשַׁת הָעִיר - mayor (f)
 - כְּבִישׁ - road
-- לְהַחְוִויר - to turn pale
+- לְהַחֲווִיר - to turn pale
 - טָעוּת - mistake

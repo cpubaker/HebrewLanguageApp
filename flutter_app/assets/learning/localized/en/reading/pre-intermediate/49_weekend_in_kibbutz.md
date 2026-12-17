@@ -25,5 +25,5 @@
 - לָבוֹא - to come
 - לַעֲזוֹר - to help
 - לָקוּם - to get up
-- לַחְזוֹר - to return
+- לַחֲזוֹר - to return
 - לִטְעוֹם - to taste

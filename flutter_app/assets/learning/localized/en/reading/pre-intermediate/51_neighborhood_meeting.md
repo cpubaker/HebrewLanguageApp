@@ -23,7 +23,7 @@
 ## New verbs
 
 - לְהִיפָּגֵשׁ - to meet
-- לְהִתְוַוכֵּחַ - to argue
+- לְהִתְווַכֵּחַ - to argue
 - לְהַסְכִּים - to agree
 - לְחַכּוֹת - to wait
 - לִצְדּוֹק - to be right

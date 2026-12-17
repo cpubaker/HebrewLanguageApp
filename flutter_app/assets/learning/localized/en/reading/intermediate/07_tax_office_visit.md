@@ -20,6 +20,6 @@
 - עֲנִיבָה - tie
 - חֲתוּנָה - wedding
 - גֵּירוּשִׁים - divorce
-- לְחַיֵּיךְ - to smile
+- לְחַייֵּךְ - to smile
 - לָצֵאת לְפֶנְסְיָה - to retire
 - מִשְׂרָד - office

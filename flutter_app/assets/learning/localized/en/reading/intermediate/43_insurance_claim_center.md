@@ -20,6 +20,6 @@
 - כַּדּוּר - ball
 - כּוֹכָב - star
 - לְהַפְסִיק - to stop
-- לַחְסוֹךְ - to save up
+- לַחֲסוֹךְ - to save up
 - לְהַחֲזִיר - to give back
 - שַׂחְקָן - player

@@ -25,5 +25,5 @@
 - לְהַזְמִין - to order
 - לְהַכִּיר - to recognise, to know
 - לְהוֹרִיד - to take off
-- לְחַיֵּיךְ - to smile
+- לְחַייֵּךְ - to smile
 - לָבוֹא - to come

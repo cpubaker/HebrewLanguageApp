@@ -21,5 +21,5 @@
 - לְפַחֵד - to be afraid
 - בְּעַצְמוֹ - himself
 - לִצְדּוֹק - to be right
-- עֲדַיִין - still
+- עֲדַייִן - still
 - לְאַחֵר - to be late
