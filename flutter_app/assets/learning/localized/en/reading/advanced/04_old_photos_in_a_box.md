@@ -19,7 +19,7 @@
 - פָּנִים - faces
 - רֶקַע - background
 - לְתַעֵד רֶגַע - to capture a moment
-- לַחְשׂוֹף - to reveal
+- לַחֲשׂוֹף - to reveal
 - רִצְפָּה - floor
 - לְסַדֵּר לְפִי שָׁנִים - to sort by year
 - לְוַתֵּר - to give up

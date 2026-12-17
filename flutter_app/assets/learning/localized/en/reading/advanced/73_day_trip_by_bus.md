@@ -18,7 +18,7 @@
 - תִּכְנוּן מְסוּדָּר - careful planning
 - מַיִם - water
 - מְעִיל יָשָׁן - old coat
-- שָׁעָתַיִם וָחֵצִי - two and a half hours
+- שְׁעָתַיִם וָחֵצִי - two and a half hours
 - שְׁלוֹשָׁה אֲנָשִׁים - three people
 - נוֹף מִן הַחַלּוֹן - the view from the window
 - הָאוֹר הָיָה רַךְ - the light was soft

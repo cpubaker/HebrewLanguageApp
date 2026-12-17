@@ -20,7 +20,7 @@
 
 - נִפְתְּחָה - opened
 - מַחְסָן עִירוֹנִי - municipal storeroom
-- יַחֲזִיק מַעֲמָד - will hold out, will last
+- יַחְזִיק מַעֲמָד - will hold out, will last
 - בְּעִדָּן הַדִּיגִיטָלִי - in the digital age
 - מַדָּפִים עֲמוּסִים - crowded shelves
 - לִשְׁאֹל סֵפֶר - to borrow a book
@@ -36,7 +36,7 @@
 - לְהַנִּיחַ בַּצַּד - to put aside
 - קְרִיאָה רְצוּפָה - sustained reading
 - שִׂיחוֹת מְקוּוָנוֹת - online meetings
-- מַאֲגְרֵי מֵידָע - databases
+- מַאַגְרֵי מֵידָע - databases
 - שַׁיָּכוּת - sense of belonging
 - לְשַׁתֵּף פְּעֻלָּה - to cooperate
 - יוֹזְמָה מְקוֹמִית - local initiative
