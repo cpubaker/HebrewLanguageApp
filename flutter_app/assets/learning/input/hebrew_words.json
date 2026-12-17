@@ -3051,7 +3051,7 @@
         "word_id": "word_pilot",
         "hebrew": "טַיָּס",
         "english": "pilot",
-        "ukrainian": "пілот",
+        "ukrainian": "пілот; льотчик",
         "transcription": "tayas",
         "audio_file": "words/word_pilot.mp3"
     },
@@ -3258,7 +3258,7 @@
     {
         "word_id": "word_chicken",
         "hebrew": "תַּרְנְגוֹלֶת",
-        "english": "chicken",
+        "english": "chicken; hen",
         "ukrainian": "курка",
         "transcription": "tarnegolet",
         "audio_file": "words/word_chicken.mp3"
@@ -3777,7 +3777,7 @@
     },
     {
         "word_id": "word_true",
-        "hebrew": "אֲמִתִּי",
+        "hebrew": "אֲמִיתִּי",
         "english": "true",
         "ukrainian": "справжній",
         "transcription": "amiti",
@@ -4265,7 +4265,7 @@
     },
     {
         "word_id": "word_ladder",
-        "hebrew": "סֻלָּם",
+        "hebrew": "סוּלָּם",
         "english": "ladder",
         "ukrainian": "драбина",
         "transcription": "sulam",
@@ -6137,9 +6137,9 @@
     },
     {
         "word_id": "word_jam",
-        "hebrew": "רִבָּה",
+        "hebrew": "רִיבָּה",
         "english": "jam",
-        "ukrainian": "джем",
+        "ukrainian": "джем; варення",
         "transcription": "riba",
         "audio_file": "words/word_jam.mp3"
     },
@@ -8040,7 +8040,7 @@
         "audio_file": "words/word_unknown_6.mp3"
     },
     {
-        "hebrew": "בֵּית-מִרְקַחַת",
+        "hebrew": "בֵּית מִרְקַחַת",
         "english": "pharmacy",
         "ukrainian": "аптека",
         "transcription": "beit mirkachat",
@@ -8230,14 +8230,6 @@
         "transcription": "kfafot",
         "word_id": "word_unknown_30",
         "audio_file": "words/word_unknown_30.mp3"
-    },
-    {
-        "hebrew": "רִיבָה",
-        "english": "jam",
-        "ukrainian": "варення",
-        "transcription": "riba",
-        "word_id": "word_unknown_31",
-        "audio_file": "words/word_unknown_31.mp3"
     },
     {
         "hebrew": "עֲנָק",
@@ -8432,7 +8424,7 @@
         "audio_file": "words/word_unknown_55.mp3"
     },
     {
-        "hebrew": "בַּת-דּוֹדָה",
+        "hebrew": "בַּת דּוֹדָה",
         "english": "female cousin",
         "ukrainian": "двоюрідна сестра",
         "transcription": "bat doda",
@@ -8440,7 +8432,7 @@
         "audio_file": "words/word_unknown_56.mp3"
     },
     {
-        "hebrew": "בֶּן-דּוֹד",
+        "hebrew": "בֶּן דּוֹד",
         "english": "male cousin",
         "ukrainian": "двоюрідний брат",
         "transcription": "ben dod",
@@ -8928,28 +8920,12 @@
         "audio_file": "words/word_unknown_117.mp3"
     },
     {
-        "hebrew": "סוּלָּם",
-        "english": "ladder",
-        "ukrainian": "драбина",
-        "transcription": "sulam",
-        "word_id": "word_unknown_118",
-        "audio_file": "words/word_unknown_118.mp3"
-    },
-    {
         "hebrew": "קַיְטָנָה",
         "english": "summer camp",
         "ukrainian": "літній табір",
         "transcription": "kaytana",
         "word_id": "word_unknown_119",
         "audio_file": "words/word_unknown_119.mp3"
-    },
-    {
-        "hebrew": "טַיָּס",
-        "english": "pilot",
-        "ukrainian": "льотчик",
-        "transcription": "tayas",
-        "word_id": "word_unknown_120",
-        "audio_file": "words/word_unknown_120.mp3"
     },
     {
         "hebrew": "שַׁלֶּכֶת",
@@ -8998,14 +8974,6 @@
         "transcription": "masekha",
         "word_id": "word_unknown_126",
         "audio_file": "words/word_unknown_126.mp3"
-    },
-    {
-        "hebrew": "מִזְרוֹן",
-        "english": "mattress",
-        "ukrainian": "матрац",
-        "transcription": "mizron",
-        "word_id": "word_unknown_127",
-        "audio_file": "words/word_unknown_127.mp3"
     },
     {
         "hebrew": "מַצָּה",
@@ -9126,14 +9094,6 @@
         "transcription": "katsav",
         "word_id": "word_unknown_142",
         "audio_file": "words/word_unknown_142.mp3"
-    },
-    {
-        "hebrew": "מְלָפְפוֹן",
-        "english": "cucumber",
-        "ukrainian": "огірок",
-        "transcription": "melafefon",
-        "word_id": "word_unknown_143",
-        "audio_file": "words/word_unknown_143.mp3"
     },
     {
         "hebrew": "בְּגָדִים",
@@ -9952,14 +9912,6 @@
         "audio_file": "words/word_unknown_245.mp3"
     },
     {
-        "hebrew": "צַוָּאר",
-        "english": "neck",
-        "ukrainian": "шия",
-        "transcription": "tsavar",
-        "word_id": "word_unknown_246",
-        "audio_file": "words/word_unknown_246.mp3"
-    },
-    {
         "hebrew": "שִׁימְפַּנְזֶה",
         "english": "chimpanzee",
         "ukrainian": "шимпанзе",
@@ -10680,14 +10632,6 @@
         "audio_file": "words/word_top625_potatoes.mp3"
     },
     {
-        "word_id": "word_top625_chair",
-        "hebrew": "כִּסֵּא",
-        "english": "chair",
-        "ukrainian": "стілець",
-        "transcription": "kise",
-        "audio_file": "words/word_top625_chair.mp3"
-    },
-    {
         "word_id": "word_top625_bedroom",
         "hebrew": "חֲדַר שֵׁנָה",
         "english": "bedroom",
@@ -10726,14 +10670,6 @@
         "ukrainian": "сад",
         "transcription": "gan",
         "audio_file": "words/word_top625_garden.mp3"
-    },
-    {
-        "word_id": "word_top625_box",
-        "hebrew": "קֻפְסָא",
-        "english": "box",
-        "ukrainian": "коробка",
-        "transcription": "kufsa",
-        "audio_file": "words/word_top625_box.mp3"
     },
     {
         "word_id": "word_top625_cell_phone",
@@ -12344,14 +12280,6 @@
         "audio_file": "words/word_top625_billion.mp3"
     },
     {
-        "word_id": "word_top625_1st",
-        "hebrew": "רִאשׁוֹן",
-        "english": "1st",
-        "ukrainian": "перший",
-        "transcription": "rishon",
-        "audio_file": "words/word_top625_1st.mp3"
-    },
-    {
         "word_id": "word_top625_2nd",
         "hebrew": "שֵׁנִי",
         "english": "2nd",
@@ -12648,14 +12576,6 @@
         "audio_file": "words/word_freq2k_milvad.mp3"
     },
     {
-        "word_id": "word_freq2k_leumat",
-        "hebrew": "לְעֻמַּת",
-        "english": "compared to",
-        "ukrainian": "порівняно з",
-        "transcription": "le'umat",
-        "audio_file": "words/word_freq2k_leumat.mp3"
-    },
-    {
         "word_id": "word_freq2k_mitokh",
         "hebrew": "מִתּוֹךְ",
         "english": "out of; from within",
@@ -12686,14 +12606,6 @@
         "ukrainian": "навіть",
         "transcription": "afilu",
         "audio_file": "words/word_freq2k_afilu.mp3"
-    },
-    {
-        "word_id": "word_freq2k_we",
-        "hebrew": "אֲנַחְנוּ",
-        "english": "we",
-        "ukrainian": "ми",
-        "transcription": "anachnu",
-        "audio_file": "words/word_freq2k_we.mp3"
     },
     {
         "word_id": "word_freq2k_this_m",
@@ -12872,14 +12784,6 @@
         "audio_file": "words/word_freq2k_eizoshehi.mp3"
     },
     {
-        "word_id": "word_freq2k_gray",
-        "hebrew": "אָפֹר",
-        "english": "gray",
-        "ukrainian": "сірий",
-        "transcription": "afor",
-        "audio_file": "words/word_freq2k_gray.mp3"
-    },
-    {
         "word_id": "word_freq2k_purple",
         "hebrew": "סָגֹל",
         "english": "purple",
@@ -13016,14 +12920,6 @@
         "audio_file": "words/word_freq2k_shabbat.mp3"
     },
     {
-        "word_id": "word_freq2k_stav",
-        "hebrew": "סְתָו",
-        "english": "autumn",
-        "ukrainian": "осінь",
-        "transcription": "stav",
-        "audio_file": "words/word_freq2k_stav.mp3"
-    },
-    {
         "word_id": "word_freq2k_life",
         "hebrew": "חַיִּים",
         "english": "life",
@@ -13064,14 +12960,6 @@
         "audio_file": "words/word_freq2k_weakness.mp3"
     },
     {
-        "word_id": "word_freq2k_reason",
-        "hebrew": "סִבָּה",
-        "english": "reason; cause",
-        "ukrainian": "причина",
-        "transcription": "siba",
-        "audio_file": "words/word_freq2k_reason.mp3"
-    },
-    {
         "word_id": "word_freq2k_difference",
         "hebrew": "הֶבְדֵּל",
         "english": "difference",
@@ -13110,22 +12998,6 @@
         "ukrainian": "розмір",
         "transcription": "godel",
         "audio_file": "words/word_freq2k_size.mp3"
-    },
-    {
-        "word_id": "word_freq2k_height",
-        "hebrew": "גֹּבַהּ",
-        "english": "height",
-        "ukrainian": "висота",
-        "transcription": "govah",
-        "audio_file": "words/word_freq2k_height.mp3"
-    },
-    {
-        "word_id": "word_freq2k_length",
-        "hebrew": "אֹרֶךְ",
-        "english": "length",
-        "ukrainian": "довжина",
-        "transcription": "orekh",
-        "audio_file": "words/word_freq2k_length.mp3"
     },
     {
         "word_id": "word_freq2k_distance",
@@ -13192,22 +13064,6 @@
         "audio_file": "words/word_freq2k_cool_adj.mp3"
     },
     {
-        "word_id": "word_freq2k_wet",
-        "hebrew": "רָטֹב",
-        "english": "wet",
-        "ukrainian": "мокрий",
-        "transcription": "ratov",
-        "audio_file": "words/word_freq2k_wet.mp3"
-    },
-    {
-        "word_id": "word_freq2k_dirty",
-        "hebrew": "מְלֻכְלָךְ",
-        "english": "dirty",
-        "ukrainian": "брудний",
-        "transcription": "melukhlakh",
-        "audio_file": "words/word_freq2k_dirty.mp3"
-    },
-    {
         "word_id": "word_freq2k_confused",
         "hebrew": "מְבֻלְבָּל",
         "english": "confused",
@@ -13230,22 +13086,6 @@
         "ukrainian": "складний",
         "transcription": "mesubakh",
         "audio_file": "words/word_freq2k_complicated.mp3"
-    },
-    {
-        "word_id": "word_freq2k_famous",
-        "hebrew": "מְפֻרְסָם",
-        "english": "famous",
-        "ukrainian": "відомий",
-        "transcription": "mefursam",
-        "audio_file": "words/word_freq2k_famous.mp3"
-    },
-    {
-        "word_id": "word_freq2k_real",
-        "hebrew": "אֲמִיתִי",
-        "english": "real; true",
-        "ukrainian": "справжній",
-        "transcription": "amiti",
-        "audio_file": "words/word_freq2k_real.mp3"
     },
     {
         "word_id": "word_freq2k_suitable",
@@ -13352,14 +13192,6 @@
         "audio_file": "words/word_freq2k_coward.mp3"
     },
     {
-        "word_id": "word_freq2k_dangerous",
-        "hebrew": "מְסֻכָּן",
-        "english": "dangerous",
-        "ukrainian": "небезпечний",
-        "transcription": "mesukan",
-        "audio_file": "words/word_freq2k_dangerous.mp3"
-    },
-    {
         "word_id": "word_freq2k_funny",
         "hebrew": "מַצְחִיק",
         "english": "funny",
@@ -13406,14 +13238,6 @@
         "ukrainian": "головний",
         "transcription": "ikari",
         "audio_file": "words/word_freq2k_main_adj.mp3"
-    },
-    {
-        "word_id": "word_freq2k_special",
-        "hebrew": "מְיֻחָד",
-        "english": "special",
-        "ukrainian": "особливий",
-        "transcription": "meyuchad",
-        "audio_file": "words/word_freq2k_special.mp3"
     },
     {
         "word_id": "word_freq2k_wonderful",
@@ -13616,22 +13440,6 @@
         "audio_file": "words/word_freq2k_niece.mp3"
     },
     {
-        "word_id": "word_freq2k_cousin_m",
-        "hebrew": "בֶּן דּוֹד",
-        "english": "cousin (m)",
-        "ukrainian": "двоюрідний брат",
-        "transcription": "ben dod",
-        "audio_file": "words/word_freq2k_cousin_m.mp3"
-    },
-    {
-        "word_id": "word_freq2k_cousin_f",
-        "hebrew": "בַּת דּוֹדָה",
-        "english": "cousin (f)",
-        "ukrainian": "двоюрідна сестра",
-        "transcription": "bat doda",
-        "audio_file": "words/word_freq2k_cousin_f.mp3"
-    },
-    {
         "word_id": "word_freq2k_groom",
         "hebrew": "חָתָן",
         "english": "groom; son-in-law",
@@ -13736,14 +13544,6 @@
         "audio_file": "words/word_freq2k_ankle.mp3"
     },
     {
-        "word_id": "word_freq2k_lung",
-        "hebrew": "רֵאָה",
-        "english": "lung",
-        "ukrainian": "легеня",
-        "transcription": "rea",
-        "audio_file": "words/word_freq2k_lung.mp3"
-    },
-    {
         "word_id": "word_freq2k_kidney",
         "hebrew": "כִּלְיָה",
         "english": "kidney",
@@ -13766,14 +13566,6 @@
         "ukrainian": "м'яз",
         "transcription": "shrir",
         "audio_file": "words/word_freq2k_muscle.mp3"
-    },
-    {
-        "word_id": "word_freq2k_brain",
-        "hebrew": "מֹחַ",
-        "english": "brain",
-        "ukrainian": "мозок",
-        "transcription": "moach",
-        "audio_file": "words/word_freq2k_brain.mp3"
     },
     {
         "word_id": "word_freq2k_flu",
@@ -13800,14 +13592,6 @@
         "audio_file": "words/word_freq2k_headache.mp3"
     },
     {
-        "word_id": "word_freq2k_cough",
-        "hebrew": "שִׁעוּל",
-        "english": "cough",
-        "ukrainian": "кашель",
-        "transcription": "shi'ul",
-        "audio_file": "words/word_freq2k_cough.mp3"
-    },
-    {
         "word_id": "word_freq2k_nausea",
         "hebrew": "בְּחִילָה",
         "english": "nausea",
@@ -13822,14 +13606,6 @@
         "ukrainian": "перелом",
         "transcription": "shever",
         "audio_file": "words/word_freq2k_fracture.mp3"
-    },
-    {
-        "word_id": "word_freq2k_pharmacy",
-        "hebrew": "בֵּית מִרְקַחַת",
-        "english": "pharmacy",
-        "ukrainian": "аптека",
-        "transcription": "beit mirkachat",
-        "audio_file": "words/word_freq2k_pharmacy.mp3"
     },
     {
         "word_id": "word_freq2k_syringe",
@@ -13854,14 +13630,6 @@
         "ukrainian": "дієта",
         "transcription": "dieta",
         "audio_file": "words/word_freq2k_diet.mp3"
-    },
-    {
-        "word_id": "word_freq2k_shirt",
-        "hebrew": "חֻלְצָה",
-        "english": "shirt",
-        "ukrainian": "сорочка",
-        "transcription": "chultza",
-        "audio_file": "words/word_freq2k_shirt.mp3"
     },
     {
         "word_id": "word_freq2k_jeans",
@@ -13992,14 +13760,6 @@
         "audio_file": "words/word_freq2k_sour_cream.mp3"
     },
     {
-        "word_id": "word_freq2k_rice",
-        "hebrew": "אֹרֶז",
-        "english": "rice",
-        "ukrainian": "рис",
-        "transcription": "orez",
-        "audio_file": "words/word_freq2k_rice.mp3"
-    },
-    {
         "word_id": "word_freq2k_chicken",
         "hebrew": "עוֹף",
         "english": "chicken",
@@ -14054,14 +13814,6 @@
         "ukrainian": "виноград",
         "transcription": "anavim",
         "audio_file": "words/word_freq2k_grapes.mp3"
-    },
-    {
-        "word_id": "word_freq2k_cherry",
-        "hebrew": "דֻּבְדְּבָן",
-        "english": "cherry",
-        "ukrainian": "вишня",
-        "transcription": "duvdevan",
-        "audio_file": "words/word_freq2k_cherry.mp3"
     },
     {
         "word_id": "word_freq2k_strawberry",
@@ -14168,14 +13920,6 @@
         "audio_file": "words/word_freq2k_rooster.mp3"
     },
     {
-        "word_id": "word_freq2k_hen",
-        "hebrew": "תַּרְנְגֹלֶת",
-        "english": "hen",
-        "ukrainian": "курка",
-        "transcription": "tarnegolet",
-        "audio_file": "words/word_freq2k_hen.mp3"
-    },
-    {
         "word_id": "word_freq2k_fish_pl",
         "hebrew": "דָּגִים",
         "english": "fish (pl.)",
@@ -14262,22 +14006,6 @@
         "ukrainian": "електрика",
         "transcription": "chashmal",
         "audio_file": "words/word_freq2k_electricity.mp3"
-    },
-    {
-        "word_id": "word_freq2k_root",
-        "hebrew": "שֹׁרֶשׁ",
-        "english": "root",
-        "ukrainian": "корінь",
-        "transcription": "shoresh",
-        "audio_file": "words/word_freq2k_root.mp3"
-    },
-    {
-        "word_id": "word_freq2k_green",
-        "hebrew": "יָרֹק",
-        "english": "green",
-        "ukrainian": "зелений",
-        "transcription": "yarok",
-        "audio_file": "words/word_freq2k_green.mp3"
     },
     {
         "word_id": "word_freq2k_landscape",

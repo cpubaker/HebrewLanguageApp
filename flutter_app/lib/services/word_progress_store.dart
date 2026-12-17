@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/learning_word.dart';
 import 'json_value_readers.dart';
+import 'retired_word_progress.dart';
 
 class StoredWordProgress {
   const StoredWordProgress({
@@ -79,8 +80,8 @@ class SharedPreferencesWordProgressStore implements WordProgressStore {
   Future<Map<String, StoredWordProgress>> load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      final indexedWordIds = prefs.getStringList(_indexKey) ?? const <String>[];
-      return _loadIndexedProgress(prefs, indexedWordIds);
+      await _mergeRetiredWords(prefs);
+      return _loadIndexedProgress(prefs, _loadIndexedWordIds(prefs));
     } catch (error) {
       debugPrint(
         'Ignoring word progress for $_indexKey because it could not be loaded: $error',
@@ -123,6 +124,56 @@ class SharedPreferencesWordProgressStore implements WordProgressStore {
     }
 
     await prefs.setStringList(_indexKey, _sortedWordIds(indexedWordIds));
+  }
+
+  /// Moves progress of removed duplicates to the word that replaced them.
+  ///
+  /// The old entry is deleted, so later launches do not count it twice.
+  Future<void> _mergeRetiredWords(SharedPreferences prefs) async {
+    final indexedWordIds = _loadIndexedWordIds(prefs).toSet();
+    final retiredIds = indexedWordIds
+        .where(retiredWordIds.containsKey)
+        .toList(growable: false);
+    if (retiredIds.isEmpty) {
+      return;
+    }
+
+    try {
+      final progressByWordId = _loadIndexedProgress(
+        prefs,
+        indexedWordIds.toList(growable: false),
+      );
+
+      for (final retiredId in retiredIds) {
+        final retired = progressByWordId[retiredId];
+        if (retired != null) {
+          final keptId = retiredWordIds[retiredId]!;
+          final merged = mergeRetiredWordProgress(
+            kept:
+                progressByWordId[keptId] ??
+                StoredWordProgress(
+                  wordId: keptId,
+                  correct: 0,
+                  wrong: 0,
+                  lastCorrect: null,
+                ),
+            retired: retired,
+          );
+          await prefs.setString(
+            _entryKeyFor(keptId),
+            jsonEncode(merged.toJson()),
+          );
+          progressByWordId[keptId] = merged;
+          indexedWordIds.add(keptId);
+        }
+
+        indexedWordIds.remove(retiredId);
+        await prefs.setStringList(_indexKey, _sortedWordIds(indexedWordIds));
+        await prefs.remove(_entryKeyFor(retiredId));
+      }
+    } catch (error) {
+      debugPrint('Could not move progress of merged words: $error');
+    }
   }
 
   bool _hasProgress(LearningWord word) {

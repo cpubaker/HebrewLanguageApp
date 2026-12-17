@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source_root": "flutter_app/assets/learning/input",
   "counts": {
-    "vocabulary": 1839,
+    "vocabulary": 1805,
     "context_sentences": 1568,
     "guide_lessons": 79,
     "reading_lessons": 502,
@@ -10009,7 +10009,7 @@
     {
       "word_id": "word_pilot",
       "hebrew": "טַיָּס",
-      "ukrainian": "пілот",
+      "ukrainian": "пілот; льотчик",
       "transcription": "tayas"
     },
     {
@@ -10554,7 +10554,7 @@
     },
     {
       "word_id": "word_true",
-      "hebrew": "אֲמִתִּי",
+      "hebrew": "אֲמִיתִּי",
       "ukrainian": "справжній",
       "transcription": "amiti"
     },
@@ -10920,7 +10920,7 @@
     },
     {
       "word_id": "word_ladder",
-      "hebrew": "סֻלָּם",
+      "hebrew": "סוּלָּם",
       "ukrainian": "драбина",
       "transcription": "sulam"
     },
@@ -12324,8 +12324,8 @@
     },
     {
       "word_id": "word_jam",
-      "hebrew": "רִבָּה",
-      "ukrainian": "джем",
+      "hebrew": "רִיבָּה",
+      "ukrainian": "джем; варення",
       "transcription": "riba"
     },
     {
@@ -13752,7 +13752,7 @@
     },
     {
       "word_id": "word_unknown_7",
-      "hebrew": "בֵּית-מִרְקַחַת",
+      "hebrew": "בֵּית מִרְקַחַת",
       "ukrainian": "аптека",
       "transcription": "beit mirkachat"
     },
@@ -13893,12 +13893,6 @@
       "hebrew": "כְּפָפוֹת",
       "ukrainian": "рукавиці",
       "transcription": "kfafot"
-    },
-    {
-      "word_id": "word_unknown_31",
-      "hebrew": "רִיבָה",
-      "ukrainian": "варення",
-      "transcription": "riba"
     },
     {
       "word_id": "word_unknown_32",
@@ -14046,13 +14040,13 @@
     },
     {
       "word_id": "word_unknown_56",
-      "hebrew": "בַּת-דּוֹדָה",
+      "hebrew": "בַּת דּוֹדָה",
       "ukrainian": "двоюрідна сестра",
       "transcription": "bat doda"
     },
     {
       "word_id": "word_unknown_57",
-      "hebrew": "בֶּן-דּוֹד",
+      "hebrew": "בֶּן דּוֹד",
       "ukrainian": "двоюрідний брат",
       "transcription": "ben dod"
     },
@@ -14417,22 +14411,10 @@
       "transcription": "barbur"
     },
     {
-      "word_id": "word_unknown_118",
-      "hebrew": "סוּלָּם",
-      "ukrainian": "драбина",
-      "transcription": "sulam"
-    },
-    {
       "word_id": "word_unknown_119",
       "hebrew": "קַיְטָנָה",
       "ukrainian": "літній табір",
       "transcription": "kaytana"
-    },
-    {
-      "word_id": "word_unknown_120",
-      "hebrew": "טַיָּס",
-      "ukrainian": "льотчик",
-      "transcription": "tayas"
     },
     {
       "word_id": "word_unknown_121",
@@ -14469,12 +14451,6 @@
       "hebrew": "מַסֵּכָה",
       "ukrainian": "маска",
       "transcription": "masekha"
-    },
-    {
-      "word_id": "word_unknown_127",
-      "hebrew": "מִזְרוֹן",
-      "ukrainian": "матрац",
-      "transcription": "mizron"
     },
     {
       "word_id": "word_unknown_128",
@@ -14565,12 +14541,6 @@
       "hebrew": "קַצָּב",
       "ukrainian": "м'ясник",
       "transcription": "katsav"
-    },
-    {
-      "word_id": "word_unknown_143",
-      "hebrew": "מְלָפְפוֹן",
-      "ukrainian": "огірок",
-      "transcription": "melafefon"
     },
     {
       "word_id": "word_unknown_144",
@@ -15185,12 +15155,6 @@
       "transcription": "kise noach"
     },
     {
-      "word_id": "word_unknown_246",
-      "hebrew": "צַוָּאר",
-      "ukrainian": "шия",
-      "transcription": "tsavar"
-    },
-    {
       "word_id": "word_unknown_247",
       "hebrew": "שִׁימְפַּנְזֶה",
       "ukrainian": "шимпанзе",
@@ -15731,12 +15695,6 @@
       "transcription": "tapuchei adama"
     },
     {
-      "word_id": "word_top625_chair",
-      "hebrew": "כִּסֵּא",
-      "ukrainian": "стілець",
-      "transcription": "kise"
-    },
-    {
       "word_id": "word_top625_bedroom",
       "hebrew": "חֲדַר שֵׁנָה",
       "ukrainian": "спальня",
@@ -15765,12 +15723,6 @@
       "hebrew": "גַּן",
       "ukrainian": "сад",
       "transcription": "gan"
-    },
-    {
-      "word_id": "word_top625_box",
-      "hebrew": "קֻפְסָא",
-      "ukrainian": "коробка",
-      "transcription": "kufsa"
     },
     {
       "word_id": "word_top625_cell_phone",
@@ -16979,12 +16931,6 @@
       "transcription": "milyard"
     },
     {
-      "word_id": "word_top625_1st",
-      "hebrew": "רִאשׁוֹן",
-      "ukrainian": "перший",
-      "transcription": "rishon"
-    },
-    {
       "word_id": "word_top625_2nd",
       "hebrew": "שֵׁנִי",
       "ukrainian": "другий",
@@ -17207,12 +17153,6 @@
       "transcription": "milvad"
     },
     {
-      "word_id": "word_freq2k_leumat",
-      "hebrew": "לְעֻמַּת",
-      "ukrainian": "порівняно з",
-      "transcription": "le'umat"
-    },
-    {
       "word_id": "word_freq2k_mitokh",
       "hebrew": "מִתּוֹךְ",
       "ukrainian": "із; з",
@@ -17235,12 +17175,6 @@
       "hebrew": "אֲפִילּוּ",
       "ukrainian": "навіть",
       "transcription": "afilu"
-    },
-    {
-      "word_id": "word_freq2k_we",
-      "hebrew": "אֲנַחְנוּ",
-      "ukrainian": "ми",
-      "transcription": "anachnu"
     },
     {
       "word_id": "word_freq2k_this_m",
@@ -17375,12 +17309,6 @@
       "transcription": "eizoshehi"
     },
     {
-      "word_id": "word_freq2k_gray",
-      "hebrew": "אָפֹר",
-      "ukrainian": "сірий",
-      "transcription": "afor"
-    },
-    {
       "word_id": "word_freq2k_purple",
       "hebrew": "סָגֹל",
       "ukrainian": "фіолетовий",
@@ -17483,12 +17411,6 @@
       "transcription": "shabbat"
     },
     {
-      "word_id": "word_freq2k_stav",
-      "hebrew": "סְתָו",
-      "ukrainian": "осінь",
-      "transcription": "stav"
-    },
-    {
       "word_id": "word_freq2k_life",
       "hebrew": "חַיִּים",
       "ukrainian": "життя",
@@ -17519,12 +17441,6 @@
       "transcription": "chulsha"
     },
     {
-      "word_id": "word_freq2k_reason",
-      "hebrew": "סִבָּה",
-      "ukrainian": "причина",
-      "transcription": "siba"
-    },
-    {
       "word_id": "word_freq2k_difference",
       "hebrew": "הֶבְדֵּל",
       "ukrainian": "різниця",
@@ -17553,18 +17469,6 @@
       "hebrew": "גֹּדֶל",
       "ukrainian": "розмір",
       "transcription": "godel"
-    },
-    {
-      "word_id": "word_freq2k_height",
-      "hebrew": "גֹּבַהּ",
-      "ukrainian": "висота",
-      "transcription": "govah"
-    },
-    {
-      "word_id": "word_freq2k_length",
-      "hebrew": "אֹרֶךְ",
-      "ukrainian": "довжина",
-      "transcription": "orekh"
     },
     {
       "word_id": "word_freq2k_distance",
@@ -17615,18 +17519,6 @@
       "transcription": "karir"
     },
     {
-      "word_id": "word_freq2k_wet",
-      "hebrew": "רָטֹב",
-      "ukrainian": "мокрий",
-      "transcription": "ratov"
-    },
-    {
-      "word_id": "word_freq2k_dirty",
-      "hebrew": "מְלֻכְלָךְ",
-      "ukrainian": "брудний",
-      "transcription": "melukhlakh"
-    },
-    {
       "word_id": "word_freq2k_confused",
       "hebrew": "מְבֻלְבָּל",
       "ukrainian": "розгублений",
@@ -17643,18 +17535,6 @@
       "hebrew": "מְסֻבָּךְ",
       "ukrainian": "складний",
       "transcription": "mesubakh"
-    },
-    {
-      "word_id": "word_freq2k_famous",
-      "hebrew": "מְפֻרְסָם",
-      "ukrainian": "відомий",
-      "transcription": "mefursam"
-    },
-    {
-      "word_id": "word_freq2k_real",
-      "hebrew": "אֲמִיתִי",
-      "ukrainian": "справжній",
-      "transcription": "amiti"
     },
     {
       "word_id": "word_freq2k_suitable",
@@ -17735,12 +17615,6 @@
       "transcription": "pachdan"
     },
     {
-      "word_id": "word_freq2k_dangerous",
-      "hebrew": "מְסֻכָּן",
-      "ukrainian": "небезпечний",
-      "transcription": "mesukan"
-    },
-    {
       "word_id": "word_freq2k_funny",
       "hebrew": "מַצְחִיק",
       "ukrainian": "смішний",
@@ -17775,12 +17649,6 @@
       "hebrew": "עִקָּרִי",
       "ukrainian": "головний",
       "transcription": "ikari"
-    },
-    {
-      "word_id": "word_freq2k_special",
-      "hebrew": "מְיֻחָד",
-      "ukrainian": "особливий",
-      "transcription": "meyuchad"
     },
     {
       "word_id": "word_freq2k_wonderful",
@@ -17933,18 +17801,6 @@
       "transcription": "achyanit"
     },
     {
-      "word_id": "word_freq2k_cousin_m",
-      "hebrew": "בֶּן דּוֹד",
-      "ukrainian": "двоюрідний брат",
-      "transcription": "ben dod"
-    },
-    {
-      "word_id": "word_freq2k_cousin_f",
-      "hebrew": "בַּת דּוֹדָה",
-      "ukrainian": "двоюрідна сестра",
-      "transcription": "bat doda"
-    },
-    {
       "word_id": "word_freq2k_groom",
       "hebrew": "חָתָן",
       "ukrainian": "наречений; зять",
@@ -18023,12 +17879,6 @@
       "transcription": "karsol"
     },
     {
-      "word_id": "word_freq2k_lung",
-      "hebrew": "רֵאָה",
-      "ukrainian": "легеня",
-      "transcription": "rea"
-    },
-    {
       "word_id": "word_freq2k_kidney",
       "hebrew": "כִּלְיָה",
       "ukrainian": "нирка",
@@ -18045,12 +17895,6 @@
       "hebrew": "שְׁרִיר",
       "ukrainian": "м'яз",
       "transcription": "shrir"
-    },
-    {
-      "word_id": "word_freq2k_brain",
-      "hebrew": "מֹחַ",
-      "ukrainian": "мозок",
-      "transcription": "moach"
     },
     {
       "word_id": "word_freq2k_flu",
@@ -18071,12 +17915,6 @@
       "transcription": "ke'ev rosh"
     },
     {
-      "word_id": "word_freq2k_cough",
-      "hebrew": "שִׁעוּל",
-      "ukrainian": "кашель",
-      "transcription": "shi'ul"
-    },
-    {
       "word_id": "word_freq2k_nausea",
       "hebrew": "בְּחִילָה",
       "ukrainian": "нудота",
@@ -18087,12 +17925,6 @@
       "hebrew": "שֶׁבֶר",
       "ukrainian": "перелом",
       "transcription": "shever"
-    },
-    {
-      "word_id": "word_freq2k_pharmacy",
-      "hebrew": "בֵּית מִרְקַחַת",
-      "ukrainian": "аптека",
-      "transcription": "beit mirkachat"
     },
     {
       "word_id": "word_freq2k_syringe",
@@ -18111,12 +17943,6 @@
       "hebrew": "דִּיאֵטָה",
       "ukrainian": "дієта",
       "transcription": "dieta"
-    },
-    {
-      "word_id": "word_freq2k_shirt",
-      "hebrew": "חֻלְצָה",
-      "ukrainian": "сорочка",
-      "transcription": "chultza"
     },
     {
       "word_id": "word_freq2k_jeans",
@@ -18215,12 +18041,6 @@
       "transcription": "shamenet"
     },
     {
-      "word_id": "word_freq2k_rice",
-      "hebrew": "אֹרֶז",
-      "ukrainian": "рис",
-      "transcription": "orez"
-    },
-    {
       "word_id": "word_freq2k_chicken",
       "hebrew": "עוֹף",
       "ukrainian": "курка",
@@ -18261,12 +18081,6 @@
       "hebrew": "עֲנָבִים",
       "ukrainian": "виноград",
       "transcription": "anavim"
-    },
-    {
-      "word_id": "word_freq2k_cherry",
-      "hebrew": "דֻּבְדְּבָן",
-      "ukrainian": "вишня",
-      "transcription": "duvdevan"
     },
     {
       "word_id": "word_freq2k_strawberry",
@@ -18347,12 +18161,6 @@
       "transcription": "tarnegol"
     },
     {
-      "word_id": "word_freq2k_hen",
-      "hebrew": "תַּרְנְגֹלֶת",
-      "ukrainian": "курка",
-      "transcription": "tarnegolet"
-    },
-    {
       "word_id": "word_freq2k_fish_pl",
       "hebrew": "דָּגִים",
       "ukrainian": "риби",
@@ -18417,18 +18225,6 @@
       "hebrew": "חַשְׁמַל",
       "ukrainian": "електрика",
       "transcription": "chashmal"
-    },
-    {
-      "word_id": "word_freq2k_root",
-      "hebrew": "שֹׁרֶשׁ",
-      "ukrainian": "корінь",
-      "transcription": "shoresh"
-    },
-    {
-      "word_id": "word_freq2k_green",
-      "hebrew": "יָרֹק",
-      "ukrainian": "зелений",
-      "transcription": "yarok"
     },
     {
       "word_id": "word_freq2k_landscape",
