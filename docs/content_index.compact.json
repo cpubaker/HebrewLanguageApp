@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "flutter_app/assets/learning/input",
-  "counts": {"vocabulary":1839,"context_sentences":1568,"guide_lessons":79,"reading_lessons":502,"verb_lessons":534},
+  "counts": {"vocabulary":1805,"context_sentences":1568,"guide_lessons":79,"reading_lessons":502,"verb_lessons":534},
   "guide_sections": {"script":"Письмо і читання","foundations":"Базові моделі","verbs":"Дієслівна система","grammar":"Розширена граматика","communication":"Живе спілкування","discourse":"Аргументація і письмо"},
   "guide_lessons": [
     {"id":"intro_alphabet","path":"guide/01_intro_alphabet.md","title":"Знайомство з івритом","section":"script"},

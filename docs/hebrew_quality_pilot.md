@@ -129,7 +129,7 @@
 - [x] beginner: усі 100 текстів прочитано, зауваження в [hebrew_beginner_review.md](hebrew_beginner_review.md), виправлено
 - [x] advanced: усі 100 текстів прочитано, зауваження в [hebrew_advanced_review.md](hebrew_advanced_review.md), виправлено
 - [x] Контекстні речення: усі 1566 прочитано, зауваження в [hebrew_contexts_review.md](hebrew_contexts_review.md), виправлено
-- [x] Словник: усі 1839 записів звірено з Pealim, зауваження в [hebrew_vocabulary_review.md](hebrew_vocabulary_review.md), виправлено; лишилися дублікати й озвучка
+- [x] Словник: усі 1839 записів звірено з Pealim, зауваження в [hebrew_vocabulary_review.md](hebrew_vocabulary_review.md), виправлено, 34 дублікати прибрано; лишилася озвучка
 
 ## Рекомендований порядок
 
