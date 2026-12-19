@@ -1,103 +1,48 @@
 # Phone calls, service contacts, and asking for help
 
-Calls, service contacts, appointments, asking for clarification, asking someone to repeat or call back: these are a distinct kind of live speech. You need not abstract “grammatically correct” phrases, but short working patterns: “I’m calling about...,” “can I make an appointment?,” “I didn’t hear that; please repeat,” “could you call me back?”
+On the phone, three steps are enough: greet, give the reason, make the request. If you do not understand, ask the person to repeat.
 
-In these situations, clarity and humanity matter more than elegance. Short, calm formulas usually sound the most natural.
+- שָׁלוֹם, אֲנִי מִתְקַשֶּׁרֶת לְגַבֵּי הַתּוֹר – shalóm, aní mitkashéret legabéi ha-tor – hello, I am calling about the appointment (said by a woman)
 
-Think of this topic as the language of synchronous contact: you speak and receive a response right away. Short turns, requests for repetition, and quick service actions matter more here than the long explanations appropriate in a letter.
+## Book, move, cancel
 
-In practice, you most often need to:
+- אֶפְשָׁר לִקְבֹּעַ תּוֹר? – efshár likbóa tor? – can I make an appointment?
+- אֲנִי רוֹצֶה לִדְחוֹת אֶת הַפְּגִישָׁה – aní rotsé lidkhót et ha-pgishá – I want to postpone the meeting (said by a man)
+- אֲנִי צְרִיכָה לְבַטֵּל אֶת הַתּוֹר – aní tsrikhá levatél et ha-tor – I need to cancel the appointment (said by a woman)
 
-- greet and give the reason for calling;
-- clarify something;
-- ask for repetition;
-- arrange a time;
-- confirm details such as a name or number;
-- ask for a callback or a message.
+## What you will be asked
 
-The most common patterns are:
+- עַל אֵיזֶה שֵׁם? – al éize shem? – under what name?
+- מָה מִסְפַּר הַטֶּלֶפוֹן שֶׁלְּךָ? – ma mispár ha-telefón shelkhá? – what is your phone number? (to a man)
+- מָתַי נוֹחַ לָךְ? – matái nóakh lakh? – when is it convenient for you? (to a woman)
 
-- אֲנִי מִתְקַשֵּׁר / מִתְקַשֶּׁרֶת לְגַבֵּי... – I am calling about...
-- רָצִיתִי לְבָרֵר... – I wanted to clarify...
-- אֶפְשָׁר לִקְבֹּעַ...? – can I arrange / book...?
-- לֹא שָׁמַעְתִּי, אֶפְשָׁר לַחֲזֹר? – I did not hear; could you repeat that?
-- אֶפְשָׁר שֶׁתַּחְזְרוּ אֵלַי? – could you call me back?
+## I didn’t hear, I didn’t understand
 
-## Beginning the contact
+- לֹא שָׁמַעְתִּי – lo shamáti – I did not hear
+- אֶפְשָׁר לַחֲזֹר עַל זֶה? – efshár lakhazór al ze? – could you repeat that?
+- אֶפְשָׁר לְדַבֵּר לְאַט יוֹתֵר? – efshár ledabér le’át yotér? – could you speak more slowly?
 
-A short neutral frame is enough.
+## Waiting and calling back
 
-- שָׁלוֹם, אֲנִי מִתְקַשֵּׁר לְגַבֵּי הַהַזְמָנָה – shalom, ani mitkasher le-gabei ha-hazmana – hello, I am calling about the order
-- שָׁלוֹם, אֲנִי מִתְקַשֶּׁרֶת לְגַבֵּי הַתּוֹר – shalom, ani mitkasheret le-gabei ha-tor – hello, I am calling about the appointment
-- רָצִיתִי לְבָרֵר אִם אַתֶּם פְּתוּחִים הַיּוֹם – ratsiti levarer im atem ptukhim ha-yom – I wanted to check whether you are open today
+- רֶגַע, אֲנִי מַעֲבִירָה אוֹתְךָ – réga, aní ma’avirá otkhá – one moment, I am transferring you (to a man; said by a woman)
+- תּוּכְלוּ לַחֲזֹר אֵלַי? – tukhlú lakhazór elái? – could you call me back? (to a group or an office)
+- אֶפְשָׁר לְהַשְׁאִיר הוֹדָעָה? – efshár lehash’ír hoda’á? – can I leave a message?
+- הַקַּו תָּפוּס – ha-kav tafús – the line is busy
 
-A typical response from the service side is:
+## Emergencies
 
-- שָׁלוֹם, אֵיךְ אוּכַל לַעֲזֹר? – shalom, eikh ukhal la'azor? – hello, how can I help?
-- מִי עַל הַקַּו? – mi al ha-kav? – who is on the line?
+In Israel, the ambulance number is 101 and the police number is 100.
 
-## Booking, arranging, rescheduling
+- הַצִּילוּ! – hatsílu! – help!
+- אֲנִי צָרִיךְ אַמְבּוּלַנְס – aní tsaríkh ámbulans – I need an ambulance (said by a man)
+- זֶה דָּחוּף – ze dakhúf – it is urgent
 
-One of the most common groups in service communication.
+## Common mistake
 
-- אֶפְשָׁר לִקְבֹּעַ תּוֹר? – efshar likboa tor? – can I make an appointment?
-- רָצִיתִי לְהָזִיז אֶת הַפְּגִישָׁה – ratsiti lehaziz et ha-pgisha – I wanted to move the meeting
-- יֵשׁ שָׁעָה פְּנוּיָה מָחָר? – yesh sha'a pnuya makhar? – is there a free time tomorrow?
-- אֶפְשָׁר לִדְחוֹת אֶת זֶה לַשָּׁבוּעַ הַבָּא? – efshar lidkhot et ze la-shavua ha-ba? – can this be moved to next week?
-- אֶפְשָׁר לְבַטֵּל אֶת הַתּוֹר? – efshar levatel et ha-tor? – can I cancel the appointment?
+- Confusing “repeat” and “call back.” “Repeat that” is לַחֲזֹר עַל זֶה, and “call me back” is לַחֲזֹר אֵלַי.
 
-## Confirming identity and details
+## In short
 
-This is a very useful group for when a service asks whose name an appointment is under or for the last digits of an ID number.
-
-- עַל שֵׁם מִי? – al shem mi? – under what name?
-- עַל שֵׁם דָּנָה – al shem Dana – under Dana’s name
-- מָה מִסְפַּר הַהַזְמָנָה? – ma mispar ha-hazmana? – what is the order number?
-- אֶפְשָׁר אֶת תְּעוּדַת הַזֶּהוּת? – efshar et te'udat ha-zehut? – may I have the ID number?
-- אֲנִי בּוֹדֵק לְפִי הַמִּסְפָּר – ani bodek lefi ha-mispar – I am checking by the number
-- קִבַּלְתָּ אִישׁוּר בְּהוֹדָעָה – kibalta ishur be-hoda'a – did you receive a confirmation message?
-
-## Clarifying and asking for repetition
-
-Requests for repetition are very common in service communication and entirely normal.
-
-- לֹא שָׁמַעְתִּי, אֶפְשָׁר לַחֲזֹר? – lo shamati, efshar lakhzor? – I did not hear that; could you repeat it?
-- אֶפְשָׁר לְדַבֵּר לְאַט יוֹתֵר? – efshar ledaber le'at yoter? – could you speak a little more slowly?
-- לֹא הֵבַנְתִּי, מָה בְּדִיּוּק צָרִיךְ? – lo hevanti, ma be-diyuk tsarikh? – I did not understand; what exactly is needed?
-- רֶגַע, אֶפְשָׁר לְהַסְבִּיר שׁוּב? – rega, efshar lehasbir shuv? – wait, could you explain that again?
-
-## Calling back, transferring, waiting
-
-- אֶפְשָׁר שֶׁתַּחְזְרוּ אֵלַי יוֹתֵר מְאֻחָר? – efshar she-takhzeru elai yoter me'ukhar? – could you call me back later?
-- תִּכְתְּבוּ לִי כְּשֶׁיֵּשׁ תְּשׁוּבָה – tikhtevu li ke-she-yesh tshuva – write to me when there is an answer
-- אֲנִי אֶחֱזֹר אֲלֵיכֶם מָחָר – ani ekhzor aleikhem makhar – I will get back to you tomorrow
-- תְּחַכּוּ רֶגַע, אֲנִי בּוֹדֵק – tekhaku rega, ani bodek – wait a moment, I am checking
-- אֲנִי מַעֲבִיר אוֹתְךָ – ani ma'avir otkha – I am transferring you
-- אֶפְשָׁר לְהַעֲבִיר אוֹתִי לְ...? – efshar leha'avir oti le-...? – can you transfer me to...?
-
-## The status of the line
-
-Some standard messages heard in a phone system:
-
-- הַמִּסְפָּר תָּפוּס – ha-mispar tafus – the number is busy
-- הַמִּסְפָּר לֹא זָמִין כָּעֵת – ha-mispar lo zamin ka-et – the number is currently unavailable
-- אֵין מָעֲנֶה – ein ma'ane – there is no answer
-- אֲנָא הַשְׁאֵר הוֹדָעָה – ana hash'er hoda'a – please leave a message
-
-## Short live formulas
-
-Simple short phrases are often all you need in service communication:
-
-- רֶגַע אֶחָד – rega ekhad – one moment
-- אֲנִי בּוֹדֵק / בּוֹדֶקֶת – ani bodek / bodeket – I am checking
-- אֵין בְּעָיָה – ein be'aya – no problem
-- כָּרֶגַע אֵין תּוֹר פָּנוּי – ka-rega ein tor panuy – there is no appointment available right now
-- הַכֹּל בְּסֵדֶר – ha-kol beseder – everything is okay
-
-## Common mistakes
-
-- Starting a service contact too abruptly. A short greeting and the reason for the contact almost always make the conversation sound more natural.
-- Being afraid to ask again. לֹא שָׁמַעְתִּי, לֹא הֵבַנְתִּי, and אֶפְשָׁר לַחֲזֹר? are entirely normal.
-- Building sentences that are too long. On the phone and in service contexts, short units often work better than long complex sentences.
-- Confusing a neutral style with one that is too official. In most cases, a neutral polite tone without excessive bureaucratic language is enough.
-- Not confirming details. Once you have been identified, it is useful to give על שם..., מספר ההזמנה, or the last digits of the ID; it saves both sides time.
+- Reason for calling: אֲנִי מִתְקַשֵּׁר לְגַבֵּי.
+- An appointment is תּוֹר.
+- To ask again: אֶפְשָׁר לַחֲזֹר עַל זֶה?
