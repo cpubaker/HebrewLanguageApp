@@ -1,193 +1,103 @@
 # Numbers and ordinal forms
 
-After the basic patterns with “one,” “two,” and “how many?”, you very quickly meet tens, dates, years, floors, bus numbers, and days of the week. In this topic, the goal is not just to extend the list of numbers, but to see how they actually work in real patterns.
+This lesson covers numbers above ten, “first” and “second,” months, and dates. Gender still matters: use the feminine form for counting and the masculine form with a masculine noun.
 
-This is where it is easy to get tired if you treat everything as one long list of forms. It is far more useful to break the topic into a few practical blocks and work with each of them separately.
+- אַחַת עֶשְׂרֵה דַּקּוֹת – akhát esré dakót – eleven minutes (feminine)
+- אַחַד עָשָׂר סְפָרִים – akhád asár sfarím – eleven books (masculine)
 
-There are three different groups that are easy to mix up:
+## 11-19
 
-- cardinal numbers: three, twenty, one hundred;
-- forms such as twenty-one, where gender matters again;
-- ordinal forms: first, third, tenth.
+The feminine form, also used for counting:
 
-When you see an extended number, first ask yourself:
+- אַחַת עֶשְׂרֵה – akhát esré – 11
+- שְׁתֵּים עֶשְׂרֵה – shtem esré – 12
+- שְׁלוֹשׁ עֶשְׂרֵה – shlosh esré – 13
+- אַרְבַּע עֶשְׂרֵה – arbá esré – 14
+- חֲמֵשׁ עֶשְׂרֵה – khamésh esré – 15
+- שֵׁשׁ עֶשְׂרֵה – shesh esré – 16
+- שְׁבַע עֶשְׂרֵה – shva esré – 17
+- שְׁמוֹנֶה עֶשְׂרֵה – shmoné esré – 18
+- תְּשַׁע עֶשְׂרֵה – tsha esré – 19
 
-1. Is it quantity or order?
-2. Is it a standalone number or a number before a noun?
-3. Does the noun’s gender matter here?
+With a masculine noun, the second word is עָשָׂר:
 
-These three questions remove most of the chaos.
+- שְׁנֵים עָשָׂר – shneim asár – 12
+- שְׁלוֹשָׁה עָשָׂר – shloshá asár – 13
+- חֲמִשָּׁה עָשָׂר – khamishá asár – 15
 
-## Zero and small things
+## Tens, hundreds, thousands
 
-Before moving on to tens and hundreds, it is useful to know:
+The tens are the same for both genders:
 
-- אֶפֶס – efes – zero; nothing
+- עֶשְׂרִים – esrím – 20
+- שְׁלוֹשִׁים – shloshím – 30
+- אַרְבָּעִים – arba’ím – 40
+- חֲמִשִּׁים – khamishím – 50
+- שִׁשִּׁים – shishím – 60
+- שִׁבְעִים – shiv’ím – 70
+- שְׁמוֹנִים – shmoním – 80
+- תִּשְׁעִים – tish’ím – 90
+- מֵאָה – me’á – 100
+- מָאתַיִם – matáyim – 200
+- שְׁלוֹשׁ מֵאוֹת – shlosh me’ót – 300
+- אֶלֶף – élef – 1000
+- אַלְפַּיִם – alpáyim – 2000
 
-The word is used not only in mathematics but also in conversation: אֶפֶס בְּעָיוֹת – zero problems; הַטֶּלֶפוֹן עַל אֶפֶס – the phone is at zero (out of charge).
+Units are added with וְ:
 
-## Numbers 11–19
+- עֶשְׂרִים וְאַחַת – esrím ve-akhát – 21 (feminine and counting)
+- עֶשְׂרִים וְאֶחָד – esrím ve-ekhád – 21 (masculine)
 
-In this range, the noun’s gender matters again.
+After numbers from 11 up, some words often stay in the singular:
 
-With a masculine noun:
+- עֶשְׂרִים שָׁנָה – esrím shaná – twenty years
+- שְׁלוֹשִׁים יוֹם – shloshím yom – thirty days
 
-- אַחַד עָשָׂר תַּלְמִידִים – akhad asar talmidim – eleven students
-- שְׁנֵים עָשָׂר סְפָרִים – shneim asar sfarim – twelve books
-- שְׁלוֹשָׁה עָשָׂר יָמִים – shlosha asar yamim – thirteen days
+## First, second, third
 
-With a feminine noun:
+An ordinal comes after the noun and agrees with it:
 
-- אַחַת עֶשְׂרֵה תַּלְמִידוֹת – akhat esre talmidot – eleven (female) students
-- שְׁתֵּים עֶשְׂרֵה דַּקּוֹת – shteim esre dakot – twelve minutes
-- שְׁלוֹשׁ עֶשְׂרֵה מַחְבָּרוֹת – shalosh esre makhbarot – thirteen notebooks
+- רִאשׁוֹן / רִאשׁוֹנָה – rishón / rishoná – first (masculine / feminine)
+- שֵׁנִי / שְׁנִיָּה – shení / shniyá – second (masculine / feminine)
+- שְׁלִישִׁי / שְׁלִישִׁית – shlishí / shlishít – third (masculine / feminine)
+- רְבִיעִי / רְבִיעִית – revi’í / revi’ít – fourth (masculine / feminine)
+- חֲמִישִׁי / חֲמִישִׁית – khamishí / khamishít – fifth (masculine / feminine)
+- שִׁשִּׁי / שִׁשִּׁית – shishí / shishít – sixth (masculine / feminine)
+- שְׁבִיעִי / שְׁבִיעִית – shvi’í / shvi’ít – seventh (masculine / feminine)
+- שְׁמִינִי / שְׁמִינִית – shminí / shminít – eighth (masculine / feminine)
+- תְּשִׁיעִי / תְּשִׁיעִית – tshi’í / tshi’ít – ninth (masculine / feminine)
+- עֲשִׂירִי / עֲשִׂירִית – asirí / asirít – tenth (masculine / feminine)
+- הַקּוֹמָה הַשְּׁלִישִׁית – ha-komá ha-shlishít – the third floor
 
-In practice, it helps to see the pattern rather than only separate words: number + עָשָׂר (masculine) or number + עֶשְׂרֵה (feminine).
+## Months
 
-## Tens
-
-Tens are easier to recognise:
-
-- עֶשְׂרִים – esrim – twenty
-- שְׁלוֹשִׁים – shloshim – thirty
-- אַרְבָּעִים – arba’im – forty
-- חֲמִשִּׁים – khamishim – fifty
-- שִׁשִּׁים – shishim – sixty
-- שִׁבְעִים – shiv’im – seventy
-- שְׁמוֹנִים – shmonim – eighty
-- תִּשְׁעִים – tish’im – ninety
-
-Examples:
-
-- אֲנִי בֶּן עֶשְׂרִים – ani ben esrim – I am twenty years old
-- הִיא בַּת שְׁלוֹשִׁים – hi bat shloshim – she is thirty years old
-- יֵשׁ לִי אַרְבָּעִים שְׁקָלִים – yesh li arba’im shkalim – I have forty shekels
-
-## Tens with units
-
-This is exactly where gender comes back.
-
-With a masculine noun:
-
-- עֶשְׂרִים וְאֶחָד תַּלְמִידִים – esrim ve-ekhad talmidim – twenty-one students
-- שְׁלוֹשִׁים וּשְׁנַיִם סְפָרִים – shloshim u-shnayim sfarim – thirty-two books
-
-With a feminine noun:
-
-- עֶשְׂרִים וְאַחַת תַּלְמִידוֹת – esrim ve-akhat talmidot – twenty-one (female) students
-- שְׁלוֹשִׁים וּשְׁתַּיִם דַּקּוֹת – shloshim u-shtayim dakot – thirty-two minutes
-
-Pattern: ten + ו + unit (agreeing with the noun’s gender).
-
-## Hundreds and thousands
-
-For prices, years, and large quantities, it helps to recognise these blocks quickly:
-
-- מֵאָה – me’a – one hundred
-- מָאתַיִם – matayim – two hundred
-- שְׁלוֹשׁ מֵאוֹת – shlosh me’ot – three hundred
-- אַרְבַּע מֵאוֹת – arba me’ot – four hundred
-- אֶלֶף – elef – one thousand
-- אַלְפַּיִם – alpayim – two thousand
-
-Examples:
-
-- יֵשׁ כָּאן מֵאָה תַּלְמִידִים – yesh kan me’a talmidim – there are a hundred students here
-- הַסֵּפֶר עוֹלֶה מָאתַיִם שְׁקָלִים – ha-sefer ole matayim shkalim – the book costs two hundred shekels
-- בָּעִיר הַזֹּאת יֵשׁ שְׁלוֹשׁ מֵאוֹת אֶלֶף תּוֹשָׁבִים – ba-ir ha-zot yesh shlosh me’ot elef toshavim – this city has three hundred thousand residents
-
-## Ordinal forms 1–10
-
-An ordinal number answers the question “which one in order?”. Ordinal forms behave more like adjectives: they agree with the noun in gender.
-
-- 1: רִאשׁוֹן / רִאשׁוֹנָה – rishon / rishona – first
-- 2: שֵׁנִי / שְׁנִיָּה – sheni / shniya – second
-- 3: שְׁלִישִׁי / שְׁלִישִׁית – shlishi / shlishit – third
-- 4: רְבִיעִי / רְבִיעִית – revi’i / revi’it – fourth
-- 5: חֲמִישִׁי / חֲמִישִׁית – khamishi / khamishit – fifth
-- 6: שִׁשִּׁי / שִׁשִּׁית – shishi / shishit – sixth
-- 7: שְׁבִיעִי / שְׁבִיעִית – shvi’i / shvi’it – seventh
-- 8: שְׁמִינִי / שְׁמִינִית – shmini / shminit – eighth
-- 9: תְּשִׁיעִי / תְּשִׁיעִית – tshi’i / tshi’it – ninth
-- 10: עֲשִׂירִי / עֲשִׂירִית – asiri / asirit – tenth
-
-Examples:
-
-- זֶה הַיּוֹם הָרִאשׁוֹן – ze ha-yom ha-rishon – this is the first day
-- אֲנַחְנוּ גָּרִים בַּקּוֹמָה הַשְּׁלִישִׁית – anakhnu garim ba-koma ha-shlishit – we live on the third floor
-- זֹאת הַפַּעַם הַשְּׁנִיָּה – zot ha-pa’am ha-shniya – this is the second time
-- זֶה הַחֹדֶשׁ הַשִּׁשִּׁי בַּשָּׁנָה – ze ha-khodesh ha-shishi ba-shana – this is the sixth month of the year
-
-## Days of the week
-
-Ordinal forms are especially important here:
-
-- יוֹם רִאשׁוֹן – Sunday
-- יוֹם שֵׁנִי – Monday
-- יוֹם שְׁלִישִׁי – Tuesday
-- יוֹם רְבִיעִי – Wednesday
-- יוֹם חֲמִישִׁי – Thursday
-- יוֹם שִׁשִּׁי – Friday
-
-(Saturday, שַׁבָּת, has its own name, not an ordinal one.)
-
-## Names of the months
-
-For dates, it is enough to recognise the most common names:
-
-- יָנוּאָר – yanuar – January
-- פֶבְּרוּאָר – februar – February
+- יָנוּאָר – yánuar – January
+- פֶבְּרוּאָר – fébruar – February
 - מֶרְץ – merts – March
-- אַפְּרִיל – april – April
+- אַפְּרִיל – apríl – April
 - מַאי – mai – May
-- יוּנִי – yuni – June
-- יוּלִי – yuli – July
-- אוֹגוּסְט – ogust – August
-- סֶפְּטֶמְבֶּר – september – September
-- אוֹקְטוֹבֶּר – oktober – October
-- נוֹבֶמְבֶּר – november – November
-- דֶּצֶמְבֶּר – detsember – December
+- יוּנִי – yúni – June
+- יוּלִי – yúli – July
+- אוֹגוּסְט – ógust – August
+- סֶפְּטֶמְבֶּר – septémber – September
+- אוֹקְטוֹבֶּר – október – October
+- נוֹבֶמְבֶּר – novémber – November
+- דֶּצֶמְבֶּר – detsémber – December
 
-## Dates
+## Date and year
 
-In modern Hebrew, calendar dates are very often given not with an ordinal number but simply with a cardinal number and ב.
+A date uses an ordinary number in the masculine form, not an ordinal:
 
-Real patterns:
+- בַּחֲמִשָּׁה בְּמַאי – ba-khamishá be-mai – on the fifth of May
+- בְּעֶשְׂרִים בְּיוּנִי – be-esrím be-yúni – on the twentieth of June
+- אַלְפַּיִם עֶשְׂרִים וְשֵׁשׁ – alpáyim esrím ve-shesh – the year 2026
 
-- בְּאֶחָד בְּיָנוּאָר – be-ekhad be-yanuar – on the first of January
-- בַּחֲמִשָּׁה בְּמַאי – ba-khamisha be-mai – on the fifth of May
-- בְּעֶשְׂרִים בְּיוּנִי – be-esrim be-yuni – on the twentieth of June
+## Common mistake
 
-Examples:
+- Using an ordinal in a date, as in English: בַּחֲמִישִׁי בְּמַאי. The usual form is בַּחֲמִשָּׁה בְּמַאי.
 
-- הוּא בָּא בְּאֶחָד בְּיָנוּאָר – hu ba be-ekhad be-yanuar – he is coming on the first of January
-- נוֹלַדְתִּי בְּעֶשְׂרִים בְּמַאי – noladti be-esrim be-mai – I was born on the twentieth of May
-- הַשִּׁעוּר בִּשְׁלוֹשָׁה בְּיוּנִי – ha-shi’ur bi-shlosha be-yuni – the lesson is on the third of June
+## In short
 
-## Years
-
-Years are a combination of thousands, hundreds, and tens.
-
-- 2024 – אַלְפַּיִם עֶשְׂרִים וְאַרְבַּע – alpayim esrim ve-arba – two thousand twenty-four
-- 1990 – אֶלֶף תְּשַׁע מֵאוֹת תִּשְׁעִים – elef tsha me’ot tish’im – one thousand nine hundred ninety
-
-When reading years, it matters less to produce the form perfectly and more to recognise the familiar blocks quickly: אֶלֶף, אַלְפַּיִם, מֵאוֹת, עֶשְׂרִים / שְׁלוֹשִׁים / תִּשְׁעִים.
-
-## Ready-made blocks for everyday use
-
-The most practical approach is not to learn extended numbers in isolation but to memorise real chunks:
-
-- בֶּן עֶשְׂרִים – twenty years old
-- עֶשְׂרִים וְאַחַת דַּקּוֹת – twenty-one minutes
-- הַקּוֹמָה הַשְּׁלִישִׁית – the third floor
-- בְּיוֹם שְׁלִישִׁי – on Tuesday
-- בְּעֶשְׂרִים בְּמַאי – on the twentieth of May
-- בִּשְׁנַת אַלְפַּיִם וְעֶשְׂרִים – in the year 2020
-
-## Common mistakes
-
-- Mixing up quantity and order. שָׁלוֹשׁ מַחְבָּרוֹת – three notebooks (quantity). הַקּוֹמָה הַשְּׁלִישִׁית – the third floor (order).
-- Forgetting that gender matters again in 11–19 and in numbers such as 21. Learning the bare ten is not enough here: look at the noun next to it.
-- Thinking that calendar dates always need an ordinal number. In modern usage, the pattern with a cardinal number and ב is more common: בְּאֶחָד בְּיָנוּאָר, בְּעֶשְׂרִים בְּיוּנִי.
-- Learning years as something completely separate from numbers. A year is not new grammar but the same material about thousands, hundreds, and tens in a different context.
-- Getting the gender agreement of ordinal forms wrong. “The third” is הַסֵּפֶר הַשְּׁלִישִׁי with a masculine noun and הַמַּחְבֶּרֶת הַשְּׁלִישִׁית with a feminine noun, not שְׁלִישִׁי with a feminine noun.
+- 11-19: עֶשְׂרֵה is feminine, עָשָׂר is masculine.
+- “Third” follows the noun: הַקּוֹמָה הַשְּׁלִישִׁית.
+- A date: בְּ + number + בְּ + month.
