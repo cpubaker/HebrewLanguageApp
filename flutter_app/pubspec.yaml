@@ -33,7 +33,6 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
-  cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.5
   just_audio: ^0.10.5
   intl: ^0.20.2
