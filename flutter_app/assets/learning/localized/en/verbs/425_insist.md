@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְעַקֵּשׁ (lehitakésh)
+- לְהִתְעַקֵּשׁ (lehit’akésh)
 
 ## Present tense
 
-- masculine singular: מִתְעַקֵּשׁ (mitakésh)
-- feminine singular: מִתְעַקֶּשֶׁת (mitakéshet)
-- masculine plural: מִתְעַקְּשִׁים (mitakshím)
-- feminine plural: מִתְעַקְּשׁוֹת (mitakshót)
+- masculine singular: מִתְעַקֵּשׁ (mit’akésh)
+- feminine singular: מִתְעַקֶּשֶׁת (mit’akéshet)
+- masculine plural: מִתְעַקְּשִׁים (mit’akshím)
+- feminine plural: מִתְעַקְּשׁוֹת (mit’akshót)
 
 ## Past tense
 
-- I (m.): הִתְעַקַּשְׁתִּי (hitakáshti)
-- I (f.): הִתְעַקַּשְׁתִּי (hitakáshti)
-- you (m. sg.): הִתְעַקַּשְׁתָּ (hitakáshta)
-- you (f. sg.): הִתְעַקַּשְׁתְּ (hitakásht)
-- he: הִתְעַקֵּשׁ (hitakésh)
-- she: הִתְעַקְּשָׁה (hitakshá)
-- we: הִתְעַקַּשְׁנוּ (hitakáshnu)
-- you (m./mixed pl.): הִתְעַקַּשְׁתֶּם (hitakashtém)
-- you (f. pl.): הִתְעַקַּשְׁתֶּן (hitakashtén)
-- they: הִתְעַקְּשׁוּ (hitakshú)
+- I (m.): הִתְעַקַּשְׁתִּי (hit’akáshti)
+- I (f.): הִתְעַקַּשְׁתִּי (hit’akáshti)
+- you (m. sg.): הִתְעַקַּשְׁתָּ (hit’akáshta)
+- you (f. sg.): הִתְעַקַּשְׁתְּ (hit’akásht)
+- he: הִתְעַקֵּשׁ (hit’akésh)
+- she: הִתְעַקְּשָׁה (hit’akshá)
+- we: הִתְעַקַּשְׁנוּ (hit’akáshnu)
+- you (m./mixed pl.): הִתְעַקַּשְׁתֶּם (hit’akashtém)
+- you (f. pl.): הִתְעַקַּשְׁתֶּן (hit’akashtén)
+- they: הִתְעַקְּשׁוּ (hit’akshú)
 
 ## Future tense
 
-- I: אֶתְעַקֵּשׁ (etakésh)
-- you (m. sg.): תִּתְעַקֵּשׁ (titakésh)
-- you (f. sg.): תִּתְעַקְּשִׁי (titakshí)
-- he: יִתְעַקֵּשׁ (yitakésh)
-- she: תִּתְעַקֵּשׁ (titakésh)
-- we: נִתְעַקֵּשׁ (nitakésh)
-- you (m./mixed pl.): תִּתְעַקְּשׁוּ (titakshú)
-- you (f. pl.): תִּתְעַקֵּשְׁנָה (titakéshna)
-- they: יִתְעַקְּשׁוּ (yitakshú)
+- I: אֶתְעַקֵּשׁ (et’akésh)
+- you (m. sg.): תִּתְעַקֵּשׁ (tit’akésh)
+- you (f. sg.): תִּתְעַקְּשִׁי (tit’akshí)
+- he: יִתְעַקֵּשׁ (yit’akésh)
+- she: תִּתְעַקֵּשׁ (tit’akésh)
+- we: נִתְעַקֵּשׁ (nit’akésh)
+- you (m./mixed pl.): תִּתְעַקְּשׁוּ (tit’akshú)
+- you (f. pl.): תִּתְעַקֵּשְׁנָה (tit’akéshna)
+- they: יִתְעַקְּשׁוּ (yit’akshú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְעַקֵּשׁ (hitakésh)
-- (you, f. sg.): הִתְעַקְּשִׁי (hitakshí)
-- (you, pl.): הִתְעַקְּשׁוּ (hitakshú)
+- (you, m. sg.): הִתְעַקֵּשׁ (hit’akésh)
+- (you, f. sg.): הִתְעַקְּשִׁי (hit’akshí)
+- (you, pl.): הִתְעַקְּשׁוּ (hit’akshú)

@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): נוֹלַדְתִּי (noládeti)
-- I (f.): נוֹלַדְתִּי (noládeti)
-- you (m. sg.): נוֹלַדְתָּ (noládeta)
-- you (f. sg.): נוֹלַדְתְּ (noládet)
+- I (m.): נוֹלַדְתִּי (noládti)
+- I (f.): נוֹלַדְתִּי (noládti)
+- you (m. sg.): נוֹלַדְתָּ (noládta)
+- you (f. sg.): נוֹלַדְתְּ (noládt)
 - he: נוֹלַד (nolád)
 - she: נוֹלְדָה (noldá)
 - we: נוֹלַדְנוּ (noládnu)
-- you (m./mixed pl.): נוֹלַדְתֶּם (noladetém)
-- you (f. pl.): נוֹלַדְתֶּן (noladetén)
+- you (m./mixed pl.): נוֹלַדְתֶּם (noladtém)
+- you (f. pl.): נוֹלַדְתֶּן (noladtén)
 - they: נוֹלְדוּ (noldú)
 
 ## Future tense

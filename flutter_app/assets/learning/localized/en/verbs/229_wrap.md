@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲטֹף (laatóf)
+- לַעֲטֹף (la’atóf)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱטֹף (eetóf)
-- you (m. sg.): תַּעֲטֹף (taatóf)
-- you (f. sg.): תַּעַטְפִי (taatfí)
-- he: יַעֲטֹף (yaatóf)
-- she: תַּעֲטֹף (taatóf)
-- we: נַעֲטֹף (naatóf)
-- you (m./mixed pl.): תַּעַטְפוּ (taatfú)
-- you (f. pl.): תַּעֲטֹפְנָה (taatófna)
-- they: יַעַטְפוּ (yaatfú)
+- I: אֶעֱטֹף (e’etóf)
+- you (m. sg.): תַּעֲטֹף (ta’atóf)
+- you (f. sg.): תַּעַטְפִי (ta’atfí)
+- he: יַעֲטֹף (ya’atóf)
+- she: תַּעֲטֹף (ta’atóf)
+- we: נַעֲטֹף (na’atóf)
+- you (m./mixed pl.): תַּעַטְפוּ (ta’atfú)
+- you (f. pl.): תַּעֲטֹפְנָה (ta’atófna)
+- they: יַעַטְפוּ (ya’atfú)
 
 ## Imperative
 

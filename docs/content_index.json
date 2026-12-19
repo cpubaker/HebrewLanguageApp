@@ -4013,7 +4013,7 @@
       "id": "see",
       "title": "Бачити",
       "infinitive": "לִרְאוֹת",
-      "transcription": "лірóт"
+      "transcription": "лір’óт"
     },
     {
       "path": "verbs/06_give.md",
@@ -4027,7 +4027,7 @@
       "id": "take",
       "title": "Брати",
       "infinitive": "לָקַחַת",
-      "transcription": "лакахáт"
+      "transcription": "лакáхат"
     },
     {
       "path": "verbs/08_hear.md",
@@ -4118,7 +4118,7 @@
       "id": "worry",
       "title": "Хвилюватися; дбати",
       "infinitive": "לִדְאֹג",
-      "transcription": "лідóг"
+      "transcription": "лід’óґ"
     },
     {
       "path": "verbs/11_want.md",
@@ -4132,7 +4132,7 @@
       "id": "touch",
       "title": "Торкатися",
       "infinitive": "לָגַעַת",
-      "transcription": "лагаáт"
+      "transcription": "лаґáат"
     },
     {
       "path": "verbs/111_wash.md",
@@ -4223,7 +4223,7 @@
       "id": "shout",
       "title": "Кричати",
       "infinitive": "לִצְעוֹק",
-      "transcription": "ліцóк"
+      "transcription": "ліц’óк"
     },
     {
       "path": "verbs/123_whisper.md",
@@ -4237,7 +4237,7 @@
       "id": "prepare",
       "title": "Готувати; підготовляти",
       "infinitive": "לְהַכִּין",
-      "transcription": "легахíн"
+      "transcription": "легакíн"
     },
     {
       "path": "verbs/125_plan.md",
@@ -4251,7 +4251,7 @@
       "id": "succeed",
       "title": "Досягати успіху",
       "infinitive": "לְהַצְלִיחַ",
-      "transcription": "легацлі́ах"
+      "transcription": "легацлíах"
     },
     {
       "path": "verbs/127_fail.md",
@@ -4300,14 +4300,14 @@
       "id": "protect",
       "title": "Захищати",
       "infinitive": "לְהָגֵן",
-      "transcription": "легагéн"
+      "transcription": "легаґéн"
     },
     {
       "path": "verbs/133_lend.md",
       "id": "lend",
       "title": "Позичати",
       "infinitive": "לְהַשְׁאִיל",
-      "transcription": "легаш'íль"
+      "transcription": "легаш’íль"
     },
     {
       "path": "verbs/134_push.md",
@@ -4405,7 +4405,7 @@
       "id": "celebrate",
       "title": "Святкувати",
       "infinitive": "לַחְגֹּג",
-      "transcription": "лахгóг"
+      "transcription": "лахґóґ"
     },
     {
       "path": "verbs/147_kiss.md",
@@ -4461,7 +4461,7 @@
       "id": "translate",
       "title": "Перекладати",
       "infinitive": "לְתַרְגֵּם",
-      "transcription": "летаргéм"
+      "transcription": "летарґéм"
     },
     {
       "path": "verbs/154_draw.md",
@@ -4510,7 +4510,7 @@
       "id": "tell",
       "title": "Сказати",
       "infinitive": "לְהַגִּיד",
-      "transcription": "легагíд"
+      "transcription": "легаґíд"
     },
     {
       "path": "verbs/160_connect.md",
@@ -4531,7 +4531,7 @@
       "id": "grow",
       "title": "Рости",
       "infinitive": "לִגְדֹּל",
-      "transcription": "лігдóль"
+      "transcription": "ліґдóль"
     },
     {
       "path": "verbs/163_reduce.md",
@@ -4545,7 +4545,7 @@
       "id": "increase",
       "title": "Збільшувати",
       "infinitive": "לְהַגְדִּיל",
-      "transcription": "легагдíль"
+      "transcription": "легаґдíль"
     },
     {
       "path": "verbs/165_develop.md",
@@ -4573,7 +4573,7 @@
       "id": "imagine",
       "title": "Уявляти",
       "infinitive": "לְדַמְיֵן",
-      "transcription": "ледам'є́н"
+      "transcription": "ледам’є́н"
     },
     {
       "path": "verbs/169_manage.md",
@@ -4622,7 +4622,7 @@
       "id": "organize",
       "title": "Організовувати",
       "infinitive": "לְאַרְגֵּן",
-      "transcription": "леаргéн"
+      "transcription": "леарґéн"
     },
     {
       "path": "verbs/175_avoid.md",
@@ -4720,7 +4720,7 @@
       "id": "practice",
       "title": "Практикувати",
       "infinitive": "לְתַרְגֵּל",
-      "transcription": "летаргéль"
+      "transcription": "летарґéль"
     },
     {
       "path": "verbs/188_measure.md",
@@ -4769,7 +4769,7 @@
       "id": "exercise",
       "title": "Займатися фізичними вправами",
       "infinitive": "לְהִתְעַמֵּל",
-      "transcription": "легітамéль"
+      "transcription": "легіт’амéль"
     },
     {
       "path": "verbs/194_deliver.md",
@@ -4783,7 +4783,7 @@
       "id": "behave",
       "title": "Поводитися",
       "infinitive": "לְהִתְנַהֵג",
-      "transcription": "легітнагéг"
+      "transcription": "легітнагéґ"
     },
     {
       "path": "verbs/196_decorate.md",
@@ -4804,7 +4804,7 @@
       "id": "taste",
       "title": "Куштувати",
       "infinitive": "לִטְעֹם",
-      "transcription": "літóм"
+      "transcription": "літ’óм"
     },
     {
       "path": "verbs/199_guess.md",
@@ -4853,14 +4853,14 @@
       "id": "fry",
       "title": "Смажити",
       "infinitive": "לְטַגֵּן",
-      "transcription": "летагéн"
+      "transcription": "летаґéн"
     },
     {
       "path": "verbs/205_iron.md",
       "id": "iron",
       "title": "Прасувати",
       "infinitive": "לְגַהֵץ",
-      "transcription": "легагéц"
+      "transcription": "леґагéц"
     },
     {
       "path": "verbs/206_sew.md",
@@ -4881,7 +4881,7 @@
       "id": "sneeze",
       "title": "Чхати",
       "infinitive": "לְהִתְעַטֵּשׁ",
-      "transcription": "легітатéш"
+      "transcription": "легіт’атéш"
     },
     {
       "path": "verbs/209_cough.md",
@@ -4909,7 +4909,7 @@
       "id": "lock",
       "title": "Замикати; зачиняти",
       "infinitive": "לִנְעֹל",
-      "transcription": "лінóль"
+      "transcription": "лін’óль"
     },
     {
       "path": "verbs/212_rent.md",
@@ -4944,7 +4944,7 @@
       "id": "wipe",
       "title": "Витирати; витирати насухо",
       "infinitive": "לְנַגֵּב",
-      "transcription": "ленагéв"
+      "transcription": "ленаґéв"
     },
     {
       "path": "verbs/217_pour.md",
@@ -4993,7 +4993,7 @@
       "id": "shave",
       "title": "Голити",
       "infinitive": "לְגַלֵּחַ",
-      "transcription": "легалéах"
+      "transcription": "леґалéах"
     },
     {
       "path": "verbs/223_peel.md",
@@ -5049,7 +5049,7 @@
       "id": "close",
       "title": "Закривати",
       "infinitive": "לִסְגֹּר",
-      "transcription": "лісгóр"
+      "transcription": "лісґóр"
     },
     {
       "path": "verbs/230_pluck.md",
@@ -5105,14 +5105,14 @@
       "id": "knit",
       "title": "В'язати; в'язати гачком",
       "infinitive": "לִסְרֹג",
-      "transcription": "лісрóг"
+      "transcription": "лісрóґ"
     },
     {
       "path": "verbs/238_charge.md",
       "id": "charge",
       "title": "Заряджати",
       "infinitive": "לְהַטְעִין",
-      "transcription": "легат'íн"
+      "transcription": "легат’íн"
     },
     {
       "path": "verbs/239_stretch.md",
@@ -5154,7 +5154,7 @@
       "id": "tremble",
       "title": "Тремтіти",
       "infinitive": "לִרְעֹד",
-      "transcription": "лір'óд"
+      "transcription": "лір’óд"
     },
     {
       "path": "verbs/244_crawl.md",
@@ -5182,7 +5182,7 @@
       "id": "chew",
       "title": "Жувати",
       "infinitive": "לִלְעֹס",
-      "transcription": "ліль'óс"
+      "transcription": "ліл’óс"
     },
     {
       "path": "verbs/248_swallow.md",
@@ -5224,7 +5224,7 @@
       "id": "surf",
       "title": "Серфити; ковзати",
       "infinitive": "לִגְלֹשׁ",
-      "transcription": "ліглóш"
+      "transcription": "ліґлóш"
     },
     {
       "path": "verbs/253_dive.md",
@@ -5259,14 +5259,14 @@
       "id": "roll",
       "title": "Котити; перекочувати",
       "infinitive": "לְגַלְגֵּל",
-      "transcription": "легалгéль"
+      "transcription": "леґальґéль"
     },
     {
       "path": "verbs/258_scratch.md",
       "id": "scratch",
       "title": "Чухати; дряпати",
       "infinitive": "לְגָרֵד",
-      "transcription": "легарéд"
+      "transcription": "леґарéд"
     },
     {
       "path": "verbs/259_clap.md",
@@ -5287,7 +5287,7 @@
       "id": "gargle",
       "title": "Полоскати горло",
       "infinitive": "לְגַרְגֵּר",
-      "transcription": "легаргéр"
+      "transcription": "леґарґéр"
     },
     {
       "path": "verbs/261_polish.md",
@@ -5322,7 +5322,7 @@
       "id": "drag",
       "title": "Тягнути; волочити",
       "infinitive": "לִגְרֹר",
-      "transcription": "лігрóр"
+      "transcription": "ліґрóр"
     },
     {
       "path": "verbs/266_unpack.md",
@@ -5343,7 +5343,7 @@
       "id": "grate",
       "title": "Терти на тертці",
       "infinitive": "לְגָרֵר",
-      "transcription": "легарéр"
+      "transcription": "леґарéр"
     },
     {
       "path": "verbs/269_sprinkle.md",
@@ -5490,7 +5490,7 @@
       "id": "vacuum",
       "title": "Пилососити; всмоктувати",
       "infinitive": "לִשְׁאֹב",
-      "transcription": "ліш'óв"
+      "transcription": "ліш’óв"
     },
     {
       "path": "verbs/288_drain.md",
@@ -5511,7 +5511,7 @@
       "id": "ask",
       "title": "Питати",
       "infinitive": "לִשְׁאוֹל",
-      "transcription": "лішóль"
+      "transcription": "ліш’óль"
     },
     {
       "path": "verbs/290_button.md",
@@ -5560,7 +5560,7 @@
       "id": "trim",
       "title": "Підрізати; підстригати",
       "infinitive": "לִגְזוֹם",
-      "transcription": "лігзóм"
+      "transcription": "ліґзóм"
     },
     {
       "path": "verbs/297_weld.md",
@@ -5574,7 +5574,7 @@
       "id": "carve",
       "title": "Вирізати; різьбити",
       "infinitive": "לְגַלֵּף",
-      "transcription": "легалéф"
+      "transcription": "леґалéф"
     },
     {
       "path": "verbs/299_etch.md",
@@ -5609,7 +5609,7 @@
       "id": "steal",
       "title": "Красти",
       "infinitive": "לִגְנֹב",
-      "transcription": "лігнóв"
+      "transcription": "ліґнóв"
     },
     {
       "path": "verbs/303_demand.md",
@@ -5693,7 +5693,7 @@
       "id": "activate",
       "title": "Активувати; запускати",
       "infinitive": "לְהַפְעִיל",
-      "transcription": "легаф'íль"
+      "transcription": "легаф’íль"
     },
     {
       "path": "verbs/314_record.md",
@@ -5707,7 +5707,7 @@
       "id": "achieve",
       "title": "Досягати; здобувати",
       "infinitive": "לְהַשִּׂיג",
-      "transcription": "легасíг"
+      "transcription": "легасíґ"
     },
     {
       "path": "verbs/316_remind.md",
@@ -5742,7 +5742,7 @@
       "id": "live",
       "title": "Жити; мешкати",
       "infinitive": "לָגוּר",
-      "transcription": "лагýр"
+      "transcription": "лаґýр"
     },
     {
       "path": "verbs/320_report.md",
@@ -5770,21 +5770,21 @@
       "id": "fit",
       "title": "Пасувати; відповідати",
       "infinitive": "לְהַתְאִים",
-      "transcription": "легат'íм"
+      "transcription": "легат’íм"
     },
     {
       "path": "verbs/324_show.md",
       "id": "show",
       "title": "Показувати; представляти",
       "infinitive": "לְהַצִּיג",
-      "transcription": "легацíг"
+      "transcription": "легацíґ"
     },
     {
       "path": "verbs/325_train_self.md",
       "id": "train_self",
       "title": "Тренуватися; вправлятися",
       "infinitive": "לְהִתְאַמֵּן",
-      "transcription": "легітамéн"
+      "transcription": "легіт’амéн"
     },
     {
       "path": "verbs/326_recognize.md",
@@ -5854,14 +5854,14 @@
       "id": "be_interested",
       "title": "Цікавитися",
       "infinitive": "לְהִתְעַנְיֵן",
-      "transcription": "легітанйéн"
+      "transcription": "легіт’ан’є́н"
     },
     {
       "path": "verbs/335_get_used_to.md",
       "id": "get_used_to",
       "title": "Звикати",
       "infinitive": "לְהִתְרַגֵּל",
-      "transcription": "легітрагéль"
+      "transcription": "легітраґéль"
     },
     {
       "path": "verbs/336_suspect.md",
@@ -5987,7 +5987,7 @@
       "id": "belong",
       "title": "Належати",
       "infinitive": "לְהִשְׁתַּיֵּךְ",
-      "transcription": "легіштайéх"
+      "transcription": "легіштає́х"
     },
     {
       "path": "verbs/352_argue.md",
@@ -6120,7 +6120,7 @@
       "id": "leave_keep",
       "title": "Залишати; лишати",
       "infinitive": "לְהַשְׁאִיר",
-      "transcription": "легаш'íр"
+      "transcription": "легаш’íр"
     },
     {
       "path": "verbs/37_stand.md",
@@ -6169,7 +6169,7 @@
       "id": "be_delayed",
       "title": "Затримуватися",
       "infinitive": "לְהִתְעַכֵּב",
-      "transcription": "легітакéв"
+      "transcription": "легіт’акéв"
     },
     {
       "path": "verbs/376_transfer.md",
@@ -6190,7 +6190,7 @@
       "id": "get_excited",
       "title": "Хвилюватися; збуджуватися",
       "infinitive": "לְהִתְרַגֵּשׁ",
-      "transcription": "легітрагéш"
+      "transcription": "легітраґéш"
     },
     {
       "path": "verbs/379_be_impressed.md",
@@ -6246,7 +6246,7 @@
       "id": "meet_up",
       "title": "Зустрічатися",
       "infinitive": "לְהִפָּגֵשׁ",
-      "transcription": "легіпагéш"
+      "transcription": "легіпаґéш"
     },
     {
       "path": "verbs/386_part_ways.md",
@@ -6267,7 +6267,7 @@
       "id": "travel_walk",
       "title": "Гуляти; подорожувати",
       "infinitive": "לְטַיֵּל",
-      "transcription": "летайéль"
+      "transcription": "летає́ль"
     },
     {
       "path": "verbs/389_improve_self.md",
@@ -6281,7 +6281,7 @@
       "id": "enter",
       "title": "Заходити; входити",
       "infinitive": "לְהִיכָּנֵס",
-      "transcription": "леїканéс"
+      "transcription": "легіканéс"
     },
     {
       "path": "verbs/390_disappear.md",
@@ -6309,14 +6309,14 @@
       "id": "overcome",
       "title": "Долати; переборювати",
       "infinitive": "לְהִתְגַּבֵּר",
-      "transcription": "легітгабéр"
+      "transcription": "легітґабéр"
     },
     {
       "path": "verbs/394_dare.md",
       "id": "dare",
       "title": "Насмілюватися",
       "infinitive": "לְהָעֵז",
-      "transcription": "легае́з"
+      "transcription": "легаéз"
     },
     {
       "path": "verbs/395_annoy.md",
@@ -6344,7 +6344,7 @@
       "id": "make_effort",
       "title": "Докладати зусиль",
       "infinitive": "לְהִתְאַמֵּץ",
-      "transcription": "легітамéц"
+      "transcription": "легіт’амéц"
     },
     {
       "path": "verbs/399_get_confused.md",
@@ -6372,7 +6372,7 @@
       "id": "adapt",
       "title": "Пристосовуватися",
       "infinitive": "לְהִסְתַּגֵּל",
-      "transcription": "легістагéл"
+      "transcription": "легістаґéль"
     },
     {
       "path": "verbs/402_admire.md",
@@ -6386,7 +6386,7 @@
       "id": "advise",
       "title": "Радити",
       "infinitive": "לְיַעֵץ",
-      "transcription": "лейаéц"
+      "transcription": "леяéц"
     },
     {
       "path": "verbs/404_accompany.md",
@@ -6421,7 +6421,7 @@
       "id": "calm",
       "title": "Заспокоювати",
       "infinitive": "לְהַרְגִּיעַ",
-      "transcription": "легаргíа"
+      "transcription": "легарґíа"
     },
     {
       "path": "verbs/409_carry.md",
@@ -6442,7 +6442,7 @@
       "id": "claim",
       "title": "Стверджувати",
       "infinitive": "לִטְעֹן",
-      "transcription": "літóн"
+      "transcription": "літ’óн"
     },
     {
       "path": "verbs/411_compete.md",
@@ -6470,7 +6470,7 @@
       "id": "divide",
       "title": "Розділяти; ділити",
       "infinitive": "לְפַצֵּל",
-      "transcription": "лефацéл"
+      "transcription": "лефацéль"
     },
     {
       "path": "verbs/415_doubt.md",
@@ -6512,7 +6512,7 @@
       "id": "arrive",
       "title": "Діставатися; прибувати",
       "infinitive": "לְהַגִּיעַ",
-      "transcription": "легагíа"
+      "transcription": "легаґíа"
     },
     {
       "path": "verbs/420_forgive.md",
@@ -6547,14 +6547,14 @@
       "id": "indicate",
       "title": "Зазначати; вказувати",
       "infinitive": "לְצַיֵּן",
-      "transcription": "лецайéн"
+      "transcription": "лецає́н"
     },
     {
       "path": "verbs/425_insist.md",
       "id": "insist",
       "title": "Наполягати",
       "infinitive": "לְהִתְעַקֵּשׁ",
-      "transcription": "легітакéш"
+      "transcription": "легіт’акéш"
     },
     {
       "path": "verbs/426_interrupt.md",
@@ -6568,7 +6568,7 @@
       "id": "introduce",
       "title": "Знайомити",
       "infinitive": "לְהַפְגִּישׁ",
-      "transcription": "легафгíш"
+      "transcription": "легафґíш"
     },
     {
       "path": "verbs/428_invent.md",
@@ -6589,7 +6589,7 @@
       "id": "start",
       "title": "Починати",
       "infinitive": "לְהַתְחִיל",
-      "transcription": "легатхíл"
+      "transcription": "легатхíль"
     },
     {
       "path": "verbs/430_judge.md",
@@ -6617,21 +6617,21 @@
       "id": "miss",
       "title": "Скучати; сумувати",
       "infinitive": "לְהִתְגַּעְגֵּעַ",
-      "transcription": "легітгаагéа"
+      "transcription": "легітґааґéа"
     },
     {
       "path": "verbs/434_obey.md",
       "id": "obey",
       "title": "Слухатися; підкорятися",
       "infinitive": "לְצַיֵּת",
-      "transcription": "лецайéт"
+      "transcription": "лецає́т"
     },
     {
       "path": "verbs/435_fulfill.md",
       "id": "fulfill",
       "title": "Здійснювати; втілювати",
       "infinitive": "לְהַגְשִׁים",
-      "transcription": "легагшíм"
+      "transcription": "легаґшíм"
     },
     {
       "path": "verbs/436_perform.md",
@@ -6666,7 +6666,7 @@
       "id": "finish",
       "title": "Закінчувати",
       "infinitive": "לְסַיֵּם",
-      "transcription": "лесайéм"
+      "transcription": "лесає́м"
     },
     {
       "path": "verbs/440_console.md",
@@ -6701,7 +6701,7 @@
       "id": "respond",
       "title": "Реагувати",
       "infinitive": "לְהָגִיב",
-      "transcription": "легагíв"
+      "transcription": "легаґíв"
     },
     {
       "path": "verbs/445_restore.md",
@@ -6764,7 +6764,7 @@
       "id": "step",
       "title": "Крокувати",
       "infinitive": "לִצְעֹד",
-      "transcription": "ліцóд"
+      "transcription": "ліц’óд"
     },
     {
       "path": "verbs/453_store.md",
@@ -6799,14 +6799,14 @@
       "id": "threaten",
       "title": "Погрожувати",
       "infinitive": "לְאַיֵּם",
-      "transcription": "леайéм"
+      "transcription": "леає́м"
     },
     {
       "path": "verbs/458_tolerate.md",
       "id": "tolerate",
       "title": "Терпіти",
       "infinitive": "לִסְבֹּל",
-      "transcription": "лісбóл"
+      "transcription": "лісбóль"
     },
     {
       "path": "verbs/459_support_family.md",
@@ -6876,7 +6876,7 @@
       "id": "match_up",
       "title": "Узгоджуватися; пасувати",
       "infinitive": "לִתְאֹם",
-      "transcription": "літóм"
+      "transcription": "літ’óм"
     },
     {
       "path": "verbs/468_instruct.md",
@@ -6932,7 +6932,7 @@
       "id": "cheer_up_self",
       "title": "Підбадьорюватися",
       "infinitive": "לְהִתְעוֹדֵד",
-      "transcription": "легітодéд"
+      "transcription": "легіт’одéд"
     },
     {
       "path": "verbs/475_motivate.md",
@@ -6953,7 +6953,7 @@
       "id": "pressure",
       "title": "Тиснути; підганяти",
       "infinitive": "לְהַלְחִיץ",
-      "transcription": "легалхíц"
+      "transcription": "легальхíц"
     },
     {
       "path": "verbs/478_mark.md",
@@ -6988,7 +6988,7 @@
       "id": "interest",
       "title": "Цікавити",
       "infinitive": "לְעַנְיֵן",
-      "transcription": "леанйéн"
+      "transcription": "леан’є́н"
     },
     {
       "path": "verbs/482_fascinate.md",
@@ -7016,7 +7016,7 @@
       "id": "provide_for",
       "title": "Утримувати; забезпечувати",
       "infinitive": "לְכַלְכֵּל",
-      "transcription": "лехалкéл"
+      "transcription": "лехалькéль"
     },
     {
       "path": "verbs/486_register.md",
@@ -7065,7 +7065,7 @@
       "id": "implement",
       "title": "Упроваджувати",
       "infinitive": "לְיַשֵּׂם",
-      "transcription": "лейасéм"
+      "transcription": "леясéм"
     },
     {
       "path": "verbs/492_realize.md",
@@ -7079,7 +7079,7 @@
       "id": "come_true",
       "title": "Здійснюватися",
       "infinitive": "לְהִתְגַּשֵּׁם",
-      "transcription": "легітгашéм"
+      "transcription": "легітґашéм"
     },
     {
       "path": "verbs/494_enforce.md",
@@ -7100,7 +7100,7 @@
       "id": "designate",
       "title": "Призначати; визначати",
       "infinitive": "לְיַעֵד",
-      "transcription": "лейаéд"
+      "transcription": "леяéд"
     },
     {
       "path": "verbs/497_cheer_up.md",
@@ -7114,7 +7114,7 @@
       "id": "contrast",
       "title": "Протиставляти",
       "infinitive": "לְהַנְגִּיד",
-      "transcription": "легангíд"
+      "transcription": "леганґíд"
     },
     {
       "path": "verbs/499_disprove.md",
@@ -7135,7 +7135,7 @@
       "id": "deal_with",
       "title": "Займатися; возитися",
       "infinitive": "לְהִתְעַסֵּק",
-      "transcription": "легітасéк"
+      "transcription": "легіт’асéк"
     },
     {
       "path": "verbs/501_chase.md",
@@ -7163,7 +7163,7 @@
       "id": "bark",
       "title": "Гавкати",
       "infinitive": "לִנְבּוֹחַ",
-      "transcription": "лінвóах"
+      "transcription": "лінбóах"
     },
     {
       "path": "verbs/505_plow.md",
@@ -7191,7 +7191,7 @@
       "id": "brood",
       "title": "Висиджувати яйця",
       "infinitive": "לִדְגּוֹר",
-      "transcription": "лідгóр"
+      "transcription": "лідґóр"
     },
     {
       "path": "verbs/509_kick.md",
@@ -7233,7 +7233,7 @@
       "id": "kill",
       "title": "Вбивати",
       "infinitive": "לַהֲרֹג",
-      "transcription": "лагарóг"
+      "transcription": "лагарóґ"
     },
     {
       "path": "verbs/514_shoot.md",
@@ -7261,7 +7261,7 @@
       "id": "cut_off",
       "title": "Відрізати",
       "infinitive": "לִגְזֹר",
-      "transcription": "лігзóр"
+      "transcription": "ліґзóр"
     },
     {
       "path": "verbs/518_bend.md",
@@ -7289,21 +7289,21 @@
       "id": "wrap_up",
       "title": "Завершувати",
       "infinitive": "לִגְמוֹר",
-      "transcription": "лігмóр"
+      "transcription": "ліґмóр"
     },
     {
       "path": "verbs/521_be_angry.md",
       "id": "be_angry",
       "title": "Сердитися",
       "infinitive": "לִכְעוֹס",
-      "transcription": "ліхóс"
+      "transcription": "ліх’óс"
     },
     {
       "path": "verbs/522_play_instrument.md",
       "id": "play_instrument",
       "title": "Грати (на інструменті)",
       "infinitive": "לְנַגֵּן",
-      "transcription": "ленагéн"
+      "transcription": "ленаґéн"
     },
     {
       "path": "verbs/523_spend_time.md",
@@ -7352,7 +7352,7 @@
       "id": "get_annoyed",
       "title": "Дратуватися",
       "infinitive": "לְהִתְעַצְבֵּן",
-      "transcription": "легітацбéн"
+      "transcription": "легіт’ацбéн"
     },
     {
       "path": "verbs/53_get_up.md",
@@ -7373,7 +7373,7 @@
       "id": "oppose",
       "title": "Заперечувати",
       "infinitive": "לְהִתְנַגֵּד",
-      "transcription": "легітнагéд"
+      "transcription": "легітнаґéд"
     },
     {
       "path": "verbs/532_undress.md",
@@ -7464,7 +7464,7 @@
       "id": "feel",
       "title": "Відчувати",
       "infinitive": "לְהַרְגִּישׁ",
-      "transcription": "легаргíш"
+      "transcription": "легарґíш"
     },
     {
       "path": "verbs/64_try.md",
@@ -7478,7 +7478,7 @@
       "id": "meet",
       "title": "Зустрічати",
       "infinitive": "לִפְגּוֹשׁ",
-      "transcription": "ліфгóш"
+      "transcription": "ліфґóш"
     },
     {
       "path": "verbs/66_invite.md",
@@ -7583,7 +7583,7 @@
       "id": "wake_up",
       "title": "Прокидатися",
       "infinitive": "לְהִתְעוֹרֵר",
-      "transcription": "легіт'орéр"
+      "transcription": "легіт’орéр"
     },
     {
       "path": "verbs/81_rest.md",
@@ -7604,7 +7604,7 @@
       "id": "drive",
       "title": "Водити; кермувати",
       "infinitive": "לִנְהֹג",
-      "transcription": "лінгóг"
+      "transcription": "лінгóґ"
     },
     {
       "path": "verbs/84_change.md",
@@ -7653,7 +7653,7 @@
       "id": "visit",
       "title": "Відвідувати",
       "infinitive": "לְבַקֵּר",
-      "transcription": "лебакéр"
+      "transcription": "левакéр"
     },
     {
       "path": "verbs/91_hold.md",
@@ -7709,7 +7709,7 @@
       "id": "discover",
       "title": "Відкривати; виявляти",
       "infinitive": "לְגַלּוֹת",
-      "transcription": "легалóт"
+      "transcription": "леґалóт"
     },
     {
       "path": "verbs/99_thank.md",

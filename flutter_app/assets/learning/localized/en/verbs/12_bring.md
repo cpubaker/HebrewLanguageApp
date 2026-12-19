@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מֵבִיא (meví)
-- feminine singular: מְבִיאָה (meviá)
-- masculine plural: מְבִיאִים (meviím)
-- feminine plural: מְבִיאוֹת (meviót)
+- feminine singular: מְבִיאָה (mevi’á)
+- masculine plural: מְבִיאִים (mevi’ím)
+- feminine plural: מְבִיאוֹת (mevi’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): הֵבֵאתָ (hevéta)
 - you (f. sg.): הֵבֵאת (hevét)
 - he: הֵבִיא (heví)
-- she: הֵבִיאָה (hevía)
+- she: הֵבִיאָה (heví’a)
 - we: הֵבֵאנוּ (hevénu)
-- you (m./mixed pl.): הֲבֵאתֶם (hevetém)
-- you (f. pl.): הֲבֵאתֶן (hevetén)
-- they: הֵבִיאוּ (hevíu)
+- you (m./mixed pl.): הֲבֵאתֶם (havetém)
+- you (f. pl.): הֲבֵאתֶן (havetén)
+- they: הֵבִיאוּ (heví’u)
 
 ## Future tense
 
 - I: אָבִיא (aví)
 - you (m. sg.): תָּבִיא (taví)
-- you (f. sg.): תָּבִיאִי (tavíyi)
+- you (f. sg.): תָּבִיאִי (taví’i)
 - he: יָבִיא (yaví)
 - she: תָּבִיא (taví)
 - we: נָבִיא (naví)
-- you (m./mixed pl.): תָּבִיאוּ (tavíu)
+- you (m./mixed pl.): תָּבִיאוּ (taví’u)
 - you (f. pl.): תָּבֵאנָה (tavéna)
-- they: יָבִיאוּ (yavíu)
+- they: יָבִיאוּ (yaví’u)
 
 ## Imperative
 
 - (you, m. sg.): הָבֵא (havé)
-- (you, f. sg.): הָבִיאִי (havíyi)
-- (you, pl.): הָבִיאוּ (havíu)
+- (you, f. sg.): הָבִיאִי (haví’i)
+- (you, pl.): הָבִיאוּ (haví’u)

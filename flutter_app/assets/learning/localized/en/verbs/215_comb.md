@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְרֹק (srók)
+- (you, m. sg.): סְרֹק (srok)
 - (you, f. sg.): סִרְקִי (sirkí)
 - (you, pl.): סִרְקוּ (sirkú)

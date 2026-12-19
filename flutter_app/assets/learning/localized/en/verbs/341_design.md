@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְעַצֵּב (leatsév)
+- לְעַצֵּב (le’atsév)
 
 ## Present tense
 
-- masculine singular: מְעַצֵּב (meatsév)
-- feminine singular: מְעַצֶּבֶת (meatsévet)
-- masculine plural: מְעַצְּבִים (meatsvím)
-- feminine plural: מְעַצְּבוֹת (meatsvót)
+- masculine singular: מְעַצֵּב (me’atsév)
+- feminine singular: מְעַצֶּבֶת (me’atsévet)
+- masculine plural: מְעַצְּבִים (me’atsvím)
+- feminine plural: מְעַצְּבוֹת (me’atsvót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲעַצֵּב (aatsév)
-- you (m. sg.): תְּעַצֵּב (teatsév)
-- you (f. sg.): תְּעַצְּבִי (teatsví)
-- he: יְעַצֵּב (yeatsév)
-- she: תְּעַצֵּב (teatsév)
-- we: נְעַצֵּב (neatsév)
-- you (m./mixed pl.): תְּעַצְּבוּ (teatsvú)
-- you (f. pl.): תְּעַצֵּבְנָה (teatsévna)
-- they: יְעַצְּבוּ (yeatsvú)
+- I: אֲעַצֵּב (a’atsév)
+- you (m. sg.): תְּעַצֵּב (te’atsév)
+- you (f. sg.): תְּעַצְּבִי (te’atsví)
+- he: יְעַצֵּב (ye’atsév)
+- she: תְּעַצֵּב (te’atsév)
+- we: נְעַצֵּב (ne’atsév)
+- you (m./mixed pl.): תְּעַצְּבוּ (te’atsvú)
+- you (f. pl.): תְּעַצֵּבְנָה (te’atsévna)
+- they: יְעַצְּבוּ (ye’atsvú)
 
 ## Imperative
 

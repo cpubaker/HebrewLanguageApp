@@ -19,7 +19,7 @@
 - you (f. sg.): הוֹדֵית (hodét)
 - he: הוֹדָה (hodá)
 - she: הוֹדְתָה (hodetá)
-- we: הוֹדֵינוּ (hodéynu)
+- we: הוֹדֵינוּ (hodénu)
 - you (m./mixed pl.): הוֹדֵיתֶם (hodetém)
 - you (f. pl.): הוֹדֵיתֶן (hodetén)
 - they: הוֹדוּ (hodú)
@@ -33,7 +33,7 @@
 - she: תּוֹדֶה (todé)
 - we: נוֹדֶה (nodé)
 - you (m./mixed pl.): תּוֹדוּ (todú)
-- you (f. pl.): תּוֹדֶינָה (todéyna)
+- you (f. pl.): תּוֹדֶינָה (todéna)
 - they: יוֹדוּ (yodú)
 
 ## Imperative

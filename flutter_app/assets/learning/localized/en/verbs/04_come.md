@@ -7,37 +7,37 @@
 ## Present tense
 
 - masculine singular: בָּא (ba)
-- feminine singular: בָּאָה (baá)
-- masculine plural: בָּאִים (baím)
-- feminine plural: בָּאוֹת (baót)
+- feminine singular: בָּאָה (ba’á)
+- masculine plural: בָּאִים (ba’ím)
+- feminine plural: בָּאוֹת (ba’ót)
 
 ## Past tense
 
 - I (m.): בָּאתִי (báti)
 - I (f.): בָּאתִי (báti)
 - you (m. sg.): בָּאתָ (báta)
-- you (f. sg.): בָּאתְּ (bát)
+- you (f. sg.): בָּאתְּ (bat)
 - he: בָּא (ba)
-- she: בָּאָה (báa)
+- she: בָּאָה (bá’a)
 - we: בָּאנוּ (bánu)
 - you (m./mixed pl.): בָּאתֶם (batém)
 - you (f. pl.): בָּאתֶן (batén)
-- they: בָּאוּ (báu)
+- they: בָּאוּ (bá’u)
 
 ## Future tense
 
 - I: אָבוֹא (avó)
 - you (m. sg.): תָּבוֹא (tavó)
-- you (f. sg.): תָּבוֹאִי (tavói)
+- you (f. sg.): תָּבוֹאִי (tavó’i)
 - he: יָבוֹא (yavó)
 - she: תָּבוֹא (tavó)
 - we: נָבוֹא (navó)
-- you (m./mixed pl.): תָּבוֹאוּ (tavóu)
+- you (m./mixed pl.): תָּבוֹאוּ (tavó’u)
 - you (f. pl.): תָּבוֹאנָה (tavóna)
-- they: יָבוֹאוּ (yavóu)
+- they: יָבוֹאוּ (yavó’u)
 
 ## Imperative
 
-- (you, m. sg.): בּוֹא (bó)
-- (you, f. sg.): בּוֹאִי (bói)
-- (you, pl.): בּוֹאוּ (bóu)
+- (you, m. sg.): בּוֹא (bo)
+- (you, f. sg.): בּוֹאִי (bó’i)
+- (you, pl.): בּוֹאוּ (bó’u)

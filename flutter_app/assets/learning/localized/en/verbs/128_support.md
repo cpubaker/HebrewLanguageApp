@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): תְּמֹךְ (tmókh)
+- (you, m. sg.): תְּמֹךְ (tmokh)
 - (you, f. sg.): תִּמְכִי (timkhí)
 - (you, pl.): תִּמְכוּ (timkhú)

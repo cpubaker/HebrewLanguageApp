@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מוֹצִיא (motsí)
-- feminine singular: מוֹצִיאָה (motsiá)
-- masculine plural: מוֹצִיאִים (motsiím)
-- feminine plural: מוֹצִיאוֹת (motsiót)
+- feminine singular: מוֹצִיאָה (motsi’á)
+- masculine plural: מוֹצִיאִים (motsi’ím)
+- feminine plural: מוֹצִיאוֹת (motsi’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): הוֹצֵאתָ (hotséta)
 - you (f. sg.): הוֹצֵאת (hotsét)
 - he: הוֹצִיא (hotsí)
-- she: הוֹצִיאָה (hotsía)
+- she: הוֹצִיאָה (hotsí’a)
 - we: הוֹצֵאנוּ (hotsénu)
 - you (m./mixed pl.): הוֹצֵאתֶם (hotsetém)
 - you (f. pl.): הוֹצֵאתֶן (hotsetén)
-- they: הוֹצִיאוּ (hotsíu)
+- they: הוֹצִיאוּ (hotsí’u)
 
 ## Future tense
 
 - I: אוֹצִיא (otsí)
 - you (m. sg.): תּוֹצִיא (totsí)
-- you (f. sg.): תּוֹצִיאִי (totsíyi)
+- you (f. sg.): תּוֹצִיאִי (totsí’i)
 - he: יוֹצִיא (yotsí)
 - she: תּוֹצִיא (totsí)
 - we: נוֹצִיא (notsí)
-- you (m./mixed pl.): תּוֹצִיאוּ (totsíu)
+- you (m./mixed pl.): תּוֹצִיאוּ (totsí’u)
 - you (f. pl.): תּוֹצֵאנָה (totséna)
-- they: יוֹצִיאוּ (yotsíu)
+- they: יוֹצִיאוּ (yotsí’u)
 
 ## Imperative
 
 - (you, m. sg.): הוֹצֵא (hotsé)
-- (you, f. sg.): הוֹצִיאִי (hotsíyi)
-- (you, pl.): הוֹצִיאוּ (hotsíu)
+- (you, f. sg.): הוֹצִיאִי (hotsí’i)
+- (you, pl.): הוֹצִיאוּ (hotsí’u)

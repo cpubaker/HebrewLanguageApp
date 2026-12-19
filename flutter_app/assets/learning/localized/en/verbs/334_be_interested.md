@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְעַנְיֵן (lehitanyén)
+- לְהִתְעַנְיֵן (lehit’anyén)
 
 ## Present tense
 
-- masculine singular: מִתְעַנְיֵן (mitanyén)
-- feminine singular: מִתְעַנְיֶנֶת (mitanyénet)
-- masculine plural: מִתְעַנְיְנִים (mitanyením)
-- feminine plural: מִתְעַנְיְנוֹת (mitanyenót)
+- masculine singular: מִתְעַנְיֵן (mit’anyén)
+- feminine singular: מִתְעַנְיֶנֶת (mit’anyénet)
+- masculine plural: מִתְעַנְיְנִים (mit’anyením)
+- feminine plural: מִתְעַנְיְנוֹת (mit’anyenót)
 
 ## Past tense
 
-- I (m.): הִתְעַנְיַנְתִּי (hitanyánti)
-- I (f.): הִתְעַנְיַנְתִּי (hitanyánti)
-- you (m. sg.): הִתְעַנְיַנְתָּ (hitanyánta)
-- you (f. sg.): הִתְעַנְיַנְתְּ (hitanyánt)
-- he: הִתְעַנְיֵן (hitanyén)
-- she: הִתְעַנְיְנָה (hitanyená)
-- we: הִתְעַנְיַנּוּ (hitanyánnu)
-- you (m./mixed pl.): הִתְעַנְיַנְתֶּם (hitanyantém)
-- you (f. pl.): הִתְעַנְיַנְתֶּן (hitanyantén)
-- they: הִתְעַנְיְנוּ (hitanyenú)
+- I (m.): הִתְעַנְיַנְתִּי (hit’anyánti)
+- I (f.): הִתְעַנְיַנְתִּי (hit’anyánti)
+- you (m. sg.): הִתְעַנְיַנְתָּ (hit’anyánta)
+- you (f. sg.): הִתְעַנְיַנְתְּ (hit’anyánt)
+- he: הִתְעַנְיֵן (hit’anyén)
+- she: הִתְעַנְיְנָה (hit’anyená)
+- we: הִתְעַנְיַנּוּ (hit’anyánu)
+- you (m./mixed pl.): הִתְעַנְיַנְתֶּם (hit’anyantém)
+- you (f. pl.): הִתְעַנְיַנְתֶּן (hit’anyantén)
+- they: הִתְעַנְיְנוּ (hit’anyenú)
 
 ## Future tense
 
-- I: אֶתְעַנְיֵן (etanyén)
-- you (m. sg.): תִּתְעַנְיֵן (titanyén)
-- you (f. sg.): תִּתְעַנְיְנִי (titanyení)
-- he: יִתְעַנְיֵן (yitanyén)
-- she: תִּתְעַנְיֵן (titanyén)
-- we: נִתְעַנְיֵן (nitanyén)
-- you (m./mixed pl.): תִּתְעַנְיְנוּ (titanyenú)
-- you (f. pl.): תִּתְעַנְיֵנָּה (titanyénna)
-- they: יִתְעַנְיְנוּ (yitanyenú)
+- I: אֶתְעַנְיֵן (et’anyén)
+- you (m. sg.): תִּתְעַנְיֵן (tit’anyén)
+- you (f. sg.): תִּתְעַנְיְנִי (tit’anyení)
+- he: יִתְעַנְיֵן (yit’anyén)
+- she: תִּתְעַנְיֵן (tit’anyén)
+- we: נִתְעַנְיֵן (nit’anyén)
+- you (m./mixed pl.): תִּתְעַנְיְנוּ (tit’anyenú)
+- you (f. pl.): תִּתְעַנְיֵנָּה (tit’anyéna)
+- they: יִתְעַנְיְנוּ (yit’anyenú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְעַנְיֵן (hitanyén)
-- (you, f. sg.): הִתְעַנְיְנִי (hitanyení)
-- (you, pl.): הִתְעַנְיְנוּ (hitanyenú)
+- (you, m. sg.): הִתְעַנְיֵן (hit’anyén)
+- (you, f. sg.): הִתְעַנְיְנִי (hit’anyení)
+- (you, pl.): הִתְעַנְיְנוּ (hit’anyenú)

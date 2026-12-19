@@ -19,7 +19,7 @@
 - you (f. sg.): הִתְכַּוַּנְתְּ (hitkavánt)
 - he: הִתְכַּוֵּן (hitkavén)
 - she: הִתְכַּוְּנָה (hitkavná)
-- we: הִתְכַּוַּנּוּ (hitkavánnu)
+- we: הִתְכַּוַּנּוּ (hitkavánu)
 - you (m./mixed pl.): הִתְכַּוַּנְתֶּם (hitkavantém)
 - you (f. pl.): הִתְכַּוַּנְתֶּן (hitkavantén)
 - they: הִתְכַּוְּנוּ (hitkavnú)
@@ -33,7 +33,7 @@
 - she: תִּתְכַּוֵּן (titkavén)
 - we: נִתְכַּוֵּן (nitkavén)
 - you (m./mixed pl.): תִּתְכַּוְּנוּ (titkavnú)
-- you (f. pl.): תִּתְכַּוֵּנָּה (titkavénna)
+- you (f. pl.): תִּתְכַּוֵּנָּה (titkavéna)
 - they: יִתְכַּוְּנוּ (yitkavnú)
 
 ## Imperative

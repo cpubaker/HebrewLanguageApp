@@ -7,7 +7,7 @@
 ## Present tense
 
 - masculine singular: בּוֹרֵחַ (boréakh)
-- feminine singular: בּוֹרַחַת (borakhákhat)
+- feminine singular: בּוֹרַחַת (borákhat)
 - masculine plural: בּוֹרְחִים (borkhím)
 - feminine plural: בּוֹרְחוֹת (borkhót)
 
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): בְּרַח (brákh)
+- (you, m. sg.): בְּרַח (brakh)
 - (you, f. sg.): בִּרְחִי (birkhí)
 - (you, pl.): בִּרְחוּ (birkhú)

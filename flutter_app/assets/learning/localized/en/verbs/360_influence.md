@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מַשְׁפִּיעַ (mashpía)
-- feminine singular: מַשְׁפִּיעָה (mashpiá)
-- masculine plural: מַשְׁפִּיעִים (mashpiím)
-- feminine plural: מַשְׁפִּיעוֹת (mashpiót)
+- feminine singular: מַשְׁפִּיעָה (mashpi’á)
+- masculine plural: מַשְׁפִּיעִים (mashpi’ím)
+- feminine plural: מַשְׁפִּיעוֹת (mashpi’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): הִשְׁפַּעְתָּ (hishpáta)
 - you (f. sg.): הִשְׁפַּעְתְּ (hishpát)
 - he: הִשְׁפִּיעַ (hishpía)
-- she: הִשְׁפִּיעָה (hishpía)
+- she: הִשְׁפִּיעָה (hishpí’a)
 - we: הִשְׁפַּעְנוּ (hishpánu)
-- you (m./mixed pl.): הִשְׁפַּעְתֶּם (hishpaatém)
-- you (f. pl.): הִשְׁפַּעְתֶּן (hishpaatén)
-- they: הִשְׁפִּיעוּ (hishpíu)
+- you (m./mixed pl.): הִשְׁפַּעְתֶּם (hishpa’atém)
+- you (f. pl.): הִשְׁפַּעְתֶּן (hishpa’atén)
+- they: הִשְׁפִּיעוּ (hishpí’u)
 
 ## Future tense
 
 - I: אַשְׁפִּיעַ (ashpía)
 - you (m. sg.): תַּשְׁפִּיעַ (tashpía)
-- you (f. sg.): תַּשְׁפִּיעִי (tashpíi)
+- you (f. sg.): תַּשְׁפִּיעִי (tashpí’i)
 - he: יַשְׁפִּיעַ (yashpía)
 - she: תַּשְׁפִּיעַ (tashpía)
 - we: נַשְׁפִּיעַ (nashpía)
-- you (m./mixed pl.): תַּשְׁפִּיעוּ (tashpíu)
+- you (m./mixed pl.): תַּשְׁפִּיעוּ (tashpí’u)
 - you (f. pl.): תַּשְׁפַּעְנָה (tashpána)
-- they: יַשְׁפִּיעוּ (yashpíu)
+- they: יַשְׁפִּיעוּ (yashpí’u)
 
 ## Imperative
 
 - (you, m. sg.): הַשְׁפֵּעַ (hashpéa)
-- (you, f. sg.): הַשְׁפִּיעִי (hashpíi)
-- (you, pl.): הַשְׁפִּיעוּ (hashpíu)
+- (you, f. sg.): הַשְׁפִּיעִי (hashpí’i)
+- (you, pl.): הַשְׁפִּיעוּ (hashpí’u)

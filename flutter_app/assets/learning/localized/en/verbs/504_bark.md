@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לִנְבּוֹחַ (linvóakh)
+- לִנְבּוֹחַ (linbóakh)
 
 ## Present tense
 
@@ -28,16 +28,16 @@
 
 - I: אֶנְבַּח (enbákh)
 - you (m. sg.): תִּנְבַּח (tinbákh)
-- you (f. sg.): תִּנְבְּחִי (tinbkhí)
+- you (f. sg.): תִּנְבְּחִי (tinbekhí)
 - he: יִנְבַּח (yinbákh)
 - she: תִּנְבַּח (tinbákh)
 - we: נִנְבַּח (ninbákh)
-- you (m./mixed pl.): תִּנְבְּחוּ (tinbkhú)
+- you (m./mixed pl.): תִּנְבְּחוּ (tinbekhú)
 - you (f. pl.): תִּנְבַּחְנָה (tinbákhna)
-- they: יִנְבְּחוּ (yinbkhú)
+- they: יִנְבְּחוּ (yinbekhú)
 
 ## Imperative
 
-- (you, m. sg.): נְבַח (nebákh)
+- (you, m. sg.): נְבַח (nevákh)
 - (you, f. sg.): נִבְחִי (nivkhí)
 - (you, pl.): נִבְחוּ (nivkhú)

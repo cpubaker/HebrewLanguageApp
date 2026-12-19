@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְנַעֵר (lenaér)
+- לְנַעֵר (lena’ér)
 
 ## Present tense
 
-- masculine singular: מְנַעֵר (menaér)
-- feminine singular: מְנַעֶרֶת (menaéret)
-- masculine plural: מְנַעֲרִים (menaarím)
-- feminine plural: מְנַעֲרוֹת (menaarót)
+- masculine singular: מְנַעֵר (mena’ér)
+- feminine singular: מְנַעֶרֶת (mena’éret)
+- masculine plural: מְנַעֲרִים (mena’arím)
+- feminine plural: מְנַעֲרוֹת (mena’arót)
 
 ## Past tense
 
-- I (m.): נִעַרְתִּי (niárti)
-- I (f.): נִעַרְתִּי (niárti)
-- you (m. sg.): נִעַרְתָּ (niárta)
-- you (f. sg.): נִעַרְתְּ (niárt)
-- he: נִעֵר (niér)
-- she: נִעֲרָה (niará)
-- we: נִעַרְנוּ (niárnu)
-- you (m./mixed pl.): נִעַרְתֶּם (niartém)
-- you (f. pl.): נִעַרְתֶּן (niartén)
-- they: נִעֲרוּ (niarú)
+- I (m.): נִעַרְתִּי (ni’árti)
+- I (f.): נִעַרְתִּי (ni’árti)
+- you (m. sg.): נִעַרְתָּ (ni’árta)
+- you (f. sg.): נִעַרְתְּ (ni’árt)
+- he: נִעֵר (ni’ér)
+- she: נִעֲרָה (ni’ará)
+- we: נִעַרְנוּ (ni’árnu)
+- you (m./mixed pl.): נִעַרְתֶּם (ni’artém)
+- you (f. pl.): נִעַרְתֶּן (ni’artén)
+- they: נִעֲרוּ (ni’arú)
 
 ## Future tense
 
-- I: אֲנַעֵר (anaér)
-- you (m. sg.): תְּנַעֵר (tenaér)
-- you (f. sg.): תְּנַעֲרִי (tenaarí)
-- he: יְנַעֵר (yenaér)
-- she: תְּנַעֵר (tenaér)
-- we: נְנַעֵר (nenaér)
-- you (m./mixed pl.): תְּנַעֲרוּ (tenaarú)
-- you (f. pl.): תְּנַעֵרְנָה (tenaérna)
-- they: יְנַעֲרוּ (yenaarú)
+- I: אֲנַעֵר (ana’ér)
+- you (m. sg.): תְּנַעֵר (tena’ér)
+- you (f. sg.): תְּנַעֲרִי (tena’arí)
+- he: יְנַעֵר (yena’ér)
+- she: תְּנַעֵר (tena’ér)
+- we: נְנַעֵר (nena’ér)
+- you (m./mixed pl.): תְּנַעֲרוּ (tena’arú)
+- you (f. pl.): תְּנַעֵרְנָה (tena’érna)
+- they: יְנַעֲרוּ (yena’arú)
 
 ## Imperative
 
-- (you, m. sg.): נַעֵר (naér)
-- (you, f. sg.): נַעֲרִי (naarí)
-- (you, pl.): נַעֲרוּ (naarú)
+- (you, m. sg.): נַעֵר (na’ér)
+- (you, f. sg.): נַעֲרִי (na’arí)
+- (you, pl.): נַעֲרוּ (na’arú)

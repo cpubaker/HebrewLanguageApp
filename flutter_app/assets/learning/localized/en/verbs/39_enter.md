@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לְהִיכָּנֵס (leyikanés)
+- לְהִיכָּנֵס (lehikanés)
 
 ## Present tense
 

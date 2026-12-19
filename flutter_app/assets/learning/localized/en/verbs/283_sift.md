@@ -33,7 +33,7 @@
 - she: תְּנַפֶּה (tenapé)
 - we: נְנַפֶּה (nenapé)
 - you (m./mixed pl.): תְּנַפּוּ (tenapú)
-- you (f. pl.): תְּנַפֶּינָה (tenapéyna)
+- you (f. pl.): תְּנַפֶּינָה (tenapéna)
 - they: יְנַפּוּ (yenapú)
 
 ## Imperative

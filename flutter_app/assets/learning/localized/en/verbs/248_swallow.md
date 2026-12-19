@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: בּוֹלֵעַ (boléa)
-- feminine singular: בּוֹלַעַת (boláat)
-- masculine plural: בּוֹלְעִים (bol'ím)
-- feminine plural: בּוֹלְעוֹת (bol'ót)
+- feminine singular: בּוֹלַעַת (bolá’at)
+- masculine plural: בּוֹלְעִים (bol’ím)
+- feminine plural: בּוֹלְעוֹת (bol’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): בָּלַעְתָּ (baláta)
 - you (f. sg.): בָּלַעְתְּ (balát)
 - he: בָּלַע (balá)
-- she: בָּלְעָה (bal'á)
+- she: בָּלְעָה (bal’á)
 - we: בָּלַעְנוּ (balánu)
-- you (m./mixed pl.): בְּלַעְתֶּם (blaatém)
-- you (f. pl.): בְּלַעְתֶּן (blaatén)
-- they: בָּלְעוּ (bal'ú)
+- you (m./mixed pl.): בְּלַעְתֶּם (bla’atém)
+- you (f. pl.): בְּלַעְתֶּן (bla’atén)
+- they: בָּלְעוּ (bal’ú)
 
 ## Future tense
 
 - I: אֶבְלַע (evlá)
 - you (m. sg.): תִּבְלַע (tivlá)
-- you (f. sg.): תִּבְלְעִי (tivle'í)
+- you (f. sg.): תִּבְלְעִי (tivle’í)
 - he: יִבְלַע (yivlá)
 - she: תִּבְלַע (tivlá)
 - we: נִבְלַע (nivlá)
-- you (m./mixed pl.): תִּבְלְעוּ (tivle'ú)
+- you (m./mixed pl.): תִּבְלְעוּ (tivle’ú)
 - you (f. pl.): תִּבְלַעְנָה (tivlána)
-- they: יִבְלְעוּ (yivle'ú)
+- they: יִבְלְעוּ (yivle’ú)
 
 ## Imperative
 
-- (you, m. sg.): בְּלַע (blá)
-- (you, f. sg.): בִּלְעִי (bil'í)
-- (you, pl.): בִּלְעוּ (bil'ú)
+- (you, m. sg.): בְּלַע (bla)
+- (you, f. sg.): בִּלְעִי (bil’í)
+- (you, pl.): בִּלְעוּ (bil’ú)

@@ -18,8 +18,8 @@
 - you (m. sg.): הִרְשֵׁיתָ (hirshéta)
 - you (f. sg.): הִרְשֵׁית (hirshét)
 - he: הִרְשָׁה (hirshá)
-- she: הִרְשְׁתָה (hirshtá)
-- we: הִרְשֵׁינוּ (hirshéynu)
+- she: הִרְשְׁתָה (hirshetá)
+- we: הִרְשֵׁינוּ (hirshénu)
 - you (m./mixed pl.): הִרְשֵׁיתֶם (hirshetém)
 - you (f. pl.): הִרְשֵׁיתֶן (hirshetén)
 - they: הִרְשׁוּ (hirshú)
@@ -33,7 +33,7 @@
 - she: תַּרְשֶׁה (tarshé)
 - we: נַרְשֶׁה (narshé)
 - you (m./mixed pl.): תַּרְשׁוּ (tarshú)
-- you (f. pl.): תַּרְשֶׁינָה (tarshéyna)
+- you (f. pl.): תַּרְשֶׁינָה (tarshéna)
 - they: יַרְשׁוּ (yarshú)
 
 ## Imperative

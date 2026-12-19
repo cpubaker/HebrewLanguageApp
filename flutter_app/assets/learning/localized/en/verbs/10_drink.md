@@ -18,7 +18,7 @@
 - you (m. sg.): שָׁתִיתָ (shatíta)
 - you (f. sg.): שָׁתִית (shatít)
 - he: שָׁתָה (shatá)
-- she: שָׁתְתָה (shattá)
+- she: שָׁתְתָה (shatetá)
 - we: שָׁתִינוּ (shatínu)
 - you (m./mixed pl.): שְׁתִיתֶם (shtitém)
 - you (f. pl.): שְׁתִיתֶן (shtitén)
@@ -33,11 +33,11 @@
 - she: תִּשְׁתֶּה (tishté)
 - we: נִשְׁתֶּה (nishté)
 - you (m./mixed pl.): תִּשְׁתּוּ (tishtú)
-- you (f. pl.): תִּשְׁתֶּינָה (tishtéyna)
+- you (f. pl.): תִּשְׁתֶּינָה (tishténa)
 - they: יִשְׁתּוּ (yishtú)
 
 ## Imperative
 
-- (you, m. sg.): שְׁתֵה (shté)
-- (you, f. sg.): שְׁתִי (shtí)
-- (you, pl.): שְׁתוּ (shtú)
+- (you, m. sg.): שְׁתֵה (shte)
+- (you, f. sg.): שְׁתִי (shti)
+- (you, pl.): שְׁתוּ (shtu)

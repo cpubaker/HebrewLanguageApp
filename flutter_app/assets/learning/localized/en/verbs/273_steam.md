@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַדּוֹת (leadót)
+- לְאַדּוֹת (le’adót)
 
 ## Present tense
 
-- masculine singular: מְאַדֶּה (meadé)
-- feminine singular: מְאַדָּה (meadá)
-- masculine plural: מְאַדִּים (meadím)
-- feminine plural: מְאַדּוֹת (meadót)
+- masculine singular: מְאַדֶּה (me’adé)
+- feminine singular: מְאַדָּה (me’adá)
+- masculine plural: מְאַדִּים (me’adím)
+- feminine plural: מְאַדּוֹת (me’adót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַדֶּה (aadé)
-- you (m. sg.): תְּאַדֶּה (teadé)
-- you (f. sg.): תְּאַדִּי (teadí)
-- he: יְאַדֶּה (yeadé)
-- she: תְּאַדֶּה (teadé)
-- we: נְאַדֶּה (neadé)
-- you (m./mixed pl.): תְּאַדּוּ (teadú)
-- you (f. pl.): תְּאַדֶּינָה (teadéyna)
-- they: יְאַדּוּ (yeadú)
+- I: אֲאַדֶּה (a’adé)
+- you (m. sg.): תְּאַדֶּה (te’adé)
+- you (f. sg.): תְּאַדִּי (te’adí)
+- he: יְאַדֶּה (ye’adé)
+- she: תְּאַדֶּה (te’adé)
+- we: נְאַדֶּה (ne’adé)
+- you (m./mixed pl.): תְּאַדּוּ (te’adú)
+- you (f. pl.): תְּאַדֶּינָה (te’adéna)
+- they: יְאַדּוּ (ye’adú)
 
 ## Imperative
 

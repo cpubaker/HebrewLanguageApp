@@ -26,7 +26,7 @@
 
 ## Future tense
 
-- I: אֲנַחֵשׁ (enakhésh)
+- I: אֲנַחֵשׁ (anakhésh)
 - you (m. sg.): תְּנַחֵשׁ (tenakhésh)
 - you (f. sg.): תְּנַחֲשִׁי (tenakhashí)
 - he: יְנַחֵשׁ (yenakhésh)

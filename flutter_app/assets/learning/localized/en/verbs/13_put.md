@@ -16,7 +16,7 @@
 - I (m.): שַׂמְתִּי (sámti)
 - I (f.): שַׂמְתִּי (sámti)
 - you (m. sg.): שַׂמְתָּ (sámta)
-- you (f. sg.): שַׂמְתְּ (sámt)
+- you (f. sg.): שַׂמְתְּ (samt)
 - he: שָׂם (sam)
 - she: שָׂמָה (sáma)
 - we: שַׂמְנוּ (sámnu)
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שִׂים (sím)
+- (you, m. sg.): שִׂים (sim)
 - (you, f. sg.): שִׂימִי (sími)
 - (you, pl.): שִׂימוּ (símu)

@@ -18,11 +18,11 @@
 - you (m. sg.): הִתְלוֹנַנְתָּ (hitlonánta)
 - you (f. sg.): הִתְלוֹנַנְתְּ (hitlonánt)
 - he: הִתְלוֹנֵן (hitlonén)
-- she: הִתְלוֹנְנָה (hitlonná)
+- she: הִתְלוֹנְנָה (hitlonená)
 - we: הִתְלוֹנַנּוּ (hitlonánu)
 - you (m./mixed pl.): הִתְלוֹנַנְתֶּם (hitlonantém)
 - you (f. pl.): הִתְלוֹנַנְתֶּן (hitlonantén)
-- they: הִתְלוֹנְנוּ (hitlonnú)
+- they: הִתְלוֹנְנוּ (hitlonenú)
 
 ## Future tense
 

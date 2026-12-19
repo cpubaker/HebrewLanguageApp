@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱפוֹת (leefót)
+- לֶאֱפוֹת (le’efót)
 
 ## Present tense
 
@@ -33,7 +33,7 @@
 - she: תֹּאפֶה (tofé)
 - we: נֹאפֶה (nofé)
 - you (m./mixed pl.): תֹּאפוּ (tofú)
-- you (f. pl.): תֹּאפֶינָה (toféyna)
+- you (f. pl.): תֹּאפֶינָה (toféna)
 - they: יֹאפוּ (yofú)
 
 ## Imperative

@@ -20,8 +20,8 @@
 - he: גָּדַל (gadál)
 - she: גָּדְלָה (gadlá)
 - we: גָּדַלְנוּ (gadálnu)
-- you (m./mixed pl.): גְּדַלְתֶּם (gdeltém)
-- you (f. pl.): גְּדַלְתֶּן (gdeltén)
+- you (m./mixed pl.): גְּדַלְתֶּם (gdaltém)
+- you (f. pl.): גְּדַלְתֶּן (gdaltén)
 - they: גָּדְלוּ (gadlú)
 
 ## Future tense
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּדַל (gdál)
+- (you, m. sg.): גְּדַל (gdal)
 - (you, f. sg.): גִּדְלִי (gidlí)
 - (you, pl.): גִּדְלוּ (gidlú)

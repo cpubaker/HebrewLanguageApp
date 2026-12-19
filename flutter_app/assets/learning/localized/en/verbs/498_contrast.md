@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִנְגַּדְתִּי (hingádeti)
-- I (f.): הִנְגַּדְתִּי (hingádeti)
-- you (m. sg.): הִנְגַּדְתָּ (hingádeta)
-- you (f. sg.): הִנְגַּדְתְּ (hingádet)
+- I (m.): הִנְגַּדְתִּי (hingádti)
+- I (f.): הִנְגַּדְתִּי (hingádti)
+- you (m. sg.): הִנְגַּדְתָּ (hingádta)
+- you (f. sg.): הִנְגַּדְתְּ (hingádt)
 - he: הִנְגִּיד (hingíd)
 - she: הִנְגִּידָה (hingída)
 - we: הִנְגַּדְנוּ (hingádnu)
-- you (m./mixed pl.): הִנְגַּדְתֶּם (hingadetém)
-- you (f. pl.): הִנְגַּדְתֶּן (hingadetén)
+- you (m./mixed pl.): הִנְגַּדְתֶּם (hingadtém)
+- you (f. pl.): הִנְגַּדְתֶּן (hingadtén)
 - they: הִנְגִּידוּ (hingídu)
 
 ## Future tense

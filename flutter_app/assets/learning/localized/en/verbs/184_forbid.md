@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱסֹר (leesór)
+- לֶאֱסֹר (le’esór)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶאֱסֹר (eesór)
-- you (m. sg.): תֶּאֱסֹר (teesór)
-- you (f. sg.): תֶּאֶסְרִי (teesrí)
-- he: יֶאֱסֹר (yeesór)
-- she: תֶּאֱסֹר (teesór)
-- we: נֶאֱסֹר (neesór)
-- you (m./mixed pl.): תֶּאֶסְרוּ (teesrú)
-- you (f. pl.): תֶּאֱסֹרְנָה (teesórna)
-- they: יֶאֶסְרוּ (yeesrú)
+- I: אֶאֱסֹר (e’esór)
+- you (m. sg.): תֶּאֱסֹר (te’esór)
+- you (f. sg.): תֶּאֶסְרִי (te’esrí)
+- he: יֶאֱסֹר (ye’esór)
+- she: תֶּאֱסֹר (te’esór)
+- we: נֶאֱסֹר (ne’esór)
+- you (m./mixed pl.): תֶּאֶסְרוּ (te’esrú)
+- you (f. pl.): תֶּאֱסֹרְנָה (te’esórna)
+- they: יֶאֶסְרוּ (ye’esrú)
 
 ## Imperative
 

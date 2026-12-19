@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּזֹר (gzór)
+- (you, m. sg.): גְּזֹר (gzor)
 - (you, f. sg.): גִּזְרִי (gizrí)
 - (you, pl.): גִּזְרוּ (gizrú)

@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): שָׁפַטְתִּי (shafáteti)
-- I (f.): שָׁפַטְתִּי (shafáteti)
-- you (m. sg.): שָׁפַטְתָּ (shafáteta)
-- you (f. sg.): שָׁפַטְתְּ (shafátet)
+- I (m.): שָׁפַטְתִּי (shafátti)
+- I (f.): שָׁפַטְתִּי (shafátti)
+- you (m. sg.): שָׁפַטְתָּ (shafátta)
+- you (f. sg.): שָׁפַטְתְּ (shafátt)
 - he: שָׁפַט (shafát)
 - she: שָׁפְטָה (shaftá)
 - we: שָׁפַטְנוּ (shafátnu)
-- you (m./mixed pl.): שְׁפַטְתֶּם (shfatetém)
-- you (f. pl.): שְׁפַטְתֶּן (shfatetén)
+- you (m./mixed pl.): שְׁפַטְתֶּם (shfattém)
+- you (f. pl.): שְׁפַטְתֶּן (shfattén)
 - they: שָׁפְטוּ (shaftú)
 
 ## Future tense
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁפֹט (shfót)
+- (you, m. sg.): שְׁפֹט (shfot)
 - (you, f. sg.): שִׁפְטִי (shiftí)
 - (you, pl.): שִׁפְטוּ (shiftú)

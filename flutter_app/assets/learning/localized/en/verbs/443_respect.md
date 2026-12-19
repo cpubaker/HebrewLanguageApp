@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): כִּבַּדְתִּי (kibádeti)
-- I (f.): כִּבַּדְתִּי (kibádeti)
-- you (m. sg.): כִּבַּדְתָּ (kibádeta)
-- you (f. sg.): כִּבַּדְתְּ (kibádet)
+- I (m.): כִּבַּדְתִּי (kibádti)
+- I (f.): כִּבַּדְתִּי (kibádti)
+- you (m. sg.): כִּבַּדְתָּ (kibádta)
+- you (f. sg.): כִּבַּדְתְּ (kibádt)
 - he: כִּבֵּד (kibéd)
 - she: כִּבְּדָה (kibdá)
 - we: כִּבַּדְנוּ (kibádnu)
-- you (m./mixed pl.): כִּבַּדְתֶּם (kibadetém)
-- you (f. pl.): כִּבַּדְתֶּן (kibadetén)
+- you (m./mixed pl.): כִּבַּדְתֶּם (kibadtém)
+- you (f. pl.): כִּבַּדְתֶּן (kibadtén)
 - they: כִּבְּדוּ (kibdú)
 
 ## Future tense

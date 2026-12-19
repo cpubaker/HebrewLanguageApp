@@ -28,13 +28,13 @@
 
 - I: אֶרְכַּב (erkáv)
 - you (m. sg.): תִּרְכַּב (tirkáv)
-- you (f. sg.): תִּרְכְּבִי (tirkví)
+- you (f. sg.): תִּרְכְּבִי (tirkeví)
 - he: יִרְכַּב (yirkáv)
 - she: תִּרְכַּב (tirkáv)
 - we: נִרְכַּב (nirkáv)
-- you (m./mixed pl.): תִּרְכְּבוּ (tirkvú)
+- you (m./mixed pl.): תִּרְכְּבוּ (tirkevú)
 - you (f. pl.): תִּרְכַּבְנָה (tirkávna)
-- they: יִרְכְּבוּ (yirkvú)
+- they: יִרְכְּבוּ (yirkevú)
 
 ## Imperative
 

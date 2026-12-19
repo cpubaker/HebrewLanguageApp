@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁבֹר (shvór)
+- (you, m. sg.): שְׁבֹר (shvor)
 - (you, f. sg.): שִׁבְרִי (shivrí)
 - (you, pl.): שִׁבְרוּ (shivrú)

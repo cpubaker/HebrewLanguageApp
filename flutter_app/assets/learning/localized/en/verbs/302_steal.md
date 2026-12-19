@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּנֹב (gnóv)
+- (you, m. sg.): גְּנֹב (gnov)
 - (you, f. sg.): גִּנְבִי (ginví)
 - (you, pl.): גִּנְבוּ (ginvú)

@@ -16,7 +16,7 @@
 - I (m.): קַמְתִּי (kámti)
 - I (f.): קַמְתִּי (kámti)
 - you (m. sg.): קַמְתָּ (kámta)
-- you (f. sg.): קַמְתְּ (kámt)
+- you (f. sg.): קַמְתְּ (kamt)
 - he: קָם (kam)
 - she: קָמָה (káma)
 - we: קַמְנוּ (kámnu)

@@ -18,11 +18,11 @@
 - you (m. sg.): כִּבִּיתָ (kibíta)
 - you (f. sg.): כִּבִּית (kibít)
 - he: כִּבָּה (kibá)
-- she: כִּבְּתָה (kivtá)
+- she: כִּבְּתָה (kibtá)
 - we: כִּבִּינוּ (kibínu)
 - you (m./mixed pl.): כִּבִּיתֶם (kibitém)
 - you (f. pl.): כִּבִּיתֶן (kibitén)
-- they: כִּבּוּ (kivú)
+- they: כִּבּוּ (kibú)
 
 ## Future tense
 
@@ -33,7 +33,7 @@
 - she: תְּכַבֶּה (tekhabé)
 - we: נְכַבֶּה (nekhabé)
 - you (m./mixed pl.): תְּכַבּוּ (tekhabú)
-- you (f. pl.): תְּכַבֶּינָה (tekhabéyna)
+- you (f. pl.): תְּכַבֶּינָה (tekhabéna)
 - they: יְכַבּוּ (yekhabú)
 
 ## Imperative

@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לָקַחַת (lakakhát)
+- לָקַחַת (lakákhat)
 
 ## Present tense
 
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): קַח (kákh)
-- (you, f. sg.): קְחִי (kkhí)
-- (you, pl.): קְחוּ (kkhú)
+- (you, m. sg.): קַח (kakh)
+- (you, f. sg.): קְחִי (kkhi)
+- (you, pl.): קְחוּ (kkhu)

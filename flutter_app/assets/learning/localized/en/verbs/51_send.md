@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁלַח (shlákh)
+- (you, m. sg.): שְׁלַח (shlakh)
 - (you, f. sg.): שִׁלְחִי (shilkhí)
 - (you, pl.): שִׁלְחוּ (shilkhú)

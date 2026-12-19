@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲמוֹד (laamód)
+- לַעֲמוֹד (la’amód)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱמֹד (eemód)
-- you (m. sg.): תַּעֲמֹד (taamód)
-- you (f. sg.): תַּעַמְדִי (taamdí)
-- he: יַעֲמֹד (yaamód)
-- she: תַּעֲמֹד (taamód)
-- we: נַעֲמֹד (naamód)
-- you (m./mixed pl.): תַּעַמְדוּ (taamdú)
-- you (f. pl.): תַּעֲמֹדְנָה (taamódna)
-- they: יַעַמְדוּ (yaamdú)
+- I: אֶעֱמֹד (e’emód)
+- you (m. sg.): תַּעֲמֹד (ta’amód)
+- you (f. sg.): תַּעַמְדִי (ta’amdí)
+- he: יַעֲמֹד (ya’amód)
+- she: תַּעֲמֹד (ta’amód)
+- we: נַעֲמֹד (na’amód)
+- you (m./mixed pl.): תַּעַמְדוּ (ta’amdú)
+- you (f. pl.): תַּעֲמֹדְנָה (ta’amódna)
+- they: יַעַמְדוּ (ya’amdú)
 
 ## Imperative
 

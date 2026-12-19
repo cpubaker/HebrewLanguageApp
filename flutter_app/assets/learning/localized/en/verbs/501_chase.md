@@ -28,13 +28,13 @@
 
 - I: אֶרְדּוֹף (erdóf)
 - you (m. sg.): תִּרְדּוֹף (tirdóf)
-- you (f. sg.): תִּרְדְּפִי (tirdfí)
+- you (f. sg.): תִּרְדְּפִי (tirdefí)
 - he: יִרְדּוֹף (yirdóf)
 - she: תִּרְדּוֹף (tirdóf)
 - we: נִרְדּוֹף (nirdóf)
-- you (m./mixed pl.): תִּרְדְּפוּ (tirdfú)
+- you (m./mixed pl.): תִּרְדְּפוּ (tirdefú)
 - you (f. pl.): תִּרְדֹּפְנָה (tirdófna)
-- they: יִרְדְּפוּ (yirdfú)
+- they: יִרְדְּפוּ (yirdefú)
 
 ## Imperative
 

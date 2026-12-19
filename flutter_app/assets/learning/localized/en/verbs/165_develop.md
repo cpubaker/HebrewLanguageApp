@@ -33,7 +33,7 @@
 - she: תְּפַתֵּחַ (tefatéakh)
 - we: נְפַתֵּחַ (nefatéakh)
 - you (m./mixed pl.): תְּפַתְּחוּ (tefatkhú)
-- you (f. pl.): תְּפַתֵּחְנָה (tefatéakhna)
+- you (f. pl.): תְּפַתֵּחְנָה (tefatékhna)
 - they: יְפַתְּחוּ (yefatkhú)
 
 ## Imperative

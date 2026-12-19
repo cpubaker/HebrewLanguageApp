@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׂרֹף (sróf)
+- (you, m. sg.): שְׂרֹף (srof)
 - (you, f. sg.): שִׂרְפִי (sirfí)
 - (you, pl.): שִׂרְפוּ (sirfú)

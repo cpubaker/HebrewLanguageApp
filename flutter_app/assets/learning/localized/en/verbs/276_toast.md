@@ -33,11 +33,11 @@
 - she: תִּקְלֶה (tiklé)
 - we: נִקְלֶה (niklé)
 - you (m./mixed pl.): תִּקְלוּ (tiklú)
-- you (f. pl.): תִּקְלֶינָה (tikléyna)
+- you (f. pl.): תִּקְלֶינָה (tikléna)
 - they: יִקְלוּ (yiklú)
 
 ## Imperative
 
-- (you, m. sg.): קְלֵה (klé)
-- (you, f. sg.): קְלִי (klí)
-- (you, pl.): קְלוּ (klú)
+- (you, m. sg.): קְלֵה (kle)
+- (you, f. sg.): קְלִי (kli)
+- (you, pl.): קְלוּ (klu)

@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַחְסֵן (leakhsén)
+- לְאַחְסֵן (le’akhsén)
 
 ## Present tense
 
-- masculine singular: מְאַחְסֵן (meakhsén)
-- feminine singular: מְאַחְסֶנֶת (meakhsénet)
-- masculine plural: מְאַחְסְנִים (meakhsením)
-- feminine plural: מְאַחְסְנוֹת (meakhsenót)
+- masculine singular: מְאַחְסֵן (me’akhsén)
+- feminine singular: מְאַחְסֶנֶת (me’akhsénet)
+- masculine plural: מְאַחְסְנִים (me’akhsením)
+- feminine plural: מְאַחְסְנוֹת (me’akhsenót)
 
 ## Past tense
 
@@ -19,22 +19,22 @@
 - you (f. sg.): אִחְסַנְתְּ (ikhsánt)
 - he: אִחְסֵן (ikhsén)
 - she: אִחְסְנָה (ikhsená)
-- we: אִחְסַנּוּ (ikhsánnu)
+- we: אִחְסַנּוּ (ikhsánu)
 - you (m./mixed pl.): אִחְסַנְתֶּם (ikhsantém)
 - you (f. pl.): אִחְסַנְתֶּן (ikhsantén)
 - they: אִחְסְנוּ (ikhsenú)
 
 ## Future tense
 
-- I: אֲאַחְסֵן (aakhsén)
-- you (m. sg.): תְּאַחְסֵן (teakhsén)
-- you (f. sg.): תְּאַחְסְנִי (teakhsení)
-- he: יְאַחְסֵן (yeakhsén)
-- she: תְּאַחְסֵן (teakhsén)
-- we: נְאַחְסֵן (neakhsén)
-- you (m./mixed pl.): תְּאַחְסְנוּ (teakhsenú)
-- you (f. pl.): תְּאַחְסֵנָּה (teakhsénna)
-- they: יְאַחְסְנוּ (yeakhsenú)
+- I: אֲאַחְסֵן (a’akhsén)
+- you (m. sg.): תְּאַחְסֵן (te’akhsén)
+- you (f. sg.): תְּאַחְסְנִי (te’akhsení)
+- he: יְאַחְסֵן (ye’akhsén)
+- she: תְּאַחְסֵן (te’akhsén)
+- we: נְאַחְסֵן (ne’akhsén)
+- you (m./mixed pl.): תְּאַחְסְנוּ (te’akhsenú)
+- you (f. pl.): תְּאַחְסֵנָּה (te’akhséna)
+- they: יְאַחְסְנוּ (ye’akhsenú)
 
 ## Imperative
 

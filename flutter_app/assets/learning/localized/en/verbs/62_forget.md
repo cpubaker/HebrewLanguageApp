@@ -8,8 +8,8 @@
 
 - masculine singular: שׁוֹכֵחַ (shokhéakh)
 - feminine singular: שׁוֹכַחַת (shokhákhat)
-- masculine plural: שׁוֹכְחִים (shokhekhím)
-- feminine plural: שׁוֹכְחוֹת (shokhekhót)
+- masculine plural: שׁוֹכְחִים (shokhkhím)
+- feminine plural: שׁוֹכְחוֹת (shokhkhót)
 
 ## Past tense
 
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁכַח (shkhákh)
+- (you, m. sg.): שְׁכַח (shkhakh)
 - (you, f. sg.): שִׁכְחִי (shikhkhí)
 - (you, pl.): שִׁכְחוּ (shikhkhú)

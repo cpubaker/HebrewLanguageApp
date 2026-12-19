@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִקְלַדְתִּי (hikladéti)
-- I (f.): הִקְלַדְתִּי (hikladéti)
-- you (m. sg.): הִקְלַדְתָּ (hikladéta)
-- you (f. sg.): הִקְלַדְתְּ (hikladét)
+- I (m.): הִקְלַדְתִּי (hikládti)
+- I (f.): הִקְלַדְתִּי (hikládti)
+- you (m. sg.): הִקְלַדְתָּ (hikládta)
+- you (f. sg.): הִקְלַדְתְּ (hikládt)
 - he: הִקְלִיד (hiklíd)
 - she: הִקְלִידָה (hiklída)
-- we: הִקְלַדְנוּ (hikladénu)
-- you (m./mixed pl.): הִקְלַדְתֶּם (hikladetém)
-- you (f. pl.): הִקְלַדְתֶּן (hikladetén)
+- we: הִקְלַדְנוּ (hikládnu)
+- you (m./mixed pl.): הִקְלַדְתֶּם (hikladtém)
+- you (f. pl.): הִקְלַדְתֶּן (hikladtén)
 - they: הִקְלִידוּ (hiklídu)
 
 ## Future tense

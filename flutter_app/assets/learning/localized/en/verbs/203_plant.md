@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁתֹל (shtól)
+- (you, m. sg.): שְׁתֹל (shtol)
 - (you, f. sg.): שִׁתְלִי (shitlí)
 - (you, pl.): שִׁתְלוּ (shitlú)

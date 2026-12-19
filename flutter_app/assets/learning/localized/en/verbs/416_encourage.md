@@ -2,39 +2,39 @@
 
 ## Infinitive
 
-- לְעוֹדֵד (leodéd)
+- לְעוֹדֵד (le’odéd)
 
 ## Present tense
 
-- masculine singular: מְעוֹדֵד (meodéd)
-- feminine singular: מְעוֹדֶדֶת (meodédet)
-- masculine plural: מְעוֹדְדִים (meodedím)
-- feminine plural: מְעוֹדְדוֹת (meodedót)
+- masculine singular: מְעוֹדֵד (me’odéd)
+- feminine singular: מְעוֹדֶדֶת (me’odédet)
+- masculine plural: מְעוֹדְדִים (me’odedím)
+- feminine plural: מְעוֹדְדוֹת (me’odedót)
 
 ## Past tense
 
-- I (m.): עוֹדַדְתִּי (odádeti)
-- I (f.): עוֹדַדְתִּי (odádeti)
-- you (m. sg.): עוֹדַדְתָּ (odádeta)
-- you (f. sg.): עוֹדַדְתְּ (odádet)
+- I (m.): עוֹדַדְתִּי (odádti)
+- I (f.): עוֹדַדְתִּי (odádti)
+- you (m. sg.): עוֹדַדְתָּ (odádta)
+- you (f. sg.): עוֹדַדְתְּ (odádt)
 - he: עוֹדֵד (odéd)
 - she: עוֹדְדָה (odedá)
 - we: עוֹדַדְנוּ (odádnu)
-- you (m./mixed pl.): עוֹדַדְתֶּם (odadetém)
-- you (f. pl.): עוֹדַדְתֶּן (odadetén)
+- you (m./mixed pl.): עוֹדַדְתֶּם (odadtém)
+- you (f. pl.): עוֹדַדְתֶּן (odadtén)
 - they: עוֹדְדוּ (odedú)
 
 ## Future tense
 
-- I: אֲעוֹדֵד (aodéd)
-- you (m. sg.): תְּעוֹדֵד (teodéd)
-- you (f. sg.): תְּעוֹדְדִי (teodedí)
-- he: יְעוֹדֵד (yeodéd)
-- she: תְּעוֹדֵד (teodéd)
-- we: נְעוֹדֵד (neodéd)
-- you (m./mixed pl.): תְּעוֹדְדוּ (teodedú)
-- you (f. pl.): תְּעוֹדֵדְנָה (teodédna)
-- they: יְעוֹדְדוּ (yeodedú)
+- I: אֲעוֹדֵד (a’odéd)
+- you (m. sg.): תְּעוֹדֵד (te’odéd)
+- you (f. sg.): תְּעוֹדְדִי (te’odedí)
+- he: יְעוֹדֵד (ye’odéd)
+- she: תְּעוֹדֵד (te’odéd)
+- we: נְעוֹדֵד (ne’odéd)
+- you (m./mixed pl.): תְּעוֹדְדוּ (te’odedú)
+- you (f. pl.): תְּעוֹדֵדְנָה (te’odédna)
+- they: יְעוֹדְדוּ (ye’odedú)
 
 ## Imperative
 

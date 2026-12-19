@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִצְעֹד (litsód)
+- לִצְעֹד (lits’ód)
 
 ## Present tense
 
-- masculine singular: צוֹעֵד (tsoéd)
-- feminine singular: צוֹעֶדֶת (tsoédet)
-- masculine plural: צוֹעֲדִים (tsoadím)
-- feminine plural: צוֹעֲדוֹת (tsoadót)
+- masculine singular: צוֹעֵד (tso’éd)
+- feminine singular: צוֹעֶדֶת (tso’édet)
+- masculine plural: צוֹעֲדִים (tso’adím)
+- feminine plural: צוֹעֲדוֹת (tso’adót)
 
 ## Past tense
 
-- I (m.): צָעַדְתִּי (tsaádeti)
-- I (f.): צָעַדְתִּי (tsaádeti)
-- you (m. sg.): צָעַדְתָּ (tsaádeta)
-- you (f. sg.): צָעַדְתְּ (tsaádet)
-- he: צָעַד (tsaád)
-- she: צָעֲדָה (tsaadá)
-- we: צָעַדְנוּ (tsaádnu)
-- you (m./mixed pl.): צְעַדְתֶּם (tseadetém)
-- you (f. pl.): צְעַדְתֶּן (tseadetén)
-- they: צָעֲדוּ (tsaadú)
+- I (m.): צָעַדְתִּי (tsa’ádti)
+- I (f.): צָעַדְתִּי (tsa’ádti)
+- you (m. sg.): צָעַדְתָּ (tsa’ádta)
+- you (f. sg.): צָעַדְתְּ (tsa’ádt)
+- he: צָעַד (tsa’ád)
+- she: צָעֲדָה (tsa’adá)
+- we: צָעַדְנוּ (tsa’ádnu)
+- you (m./mixed pl.): צְעַדְתֶּם (tse’adtém)
+- you (f. pl.): צְעַדְתֶּן (tse’adtén)
+- they: צָעֲדוּ (tsa’adú)
 
 ## Future tense
 
-- I: אֶצְעַד (etsád)
-- you (m. sg.): תִּצְעַד (titsád)
-- you (f. sg.): תִּצְעֲדִי (titsadí)
-- he: יִצְעַד (yitsád)
-- she: תִּצְעַד (titsád)
-- we: נִצְעַד (nitsád)
-- you (m./mixed pl.): תִּצְעֲדוּ (titsadú)
-- you (f. pl.): תִּצְעַדְנָה (titsádna)
-- they: יִצְעֲדוּ (yitsadú)
+- I: אֶצְעַד (ets’ád)
+- you (m. sg.): תִּצְעַד (tits’ád)
+- you (f. sg.): תִּצְעֲדִי (tits’adí)
+- he: יִצְעַד (yits’ád)
+- she: תִּצְעַד (tits’ád)
+- we: נִצְעַד (nits’ád)
+- you (m./mixed pl.): תִּצְעֲדוּ (tits’adú)
+- you (f. pl.): תִּצְעַדְנָה (tits’ádna)
+- they: יִצְעֲדוּ (yits’adú)
 
 ## Imperative
 
-- (you, m. sg.): צְעַד (tseád)
-- (you, f. sg.): צַעֲדִי (tsaadí)
-- (you, pl.): צַעֲדוּ (tsaadú)
+- (you, m. sg.): צְעַד (tse’ád)
+- (you, f. sg.): צַעֲדִי (tsa’adí)
+- (you, pl.): צַעֲדוּ (tsa’adú)

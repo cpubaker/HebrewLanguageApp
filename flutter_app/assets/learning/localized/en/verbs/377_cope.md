@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִתְמוֹדַדְתִּי (hitmodadéti)
-- I (f.): הִתְמוֹדַדְתִּי (hitmodadéti)
-- you (m. sg.): הִתְמוֹדַדְתָּ (hitmodadéta)
-- you (f. sg.): הִתְמוֹדַדְתְּ (hitmodadét)
+- I (m.): הִתְמוֹדַדְתִּי (hitmodádti)
+- I (f.): הִתְמוֹדַדְתִּי (hitmodádti)
+- you (m. sg.): הִתְמוֹדַדְתָּ (hitmodádta)
+- you (f. sg.): הִתְמוֹדַדְתְּ (hitmodádt)
 - he: הִתְמוֹדֵד (hitmodéd)
 - she: הִתְמוֹדְדָה (hitmodedá)
-- we: הִתְמוֹדַדְנוּ (hitmodadénu)
-- you (m./mixed pl.): הִתְמוֹדַדְתֶּם (hitmodadetém)
-- you (f. pl.): הִתְמוֹדַדְתֶּן (hitmodadetén)
+- we: הִתְמוֹדַדְנוּ (hitmodádnu)
+- you (m./mixed pl.): הִתְמוֹדַדְתֶּם (hitmodadtém)
+- you (f. pl.): הִתְמוֹדַדְתֶּן (hitmodadtén)
 - they: הִתְמוֹדְדוּ (hitmodedú)
 
 ## Future tense

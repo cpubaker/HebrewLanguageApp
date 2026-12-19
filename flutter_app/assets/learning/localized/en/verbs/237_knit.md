@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְרֹג (sróg)
+- (you, m. sg.): סְרֹג (srog)
 - (you, f. sg.): סִרְגִי (sirgí)
 - (you, pl.): סִרְגוּ (sirgú)

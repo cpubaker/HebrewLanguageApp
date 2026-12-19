@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִתְאֹם (litóm)
+- לִתְאֹם (lit’óm)
 
 ## Present tense
 
-- masculine singular: תּוֹאֵם (toém)
-- feminine singular: תּוֹאֶמֶת (toémet)
-- masculine plural: תּוֹאֲמִים (toamím)
-- feminine plural: תּוֹאֲמוֹת (toamót)
+- masculine singular: תּוֹאֵם (to’ém)
+- feminine singular: תּוֹאֶמֶת (to’émet)
+- masculine plural: תּוֹאֲמִים (to’amím)
+- feminine plural: תּוֹאֲמוֹת (to’amót)
 
 ## Past tense
 
-- I (m.): תָּאַמְתִּי (taámti)
-- I (f.): תָּאַמְתִּי (taámti)
-- you (m. sg.): תָּאַמְתָּ (taámta)
-- you (f. sg.): תָּאַמְתְּ (taámt)
-- he: תָּאַם (taám)
-- she: תָּאֲמָה (taamá)
-- we: תָּאַמְנוּ (taámnu)
-- you (m./mixed pl.): תְּאַמְתֶּם (teamtém)
-- you (f. pl.): תְּאַמְתֶּן (teamtén)
-- they: תָּאֲמוּ (taamú)
+- I (m.): תָּאַמְתִּי (ta’ámti)
+- I (f.): תָּאַמְתִּי (ta’ámti)
+- you (m. sg.): תָּאַמְתָּ (ta’ámta)
+- you (f. sg.): תָּאַמְתְּ (ta’ámt)
+- he: תָּאַם (ta’ám)
+- she: תָּאֲמָה (ta’amá)
+- we: תָּאַמְנוּ (ta’ámnu)
+- you (m./mixed pl.): תְּאַמְתֶּם (te’amtém)
+- you (f. pl.): תְּאַמְתֶּן (te’amtén)
+- they: תָּאֲמוּ (ta’amú)
 
 ## Future tense
 
-- I: אֶתְאַם (etám)
-- you (m. sg.): תִּתְאַם (titám)
-- you (f. sg.): תִּתְאֲמִי (titamí)
-- he: יִתְאַם (yitám)
-- she: תִּתְאַם (titám)
-- we: נִתְאַם (nitám)
-- you (m./mixed pl.): תִּתְאֲמוּ (titamú)
-- you (f. pl.): תִּתְאַמְנָה (titámna)
-- they: יִתְאֲמוּ (yitamú)
+- I: אֶתְאַם (et’ám)
+- you (m. sg.): תִּתְאַם (tit’ám)
+- you (f. sg.): תִּתְאֲמִי (tit’amí)
+- he: יִתְאַם (yit’ám)
+- she: תִּתְאַם (tit’ám)
+- we: נִתְאַם (nit’ám)
+- you (m./mixed pl.): תִּתְאֲמוּ (tit’amú)
+- you (f. pl.): תִּתְאַמְנָה (tit’ámna)
+- they: יִתְאֲמוּ (yit’amú)
 
 ## Imperative
 
-- (you, m. sg.): תְּאַם (teám)
-- (you, f. sg.): תַּאֲמִי (taamí)
-- (you, pl.): תַּאֲמוּ (taamú)
+- (you, m. sg.): תְּאַם (te’ám)
+- (you, f. sg.): תַּאֲמִי (ta’amí)
+- (you, pl.): תַּאֲמוּ (ta’amú)

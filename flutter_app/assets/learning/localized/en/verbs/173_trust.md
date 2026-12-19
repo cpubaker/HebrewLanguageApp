@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְמֹךְ (smókh)
+- (you, m. sg.): סְמֹךְ (smokh)
 - (you, f. sg.): סִמְכִי (simkhí)
 - (you, pl.): סִמְכוּ (simkhú)

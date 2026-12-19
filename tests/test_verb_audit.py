@@ -5,6 +5,7 @@ from pathlib import Path
 from scripts.verb_audit import (
     PROJECT_ROOT,
     VERBS_DIR,
+    audit_gimel,
     audit_stress,
     audit_templates,
     audit_transliterations,
@@ -149,6 +150,27 @@ class TransliterationAuditTests(unittest.TestCase):
 
             self.assertEqual(result["utf8_bom"], ["01_bom.md"])
             self.assertEqual(result["apostrophe_translits"], ["02_apos.md"])
+
+
+class GimelAuditTests(unittest.TestCase):
+    def test_detects_wrong_letter_for_gimel(self):
+        with tempfile.TemporaryDirectory() as raw_dir:
+            tmp = Path(raw_dir)
+            (tmp / "01_sample.md").write_text(
+                "## Інфінітив\n"
+                "- לָגוּר (лаґýр)\n"
+                "- לָגוּר (лагýр)\n"
+                "- לָהוּט (лаґýт)\n",
+                encoding="utf-8",
+            )
+
+            self.assertEqual(
+                audit_gimel(tmp),
+                ["01_sample.md: לָגוּר (лагýр)", "01_sample.md: לָהוּט (лаґýт)"],
+            )
+
+    def test_lessons_use_one_letter_for_gimel(self):
+        self.assertEqual(audit_gimel(VERBS_DIR), [])
 
 
 class StressAuditTests(unittest.TestCase):

@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): בְּזֹק (bzók)
+- (you, m. sg.): בְּזֹק (bzok)
 - (you, f. sg.): בִּזְקִי (bizkí)
 - (you, pl.): בִּזְקוּ (bizkú)

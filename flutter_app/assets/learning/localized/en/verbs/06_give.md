@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): תֵּן (tén)
-- (you, f. sg.): תְּנִי (tní)
-- (you, pl.): תְּנוּ (tnú)
+- (you, m. sg.): תֵּן (ten)
+- (you, f. sg.): תְּנִי (tni)
+- (you, pl.): תְּנוּ (tnu)

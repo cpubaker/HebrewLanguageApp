@@ -25,7 +25,7 @@
 - ה = г, ג = ґ: הַר – гар, גַּם – ґам. ח and soft כ = х. Use і, not и: שִׁיר – шір.
 - Mark stress in words of two or more syllables, as in the verb lessons: á, é, í, ó, ý are precomposed Latin letters; for є, ї, ю, я add U+0301. Do not mark one-syllable words; a hyphenated prefix does not count (га-зе).
 - Write prefixes with a hyphen, as they sound: га-сéфер, ге-хавéр, ба-бáїт.
-- All lessons follow this standard. The verb lessons still write ג as г.
+- All lessons follow this standard. The verb lessons use the same letters and stress marks.
 
 ## Basic Lesson Template
 - Order: rule in one to three sentences with examples, short sections, `## Порівняй` when a contrast helps, `## Типова помилка` with one real Hebrew mistake, `## Коротко` with two to four points.

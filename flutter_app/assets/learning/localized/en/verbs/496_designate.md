@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְיַעֵד (leyaéd)
+- לְיַעֵד (leya’éd)
 
 ## Present tense
 
-- masculine singular: מְיַעֵד (meyaéd)
-- feminine singular: מְיַעֶדֶת (meyaédet)
-- masculine plural: מְיַעֲדִים (meyaadím)
-- feminine plural: מְיַעֲדוֹת (meyaadót)
+- masculine singular: מְיַעֵד (meya’éd)
+- feminine singular: מְיַעֶדֶת (meya’édet)
+- masculine plural: מְיַעֲדִים (meya’adím)
+- feminine plural: מְיַעֲדוֹת (meya’adót)
 
 ## Past tense
 
-- I (m.): יִעַדְתִּי (yiádeti)
-- I (f.): יִעַדְתִּי (yiádeti)
-- you (m. sg.): יִעַדְתָּ (yiádeta)
-- you (f. sg.): יִעַדְתְּ (yiádet)
-- he: יִעֵד (yiéd)
-- she: יִעֲדָה (yiadá)
-- we: יִעַדְנוּ (yiádnu)
-- you (m./mixed pl.): יִעַדְתֶּם (yiadetém)
-- you (f. pl.): יִעַדְתֶּן (yiadetén)
-- they: יִעֲדוּ (yiadú)
+- I (m.): יִעַדְתִּי (yi’ádti)
+- I (f.): יִעַדְתִּי (yi’ádti)
+- you (m. sg.): יִעַדְתָּ (yi’ádta)
+- you (f. sg.): יִעַדְתְּ (yi’ádt)
+- he: יִעֵד (yi’éd)
+- she: יִעֲדָה (yi’adá)
+- we: יִעַדְנוּ (yi’ádnu)
+- you (m./mixed pl.): יִעַדְתֶּם (yi’adtém)
+- you (f. pl.): יִעַדְתֶּן (yi’adtén)
+- they: יִעֲדוּ (yi’adú)
 
 ## Future tense
 
-- I: אֲיַעֵד (ayaéd)
-- you (m. sg.): תְּיַעֵד (teyaéd)
-- you (f. sg.): תְּיַעֲדִי (teyaadí)
-- he: יְיַעֵד (yeyaéd)
-- she: תְּיַעֵד (teyaéd)
-- we: נְיַעֵד (neyaéd)
-- you (m./mixed pl.): תְּיַעֲדוּ (teyaadú)
-- you (f. pl.): תְּיַעֵדְנָה (teyaédna)
-- they: יְיַעֲדוּ (yeyaadú)
+- I: אֲיַעֵד (aya’éd)
+- you (m. sg.): תְּיַעֵד (teya’éd)
+- you (f. sg.): תְּיַעֲדִי (teya’adí)
+- he: יְיַעֵד (yeya’éd)
+- she: תְּיַעֵד (teya’éd)
+- we: נְיַעֵד (neya’éd)
+- you (m./mixed pl.): תְּיַעֲדוּ (teya’adú)
+- you (f. pl.): תְּיַעֵדְנָה (teya’édna)
+- they: יְיַעֲדוּ (yeya’adú)
 
 ## Imperative
 
-- (you, m. sg.): יַעֵד (yaéd)
-- (you, f. sg.): יַעֲדִי (yaadí)
-- (you, pl.): יַעֲדוּ (yaadú)
+- (you, m. sg.): יַעֵד (ya’éd)
+- (you, f. sg.): יַעֲדִי (ya’adí)
+- (you, pl.): יַעֲדוּ (ya’adú)

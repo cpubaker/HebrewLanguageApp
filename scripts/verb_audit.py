@@ -234,6 +234,21 @@ def run_transliterations(args: argparse.Namespace) -> int:
     return 0
 
 
+# ---------- gimel ----------
+
+
+def audit_gimel(verbs_dir: Path = VERBS_DIR) -> list[str]:
+    """Return Ukrainian forms where ґ does not match ג one to one."""
+    return [
+        f"{path.name}: {hebrew} ({translit})"
+        for path in iter_verb_files(verbs_dir)
+        for line in path.read_text(encoding="utf-8-sig").splitlines()
+        if (match := FORM_LINE_RE.match(line))
+        for hebrew, translit in [match.groups()]
+        if hebrew.count("ג") != translit.lower().count("ґ")
+    ]
+
+
 # ---------- stress ----------
 
 
@@ -374,6 +389,15 @@ def run_all(args: argparse.Namespace) -> int:
     print("=== Transliterations ===")
     exit_codes.append(run_transliterations(inner))
     print()
+    gimel = audit_gimel(VERBS_DIR)
+    print("=== Gimel ===")
+    print(f"- mismatched_forms: {len(gimel)}")
+    for label in gimel:
+        print(f"  {label}")
+    print()
+    if args.strict and gimel:
+        exit_codes.append(1)
+
     print("=== Stress ===")
     exit_codes.append(run_stress(inner))
 

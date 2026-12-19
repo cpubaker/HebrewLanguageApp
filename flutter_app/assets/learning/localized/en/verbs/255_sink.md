@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: שׁוֹקֵעַ (shokéa)
-- feminine singular: שׁוֹקַעַת (shokáat)
-- masculine plural: שׁוֹקְעִים (shok'ím)
-- feminine plural: שׁוֹקְעוֹת (shok'ót)
+- feminine singular: שׁוֹקַעַת (shoká’at)
+- masculine plural: שׁוֹקְעִים (shok’ím)
+- feminine plural: שׁוֹקְעוֹת (shok’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): שָׁקַעְתָּ (shakáta)
 - you (f. sg.): שָׁקַעְתְּ (shakát)
 - he: שָׁקַע (shaká)
-- she: שָׁקְעָה (shak'á)
+- she: שָׁקְעָה (shak’á)
 - we: שָׁקַעְנוּ (shakánu)
-- you (m./mixed pl.): שְׁקַעְתֶּם (shka'atém)
-- you (f. pl.): שְׁקַעְתֶּן (shka'atén)
-- they: שָׁקְעוּ (shak'ú)
+- you (m./mixed pl.): שְׁקַעְתֶּם (shka’atém)
+- you (f. pl.): שְׁקַעְתֶּן (shka’atén)
+- they: שָׁקְעוּ (shak’ú)
 
 ## Future tense
 
 - I: אֶשְׁקַע (eshká)
 - you (m. sg.): תִּשְׁקַע (tishká)
-- you (f. sg.): תִּשְׁקְעִי (tishke'í)
+- you (f. sg.): תִּשְׁקְעִי (tishke’í)
 - he: יִשְׁקַע (yishká)
 - she: תִּשְׁקַע (tishká)
 - we: נִשְׁקַע (nishká)
-- you (m./mixed pl.): תִּשְׁקְעוּ (tishke'ú)
+- you (m./mixed pl.): תִּשְׁקְעוּ (tishke’ú)
 - you (f. pl.): תִּשְׁקַעְנָה (tishkána)
-- they: יִשְׁקְעוּ (yishke'ú)
+- they: יִשְׁקְעוּ (yishke’ú)
 
 ## Imperative
 
-- (you, m. sg.): שְׁקַע (shká)
-- (you, f. sg.): שִׁקְעִי (shik'í)
-- (you, pl.): שִׁקְעוּ (shik'ú)
+- (you, m. sg.): שְׁקַע (shka)
+- (you, f. sg.): שִׁקְעִי (shik’í)
+- (you, pl.): שִׁקְעוּ (shik’ú)

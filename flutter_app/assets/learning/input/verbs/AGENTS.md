@@ -28,6 +28,11 @@
 - If a form is rare, missing, or genuinely exceptional, note that instead of inventing it.
 - Favor full morphology over compact summaries.
 
+## Transliteration
+- Use the letters and stress marks from `guide/AGENTS.md`: ה = г, ג = ґ, і not и, ’ between a consonant and a vowel without one (кар’á).
+- Read the second of two shvas as е: תִּכְתְּבוּ – тіхтевý. Write לָמַדְתִּי without an extra vowel: ламáдті.
+- The English copy has the same forms and the same stressed syllable.
+
 ## Validation
 - After verb content changes, run `python scripts/verb_audit.py templates`
   (use `verb_audit.py all` to also check duplicates and transliterations).

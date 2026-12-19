@@ -28,13 +28,13 @@
 
 - I: אֶכְתֹּב (ekhtóv)
 - you (m. sg.): תִּכְתֹּב (tikhtóv)
-- you (f. sg.): תִּכְתְּבִי (tikhtví)
+- you (f. sg.): תִּכְתְּבִי (tikhteví)
 - he: יִכְתֹּב (yikhtóv)
 - she: תִּכְתֹּב (tikhtóv)
 - we: נִכְתֹּב (nikhtóv)
-- you (m./mixed pl.): תִּכְתְּבוּ (tikhtvú)
+- you (m./mixed pl.): תִּכְתְּבוּ (tikhtevú)
 - you (f. pl.): תִּכְתֹּבְנָה (tikhtóvna)
-- they: יִכְתְּבוּ (yikhtvú)
+- they: יִכְתְּבוּ (yikhtevú)
 
 ## Imperative
 

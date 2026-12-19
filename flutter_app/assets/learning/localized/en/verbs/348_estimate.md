@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַעֲרִיךְ (lehaaríkh)
+- לְהַעֲרִיךְ (leha’aríkh)
 
 ## Present tense
 
-- masculine singular: מַעֲרִיךְ (maaríkh)
-- feminine singular: מַעֲרִיכָה (maarikhá)
-- masculine plural: מַעֲרִיכִים (maarikhím)
-- feminine plural: מַעֲרִיכוֹת (maarikhót)
+- masculine singular: מַעֲרִיךְ (ma’aríkh)
+- feminine singular: מַעֲרִיכָה (ma’arikhá)
+- masculine plural: מַעֲרִיכִים (ma’arikhím)
+- feminine plural: מַעֲרִיכוֹת (ma’arikhót)
 
 ## Past tense
 
-- I (m.): הֶעֱרַכְתִּי (heerákhti)
-- I (f.): הֶעֱרַכְתִּי (heerákhti)
-- you (m. sg.): הֶעֱרַכְתָּ (heerákhta)
-- you (f. sg.): הֶעֱרַכְתְּ (heerákht)
-- he: הֶעֱרִיךְ (heeríkh)
-- she: הֶעֱרִיכָה (heeríkha)
-- we: הֶעֱרַכְנוּ (heerákhnu)
-- you (m./mixed pl.): הֶעֱרַכְתֶּם (heerakhtém)
-- you (f. pl.): הֶעֱרַכְתֶּן (heerakhtén)
-- they: הֶעֱרִיכוּ (heeríkhu)
+- I (m.): הֶעֱרַכְתִּי (he’erákhti)
+- I (f.): הֶעֱרַכְתִּי (he’erákhti)
+- you (m. sg.): הֶעֱרַכְתָּ (he’erákhta)
+- you (f. sg.): הֶעֱרַכְתְּ (he’erákht)
+- he: הֶעֱרִיךְ (he’eríkh)
+- she: הֶעֱרִיכָה (he’eríkha)
+- we: הֶעֱרַכְנוּ (he’erákhnu)
+- you (m./mixed pl.): הֶעֱרַכְתֶּם (he’erakhtém)
+- you (f. pl.): הֶעֱרַכְתֶּן (he’erakhtén)
+- they: הֶעֱרִיכוּ (he’eríkhu)
 
 ## Future tense
 
-- I: אַעֲרִיךְ (aaríkh)
-- you (m. sg.): תַּעֲרִיךְ (taaríkh)
-- you (f. sg.): תַּעֲרִיכִי (taaríkhi)
-- he: יַעֲרִיךְ (yaaríkh)
-- she: תַּעֲרִיךְ (taaríkh)
-- we: נַעֲרִיךְ (naaríkh)
-- you (m./mixed pl.): תַּעֲרִיכוּ (taaríkhu)
-- you (f. pl.): תַּעֲרֵכְנָה (taarékhna)
-- they: יַעֲרִיכוּ (yaaríkhu)
+- I: אַעֲרִיךְ (a’aríkh)
+- you (m. sg.): תַּעֲרִיךְ (ta’aríkh)
+- you (f. sg.): תַּעֲרִיכִי (ta’aríkhi)
+- he: יַעֲרִיךְ (ya’aríkh)
+- she: תַּעֲרִיךְ (ta’aríkh)
+- we: נַעֲרִיךְ (na’aríkh)
+- you (m./mixed pl.): תַּעֲרִיכוּ (ta’aríkhu)
+- you (f. pl.): תַּעֲרֵכְנָה (ta’arékhna)
+- they: יַעֲרִיכוּ (ya’aríkhu)
 
 ## Imperative
 
-- (you, m. sg.): הַעֲרֵךְ (haarékh)
-- (you, f. sg.): הַעֲרִיכִי (haaríkhi)
-- (you, pl.): הַעֲרִיכוּ (haaríkhu)
+- (you, m. sg.): הַעֲרֵךְ (ha’arékh)
+- (you, f. sg.): הַעֲרִיכִי (ha’aríkhi)
+- (you, pl.): הַעֲרִיכוּ (ha’aríkhu)

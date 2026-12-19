@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): דְּחֵה (dkhé)
-- (you, f. sg.): דְּחִי (dkhí)
-- (you, pl.): דְּחוּ (dkhú)
+- (you, m. sg.): דְּחֵה (dkhe)
+- (you, f. sg.): דְּחִי (dkhi)
+- (you, pl.): דְּחוּ (dkhu)

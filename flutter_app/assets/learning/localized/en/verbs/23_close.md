@@ -28,13 +28,13 @@
 
 - I: אֶסְגֹּר (esgór)
 - you (m. sg.): תִּסְגֹּר (tisgór)
-- you (f. sg.): תִּסְגְּרִי (tisgrí)
+- you (f. sg.): תִּסְגְּרִי (tisgerí)
 - he: יִסְגֹּר (yisgór)
 - she: תִּסְגֹּר (tisgór)
 - we: נִסְגֹּר (nisgór)
-- you (m./mixed pl.): תִּסְגְּרוּ (tisgrú)
+- you (m./mixed pl.): תִּסְגְּרוּ (tisgerú)
 - you (f. pl.): תִּסְגֹּרְנָה (tisgórna)
-- they: יִסְגְּרוּ (yisgrú)
+- they: יִסְגְּרוּ (yisgerú)
 
 ## Imperative
 

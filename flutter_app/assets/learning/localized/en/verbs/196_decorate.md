@@ -26,7 +26,7 @@
 
 ## Future tense
 
-- I: אֲקַשֵּׁט (ekashét)
+- I: אֲקַשֵּׁט (akashét)
 - you (m. sg.): תְּקַשֵּׁט (tekashét)
 - you (f. sg.): תְּקַשְּׁטִי (tekashtí)
 - he: יְקַשֵּׁט (yekashét)

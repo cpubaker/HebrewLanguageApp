@@ -23,7 +23,7 @@ The word עוֹמֵד (“stands”) with an infinitive means “about to”:
 ## Stop, finish, resume
 
 - הוּא הִפְסִיק לְעַשֵּׁן – hu hifsík le’ashén – he stopped smoking
-- הִיא סִיְּמָה אֶת הָעֲבוֹדָה – hi siyemá et ha-avodá – she finished the work
+- הִיא סִיְּמָה אֶת הָעֲבוֹדָה – hi siymá et ha-avodá – she finished the work
 - חָזַרְתִּי לְהִתְאַמֵּן – khazárti lehit’amén – I started training again
 
 The word הִפְסִיק means the action was broken off, while סִיֵּם means it was completed.

@@ -8,8 +8,8 @@
 
 - masculine singular: מְחַיֵּךְ (mekhayékh)
 - feminine singular: מְחַיֶּכֶת (mekhayékhet)
-- masculine plural: מְחַיְּכִים (mekhayekhím)
-- feminine plural: מְחַיְּכוֹת (mekhayekhót)
+- masculine plural: מְחַיְּכִים (mekhaykhím)
+- feminine plural: מְחַיְּכוֹת (mekhaykhót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): חִיַּכְתָּ (khiyákhta)
 - you (f. sg.): חִיַּכְתְּ (khiyákht)
 - he: חִיֵּךְ (khiyékh)
-- she: חִיְּכָה (khiyekhá)
+- she: חִיְּכָה (khiykhá)
 - we: חִיַּכְנוּ (khiyákhnu)
 - you (m./mixed pl.): חִיַּכְתֶּם (khiyakhtém)
 - you (f. pl.): חִיַּכְתֶּן (khiyakhtén)
-- they: חִיְּכוּ (khiyekhú)
+- they: חִיְּכוּ (khiykhú)
 
 ## Future tense
 
 - I: אֲחַיֵּךְ (akhayékh)
 - you (m. sg.): תְּחַיֵּךְ (tekhayékh)
-- you (f. sg.): תְּחַיְּכִי (tekhayekhí)
+- you (f. sg.): תְּחַיְּכִי (tekhaykhí)
 - he: יְחַיֵּךְ (yekhayékh)
 - she: תְּחַיֵּךְ (tekhayékh)
 - we: נְחַיֵּךְ (nekhayékh)
-- you (m./mixed pl.): תְּחַיְּכוּ (tekhayekhú)
+- you (m./mixed pl.): תְּחַיְּכוּ (tekhaykhú)
 - you (f. pl.): תְּחַיֵּכְנָה (tekhayékhna)
-- they: יְחַיְּכוּ (yekhayekhú)
+- they: יְחַיְּכוּ (yekhaykhú)
 
 ## Imperative
 
 - (you, m. sg.): חַיֵּךְ (khayékh)
-- (you, f. sg.): חַיְּכִי (khayekhí)
-- (you, pl.): חַיְּכוּ (khayekhú)
+- (you, f. sg.): חַיְּכִי (khaykhí)
+- (you, pl.): חַיְּכוּ (khaykhú)

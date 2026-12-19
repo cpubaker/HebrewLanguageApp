@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁטֹף (shtóf)
+- (you, m. sg.): שְׁטֹף (shtof)
 - (you, f. sg.): שִׁטְפִי (shitfí)
 - (you, pl.): שִׁטְפוּ (shitfú)

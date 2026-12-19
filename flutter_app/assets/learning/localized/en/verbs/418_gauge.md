@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱמֹד (leemód)
+- לֶאֱמֹד (le’emód)
 
 ## Present tense
 
@@ -13,28 +13,28 @@
 
 ## Past tense
 
-- I (m.): אָמַדְתִּי (amádeti)
-- I (f.): אָמַדְתִּי (amádeti)
-- you (m. sg.): אָמַדְתָּ (amádeta)
-- you (f. sg.): אָמַדְתְּ (amádet)
+- I (m.): אָמַדְתִּי (amádti)
+- I (f.): אָמַדְתִּי (amádti)
+- you (m. sg.): אָמַדְתָּ (amádta)
+- you (f. sg.): אָמַדְתְּ (amádt)
 - he: אָמַד (amád)
 - she: אָמְדָה (amdá)
 - we: אָמַדְנוּ (amádnu)
-- you (m./mixed pl.): אֲמַדְתֶּם (amadetém)
-- you (f. pl.): אֲמַדְתֶּן (amadetén)
+- you (m./mixed pl.): אֲמַדְתֶּם (amadtém)
+- you (f. pl.): אֲמַדְתֶּן (amadtén)
 - they: אָמְדוּ (amdú)
 
 ## Future tense
 
-- I: אֶאֱמֹד (eemód)
-- you (m. sg.): תֶּאֱמֹד (teemód)
-- you (f. sg.): תֶּאֶמְדִי (teemdí)
-- he: יֶאֱמֹד (yeemód)
-- she: תֶּאֱמֹד (teemód)
-- we: נֶאֱמֹד (neemód)
-- you (m./mixed pl.): תֶּאֶמְדוּ (teemdú)
-- you (f. pl.): תֶּאֱמֹדְנָה (teemódna)
-- they: יֶאֶמְדוּ (yeemdú)
+- I: אֶאֱמֹד (e’emód)
+- you (m. sg.): תֶּאֱמֹד (te’emód)
+- you (f. sg.): תֶּאֶמְדִי (te’emdí)
+- he: יֶאֱמֹד (ye’emód)
+- she: תֶּאֱמֹד (te’emód)
+- we: נֶאֱמֹד (ne’emód)
+- you (m./mixed pl.): תֶּאֶמְדוּ (te’emdú)
+- you (f. pl.): תֶּאֱמֹדְנָה (te’emódna)
+- they: יֶאֶמְדוּ (ye’emdú)
 
 ## Imperative
 

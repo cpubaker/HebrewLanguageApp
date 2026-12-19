@@ -33,11 +33,11 @@
 - she: תִּקְנֶה (tikné)
 - we: נִקְנֶה (nikné)
 - you (m./mixed pl.): תִּקְנוּ (tiknú)
-- you (f. pl.): תִּקְנֶינָה (tiknéyna)
+- you (f. pl.): תִּקְנֶינָה (tiknéna)
 - they: יִקְנוּ (yiknú)
 
 ## Imperative
 
-- (you, m. sg.): קְנֵה (kné)
+- (you, m. sg.): קְנֵה (kne)
 - (you, f. sg.): קְנִי (kni)
-- (you, pl.): קְנוּ (knú)
+- (you, pl.): קְנוּ (knu)

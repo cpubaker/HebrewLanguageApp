@@ -33,7 +33,7 @@
 - she: תְּבַלֶּה (tevalé)
 - we: נְבַלֶּה (nevalé)
 - you (m./mixed pl.): תְּבַלּוּ (tevalú)
-- you (f. pl.): תְּבַלֶּינָה (tevaléyna)
+- you (f. pl.): תְּבַלֶּינָה (tevaléna)
 - they: יְבַלּוּ (yevalú)
 
 ## Imperative

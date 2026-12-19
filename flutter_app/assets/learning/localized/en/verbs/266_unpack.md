@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): פְּרֹק (prók)
+- (you, m. sg.): פְּרֹק (prok)
 - (you, f. sg.): פִּרְקִי (pirkí)
 - (you, pl.): פִּרְקוּ (pirkú)

@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): לִקַּטְתִּי (likáteti)
-- I (f.): לִקַּטְתִּי (likáteti)
-- you (m. sg.): לִקַּטְתָּ (likáteta)
-- you (f. sg.): לִקַּטְתְּ (likátet)
+- I (m.): לִקַּטְתִּי (likátti)
+- I (f.): לִקַּטְתִּי (likátti)
+- you (m. sg.): לִקַּטְתָּ (likátta)
+- you (f. sg.): לִקַּטְתְּ (likátt)
 - he: לִקֵּט (likét)
 - she: לִקְּטָה (liktá)
 - we: לִקַּטְנוּ (likátnu)
-- you (m./mixed pl.): לִקַּטְתֶּם (likatetém)
-- you (f. pl.): לִקַּטְתֶּן (likatetén)
+- you (m./mixed pl.): לִקַּטְתֶּם (likattém)
+- you (f. pl.): לִקַּטְתֶּן (likattén)
 - they: לִקְּטוּ (liktú)
 
 ## Future tense

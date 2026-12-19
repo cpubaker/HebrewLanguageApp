@@ -20,8 +20,8 @@
 - he: הֵבִין (hevín)
 - she: הֵבִינָה (hevína)
 - we: הֵבַנּוּ (hevánu)
-- you (m./mixed pl.): הֲבַנְתֶּם (hevantém)
-- you (f. pl.): הֲבַנְתֶּן (hevantén)
+- you (m./mixed pl.): הֲבַנְתֶּם (havantém)
+- you (f. pl.): הֲבַנְתֶּן (havantén)
 - they: הֵבִינוּ (hevínu)
 
 ## Future tense

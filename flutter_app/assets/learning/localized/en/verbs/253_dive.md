@@ -18,11 +18,11 @@
 - you (m. sg.): צָלַלְתָּ (tsalálta)
 - you (f. sg.): צָלַלְתְּ (tsalált)
 - he: צָלַל (tsalál)
-- she: צָלְלָה (tsallá)
+- she: צָלְלָה (tsalelá)
 - we: צָלַלְנוּ (tsalálnu)
 - you (m./mixed pl.): צְלַלְתֶּם (tslaltém)
 - you (f. pl.): צְלַלְתֶּן (tslaltén)
-- they: צָלְלוּ (tsallú)
+- they: צָלְלוּ (tsalelú)
 
 ## Future tense
 
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): צְלֹל (tslól)
-- (you, f. sg.): צִלְלִי (tsillí)
-- (you, pl.): צִלְלוּ (tsillú)
+- (you, m. sg.): צְלֹל (tslol)
+- (you, f. sg.): צִלְלִי (tsilelí)
+- (you, pl.): צִלְלוּ (tsilelú)

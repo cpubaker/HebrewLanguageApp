@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁרֹק (shrók)
+- (you, m. sg.): שְׁרֹק (shrok)
 - (you, f. sg.): שִׁרְקִי (shirkí)
 - (you, pl.): שִׁרְקוּ (shirkú)

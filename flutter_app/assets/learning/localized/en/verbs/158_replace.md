@@ -13,16 +13,16 @@
 
 ## Past tense
 
-- I (m.): הֶחֱלַפְתִּי (hekhaláfti)
-- I (f.): הֶחֱלַפְתִּי (hekhaláfti)
-- you (m. sg.): הֶחֱלַפְתָּ (hekhaláfta)
-- you (f. sg.): הֶחֱלַפְתְּ (hekhaláft)
-- he: הֶחֱלִיף (hekhalíf)
-- she: הֶחֱלִיפָה (hekhalífa)
-- we: הֶחֱלַפְנוּ (hekhaláfnu)
-- you (m./mixed pl.): הֶחֱלַפְתֶּם (hekhalaftém)
-- you (f. pl.): הֶחֱלַפְתֶּן (hekhalaftén)
-- they: הֶחֱלִיפוּ (hekhalífu)
+- I (m.): הֶחֱלַפְתִּי (hekheláfti)
+- I (f.): הֶחֱלַפְתִּי (hekheláfti)
+- you (m. sg.): הֶחֱלַפְתָּ (hekheláfta)
+- you (f. sg.): הֶחֱלַפְתְּ (hekheláft)
+- he: הֶחֱלִיף (hekhelíf)
+- she: הֶחֱלִיפָה (hekhelífa)
+- we: הֶחֱלַפְנוּ (hekheláfnu)
+- you (m./mixed pl.): הֶחֱלַפְתֶּם (hekhelaftém)
+- you (f. pl.): הֶחֱלַפְתֶּן (hekhelaftén)
+- they: הֶחֱלִיפוּ (hekhelífu)
 
 ## Future tense
 

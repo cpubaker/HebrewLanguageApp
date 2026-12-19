@@ -33,7 +33,7 @@
 - she: תְּנַקֶּה (tenaké)
 - we: נְנַקֶּה (nenaké)
 - you (m./mixed pl.): תְּנַקּוּ (tenakú)
-- you (f. pl.): תְּנַקֶּינָה (tenakéyna)
+- you (f. pl.): תְּנַקֶּינָה (tenakéna)
 - they: יְנַקּוּ (yenakú)
 
 ## Imperative

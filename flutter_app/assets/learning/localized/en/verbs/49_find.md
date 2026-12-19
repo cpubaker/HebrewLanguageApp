@@ -8,8 +8,8 @@
 
 - masculine singular: מוֹצֵא (motsé)
 - feminine singular: מוֹצֵאת (motsét)
-- masculine plural: מוֹצְאִים (mots'ím)
-- feminine plural: מוֹצְאוֹת (mots'ót)
+- masculine plural: מוֹצְאִים (mots’ím)
+- feminine plural: מוֹצְאוֹת (mots’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): מָצָאתָ (matsáta)
 - you (f. sg.): מָצָאתְ (matsát)
 - he: מָצָא (matsá)
-- she: מָצְאָה (mats'á)
+- she: מָצְאָה (mats’á)
 - we: מָצָאנוּ (matsánu)
 - you (m./mixed pl.): מְצָאתֶם (metsatém)
 - you (f. pl.): מְצָאתֶן (metsatén)
-- they: מָצְאוּ (mats'ú)
+- they: מָצְאוּ (mats’ú)
 
 ## Future tense
 
 - I: אֶמְצָא (emtsá)
 - you (m. sg.): תִּמְצָא (timtsá)
-- you (f. sg.): תִּמְצְאִי (timts'í)
+- you (f. sg.): תִּמְצְאִי (timtse’í)
 - he: יִמְצָא (yimtsá)
 - she: תִּמְצָא (timtsá)
 - we: נִמְצָא (nimtsá)
-- you (m./mixed pl.): תִּמְצְאוּ (timts'ú)
+- you (m./mixed pl.): תִּמְצְאוּ (timtse’ú)
 - you (f. pl.): תִּמְצֶאנָה (timtséna)
-- they: יִמְצְאוּ (yimts'ú)
+- they: יִמְצְאוּ (yimtse’ú)
 
 ## Imperative
 
 - (you, m. sg.): מְצָא (metsá)
-- (you, f. sg.): מִצְאִי (mits'í)
-- (you, pl.): מִצְאוּ (mits'ú)
+- (you, f. sg.): מִצְאִי (mits’í)
+- (you, pl.): מִצְאוּ (mits’ú)

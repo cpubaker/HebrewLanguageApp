@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִשְׁאֹב (lish'óv)
+- לִשְׁאֹב (lish’óv)
 
 ## Present tense
 
-- masculine singular: שׁוֹאֵב (shoév)
-- feminine singular: שׁוֹאֶבֶת (shoévet)
-- masculine plural: שׁוֹאֲבִים (shoavím)
-- feminine plural: שׁוֹאֲבוֹת (shoavót)
+- masculine singular: שׁוֹאֵב (sho’év)
+- feminine singular: שׁוֹאֶבֶת (sho’évet)
+- masculine plural: שׁוֹאֲבִים (sho’avím)
+- feminine plural: שׁוֹאֲבוֹת (sho’avót)
 
 ## Past tense
 
-- I (m.): שָׁאַבְתִּי (shaávti)
-- I (f.): שָׁאַבְתִּי (shaávti)
-- you (m. sg.): שָׁאַבְתָּ (shaávta)
-- you (f. sg.): שָׁאַבְתְּ (shaávt)
-- he: שָׁאַב (shaáv)
-- she: שָׁאֲבָה (shaavá)
-- we: שָׁאַבְנוּ (shaávnu)
-- you (m./mixed pl.): שְׁאַבְתֶּם (sheavtém)
-- you (f. pl.): שְׁאַבְתֶּן (sheavtén)
-- they: שָׁאֲבוּ (shaavú)
+- I (m.): שָׁאַבְתִּי (sha’ávti)
+- I (f.): שָׁאַבְתִּי (sha’ávti)
+- you (m. sg.): שָׁאַבְתָּ (sha’ávta)
+- you (f. sg.): שָׁאַבְתְּ (sha’ávt)
+- he: שָׁאַב (sha’áv)
+- she: שָׁאֲבָה (sha’avá)
+- we: שָׁאַבְנוּ (sha’ávnu)
+- you (m./mixed pl.): שְׁאַבְתֶּם (she’avtém)
+- you (f. pl.): שְׁאַבְתֶּן (she’avtén)
+- they: שָׁאֲבוּ (sha’avú)
 
 ## Future tense
 
-- I: אֶשְׁאַב (esh'áv)
-- you (m. sg.): תִּשְׁאַב (tish'áv)
-- you (f. sg.): תִּשְׁאֲבִי (tishaví)
-- he: יִשְׁאַב (yish'áv)
-- she: תִּשְׁאַב (tish'áv)
-- we: נִשְׁאַב (nish'áv)
-- you (m./mixed pl.): תִּשְׁאֲבוּ (tishavú)
-- you (f. pl.): תִּשְׁאַבְנָה (tish'ávna)
-- they: יִשְׁאֲבוּ (yishavú)
+- I: אֶשְׁאַב (esh’áv)
+- you (m. sg.): תִּשְׁאַב (tish’áv)
+- you (f. sg.): תִּשְׁאֲבִי (tish’aví)
+- he: יִשְׁאַב (yish’áv)
+- she: תִּשְׁאַב (tish’áv)
+- we: נִשְׁאַב (nish’áv)
+- you (m./mixed pl.): תִּשְׁאֲבוּ (tish’avú)
+- you (f. pl.): תִּשְׁאַבְנָה (tish’ávna)
+- they: יִשְׁאֲבוּ (yish’avú)
 
 ## Imperative
 
-- (you, m. sg.): שְׁאַב (sh'av)
-- (you, f. sg.): שַׁאֲבִי (shaví)
-- (you, pl.): שַׁאֲבוּ (shavú)
+- (you, m. sg.): שְׁאַב (she’áv)
+- (you, f. sg.): שַׁאֲבִי (sha’aví)
+- (you, pl.): שַׁאֲבוּ (sha’avú)

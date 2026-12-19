@@ -33,11 +33,11 @@
 - she: תִּבְנֶה (tivné)
 - we: נִבְנֶה (nivné)
 - you (m./mixed pl.): תִּבְנוּ (tivnú)
-- you (f. pl.): תִּבְנֶינָה (tivnéyna)
+- you (f. pl.): תִּבְנֶינָה (tivnéna)
 - they: יִבְנוּ (yivnú)
 
 ## Imperative
 
-- (you, m. sg.): בְּנֵה (bné)
-- (you, f. sg.): בְּנִי (bní)
-- (you, pl.): בְּנוּ (bnú)
+- (you, m. sg.): בְּנֵה (bne)
+- (you, f. sg.): בְּנִי (bni)
+- (you, pl.): בְּנוּ (bnu)

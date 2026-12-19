@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): צְחַק (tskhák)
+- (you, m. sg.): צְחַק (tskhak)
 - (you, f. sg.): צַחֲקִי (tsakhakí)
 - (you, pl.): צַחֲקוּ (tsakhakú)

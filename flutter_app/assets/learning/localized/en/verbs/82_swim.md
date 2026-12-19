@@ -33,11 +33,11 @@
 - she: תִּשְׂחֶה (tiskhé)
 - we: נִשְׂחֶה (niskhé)
 - you (m./mixed pl.): תִּשְׂחוּ (tiskhú)
-- you (f. pl.): תִּשְׂחֶינָה (tiskhéyna)
+- you (f. pl.): תִּשְׂחֶינָה (tiskhéna)
 - they: יִשְׂחוּ (yiskhú)
 
 ## Imperative
 
-- (you, m. sg.): שְׂחֵה (skhé)
-- (you, f. sg.): שְׂחִי (skhí)
-- (you, pl.): שְׂחוּ (skhú)
+- (you, m. sg.): שְׂחֵה (skhe)
+- (you, f. sg.): שְׂחִי (skhi)
+- (you, pl.): שְׂחוּ (skhu)

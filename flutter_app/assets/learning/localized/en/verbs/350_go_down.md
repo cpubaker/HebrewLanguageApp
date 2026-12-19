@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): יָרַדְתִּי (yaradéti)
-- I (f.): יָרַדְתִּי (yaradéti)
-- you (m. sg.): יָרַדְתָּ (yaradéta)
-- you (f. sg.): יָרַדְתְּ (yaradét)
+- I (m.): יָרַדְתִּי (yarádti)
+- I (f.): יָרַדְתִּי (yarádti)
+- you (m. sg.): יָרַדְתָּ (yarádta)
+- you (f. sg.): יָרַדְתְּ (yarádt)
 - he: יָרַד (yarád)
 - she: יָרְדָה (yardá)
-- we: יָרַדְנוּ (yaradénu)
-- you (m./mixed pl.): יְרַדְתֶּם (yeradetém)
-- you (f. pl.): יְרַדְתֶּן (yeradetén)
+- we: יָרַדְנוּ (yarádnu)
+- you (m./mixed pl.): יְרַדְתֶּם (yeradtém)
+- you (f. pl.): יְרַדְתֶּן (yeradtén)
 - they: יָרְדוּ (yardú)
 
 ## Future tense

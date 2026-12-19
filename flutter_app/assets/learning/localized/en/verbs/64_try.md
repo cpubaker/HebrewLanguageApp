@@ -33,7 +33,7 @@
 - she: תְּנַסֶּה (tenasé)
 - we: נְנַסֶּה (nenasé)
 - you (m./mixed pl.): תְּנַסּוּ (tenasú)
-- you (f. pl.): תְּנַסֶּינָה (tenaséyna)
+- you (f. pl.): תְּנַסֶּינָה (tenaséna)
 - they: יְנַסּוּ (yenasú)
 
 ## Imperative

@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱכֹף (leekhóf)
+- לֶאֱכֹף (le’ekhóf)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶאֱכֹף (eekhóf)
-- you (m. sg.): תֶּאֱכֹף (teekhóf)
-- you (f. sg.): תֶּאֶכְפִי (teekhfí)
-- he: יֶאֱכֹף (yeekhóf)
-- she: תֶּאֱכֹף (teekhóf)
-- we: נֶאֱכֹף (neekhóf)
-- you (m./mixed pl.): תֶּאֶכְפוּ (teekhfú)
-- you (f. pl.): תֶּאֱכֹפְנָה (teekhófna)
-- they: יֶאֶכְפוּ (yeekhfú)
+- I: אֶאֱכֹף (e’ekhóf)
+- you (m. sg.): תֶּאֱכֹף (te’ekhóf)
+- you (f. sg.): תֶּאֶכְפִי (te’ekhfí)
+- he: יֶאֱכֹף (ye’ekhóf)
+- she: תֶּאֱכֹף (te’ekhóf)
+- we: נֶאֱכֹף (ne’ekhóf)
+- you (m./mixed pl.): תֶּאֶכְפוּ (te’ekhfú)
+- you (f. pl.): תֶּאֱכֹפְנָה (te’ekhófna)
+- they: יֶאֶכְפוּ (ye’ekhfú)
 
 ## Imperative
 

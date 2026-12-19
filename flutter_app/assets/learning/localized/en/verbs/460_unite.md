@@ -2,39 +2,39 @@
 
 ## Infinitive
 
-- לְאַחֵד (leakhéd)
+- לְאַחֵד (le’akhéd)
 
 ## Present tense
 
-- masculine singular: מְאַחֵד (meakhéd)
-- feminine singular: מְאַחֶדֶת (meakhédet)
-- masculine plural: מְאַחֲדִים (meakhadím)
-- feminine plural: מְאַחֲדוֹת (meakhadót)
+- masculine singular: מְאַחֵד (me’akhéd)
+- feminine singular: מְאַחֶדֶת (me’akhédet)
+- masculine plural: מְאַחֲדִים (me’akhadím)
+- feminine plural: מְאַחֲדוֹת (me’akhadót)
 
 ## Past tense
 
-- I (m.): אִחַדְתִּי (ikhádeti)
-- I (f.): אִחַדְתִּי (ikhádeti)
-- you (m. sg.): אִחַדְתָּ (ikhádeta)
-- you (f. sg.): אִחַדְתְּ (ikhádet)
+- I (m.): אִחַדְתִּי (ikhádti)
+- I (f.): אִחַדְתִּי (ikhádti)
+- you (m. sg.): אִחַדְתָּ (ikhádta)
+- you (f. sg.): אִחַדְתְּ (ikhádt)
 - he: אִחֵד (ikhéd)
 - she: אִחֲדָה (ikhadá)
 - we: אִחַדְנוּ (ikhádnu)
-- you (m./mixed pl.): אִחַדְתֶּם (ikhadetém)
-- you (f. pl.): אִחַדְתֶּן (ikhadetén)
+- you (m./mixed pl.): אִחַדְתֶּם (ikhadtém)
+- you (f. pl.): אִחַדְתֶּן (ikhadtén)
 - they: אִחֲדוּ (ikhadú)
 
 ## Future tense
 
-- I: אֲאַחֵד (aakhéd)
-- you (m. sg.): תְּאַחֵד (teakhéd)
-- you (f. sg.): תְּאַחֲדִי (teakhadí)
-- he: יְאַחֵד (yeakhéd)
-- she: תְּאַחֵד (teakhéd)
-- we: נְאַחֵד (neakhéd)
-- you (m./mixed pl.): תְּאַחֲדוּ (teakhadú)
-- you (f. pl.): תְּאַחֵדְנָה (teakhédna)
-- they: יְאַחֲדוּ (yeakhadú)
+- I: אֲאַחֵד (a’akhéd)
+- you (m. sg.): תְּאַחֵד (te’akhéd)
+- you (f. sg.): תְּאַחֲדִי (te’akhadí)
+- he: יְאַחֵד (ye’akhéd)
+- she: תְּאַחֵד (te’akhéd)
+- we: נְאַחֵד (ne’akhéd)
+- you (m./mixed pl.): תְּאַחֲדוּ (te’akhadú)
+- you (f. pl.): תְּאַחֵדְנָה (te’akhédna)
+- they: יְאַחֲדוּ (ye’akhadú)
 
 ## Imperative
 

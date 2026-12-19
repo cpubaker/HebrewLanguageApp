@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲצוֹר (laatsór)
+- לַעֲצוֹר (la’atsór)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱצֹר (eetsór)
-- you (m. sg.): תַּעֲצֹר (taatsór)
-- you (f. sg.): תַּעַצְרִי (taatsrí)
-- he: יַעֲצֹר (yaatsór)
-- she: תַּעֲצֹר (taatsór)
-- we: נַעֲצֹר (naatsór)
-- you (m./mixed pl.): תַּעַצְרוּ (taatsrú)
-- you (f. pl.): תַּעֲצֹרְנָה (taatsórna)
-- they: יַעַצְרוּ (yaatsrú)
+- I: אֶעֱצֹר (e’etsór)
+- you (m. sg.): תַּעֲצֹר (ta’atsór)
+- you (f. sg.): תַּעַצְרִי (ta’atsrí)
+- he: יַעֲצֹר (ya’atsór)
+- she: תַּעֲצֹר (ta’atsór)
+- we: נַעֲצֹר (na’atsór)
+- you (m./mixed pl.): תַּעַצְרוּ (ta’atsrú)
+- you (f. pl.): תַּעֲצֹרְנָה (ta’atsórna)
+- they: יַעַצְרוּ (ya’atsrú)
 
 ## Imperative
 

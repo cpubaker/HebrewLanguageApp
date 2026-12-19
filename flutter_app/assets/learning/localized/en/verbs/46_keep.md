@@ -28,13 +28,13 @@
 
 - I: אֶשְׁמֹר (eshmór)
 - you (m. sg.): תִּשְׁמֹר (tishmór)
-- you (f. sg.): תִּשְׁמְרִי (tishmrí)
+- you (f. sg.): תִּשְׁמְרִי (tishmerí)
 - he: יִשְׁמֹר (yishmór)
 - she: תִּשְׁמֹר (tishmór)
 - we: נִשְׁמֹר (nishmór)
-- you (m./mixed pl.): תִּשְׁמְרוּ (tishmrú)
+- you (m./mixed pl.): תִּשְׁמְרוּ (tishmerú)
 - you (f. pl.): תִּשְׁמֹרְנָה (tishmórna)
-- they: יִשְׁמְרוּ (yishmrú)
+- they: יִשְׁמְרוּ (yishmerú)
 
 ## Imperative
 

@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱכוֹל (leekhól)
+- לֶאֱכוֹל (le’ekhól)
 
 ## Present tense
 

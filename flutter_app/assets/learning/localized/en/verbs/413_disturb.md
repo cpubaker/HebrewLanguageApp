@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מַפְרִיעַ (mafría)
-- feminine singular: מַפְרִיעָה (mafriá)
-- masculine plural: מַפְרִיעִים (mafriím)
-- feminine plural: מַפְרִיעוֹת (mafriót)
+- feminine singular: מַפְרִיעָה (mafri’á)
+- masculine plural: מַפְרִיעִים (mafri’ím)
+- feminine plural: מַפְרִיעוֹת (mafri’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): הִפְרַעְתָּ (hifráta)
 - you (f. sg.): הִפְרַעְתְּ (hifrát)
 - he: הִפְרִיעַ (hifría)
-- she: הִפְרִיעָה (hifría)
+- she: הִפְרִיעָה (hifrí’a)
 - we: הִפְרַעְנוּ (hifránu)
-- you (m./mixed pl.): הִפְרַעְתֶּם (hifraatém)
-- you (f. pl.): הִפְרַעְתֶּן (hifraatén)
-- they: הִפְרִיעוּ (hifríu)
+- you (m./mixed pl.): הִפְרַעְתֶּם (hifra’atém)
+- you (f. pl.): הִפְרַעְתֶּן (hifra’atén)
+- they: הִפְרִיעוּ (hifrí’u)
 
 ## Future tense
 
 - I: אַפְרִיעַ (afría)
 - you (m. sg.): תַּפְרִיעַ (tafría)
-- you (f. sg.): תַּפְרִיעִי (tafríi)
+- you (f. sg.): תַּפְרִיעִי (tafrí’i)
 - he: יַפְרִיעַ (yafría)
 - she: תַּפְרִיעַ (tafría)
 - we: נַפְרִיעַ (nafría)
-- you (m./mixed pl.): תַּפְרִיעוּ (tafríu)
+- you (m./mixed pl.): תַּפְרִיעוּ (tafrí’u)
 - you (f. pl.): תַּפְרַעְנָה (tafrána)
-- they: יַפְרִיעוּ (yafríu)
+- they: יַפְרִיעוּ (yafrí’u)
 
 ## Imperative
 
 - (you, m. sg.): הַפְרֵעַ (hafréa)
-- (you, f. sg.): הַפְרִיעִי (hafríi)
-- (you, pl.): הַפְרִיעוּ (hafríu)
+- (you, f. sg.): הַפְרִיעִי (hafrí’i)
+- (you, pl.): הַפְרִיעוּ (hafrí’u)

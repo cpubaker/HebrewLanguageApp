@@ -28,13 +28,13 @@
 
 - I: אֶמְכֹּר (emkór)
 - you (m. sg.): תִּמְכֹּר (timkór)
-- you (f. sg.): תִּמְכְּרִי (timkrí)
+- you (f. sg.): תִּמְכְּרִי (timkerí)
 - he: יִמְכֹּר (yimkór)
 - she: תִּמְכֹּר (timkór)
 - we: נִמְכֹּר (nimkór)
-- you (m./mixed pl.): תִּמְכְּרוּ (timkrú)
+- you (m./mixed pl.): תִּמְכְּרוּ (timkerú)
 - you (f. pl.): תִּמְכֹּרְנָה (timkórna)
-- they: יִמְכְּרוּ (yimkrú)
+- they: יִמְכְּרוּ (yimkerú)
 
 ## Imperative
 

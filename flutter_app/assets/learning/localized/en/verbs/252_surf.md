@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּלֹשׁ (glósh)
+- (you, m. sg.): גְּלֹשׁ (glosh)
 - (you, f. sg.): גִּלְשִׁי (gilshí)
 - (you, pl.): גִּלְשׁוּ (gilshú)

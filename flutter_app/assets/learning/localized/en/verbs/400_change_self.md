@@ -19,9 +19,9 @@
 - you (f. sg.): הִשְׁתַּנֵּית (hishtanét)
 - he: הִשְׁתַּנָּה (hishtaná)
 - she: הִשְׁתַּנְּתָה (hishtantá)
-- we: הִשְׁתַּנֵּינוּ (hishtanéynu)
-- you (m./mixed pl.): הִשְׁתַּנֵּיתֶם (hishtaneytém)
-- you (f. pl.): הִשְׁתַּנֵּיתֶן (hishtaneytén)
+- we: הִשְׁתַּנֵּינוּ (hishtanénu)
+- you (m./mixed pl.): הִשְׁתַּנֵּיתֶם (hishtanetém)
+- you (f. pl.): הִשְׁתַּנֵּיתֶן (hishtanetén)
 - they: הִשְׁתַּנּוּ (hishtanú)
 
 ## Future tense
@@ -33,7 +33,7 @@
 - she: תִּשְׁתַּנֶּה (tishtané)
 - we: נִשְׁתַּנֶּה (nishtané)
 - you (m./mixed pl.): תִּשְׁתַּנּוּ (tishtanú)
-- you (f. pl.): תִּשְׁתַּנֶּינָה (tishtanéyna)
+- you (f. pl.): תִּשְׁתַּנֶּינָה (tishtanéna)
 - they: יִשְׁתַּנּוּ (yishtanú)
 
 ## Imperative

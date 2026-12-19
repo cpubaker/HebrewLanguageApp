@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): גֵּרַדְתִּי (geradéti)
-- I (f.): גֵּרַדְתִּי (geradéti)
-- you (m. sg.): גֵּרַדְתָּ (geradéta)
-- you (f. sg.): גֵּרַדְתְּ (geradét)
+- I (m.): גֵּרַדְתִּי (gerádti)
+- I (f.): גֵּרַדְתִּי (gerádti)
+- you (m. sg.): גֵּרַדְתָּ (gerádta)
+- you (f. sg.): גֵּרַדְתְּ (gerádt)
 - he: גֵּרֵד (geréd)
 - she: גֵּרְדָה (gerdá)
 - we: גֵּרַדְנוּ (gerádnu)
-- you (m./mixed pl.): גֵּרַדְתֶּם (geradetém)
-- you (f. pl.): גֵּרַדְתֶּן (geradetén)
+- you (m./mixed pl.): גֵּרַדְתֶּם (geradtém)
+- you (f. pl.): גֵּרַדְתֶּן (geradtén)
 - they: גֵּרְדוּ (gerdú)
 
 ## Future tense

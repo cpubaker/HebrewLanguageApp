@@ -28,13 +28,13 @@
 
 - I: אֶנְזֹף (enzóf)
 - you (m. sg.): תִּנְזֹף (tinzóf)
-- you (f. sg.): תִּנְזְפִי (tinzfí)
+- you (f. sg.): תִּנְזְפִי (tinzefí)
 - he: יִנְזֹף (yinzóf)
 - she: תִּנְזֹף (tinzóf)
 - we: נִנְזֹף (ninzóf)
-- you (m./mixed pl.): תִּנְזְפוּ (tinzfú)
+- you (m./mixed pl.): תִּנְזְפוּ (tinzefú)
 - you (f. pl.): תִּנְזֹפְנָה (tinzófna)
-- they: יִנְזְפוּ (yinzfú)
+- they: יִנְזְפוּ (yinzefú)
 
 ## Imperative
 

@@ -33,11 +33,11 @@
 - she: תִּצְלֶה (titslé)
 - we: נִצְלֶה (nitslé)
 - you (m./mixed pl.): תִּצְלוּ (titslú)
-- you (f. pl.): תִּצְלֶינָה (titsléyna)
+- you (f. pl.): תִּצְלֶינָה (titsléna)
 - they: יִצְלוּ (yitslú)
 
 ## Imperative
 
-- (you, m. sg.): צְלֵה (tslé)
-- (you, f. sg.): צְלִי (tslí)
-- (you, pl.): צְלוּ (tslú)
+- (you, m. sg.): צְלֵה (tsle)
+- (you, f. sg.): צְלִי (tsli)
+- (you, pl.): צְלוּ (tslu)

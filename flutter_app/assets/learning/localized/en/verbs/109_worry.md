@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִדְאֹג (lidóg)
+- לִדְאֹג (lid’óg)
 
 ## Present tense
 
-- masculine singular: דּוֹאֵג (doég)
-- feminine singular: דּוֹאֶגֶת (doéget)
-- masculine plural: דּוֹאֲגִים (doagím)
-- feminine plural: דּוֹאֲגוֹת (doagót)
+- masculine singular: דּוֹאֵג (do’ég)
+- feminine singular: דּוֹאֶגֶת (do’éget)
+- masculine plural: דּוֹאֲגִים (do’agím)
+- feminine plural: דּוֹאֲגוֹת (do’agót)
 
 ## Past tense
 
-- I (m.): דָּאַגְתִּי (daágti)
-- I (f.): דָּאַגְתִּי (daágti)
-- you (m. sg.): דָּאַגְתָּ (daágta)
-- you (f. sg.): דָּאַגְתְּ (daágt)
-- he: דָּאַג (daág)
-- she: דָּאֲגָה (daagá)
-- we: דָּאַגְנוּ (daágnu)
-- you (m./mixed pl.): דְּאַגְתֶּם (deagtém)
-- you (f. pl.): דְּאַגְתֶּן (deagtén)
-- they: דָּאֲגוּ (daagú)
+- I (m.): דָּאַגְתִּי (da’ágti)
+- I (f.): דָּאַגְתִּי (da’ágti)
+- you (m. sg.): דָּאַגְתָּ (da’ágta)
+- you (f. sg.): דָּאַגְתְּ (da’ágt)
+- he: דָּאַג (da’ág)
+- she: דָּאֲגָה (da’agá)
+- we: דָּאַגְנוּ (da’ágnu)
+- you (m./mixed pl.): דְּאַגְתֶּם (de’agtém)
+- you (f. pl.): דְּאַגְתֶּן (de’agtén)
+- they: דָּאֲגוּ (da’agú)
 
 ## Future tense
 
-- I: אֶדְאַג (edág)
-- you (m. sg.): תִּדְאַג (tidág)
-- you (f. sg.): תִּדְאֲגִי (tideagí)
-- he: יִדְאַג (yidág)
-- she: תִּדְאַג (tidág)
-- we: נִדְאַג (nidág)
-- you (m./mixed pl.): תִּדְאֲגוּ (tideagú)
-- you (f. pl.): תִּדְאַגְנָה (tidágna)
-- they: יִדְאֲגוּ (yideagú)
+- I: אֶדְאַג (ed’ág)
+- you (m. sg.): תִּדְאַג (tid’ág)
+- you (f. sg.): תִּדְאֲגִי (tid’agí)
+- he: יִדְאַג (yid’ág)
+- she: תִּדְאַג (tid’ág)
+- we: נִדְאַג (nid’ág)
+- you (m./mixed pl.): תִּדְאֲגוּ (tid’agú)
+- you (f. pl.): תִּדְאַגְנָה (tid’ágna)
+- they: יִדְאֲגוּ (yid’agú)
 
 ## Imperative
 
-- (you, m. sg.): דְּאַג (deág)
-- (you, f. sg.): דִּאֲגִי (diagí)
-- (you, pl.): דִּאֲגוּ (diagú)
+- (you, m. sg.): דְּאַג (de’ág)
+- (you, f. sg.): דִּאֲגִי (di’agí)
+- (you, pl.): דִּאֲגוּ (di’agú)

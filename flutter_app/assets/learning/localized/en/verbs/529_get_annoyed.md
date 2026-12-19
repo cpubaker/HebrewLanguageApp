@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְעַצְבֵּן (lehitatsbén)
+- לְהִתְעַצְבֵּן (lehit’atsbén)
 
 ## Present tense
 
-- masculine singular: מִתְעַצְבֵּן (mitatsbén)
-- feminine singular: מִתְעַצְבֶּנֶת (mitatsbénet)
-- masculine plural: מִתְעַצְבְּנִים (mitatsbením)
-- feminine plural: מִתְעַצְבְּנוֹת (mitatsbenót)
+- masculine singular: מִתְעַצְבֵּן (mit’atsbén)
+- feminine singular: מִתְעַצְבֶּנֶת (mit’atsbénet)
+- masculine plural: מִתְעַצְבְּנִים (mit’atsbením)
+- feminine plural: מִתְעַצְבְּנוֹת (mit’atsbenót)
 
 ## Past tense
 
-- I (m.): הִתְעַצְבַּנְתִּי (hitatsbánti)
-- I (f.): הִתְעַצְבַּנְתִּי (hitatsbánti)
-- you (m. sg.): הִתְעַצְבַּנְתָּ (hitatsbánta)
-- you (f. sg.): הִתְעַצְבַּנְתְּ (hitatsbánt)
-- he: הִתְעַצְבֵּן (hitatsbén)
-- she: הִתְעַצְבְּנָה (hitatsbená)
-- we: הִתְעַצְבַּנּוּ (hitatsbánnu)
-- you (m./mixed pl.): הִתְעַצְבַּנְתֶּם (hitatsbantém)
-- you (f. pl.): הִתְעַצְבַּנְתֶּן (hitatsbantén)
-- they: הִתְעַצְבְּנוּ (hitatsbenú)
+- I (m.): הִתְעַצְבַּנְתִּי (hit’atsbánti)
+- I (f.): הִתְעַצְבַּנְתִּי (hit’atsbánti)
+- you (m. sg.): הִתְעַצְבַּנְתָּ (hit’atsbánta)
+- you (f. sg.): הִתְעַצְבַּנְתְּ (hit’atsbánt)
+- he: הִתְעַצְבֵּן (hit’atsbén)
+- she: הִתְעַצְבְּנָה (hit’atsbená)
+- we: הִתְעַצְבַּנּוּ (hit’atsbánu)
+- you (m./mixed pl.): הִתְעַצְבַּנְתֶּם (hit’atsbantém)
+- you (f. pl.): הִתְעַצְבַּנְתֶּן (hit’atsbantén)
+- they: הִתְעַצְבְּנוּ (hit’atsbenú)
 
 ## Future tense
 
-- I: אֶתְעַצְבֵּן (etatsbén)
-- you (m. sg.): תִּתְעַצְבֵּן (titatsbén)
-- you (f. sg.): תִּתְעַצְבְּנִי (titatsbení)
-- he: יִתְעַצְבֵּן (yitatsbén)
-- she: תִּתְעַצְבֵּן (titatsbén)
-- we: נִתְעַצְבֵּן (nitatsbén)
-- you (m./mixed pl.): תִּתְעַצְבְּנוּ (titatsbenú)
-- you (f. pl.): תִּתְעַצְבֵּנָּה (titatsbénna)
-- they: יִתְעַצְבְּנוּ (yitatsbenú)
+- I: אֶתְעַצְבֵּן (et’atsbén)
+- you (m. sg.): תִּתְעַצְבֵּן (tit’atsbén)
+- you (f. sg.): תִּתְעַצְבְּנִי (tit’atsbení)
+- he: יִתְעַצְבֵּן (yit’atsbén)
+- she: תִּתְעַצְבֵּן (tit’atsbén)
+- we: נִתְעַצְבֵּן (nit’atsbén)
+- you (m./mixed pl.): תִּתְעַצְבְּנוּ (tit’atsbenú)
+- you (f. pl.): תִּתְעַצְבֵּנָּה (tit’atsbéna)
+- they: יִתְעַצְבְּנוּ (yit’atsbenú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְעַצְבֵּן (hitatsbén)
-- (you, f. sg.): הִתְעַצְבְּנִי (hitatsbení)
-- (you, pl.): הִתְעַצְבְּנוּ (hitatsbenú)
+- (you, m. sg.): הִתְעַצְבֵּן (hit’atsbén)
+- (you, f. sg.): הִתְעַצְבְּנִי (hit’atsbení)
+- (you, pl.): הִתְעַצְבְּנוּ (hit’atsbenú)

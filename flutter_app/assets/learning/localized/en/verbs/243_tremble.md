@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִרְעֹד (lir'ód)
+- לִרְעֹד (lir’ód)
 
 ## Present tense
 
-- masculine singular: רוֹעֵד (roéd)
-- feminine singular: רוֹעֶדֶת (roédet)
-- masculine plural: רוֹעֲדִים (roadím)
-- feminine plural: רוֹעֲדוֹת (roadót)
+- masculine singular: רוֹעֵד (ro’éd)
+- feminine singular: רוֹעֶדֶת (ro’édet)
+- masculine plural: רוֹעֲדִים (ro’adím)
+- feminine plural: רוֹעֲדוֹת (ro’adót)
 
 ## Past tense
 
-- I (m.): רָעַדְתִּי (raadéti)
-- I (f.): רָעַדְתִּי (raadéti)
-- you (m. sg.): רָעַדְתָּ (raadéta)
-- you (f. sg.): רָעַדְתְּ (raadét)
-- he: רָעַד (raád)
-- she: רָעֲדָה (raadá)
-- we: רָעַדְנוּ (raádnu)
-- you (m./mixed pl.): רְעַדְתֶּם (readetém)
-- you (f. pl.): רְעַדְתֶּן (readetén)
-- they: רָעֲדוּ (raadú)
+- I (m.): רָעַדְתִּי (ra’ádti)
+- I (f.): רָעַדְתִּי (ra’ádti)
+- you (m. sg.): רָעַדְתָּ (ra’ádta)
+- you (f. sg.): רָעַדְתְּ (ra’ádt)
+- he: רָעַד (ra’ád)
+- she: רָעֲדָה (ra’adá)
+- we: רָעַדְנוּ (ra’ádnu)
+- you (m./mixed pl.): רְעַדְתֶּם (re’adtém)
+- you (f. pl.): רְעַדְתֶּן (re’adtén)
+- they: רָעֲדוּ (ra’adú)
 
 ## Future tense
 
-- I: אֶרְעַד (erád)
-- you (m. sg.): תִּרְעַד (tirád)
-- you (f. sg.): תִּרְעֲדִי (tiradí)
-- he: יִרְעַד (yirád)
-- she: תִּרְעַד (tirád)
-- we: נִרְעַד (nirád)
-- you (m./mixed pl.): תִּרְעֲדוּ (tiradú)
-- you (f. pl.): תִּרְעַדְנָה (tirádna)
-- they: יִרְעֲדוּ (yiradú)
+- I: אֶרְעַד (er’ád)
+- you (m. sg.): תִּרְעַד (tir’ád)
+- you (f. sg.): תִּרְעֲדִי (tir’adí)
+- he: יִרְעַד (yir’ád)
+- she: תִּרְעַד (tir’ád)
+- we: נִרְעַד (nir’ád)
+- you (m./mixed pl.): תִּרְעֲדוּ (tir’adú)
+- you (f. pl.): תִּרְעַדְנָה (tir’ádna)
+- they: יִרְעֲדוּ (yir’adú)
 
 ## Imperative
 
-- (you, m. sg.): רְעַד (reád)
-- (you, f. sg.): רַעֲדִי (raadí)
-- (you, pl.): רַעֲדוּ (raadú)
+- (you, m. sg.): רְעַד (re’ád)
+- (you, f. sg.): רַעֲדִי (ra’adí)
+- (you, pl.): רַעֲדוּ (ra’adú)

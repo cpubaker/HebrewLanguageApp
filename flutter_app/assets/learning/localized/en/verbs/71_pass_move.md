@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲבוֹר (laavór)
+- לַעֲבוֹר (la’avór)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱבֹר (eevór)
-- you (m. sg.): תַּעֲבֹר (taavór)
-- you (f. sg.): תַּעַבְרִי (taavrí)
-- he: יַעֲבֹר (yaavór)
-- she: תַּעֲבֹר (taavór)
-- we: נַעֲבֹר (naavór)
-- you (m./mixed pl.): תַּעַבְרוּ (taavrú)
-- you (f. pl.): תַּעֲבֹרְנָה (taavórna)
-- they: יַעַבְרוּ (yaavrú)
+- I: אֶעֱבֹר (e’evór)
+- you (m. sg.): תַּעֲבֹר (ta’avór)
+- you (f. sg.): תַּעַבְרִי (ta’avrí)
+- he: יַעֲבֹר (ya’avór)
+- she: תַּעֲבֹר (ta’avór)
+- we: נַעֲבֹר (na’avór)
+- you (m./mixed pl.): תַּעַבְרוּ (ta’avrú)
+- you (f. pl.): תַּעֲבֹרְנָה (ta’avórna)
+- they: יַעַבְרוּ (ya’avrú)
 
 ## Imperative
 

@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַיֵּם (leayém)
+- לְאַיֵּם (le’ayém)
 
 ## Present tense
 
-- masculine singular: מְאַיֵּם (meayém)
-- feminine singular: מְאַיֶּמֶת (meayémet)
-- masculine plural: מְאַיְּמִים (meaymím)
-- feminine plural: מְאַיְּמוֹת (meaymót)
+- masculine singular: מְאַיֵּם (me’ayém)
+- feminine singular: מְאַיֶּמֶת (me’ayémet)
+- masculine plural: מְאַיְּמִים (me’aymím)
+- feminine plural: מְאַיְּמוֹת (me’aymót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַיֵּם (aayém)
-- you (m. sg.): תְּאַיֵּם (teayém)
-- you (f. sg.): תְּאַיְּמִי (teaymí)
-- he: יְאַיֵּם (yeayém)
-- she: תְּאַיֵּם (teayém)
-- we: נְאַיֵּם (neayém)
-- you (m./mixed pl.): תְּאַיְּמוּ (teaymú)
-- you (f. pl.): תְּאַיֵּמְנָה (teayémna)
-- they: יְאַיְּמוּ (yeaymú)
+- I: אֲאַיֵּם (a’ayém)
+- you (m. sg.): תְּאַיֵּם (te’ayém)
+- you (f. sg.): תְּאַיְּמִי (te’aymí)
+- he: יְאַיֵּם (ye’ayém)
+- she: תְּאַיֵּם (te’ayém)
+- we: נְאַיֵּם (ne’ayém)
+- you (m./mixed pl.): תְּאַיְּמוּ (te’aymú)
+- you (f. pl.): תְּאַיֵּמְנָה (te’ayémna)
+- they: יְאַיְּמוּ (ye’aymú)
 
 ## Imperative
 

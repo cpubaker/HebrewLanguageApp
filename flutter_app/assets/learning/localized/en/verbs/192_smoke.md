@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְעַשֵּׁן (leashén)
+- לְעַשֵּׁן (le’ashén)
 
 ## Present tense
 
-- masculine singular: מְעַשֵּׁן (meashén)
-- feminine singular: מְעַשֶּׁנֶת (meashénet)
-- masculine plural: מְעַשְּׁנִים (meashním)
-- feminine plural: מְעַשְּׁנוֹת (meashnót)
+- masculine singular: מְעַשֵּׁן (me’ashén)
+- feminine singular: מְעַשֶּׁנֶת (me’ashénet)
+- masculine plural: מְעַשְּׁנִים (me’ashním)
+- feminine plural: מְעַשְּׁנוֹת (me’ashnót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲעַשֵּׁן (eashén)
-- you (m. sg.): תְּעַשֵּׁן (teashén)
-- you (f. sg.): תְּעַשְּׁנִי (teashní)
-- he: יְעַשֵּׁן (yeashén)
-- she: תְּעַשֵּׁן (teashén)
-- we: נְעַשֵּׁן (neashén)
-- you (m./mixed pl.): תְּעַשְּׁנוּ (teashnú)
-- you (f. pl.): תְּעַשֵּׁנָּה (teashénna)
-- they: יְעַשְּׁנוּ (yeashnú)
+- I: אֲעַשֵּׁן (a’ashén)
+- you (m. sg.): תְּעַשֵּׁן (te’ashén)
+- you (f. sg.): תְּעַשְּׁנִי (te’ashní)
+- he: יְעַשֵּׁן (ye’ashén)
+- she: תְּעַשֵּׁן (te’ashén)
+- we: נְעַשֵּׁן (ne’ashén)
+- you (m./mixed pl.): תְּעַשְּׁנוּ (te’ashnú)
+- you (f. pl.): תְּעַשֵּׁנָּה (te’ashéna)
+- they: יְעַשְּׁנוּ (ye’ashnú)
 
 ## Imperative
 

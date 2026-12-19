@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּרֹר (grór)
+- (you, m. sg.): גְּרֹר (gror)
 - (you, f. sg.): גִּרְרִי (girerí)
 - (you, pl.): גִּרְרוּ (girerú)

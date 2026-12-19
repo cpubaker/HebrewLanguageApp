@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְאַמֵּן (lehitamén)
+- לְהִתְאַמֵּן (lehit’amén)
 
 ## Present tense
 
-- masculine singular: מִתְאַמֵּן (mitamén)
-- feminine singular: מִתְאַמֶּנֶת (mitaménet)
-- masculine plural: מִתְאַמְּנִים (mitamním)
-- feminine plural: מִתְאַמְּנוֹת (mitamnót)
+- masculine singular: מִתְאַמֵּן (mit’amén)
+- feminine singular: מִתְאַמֶּנֶת (mit’aménet)
+- masculine plural: מִתְאַמְּנִים (mit’amním)
+- feminine plural: מִתְאַמְּנוֹת (mit’amnót)
 
 ## Past tense
 
-- I (m.): הִתְאַמַּנְתִּי (hitamánti)
-- I (f.): הִתְאַמַּנְתִּי (hitamánti)
-- you (m. sg.): הִתְאַמַּנְתָּ (hitamánta)
-- you (f. sg.): הִתְאַמַּנְתְּ (hitamánt)
-- he: הִתְאַמֵּן (hitamén)
-- she: הִתְאַמְּנָה (hitamná)
-- we: הִתְאַמַּנּוּ (hitamánnu)
-- you (m./mixed pl.): הִתְאַמַּנְתֶּם (hitamantém)
-- you (f. pl.): הִתְאַמַּנְתֶּן (hitamantén)
-- they: הִתְאַמְּנוּ (hitamnú)
+- I (m.): הִתְאַמַּנְתִּי (hit’amánti)
+- I (f.): הִתְאַמַּנְתִּי (hit’amánti)
+- you (m. sg.): הִתְאַמַּנְתָּ (hit’amánta)
+- you (f. sg.): הִתְאַמַּנְתְּ (hit’amánt)
+- he: הִתְאַמֵּן (hit’amén)
+- she: הִתְאַמְּנָה (hit’amná)
+- we: הִתְאַמַּנּוּ (hit’amánu)
+- you (m./mixed pl.): הִתְאַמַּנְתֶּם (hit’amantém)
+- you (f. pl.): הִתְאַמַּנְתֶּן (hit’amantén)
+- they: הִתְאַמְּנוּ (hit’amnú)
 
 ## Future tense
 
-- I: אֶתְאַמֵּן (etamén)
-- you (m. sg.): תִּתְאַמֵּן (titamén)
-- you (f. sg.): תִּתְאַמְּנִי (titamní)
-- he: יִתְאַמֵּן (yitamén)
-- she: תִּתְאַמֵּן (titamén)
-- we: נִתְאַמֵּן (nitamén)
-- you (m./mixed pl.): תִּתְאַמְּנוּ (titamnú)
-- you (f. pl.): תִּתְאַמֵּנָּה (titaménna)
-- they: יִתְאַמְּנוּ (yitamnú)
+- I: אֶתְאַמֵּן (et’amén)
+- you (m. sg.): תִּתְאַמֵּן (tit’amén)
+- you (f. sg.): תִּתְאַמְּנִי (tit’amní)
+- he: יִתְאַמֵּן (yit’amén)
+- she: תִּתְאַמֵּן (tit’amén)
+- we: נִתְאַמֵּן (nit’amén)
+- you (m./mixed pl.): תִּתְאַמְּנוּ (tit’amnú)
+- you (f. pl.): תִּתְאַמֵּנָּה (tit’aména)
+- they: יִתְאַמְּנוּ (yit’amnú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְאַמֵּן (hitamén)
-- (you, f. sg.): הִתְאַמְּנִי (hitamní)
-- (you, pl.): הִתְאַמְּנוּ (hitamnú)
+- (you, m. sg.): הִתְאַמֵּן (hit’amén)
+- (you, f. sg.): הִתְאַמְּנִי (hit’amní)
+- (you, pl.): הִתְאַמְּנוּ (hit’amnú)

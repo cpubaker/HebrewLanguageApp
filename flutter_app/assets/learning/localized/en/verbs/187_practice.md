@@ -18,15 +18,15 @@
 - you (m. sg.): תִּרְגַּלְתָּ (tirgálta)
 - you (f. sg.): תִּרְגַּלְתְּ (tirgált)
 - he: תִּרְגֵּל (tirgél)
-- she: תִּרְגְּלָה (tirglá)
+- she: תִּרְגְּלָה (tirgelá)
 - we: תִּרְגַּלְנוּ (tirgálnu)
 - you (m./mixed pl.): תִּרְגַּלְתֶּם (tirgaltém)
 - you (f. pl.): תִּרְגַּלְתֶּן (tirgaltén)
-- they: תִּרְגְּלוּ (tirglú)
+- they: תִּרְגְּלוּ (tirgelú)
 
 ## Future tense
 
-- I: אֲתַרְגֵּל (etargél)
+- I: אֲתַרְגֵּל (atargél)
 - you (m. sg.): תְּתַרְגֵּל (tetargél)
 - you (f. sg.): תְּתַרְגְּלִי (tetargelí)
 - he: יְתַרְגֵּל (yetargél)

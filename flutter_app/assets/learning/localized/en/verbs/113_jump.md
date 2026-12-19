@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): קְפֹץ (kfóts)
+- (you, m. sg.): קְפֹץ (kfots)
 - (you, f. sg.): קִפְצִי (kiftsí)
 - (you, pl.): קִפְצוּ (kiftsú)

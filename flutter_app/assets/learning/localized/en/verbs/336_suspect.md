@@ -20,8 +20,8 @@
 - he: חָשַׁד (khashád)
 - she: חָשְׁדָה (khashdá)
 - we: חָשַׁדְנוּ (khashádnu)
-- you (m./mixed pl.): חֲשַׁדְתֶּם (khashadetém)
-- you (f. pl.): חֲשַׁדְתֶּן (khashadetén)
+- you (m./mixed pl.): חֲשַׁדְתֶּם (khashadtém)
+- you (f. pl.): חֲשַׁדְתֶּן (khashadtén)
 - they: חָשְׁדוּ (khashdú)
 
 ## Future tense

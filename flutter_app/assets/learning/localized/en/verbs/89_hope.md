@@ -33,7 +33,7 @@
 - she: תְּקַוֶּה (tekavé)
 - we: נְקַוֶּה (nekavé)
 - you (m./mixed pl.): תְּקַוּוּ (tekavú)
-- you (f. pl.): תְּקַוֶּינָה (tekavéyna)
+- you (f. pl.): תְּקַוֶּינָה (tekavéna)
 - they: יְקַוּוּ (yekavú)
 
 ## Imperative

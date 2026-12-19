@@ -16,7 +16,7 @@
 - I (m.): שַׁרְתִּי (shárti)
 - I (f.): שַׁרְתִּי (shárti)
 - you (m. sg.): שַׁרְתָּ (shárta)
-- you (f. sg.): שַׁרְתְּ (shárt)
+- you (f. sg.): שַׁרְתְּ (shart)
 - he: שָׁר (shar)
 - she: שָׁרָה (shára)
 - we: שַׁרְנוּ (shárnu)

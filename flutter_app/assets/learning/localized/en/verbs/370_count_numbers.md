@@ -33,11 +33,11 @@
 - she: תִּמְנֶה (timné)
 - we: נִמְנֶה (nimné)
 - you (m./mixed pl.): תִּמְנוּ (timnú)
-- you (f. pl.): תִּמְנֶינָה (timnéyna)
+- you (f. pl.): תִּמְנֶינָה (timnéna)
 - they: יִמְנוּ (yimnú)
 
 ## Imperative
 
-- (you, m. sg.): מְנֵה (mné)
-- (you, f. sg.): מְנִי (mní)
-- (you, pl.): מְנוּ (mnú)
+- (you, m. sg.): מְנֵה (mne)
+- (you, f. sg.): מְנִי (mni)
+- (you, pl.): מְנוּ (mnu)

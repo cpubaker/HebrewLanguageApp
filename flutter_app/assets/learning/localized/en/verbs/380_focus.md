@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִתְמַקַּדְתִּי (hitmakadéti)
-- I (f.): הִתְמַקַּדְתִּי (hitmakadéti)
-- you (m. sg.): הִתְמַקַּדְתָּ (hitmakadéta)
-- you (f. sg.): הִתְמַקַּדְתְּ (hitmakadét)
+- I (m.): הִתְמַקַּדְתִּי (hitmakádti)
+- I (f.): הִתְמַקַּדְתִּי (hitmakádti)
+- you (m. sg.): הִתְמַקַּדְתָּ (hitmakádta)
+- you (f. sg.): הִתְמַקַּדְתְּ (hitmakádt)
 - he: הִתְמַקֵּד (hitmakéd)
 - she: הִתְמַקְּדָה (hitmakdá)
-- we: הִתְמַקַּדְנוּ (hitmakadénu)
-- you (m./mixed pl.): הִתְמַקַּדְתֶּם (hitmakadetém)
-- you (f. pl.): הִתְמַקַּדְתֶּן (hitmakadetén)
+- we: הִתְמַקַּדְנוּ (hitmakádnu)
+- you (m./mixed pl.): הִתְמַקַּדְתֶּם (hitmakadtém)
+- you (f. pl.): הִתְמַקַּדְתֶּן (hitmakadtén)
 - they: הִתְמַקְּדוּ (hitmakdú)
 
 ## Future tense

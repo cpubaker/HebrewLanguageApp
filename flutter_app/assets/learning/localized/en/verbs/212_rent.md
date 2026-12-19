@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׂכֹר (skhór)
+- (you, m. sg.): שְׂכֹר (skhor)
 - (you, f. sg.): שִׂכְרִי (sikhrí)
 - (you, pl.): שִׂכְרוּ (sikhrú)

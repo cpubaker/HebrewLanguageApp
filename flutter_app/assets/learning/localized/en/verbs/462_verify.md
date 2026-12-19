@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מְוַדֵּא (mevadé)
-- feminine singular: מְוַדְּאָה (mevadá)
-- masculine plural: מְוַדְּאִים (mevadím)
-- feminine plural: מְוַדְּאוֹת (mevadót)
+- feminine singular: מְוַדְּאָה (mevad’á)
+- masculine plural: מְוַדְּאִים (mevad’ím)
+- feminine plural: מְוַדְּאוֹת (mevad’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): וִדֵּאתָ (vidéta)
 - you (f. sg.): וִדֵּאת (vidét)
 - he: וִדֵּא (vidé)
-- she: וִדְּאָה (vidá)
+- she: וִדְּאָה (vid’á)
 - we: וִדֵּאנוּ (vidénu)
 - you (m./mixed pl.): וִדֵּאתֶם (videtém)
 - you (f. pl.): וִדֵּאתֶן (videtén)
-- they: וִדְּאוּ (vidú)
+- they: וִדְּאוּ (vid’ú)
 
 ## Future tense
 
 - I: אֲוַדֵּא (avadé)
 - you (m. sg.): תְּוַדֵּא (tevadé)
-- you (f. sg.): תְּוַדְּאִי (tevadí)
+- you (f. sg.): תְּוַדְּאִי (tevad’í)
 - he: יְוַדֵּא (yevadé)
 - she: תְּוַדֵּא (tevadé)
 - we: נְוַדֵּא (nevadé)
-- you (m./mixed pl.): תְּוַדְּאוּ (tevadú)
+- you (m./mixed pl.): תְּוַדְּאוּ (tevad’ú)
 - you (f. pl.): תְּוַדֶּאנָה (tevadéna)
-- they: יְוַדְּאוּ (yevadú)
+- they: יְוַדְּאוּ (yevad’ú)
 
 ## Imperative
 
 - (you, m. sg.): וַדֵּא (vadé)
-- (you, f. sg.): וַדְּאִי (vadí)
-- (you, pl.): וַדְּאוּ (vadú)
+- (you, f. sg.): וַדְּאִי (vad’í)
+- (you, pl.): וַדְּאוּ (vad’ú)

@@ -28,16 +28,16 @@
 
 - I: אֶדְרוֹשׁ (edrósh)
 - you (m. sg.): תִּדְרוֹשׁ (tidrósh)
-- you (f. sg.): תִּדְרְשִׁי (tidrshí)
+- you (f. sg.): תִּדְרְשִׁי (tidreshí)
 - he: יִדְרוֹשׁ (yidrósh)
 - she: תִּדְרוֹשׁ (tidrósh)
 - we: נִדְרוֹשׁ (nidrósh)
-- you (m./mixed pl.): תִּדְרְשׁוּ (tidrshú)
+- you (m./mixed pl.): תִּדְרְשׁוּ (tidreshú)
 - you (f. pl.): תִּדְרֹשְׁנָה (tidróshna)
-- they: יִדְרְשׁוּ (yidrshú)
+- they: יִדְרְשׁוּ (yidreshú)
 
 ## Imperative
 
-- (you, m. sg.): דְּרוֹשׁ (drósh)
+- (you, m. sg.): דְּרוֹשׁ (drosh)
 - (you, f. sg.): דִּרְשִׁי (dirshí)
 - (you, pl.): דִּרְשׁוּ (dirshú)

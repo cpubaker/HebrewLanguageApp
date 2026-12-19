@@ -20,8 +20,8 @@
 - he: יָשַׁב (yasháv)
 - she: יָשְׁבָה (yashvá)
 - we: יָשַׁבְנוּ (yashávnu)
-- you (m./mixed pl.): יְשַׁבְתֶּם (yashavtém)
-- you (f. pl.): יְשַׁבְתֶּן (yashavtén)
+- you (m./mixed pl.): יְשַׁבְתֶּם (yeshavtém)
+- you (f. pl.): יְשַׁבְתֶּן (yeshavtén)
 - they: יָשְׁבוּ (yashvú)
 
 ## Future tense
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שֵׁב (shév)
-- (you, f. sg.): שְׁבִי (shví)
-- (you, pl.): שְׁבוּ (shvú)
+- (you, m. sg.): שֵׁב (shev)
+- (you, f. sg.): שְׁבִי (shvi)
+- (you, pl.): שְׁבוּ (shvu)

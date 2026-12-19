@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): פְּתֹר (ptór)
+- (you, m. sg.): פְּתֹר (ptor)
 - (you, f. sg.): פִּתְרִי (pitrí)
 - (you, pl.): פִּתְרוּ (pitrú)

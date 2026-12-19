@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁפֹךְ (shfókh)
+- (you, m. sg.): שְׁפֹךְ (shfokh)
 - (you, f. sg.): שִׁפְכִי (shifkhí)
 - (you, pl.): שִׁפְכוּ (shifkhú)

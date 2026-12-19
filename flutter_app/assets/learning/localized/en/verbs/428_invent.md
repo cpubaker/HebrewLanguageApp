@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מַמְצִיא (mamtsí)
-- feminine singular: מַמְצִיאָה (mamtsiá)
-- masculine plural: מַמְצִיאִים (mamtsiím)
-- feminine plural: מַמְצִיאוֹת (mamtsiót)
+- feminine singular: מַמְצִיאָה (mamtsi’á)
+- masculine plural: מַמְצִיאִים (mamtsi’ím)
+- feminine plural: מַמְצִיאוֹת (mamtsi’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): הִמְצֵאתָ (himtséta)
 - you (f. sg.): הִמְצֵאת (himtsét)
 - he: הִמְצִיא (himtsí)
-- she: הִמְצִיאָה (himtsía)
+- she: הִמְצִיאָה (himtsí’a)
 - we: הִמְצֵאנוּ (himtsénu)
 - you (m./mixed pl.): הִמְצֵאתֶם (himtsetém)
 - you (f. pl.): הִמְצֵאתֶן (himtsetén)
-- they: הִמְצִיאוּ (himtsíu)
+- they: הִמְצִיאוּ (himtsí’u)
 
 ## Future tense
 
 - I: אַמְצִיא (amtsí)
 - you (m. sg.): תַּמְצִיא (tamtsí)
-- you (f. sg.): תַּמְצִיאִי (tamtsíi)
+- you (f. sg.): תַּמְצִיאִי (tamtsí’i)
 - he: יַמְצִיא (yamtsí)
 - she: תַּמְצִיא (tamtsí)
 - we: נַמְצִיא (namtsí)
-- you (m./mixed pl.): תַּמְצִיאוּ (tamtsíu)
+- you (m./mixed pl.): תַּמְצִיאוּ (tamtsí’u)
 - you (f. pl.): תַּמְצֵאנָה (tamtséna)
-- they: יַמְצִיאוּ (yamtsíu)
+- they: יַמְצִיאוּ (yamtsí’u)
 
 ## Imperative
 
 - (you, m. sg.): הַמְצֵא (hamtsé)
-- (you, f. sg.): הַמְצִיאִי (hamtsíi)
-- (you, pl.): הַמְצִיאוּ (hamtsíu)
+- (you, f. sg.): הַמְצִיאִי (hamtsí’i)
+- (you, pl.): הַמְצִיאוּ (hamtsí’u)

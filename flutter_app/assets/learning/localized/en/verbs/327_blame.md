@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַאֲשִׁים (lehaashím)
+- לְהַאֲשִׁים (leha’ashím)
 
 ## Present tense
 
-- masculine singular: מַאֲשִׁים (maashím)
-- feminine singular: מַאֲשִׁימָה (maashimá)
-- masculine plural: מַאֲשִׁימִים (maashimím)
-- feminine plural: מַאֲשִׁימוֹת (maashimót)
+- masculine singular: מַאֲשִׁים (ma’ashím)
+- feminine singular: מַאֲשִׁימָה (ma’ashimá)
+- masculine plural: מַאֲשִׁימִים (ma’ashimím)
+- feminine plural: מַאֲשִׁימוֹת (ma’ashimót)
 
 ## Past tense
 
-- I (m.): הֶאֱשַׁמְתִּי (heeshámti)
-- I (f.): הֶאֱשַׁמְתִּי (heeshámti)
-- you (m. sg.): הֶאֱשַׁמְתָּ (heeshámta)
-- you (f. sg.): הֶאֱשַׁמְתְּ (heeshámt)
-- he: הֶאֱשִׁים (heeshím)
-- she: הֶאֱשִׁימָה (heeshíma)
-- we: הֶאֱשַׁמְנוּ (heeshámnu)
-- you (m./mixed pl.): הֶאֱשַׁמְתֶּם (heeshamtém)
-- you (f. pl.): הֶאֱשַׁמְתֶּן (heeshamtén)
-- they: הֶאֱשִׁימוּ (heeshímu)
+- I (m.): הֶאֱשַׁמְתִּי (he’eshámti)
+- I (f.): הֶאֱשַׁמְתִּי (he’eshámti)
+- you (m. sg.): הֶאֱשַׁמְתָּ (he’eshámta)
+- you (f. sg.): הֶאֱשַׁמְתְּ (he’eshámt)
+- he: הֶאֱשִׁים (he’eshím)
+- she: הֶאֱשִׁימָה (he’eshíma)
+- we: הֶאֱשַׁמְנוּ (he’eshámnu)
+- you (m./mixed pl.): הֶאֱשַׁמְתֶּם (he’eshamtém)
+- you (f. pl.): הֶאֱשַׁמְתֶּן (he’eshamtén)
+- they: הֶאֱשִׁימוּ (he’eshímu)
 
 ## Future tense
 
-- I: אַאֲשִׁים (aashím)
-- you (m. sg.): תַּאֲשִׁים (taashím)
-- you (f. sg.): תַּאֲשִׁימִי (taashími)
-- he: יַאֲשִׁים (yaashím)
-- she: תַּאֲשִׁים (taashím)
-- we: נַאֲשִׁים (naashím)
-- you (m./mixed pl.): תַּאֲשִׁימוּ (taashímu)
-- you (f. pl.): תַּאֲשֵׁמְנָה (taashémna)
-- they: יַאֲשִׁימוּ (yaashímu)
+- I: אַאֲשִׁים (a’ashím)
+- you (m. sg.): תַּאֲשִׁים (ta’ashím)
+- you (f. sg.): תַּאֲשִׁימִי (ta’ashími)
+- he: יַאֲשִׁים (ya’ashím)
+- she: תַּאֲשִׁים (ta’ashím)
+- we: נַאֲשִׁים (na’ashím)
+- you (m./mixed pl.): תַּאֲשִׁימוּ (ta’ashímu)
+- you (f. pl.): תַּאֲשֵׁמְנָה (ta’ashémna)
+- they: יַאֲשִׁימוּ (ya’ashímu)
 
 ## Imperative
 
-- (you, m. sg.): הַאֲשֵׁם (haashém)
-- (you, f. sg.): הַאֲשִׁימִי (haashími)
-- (you, pl.): הַאֲשִׁימוּ (haashímu)
+- (you, m. sg.): הַאֲשֵׁם (ha’ashém)
+- (you, f. sg.): הַאֲשִׁימִי (ha’ashími)
+- (you, pl.): הַאֲשִׁימוּ (ha’ashímu)

@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִתְקוֹטַטְתִּי (hitkotáteti)
-- I (f.): הִתְקוֹטַטְתִּי (hitkotáteti)
-- you (m. sg.): הִתְקוֹטַטְתָּ (hitkotáteta)
-- you (f. sg.): הִתְקוֹטַטְתְּ (hitkotátet)
+- I (m.): הִתְקוֹטַטְתִּי (hitkotátti)
+- I (f.): הִתְקוֹטַטְתִּי (hitkotátti)
+- you (m. sg.): הִתְקוֹטַטְתָּ (hitkotátta)
+- you (f. sg.): הִתְקוֹטַטְתְּ (hitkotátt)
 - he: הִתְקוֹטֵט (hitkotét)
 - she: הִתְקוֹטְטָה (hitkotetá)
 - we: הִתְקוֹטַטְנוּ (hitkotátnu)
-- you (m./mixed pl.): הִתְקוֹטַטְתֶּם (hitkotatetém)
-- you (f. pl.): הִתְקוֹטַטְתֶּן (hitkotatetén)
+- you (m./mixed pl.): הִתְקוֹטַטְתֶּם (hitkotattém)
+- you (f. pl.): הִתְקוֹטַטְתֶּן (hitkotattén)
 - they: הִתְקוֹטְטוּ (hitkotetú)
 
 ## Future tense

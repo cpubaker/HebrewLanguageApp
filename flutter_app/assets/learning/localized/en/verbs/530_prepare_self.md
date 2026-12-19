@@ -8,8 +8,8 @@
 
 - masculine singular: מִתְכּוֹנֵן (mitkonén)
 - feminine singular: מִתְכּוֹנֶנֶת (mitkonénet)
-- masculine plural: מִתְכּוֹנְנִים (mitkonním)
-- feminine plural: מִתְכּוֹנְנוֹת (mitkonnót)
+- masculine plural: מִתְכּוֹנְנִים (mitkonením)
+- feminine plural: מִתְכּוֹנְנוֹת (mitkonenót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): הִתְכּוֹנַנְתָּ (hitkonánta)
 - you (f. sg.): הִתְכּוֹנַנְתְּ (hitkonánt)
 - he: הִתְכּוֹנֵן (hitkonén)
-- she: הִתְכּוֹנְנָה (hitkonná)
-- we: הִתְכּוֹנַנּוּ (hitkonánnu)
+- she: הִתְכּוֹנְנָה (hitkonená)
+- we: הִתְכּוֹנַנּוּ (hitkonánu)
 - you (m./mixed pl.): הִתְכּוֹנַנְתֶּם (hitkonantém)
 - you (f. pl.): הִתְכּוֹנַנְתֶּן (hitkonantén)
-- they: הִתְכּוֹנְנוּ (hitkonnú)
+- they: הִתְכּוֹנְנוּ (hitkonenú)
 
 ## Future tense
 
 - I: אֶתְכּוֹנֵן (etkonén)
 - you (m. sg.): תִּתְכּוֹנֵן (titkonén)
-- you (f. sg.): תִּתְכּוֹנְנִי (titkonní)
+- you (f. sg.): תִּתְכּוֹנְנִי (titkonení)
 - he: יִתְכּוֹנֵן (yitkonén)
 - she: תִּתְכּוֹנֵן (titkonén)
 - we: נִתְכּוֹנֵן (nitkonén)
-- you (m./mixed pl.): תִּתְכּוֹנְנוּ (titkonnú)
-- you (f. pl.): תִּתְכּוֹנֵנָּה (titkonénna)
-- they: יִתְכּוֹנְנוּ (yitkonnú)
+- you (m./mixed pl.): תִּתְכּוֹנְנוּ (titkonenú)
+- you (f. pl.): תִּתְכּוֹנֵנָּה (titkonéna)
+- they: יִתְכּוֹנְנוּ (yitkonenú)
 
 ## Imperative
 
 - (you, m. sg.): הִתְכּוֹנֵן (hitkonén)
-- (you, f. sg.): הִתְכּוֹנְנִי (hitkonní)
-- (you, pl.): הִתְכּוֹנְנוּ (hitkonnú)
+- (you, f. sg.): הִתְכּוֹנְנִי (hitkonení)
+- (you, pl.): הִתְכּוֹנְנוּ (hitkonenú)

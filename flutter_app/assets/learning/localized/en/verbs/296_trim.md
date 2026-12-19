@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּזוֹם (gzóm)
-- (you, f. sg.): גִּזְמִי (gizemí)
-- (you, pl.): גִּזְמוּ (gizemú)
+- (you, m. sg.): גְּזוֹם (gzom)
+- (you, f. sg.): גִּזְמִי (gizmí)
+- (you, pl.): גִּזְמוּ (gizmú)

@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִלְעֹס (lil'ós)
+- לִלְעֹס (lil’ós)
 
 ## Present tense
 
-- masculine singular: לוֹעֵס (loés)
-- feminine singular: לוֹעֶסֶת (loéset)
-- masculine plural: לוֹעֲסִים (loasím)
-- feminine plural: לוֹעֲסוֹת (loasót)
+- masculine singular: לוֹעֵס (lo’és)
+- feminine singular: לוֹעֶסֶת (lo’éset)
+- masculine plural: לוֹעֲסִים (lo’asím)
+- feminine plural: לוֹעֲסוֹת (lo’asót)
 
 ## Past tense
 
-- I (m.): לָעַסְתִּי (laásti)
-- I (f.): לָעַסְתִּי (laásti)
-- you (m. sg.): לָעַסְתָּ (laásta)
-- you (f. sg.): לָעַסְתְּ (laást)
-- he: לָעַס (laás)
-- she: לָעֲסָה (laasá)
-- we: לָעַסְנוּ (laásnu)
-- you (m./mixed pl.): לְעַסְתֶּם (leastém)
-- you (f. pl.): לְעַסְתֶּן (leastén)
-- they: לָעֲסוּ (laasú)
+- I (m.): לָעַסְתִּי (la’ásti)
+- I (f.): לָעַסְתִּי (la’ásti)
+- you (m. sg.): לָעַסְתָּ (la’ásta)
+- you (f. sg.): לָעַסְתְּ (la’ást)
+- he: לָעַס (la’ás)
+- she: לָעֲסָה (la’asá)
+- we: לָעַסְנוּ (la’ásnu)
+- you (m./mixed pl.): לְעַסְתֶּם (le’astém)
+- you (f. pl.): לְעַסְתֶּן (le’astén)
+- they: לָעֲסוּ (la’asú)
 
 ## Future tense
 
-- I: אֶלְעַס (elás)
-- you (m. sg.): תִּלְעַס (tilás)
-- you (f. sg.): תִּלְעֲסִי (tilasí)
-- he: יִלְעַס (yilás)
-- she: תִּלְעַס (tilás)
-- we: נִלְעַס (nilás)
-- you (m./mixed pl.): תִּלְעֲסוּ (tilasú)
-- you (f. pl.): תִּלְעַסְנָה (tilásna)
-- they: יִלְעֲסוּ (yilasú)
+- I: אֶלְעַס (el’ás)
+- you (m. sg.): תִּלְעַס (til’ás)
+- you (f. sg.): תִּלְעֲסִי (til’así)
+- he: יִלְעַס (yil’ás)
+- she: תִּלְעַס (til’ás)
+- we: נִלְעַס (nil’ás)
+- you (m./mixed pl.): תִּלְעֲסוּ (til’asú)
+- you (f. pl.): תִּלְעַסְנָה (til’ásna)
+- they: יִלְעֲסוּ (yil’asú)
 
 ## Imperative
 
-- (you, m. sg.): לְעַס (leás)
-- (you, f. sg.): לַעֲסִי (laasí)
-- (you, pl.): לַעֲסוּ (laasú)
+- (you, m. sg.): לְעַס (le’ás)
+- (you, f. sg.): לַעֲסִי (la’así)
+- (you, pl.): לַעֲסוּ (la’asú)

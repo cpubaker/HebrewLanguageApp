@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): צֹר (tsór)
-- (you, f. sg.): צְרִי (tsrí)
-- (you, pl.): צְרוּ (tsrú)
+- (you, m. sg.): צֹר (tsor)
+- (you, f. sg.): צְרִי (tsri)
+- (you, pl.): צְרוּ (tsru)

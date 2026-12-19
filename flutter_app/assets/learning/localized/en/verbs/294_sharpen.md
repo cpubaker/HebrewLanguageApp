@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): חִדַּדְתִּי (khidadéti)
-- I (f.): חִדַּדְתִּי (khidadéti)
-- you (m. sg.): חִדַּדְתָּ (khidadéta)
-- you (f. sg.): חִדַּדְתְּ (khidadét)
+- I (m.): חִדַּדְתִּי (khidádti)
+- I (f.): חִדַּדְתִּי (khidádti)
+- you (m. sg.): חִדַּדְתָּ (khidádta)
+- you (f. sg.): חִדַּדְתְּ (khidádt)
 - he: חִדֵּד (khidéd)
 - she: חִדְּדָה (khidedá)
 - we: חִדַּדְנוּ (khidádnu)
-- you (m./mixed pl.): חִדַּדְתֶּם (khidadetém)
-- you (f. pl.): חִדַּדְתֶּן (khidadetén)
+- you (m./mixed pl.): חִדַּדְתֶּם (khidadtém)
+- you (f. pl.): חִדַּדְתֶּן (khidadtén)
 - they: חִדְּדוּ (khidedú)
 
 ## Future tense

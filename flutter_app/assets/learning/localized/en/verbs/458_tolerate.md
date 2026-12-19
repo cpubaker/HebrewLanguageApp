@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְבֹל (svól)
+- (you, m. sg.): סְבֹל (svol)
 - (you, f. sg.): סִבְלִי (sivlí)
 - (you, pl.): סִבְלוּ (sivlú)

@@ -19,7 +19,7 @@
 - you (f. sg.): צִיַּנְתְּ (tsiyánt)
 - he: צִיֵּן (tsiyén)
 - she: צִיְּנָה (tsiyná)
-- we: צִיַּנּוּ (tsiyánnu)
+- we: צִיַּנּוּ (tsiyánu)
 - you (m./mixed pl.): צִיַּנְתֶּם (tsiyantém)
 - you (f. pl.): צִיַּנְתֶּן (tsiyantén)
 - they: צִיְּנוּ (tsiynú)
@@ -33,7 +33,7 @@
 - she: תְּצַיֵּן (tetsayén)
 - we: נְצַיֵּן (netsayén)
 - you (m./mixed pl.): תְּצַיְּנוּ (tetsaynú)
-- you (f. pl.): תְּצַיֵּנָּה (tetsayénna)
+- you (f. pl.): תְּצַיֵּנָּה (tetsayéna)
 - they: יְצַיְּנוּ (yetsaynú)
 
 ## Imperative

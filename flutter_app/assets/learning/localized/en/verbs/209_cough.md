@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִשְׁתַּעֵל (lehishtaél)
+- לְהִשְׁתַּעֵל (lehishta’él)
 
 ## Present tense
 
-- masculine singular: מִשְׁתַּעֵל (mishtaél)
-- feminine singular: מִשְׁתַּעֶלֶת (mishtaélet)
-- masculine plural: מִשְׁתַּעֲלִים (mishtaalím)
-- feminine plural: מִשְׁתַּעֲלוֹת (mishtaalót)
+- masculine singular: מִשְׁתַּעֵל (mishta’él)
+- feminine singular: מִשְׁתַּעֶלֶת (mishta’élet)
+- masculine plural: מִשְׁתַּעֲלִים (mishta’alím)
+- feminine plural: מִשְׁתַּעֲלוֹת (mishta’alót)
 
 ## Past tense
 
-- I (m.): הִשְׁתַּעַלְתִּי (hishtaálti)
-- I (f.): הִשְׁתַּעַלְתִּי (hishtaálti)
-- you (m. sg.): הִשְׁתַּעַלְתָּ (hishtaálta)
-- you (f. sg.): הִשְׁתַּעַלְתְּ (hishtaált)
-- he: הִשְׁתַּעֵל (hishtaél)
-- she: הִשְׁתַּעֲלָה (hishtaalá)
-- we: הִשְׁתַּעַלְנוּ (hishtaálnu)
-- you (m./mixed pl.): הִשְׁתַּעַלְתֶּם (hishtaaltém)
-- you (f. pl.): הִשְׁתַּעַלְתֶּן (hishtaaltén)
-- they: הִשְׁתַּעֲלוּ (hishtaalú)
+- I (m.): הִשְׁתַּעַלְתִּי (hishta’álti)
+- I (f.): הִשְׁתַּעַלְתִּי (hishta’álti)
+- you (m. sg.): הִשְׁתַּעַלְתָּ (hishta’álta)
+- you (f. sg.): הִשְׁתַּעַלְתְּ (hishta’ált)
+- he: הִשְׁתַּעֵל (hishta’él)
+- she: הִשְׁתַּעֲלָה (hishta’alá)
+- we: הִשְׁתַּעַלְנוּ (hishta’álnu)
+- you (m./mixed pl.): הִשְׁתַּעַלְתֶּם (hishta’altém)
+- you (f. pl.): הִשְׁתַּעַלְתֶּן (hishta’altén)
+- they: הִשְׁתַּעֲלוּ (hishta’alú)
 
 ## Future tense
 
-- I: אֶשְׁתַּעֵל (eshtaél)
-- you (m. sg.): תִּשְׁתַּעֵל (tishtaél)
-- you (f. sg.): תִּשְׁתַּעֲלִי (tishtaalí)
-- he: יִשְׁתַּעֵל (yishtaél)
-- she: תִּשְׁתַּעֵל (tishtaél)
-- we: נִשְׁתַּעֵל (nishtaél)
-- you (m./mixed pl.): תִּשְׁתַּעֲלוּ (tishtaalú)
-- you (f. pl.): תִּשְׁתַּעֵלְנָה (tishtaélna)
-- they: יִשְׁתַּעֲלוּ (yishtaalú)
+- I: אֶשְׁתַּעֵל (eshta’él)
+- you (m. sg.): תִּשְׁתַּעֵל (tishta’él)
+- you (f. sg.): תִּשְׁתַּעֲלִי (tishta’alí)
+- he: יִשְׁתַּעֵל (yishta’él)
+- she: תִּשְׁתַּעֵל (tishta’él)
+- we: נִשְׁתַּעֵל (nishta’él)
+- you (m./mixed pl.): תִּשְׁתַּעֲלוּ (tishta’alú)
+- you (f. pl.): תִּשְׁתַּעֵלְנָה (tishta’élna)
+- they: יִשְׁתַּעֲלוּ (yishta’alú)
 
 ## Imperative
 
-- (you, m. sg.): הִשְׁתַּעֵל (hishtaél)
-- (you, f. sg.): הִשְׁתַּעֲלִי (hishtaalí)
-- (you, pl.): הִשְׁתַּעֲלוּ (hishtaalú)
+- (you, m. sg.): הִשְׁתַּעֵל (hishta’él)
+- (you, f. sg.): הִשְׁתַּעֲלִי (hishta’alí)
+- (you, pl.): הִשְׁתַּעֲלוּ (hishta’alú)

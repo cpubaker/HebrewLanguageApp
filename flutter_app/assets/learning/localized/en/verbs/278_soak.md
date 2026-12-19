@@ -33,11 +33,11 @@
 - she: תִּשְׁרֶה (tishré)
 - we: נִשְׁרֶה (nishré)
 - you (m./mixed pl.): תִּשְׁרוּ (tishrú)
-- you (f. pl.): תִּשְׁרֶינָה (tishréyna)
+- you (f. pl.): תִּשְׁרֶינָה (tishréna)
 - they: יִשְׁרוּ (yishrú)
 
 ## Imperative
 
-- (you, m. sg.): שְׁרֵה (shré)
-- (you, f. sg.): שְׁרִי (shrí)
-- (you, pl.): שְׁרוּ (shrú)
+- (you, m. sg.): שְׁרֵה (shre)
+- (you, f. sg.): שְׁרִי (shri)
+- (you, pl.): שְׁרוּ (shru)

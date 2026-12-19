@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַעֲבִיר (lehaavír)
+- לְהַעֲבִיר (leha’avír)
 
 ## Present tense
 
-- masculine singular: מַעֲבִיר (maavír)
-- feminine singular: מַעֲבִירָה (maavirá)
-- masculine plural: מַעֲבִירִים (maavirím)
-- feminine plural: מַעֲבִירוֹת (maavirót)
+- masculine singular: מַעֲבִיר (ma’avír)
+- feminine singular: מַעֲבִירָה (ma’avirá)
+- masculine plural: מַעֲבִירִים (ma’avirím)
+- feminine plural: מַעֲבִירוֹת (ma’avirót)
 
 ## Past tense
 
-- I (m.): הֶעֱבַרְתִּי (heevárti)
-- I (f.): הֶעֱבַרְתִּי (heevárti)
-- you (m. sg.): הֶעֱבַרְתָּ (heevárta)
-- you (f. sg.): הֶעֱבַרְתְּ (heevárt)
-- he: הֶעֱבִיר (heevír)
-- she: הֶעֱבִירָה (heevíra)
-- we: הֶעֱבַרְנוּ (heevárnu)
-- you (m./mixed pl.): הֶעֱבַרְתֶּם (heevartém)
-- you (f. pl.): הֶעֱבַרְתֶּן (heevartén)
-- they: הֶעֱבִירוּ (heevíru)
+- I (m.): הֶעֱבַרְתִּי (he’evárti)
+- I (f.): הֶעֱבַרְתִּי (he’evárti)
+- you (m. sg.): הֶעֱבַרְתָּ (he’evárta)
+- you (f. sg.): הֶעֱבַרְתְּ (he’evárt)
+- he: הֶעֱבִיר (he’evír)
+- she: הֶעֱבִירָה (he’evíra)
+- we: הֶעֱבַרְנוּ (he’evárnu)
+- you (m./mixed pl.): הֶעֱבַרְתֶּם (he’evartém)
+- you (f. pl.): הֶעֱבַרְתֶּן (he’evartén)
+- they: הֶעֱבִירוּ (he’evíru)
 
 ## Future tense
 
-- I: אַעֲבִיר (aavír)
-- you (m. sg.): תַּעֲבִיר (taavír)
-- you (f. sg.): תַּעֲבִירִי (taavíri)
-- he: יַעֲבִיר (yaavír)
-- she: תַּעֲבִיר (taavír)
-- we: נַעֲבִיר (naavír)
-- you (m./mixed pl.): תַּעֲבִירוּ (taavíru)
-- you (f. pl.): תַּעֲבֵרְנָה (taavérna)
-- they: יַעֲבִירוּ (yaavíru)
+- I: אַעֲבִיר (a’avír)
+- you (m. sg.): תַּעֲבִיר (ta’avír)
+- you (f. sg.): תַּעֲבִירִי (ta’avíri)
+- he: יַעֲבִיר (ya’avír)
+- she: תַּעֲבִיר (ta’avír)
+- we: נַעֲבִיר (na’avír)
+- you (m./mixed pl.): תַּעֲבִירוּ (ta’avíru)
+- you (f. pl.): תַּעֲבֵרְנָה (ta’avérna)
+- they: יַעֲבִירוּ (ya’avíru)
 
 ## Imperative
 
-- (you, m. sg.): הַעֲבֵר (haavér)
-- (you, f. sg.): הַעֲבִירִי (haavíri)
-- (you, pl.): הַעֲבִירוּ (haavíru)
+- (you, m. sg.): הַעֲבֵר (ha’avér)
+- (you, f. sg.): הַעֲבִירִי (ha’avíri)
+- (you, pl.): הַעֲבִירוּ (ha’avíru)

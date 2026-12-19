@@ -29,12 +29,12 @@
 - I: אִירַק (irák)
 - you (m. sg.): תִּירַק (tirák)
 - you (f. sg.): תִּירְקִי (tirkí)
-- he: יִירַק (yiirák)
+- he: יִירַק (yirák)
 - she: תִּירַק (tirák)
 - we: נִירַק (nirák)
 - you (m./mixed pl.): תִּירְקוּ (tirkú)
 - you (f. pl.): תִּירַקְנָה (tirákna)
-- they: יִירְקוּ (yiirkú)
+- they: יִירְקוּ (yirkú)
 
 ## Imperative
 
