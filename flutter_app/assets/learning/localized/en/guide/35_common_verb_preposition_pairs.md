@@ -84,7 +84,7 @@ Here, not only the preposition changes, but the whole meaning of the phrase. Pai
 - אֲנַחְנוּ מְדַבְּרִים עַל הָעֲבוֹדָה – anakhnu medabrim al ha-avoda – we are talking about work
 - אֲנִי מְדַבֵּר עִם הַמּוֹרֶה – ani medaber im ha-more – I am talking with the teacher
 - הִיא מִשְׁתַּמֶּשֶׁת בְּמִלּוֹן חָדָשׁ – hi mishtameshet be-milon khadash – she uses a new dictionary
-- תַּתְחִילוּ בְּשְׁאֵלָה קַלָּה – tatkhilu bi-she'ela kala – begin with an easy question
+- תַּתְחִילוּ בִּשְׁאֵלָה קַלָּה – tatkhilu bi-she'ela kala – begin with an easy question
 - אֲנִי לֹא פּוֹחֵד מִכְּלָבִים – ani lo pokhed mi-klavim – I am not afraid of dogs
 - הוּא מְטַפֵּל בְּהוֹרָיו – hu metapel be-horav – he takes care of his parents
 

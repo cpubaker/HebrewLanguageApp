@@ -54,7 +54,7 @@ Often the whole construction does not change between registers; only one word do
 
 “I want to inform you”:
 
-- בְּרְצוֹנִי לְהוֹדִיעַ – bi-rtsoni lehodi'a (formal)
+- בִּרְצוֹנִי לְהוֹדִיעַ – bi-rtsoni lehodi'a (formal)
 - אֲנִי רוֹצֶה לְהוֹדִיעַ – ani rotse lehodi'a (neutral)
 - אֲנִי רַק רָצִיתִי לוֹמַר – ani rak ratsiti lomar (conversational)
 

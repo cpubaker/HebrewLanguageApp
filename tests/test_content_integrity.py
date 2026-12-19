@@ -92,6 +92,29 @@ class ContentIntegrityTests(unittest.TestCase):
                 title = _extract_markdown_title(content)
                 self.assertTrue(title, f"Could not extract title from {lesson_file.name}")
 
+    def test_guide_sections_are_contiguous_in_learning_order(self):
+        metadata = json.loads(
+            (INPUT_ROOT / "guide_metadata.json").read_text(encoding="utf-8-sig")
+        )
+        lessons = sorted(metadata["lessons"].values(), key=lambda item: item["order"])
+
+        self.assertEqual(
+            [lesson["order"] for lesson in lessons],
+            list(range(1, len(lessons) + 1)),
+            "Guide order should run from 1 without gaps",
+        )
+
+        section_runs = []
+        for lesson in lessons:
+            if not section_runs or section_runs[-1] != lesson["section"]:
+                section_runs.append(lesson["section"])
+
+        self.assertEqual(
+            section_runs,
+            list(metadata["sections"]),
+            "Each guide section should form one block, in the declared order",
+        )
+
     def test_reading_sections_load_with_known_levels(self):
         reading_dir = INPUT_ROOT / "reading"
         sections = []

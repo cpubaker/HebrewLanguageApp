@@ -49,7 +49,7 @@ Specific detail is important here.
 In service companies and institutions, every inquiry usually receives a number. It is very helpful to state this number in a follow-up email or complaint: it saves time and shows that you are tracking the case.
 
 - מִסְפַּר הַפְּנִיָּה שֶׁלִּי הוּא 12345 – mispar ha-pniya sheli hu 12345 – my case number is 12345
-- בְּהֶמְשֵׁךְ לְפְנִיָּה מִסְפַּר 4321 – be-hemshekh le-pniya mispar 4321 – further to inquiry number 4321
+- בְּהֶמְשֵׁךְ לִפְנִיָּה מִסְפַּר 4321 – be-hemshekh li-fniya mispar 4321 – further to inquiry number 4321
 - אֲבַקֵּשׁ לְהִתְעַדְכֵּן בִּסְטָטוּס פְּנִיָּה מִסְפַּר 999 – avakesh lehit'aden be-status pniya mispar 999 – I kindly request an update on the status of case number 999
 
 ## Requesting a check or action

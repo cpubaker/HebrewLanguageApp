@@ -1,114 +1,51 @@
 # The present tense
 
-The present tense in Hebrew is needed very often for the simplest phrases: I read, he works, she lives, we study. That makes it one of the most important starting topics.
+In the present tense, a verb has four forms, based on gender and number. The form is the same for “I,” “you,” and “he,” so the pronoun shows the person.
 
-An important point: the same form expresses both a simple action (“I read”) and an ongoing one (“I am reading”). Hebrew does not have a separate form for “I am reading”; the same ordinary present-tense form does that job.
+- אֲנִי לוֹמֵד – aní loméd – I study (said by a man)
+- הוּא לוֹמֵד – hu loméd – he studies
+- הִיא לוֹמֶדֶת – hi lomédet – she studies
 
-In the present tense, the verb indicates:
+## Four forms
 
-- masculine singular;
-- feminine singular;
-- masculine plural;
-- feminine plural.
+- עוֹבֵד – ovéd – works (masculine singular)
+- עוֹבֶדֶת – ovédet – works (feminine singular)
+- עוֹבְדִים – ovdím – work (men or a mixed group)
+- עוֹבְדוֹת – ovdót – work (women)
 
-## The basic four forms
+The verbs לִלְמֹד (to study), לִכְתֹּב (to write), and לֶאֱכֹל (to eat) follow the same pattern:
 
-Using לִלְמֹד (to study; to learn) as an example:
+- הוּא אוֹכֵל לֶחֶם – hu okhél lékhem – he eats bread
+- הִיא אוֹכֶלֶת לֶחֶם – hi okhélet lékhem – she eats bread
+- אֲנַחְנוּ לוֹמְדִים עִבְרִית – anákhnu lomdím ivrít – we study Hebrew
 
-- לוֹמֵד – lomed – studies; is studying (masculine singular)
-- לוֹמֶדֶת – lomedet – studies; is studying (feminine singular)
-- לוֹמְדִים – lomdim – study; are studying (masculine plural)
-- לוֹמְדוֹת – lomdot – study; are studying (feminine plural)
+## Verbs with a feminine form in “a”
 
-Using לַעֲבֹד (to work) as an example:
+Some common verbs do not have ת in the feminine form:
 
-- עוֹבֵד – oved – works; is working (masculine singular)
-- עוֹבֶדֶת – ovedet – works; is working (feminine singular)
-- עוֹבְדִים – ovdim – work; are working (masculine plural)
-- עוֹבְדוֹת – ovdot – work; are working (feminine plural)
-
-## Common endings
-
-Many present-tense verbs have these patterns:
-
-- ־ת – feminine singular
-- ־ים – masculine plural
-- ־ות – feminine plural
-
-This is not an absolute rule, but it is a useful first clue.
-
-## A few more common verbs
-
-### לָגוּר – to live; to reside
-
-- גָּר – gar (masculine)
-- גָּרָה – gara (feminine)
-- גָּרִים – garim (plural, masculine or mixed group)
-- גָּרוֹת – garot (plural, feminine)
-
-### לִרְצוֹת – to want
-
-- רוֹצֶה – rotse
-- רוֹצָה – rotsa
-- רוֹצִים – rotsim
-- רוֹצוֹת – rotsot
-
-### לֶאֱכֹל – to eat
-
-- אוֹכֵל – okhel
-- אוֹכֶלֶת – okhelet
-- אוֹכְלִים – okhlim
-- אוֹכְלוֹת – okhlot
-
-### לִשְׁתּוֹת – to drink
-
-- שׁוֹתֶה – shote
-- שׁוֹתָה – shota
-- שׁוֹתִים – shotim
-- שׁוֹתוֹת – shotot
-
-## A verb can also be a noun
-
-Many present-tense forms also serve as nouns for the person performing an action:
-
-- כּוֹתֵב – writes; writer
-- מוֹרֶה – teaches; teacher
-- שׁוֹמֵר – guards; guard
-- רוֹקֵד – dances; dancer
-
-Context shows whether the word is an action or the name of a role.
-
-## Examples in sentences
-
-- אֲנִי לוֹמֵד עִבְרִית – ani lomed ivrit – I study Hebrew (said by a man)
-- אֲנִי לוֹמֶדֶת עִבְרִית – ani lomedet ivrit – I study Hebrew (said by a woman)
-
-- הוּא עוֹבֵד – hu oved – he works
-- הִיא עוֹבֶדֶת – hi ovedet – she works
-
+- אֲנִי רוֹצֶה מַיִם – aní rotsé máyim – I want water (said by a man)
+- אֲנִי רוֹצָה מַיִם – aní rotsá máyim – I want water (said by a woman)
 - הוּא גָּר בָּעִיר – hu gar ba-ir – he lives in the city
-- הִיא גָּרָה בָּעִיר – hi gara ba-ir – she lives in the city
+- הִיא גָּרָה בָּעִיר – hi gará ba-ir – she lives in the city
 
-- אֲנִי רוֹצֶה מַיִם – ani rotse mayim – I want water (said by a man)
-- אֲנִי רוֹצָה מַיִם – ani rotsa mayim – I want water (said by a woman)
+The plural endings are the usual ones:
 
-- הוּא אוֹכֵל לֶחֶם – hu okhel lekhem – he eats bread
-- הִיא אוֹכֶלֶת לֶחֶם – hi okhelet lekhem – she eats bread
+- הֵם רוֹצִים – hem rotsím – they want (men or a mixed group)
+- הֵן גָּרוֹת כָּאן – hen garót kan – they live here (women)
 
-- אֲנִי שׁוֹתֶה מַיִם – ani shote mayim – I drink water (said by a man)
-- אֲנִי שׁוֹתָה מַיִם – ani shota mayim – I drink water (said by a woman)
+## “I read” and “I am reading”
 
-## Useful ready-made patterns
+One form covers both a habit and an action happening right now:
 
-- אֲנִי לוֹמֵד / לוֹמֶדֶת – I study; I am studying
-- הוּא עוֹבֵד / הִיא עוֹבֶדֶת – he works / she works
-- הוּא גָּר / הִיא גָּרָה – he lives / she lives
-- אֲנִי רוֹצֶה / רוֹצָה – I want
-- אֲנִי שׁוֹתֶה / שׁוֹתָה – I drink
+- אֲנִי עוֹבֵד כָּאן – aní ovéd kan – I work here
+- אֲנִי עוֹבֵד עַכְשָׁו – aní ovéd akhsháv – I am working now
 
-## Common mistakes
+## Common mistake
 
-- Learning only one form. For the present tense, it is useful to learn at least the masculine and feminine singular forms together.
-- Ignoring the speaker’s gender. Use אֲנִי לוֹמֵד if a man is speaking, and אֲנִי לוֹמֶדֶת if a woman is speaking.
-- Relying only on spelling. Sometimes masculine and feminine forms look similar in writing but sound different: רוֹצֶה / רוֹצָה, שׁוֹתֶה / שׁוֹתָה.
-- Looking for a special form for “I am reading right now.” In Hebrew, the same form, אֲנִי קוֹרֵא, can mean both “I read” and “I am reading.”
+- A woman saying אֲנִי לוֹמֵד about herself because English “I study” is the same for everyone. Correct: אֲנִי לוֹמֶדֶת.
+
+## In short
+
+- Four forms: עוֹבֵד, עוֹבֶדֶת, עוֹבְדִים, עוֹבְדוֹת.
+- Some verbs have a feminine form in “a”: רוֹצָה, גָּרָה.
+- The pronoun shows the person, not the verb.

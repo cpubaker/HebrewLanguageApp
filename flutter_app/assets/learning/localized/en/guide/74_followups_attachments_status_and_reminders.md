@@ -90,7 +90,7 @@ One of the most necessary patterns in work correspondence.
 A reminder works best when it does not sound like pressure, but like a calm return to the topic.
 
 - רַק רָצִיתִי לְהַזְכִּיר אֶת הַמֵּייל שֶׁשָּׁלַחְתִּי בְּשָׁבוּעַ שֶׁעָבַר – rak ratsiti lehazkir et ha-meil she-shalakhti be-shavua she-avar – I just wanted to remind you about the email I sent last week
-- אֲנִי מַזְכִּיר בְּעֲדִינוּת אֶת הַנּוֹשֵׂא לְמִקְרֶה שֶׁפִּסְפַּסְתֶּם – ani mazkir be-adinut et ha-nose le-mikre she-pispastem – I am gently reminding you about the matter in case it was missed
+- אֲנִי מַזְכִּיר בַּעֲדִינוּת אֶת הַנּוֹשֵׂא לְמִקְרֶה שֶׁפִּסְפַּסְתֶּם – ani mazkir ba-adinut et ha-nose le-mikre she-pispastem – I am gently reminding you about the matter in case it was missed
 - רַק חוֹזֵר / חוֹזֶרֶת לַנּוֹשֵׂא כְּדֵי לִבְדֹּק אִם יֵשׁ עִדְכּוּן – rak khozer / khozeret la-nose ke-dei livdok im yesh idkun – I am just returning to the topic to check whether there is an update
 
 ## Confirming an agreement or the next step

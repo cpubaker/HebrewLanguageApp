@@ -46,7 +46,7 @@ At the beginning, this is one of the most important patterns for answering “wh
 - אֲנִי לֹא בָּא בִּגְלַל שֶׁיֵּשׁ לִי עֲבוֹדָה – ani lo ba biglal she-yesh li avoda – I am not coming because I have work
 - הוּא עָיֵף בִּגְלַל שֶׁעָבַד הַרְבֵּה – hu ayef biglal she-avad harbe – he is tired because he worked a lot
 
-If the reason is a noun rather than a whole sentence, ש is not needed: בְּגְלַל הַגֶּשֶׁם – because of the rain.
+If the reason is a noun rather than a whole sentence, ש is not needed: בִּגְלַל הַגֶּשֶׁם – because of the rain.
 
 ## אם – if
 

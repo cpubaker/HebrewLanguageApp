@@ -36,7 +36,7 @@ Past tense:
 
 - הָיִיתִי – hayiti – I was
 - הָיִיתָ – hayita – you were (to a man)
-- הָיִיתְ – hayit – you were (to a woman)
+- הָיִית – hayit – you were (to a woman)
 - הָיָה – haya – he was
 - הָיְתָה – hayta – she was
 - הָיִינוּ – hayinu – we were

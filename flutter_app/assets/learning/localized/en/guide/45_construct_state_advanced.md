@@ -30,13 +30,13 @@ In many cases, smikhut sounds like a ready-made name or a dense block of languag
 This is one of the most important rules of the whole topic. In smikhut, the article ה goes not on the first word but on the LAST one. The first word becomes definite “automatically,” because the whole group is perceived as a single unit.
 
 - בֵּית סֵפֶר – a school (indefinite)
-- בֵּית הַסֵּפֶר – this particular school; the school
+- בֵּית הַסֵּפֶר – the school (a specific one)
 
 - סֵפֶר יְלָדִים – a children’s book (a type)
-- סֵפֶר הַיְלָדִים – the book of these (particular) children
+- סֵפֶר הַיְלָדִים – the book of the (particular) children
 
 - חֲדַר עֲבוֹדָה – a study, a workroom
-- חֲדַר הָעֲבוֹדָה – this study
+- חֲדַר הָעֲבוֹדָה – the study, the workroom
 
 The correct pattern has the article on the second word: בֵּית הַסֵּפֶר.
 A typical incorrect calque is *הַבַּיִת סֵפֶר or *הַבֵּית הַסֵּפֶר.
@@ -47,7 +47,7 @@ This is a fundamental difference from the של construction, where the article g
 
 When an adjective is added to the whole smikhut construction, it comes AFTER the entire block and agrees with the FIRST word in gender and number (because that word is the head noun of the construction).
 
-- בֵּית הַסֵּפֶר הַחָדָשׁ – beit ha-sefer he-khadash – the new school
+- בֵּית הַסֵּפֶר הֶחָדָשׁ – beit ha-sefer he-khadash – the new school
 - מְדִינַת יִשְׂרָאֵל הַיָּפָה – medinat Yisra’el ha-yafa – the beautiful State of Israel
 - סִפְרֵי הַיְלָדִים הַחֲדָשִׁים – sifrei ha-yeladim ha-khadashim – the new children’s books
 
@@ -59,7 +59,7 @@ Longer chains are also possible, when one smikhut is nested inside another.
 
 - בְּעָיַת בֵּית הַסֵּפֶר – be’ayat beit ha-sefer – the school’s problem
 - מַנְהֵל בֵּית הַחוֹלִים – menahel beit ha-kholim – the hospital director
-- מוֹרַת בֵּית הַסֵּפֶר הַחָדָשׁ – morat beit ha-sefer he-khadash – the teacher of the new school
+- מוֹרַת בֵּית הַסֵּפֶר הֶחָדָשׁ – morat beit ha-sefer he-khadash – the teacher of the new school
 
 The same rule applies here: the article ה stands on the very last noun of the chain, and the first words simply appear in their “bound” form.
 
@@ -95,10 +95,10 @@ The של construction is easier to process, so in longer sentences it is often t
 ## Compare two patterns with the same meaning
 
 - כִּתַּת לִמּוּד – a classroom (a type, an area)
-- הַכִּתָּה שֶׁל הַקּוּרְס – the class of this course (a specific one)
+- הַכִּתָּה שֶׁל הַקּוּרְס – the class of the course (a specific one)
 
 - חֲדַר עֲבוֹדָה – a study, a workroom (a type)
-- הַחֶדֶר שֶׁל הָעֲבוֹדָה – the room for work in a specific context
+- הַחֶדֶר שֶׁל הָעוֹבְדִים – the employees’ room (whose)
 
 - סֵפֶר יְלָדִים – a children’s book (a type)
 - הַסֵּפֶר שֶׁל הַיְלָדִים – the children’s book (a specific one, whose)
@@ -127,4 +127,4 @@ When a noun group becomes long, it is best to proceed like this:
 - Using של where a fixed name exists. For many established forms, smikhut is already fixed by the norm of the language (בֵּית סֵפֶר, יוֹם הֻלֶּדֶת), and של sounds unnatural there.
 - Confusing type and ownership. Smikhut often gives a type or a name, while של more often shows specific ownership. These are different emphases of meaning.
 - Putting the article on the first word of smikhut. Correct: בֵּית הַסֵּפֶר. Not: *הַבַּיִת סֵפֶר or *הַבֵּית הַסֵּפֶר.
-- Putting an adjective between the words of smikhut. Correct: בֵּית הַסֵּפֶר הַחָדָשׁ. Not: *בֵּית הַחָדָשׁ הַסֵּפֶר – the adjective comes after the whole construction.
+- Putting an adjective between the words of smikhut. Correct: בֵּית הַסֵּפֶר הֶחָדָשׁ. Not: *בֵּית הֶחָדָשׁ הַסֵּפֶר – the adjective comes after the whole construction.

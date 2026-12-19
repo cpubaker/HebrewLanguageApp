@@ -7,7 +7,7 @@ This topic is useful because it removes uncertainty: when Hebrew seems to lack a
 In modern Hebrew, adverbs of manner are formed mainly in the following ways:
 
 - **בְּ** + an abstract noun: **בְּשֶׁקֶט** (quietly), **בְּקַלּוּת** (easily);
-- a short adjective form on its own: **מַהֵר** (quickly), **טוֹב** (well);
+- a short word without **ב**: **מַהֵר** (quickly), **טוֹב** (well);
 - **בְּלִי** + a noun or infinitive: **בְּלִי שְׁאֵלוֹת** (without questions), **בְּלִי לַחֲשֹׁב** (without thinking);
 - fixed expressions such as **בְּדִיּוּק**, **בְּכַוָּנָה**, and **בְּטָעוּת**.
 
@@ -19,7 +19,7 @@ This is the main way to form an adverb of manner from an adjective. Take an abst
 - קַלּוּת – kalut – ease → בְּקַלּוּת – be-kalut – easily
 - זְהִירוּת – zehirut – caution → בִּזְהִירוּת – bi-zehirut – carefully
 - מְהִירוּת – mehirut – speed → בִּמְהִירוּת – bi-mehirut – quickly
-- שָׂמְחָה – simcha – joy → בְּשִׂמְחָה – be-simcha – joyfully
+- שִׂמְחָה – simcha – joy → בְּשִׂמְחָה – be-simcha – joyfully
 - כֹּחַ – koach – strength → בְּכֹחַ – be-koach – forcefully; with strength
 - רְצִינוּת – retsinut – seriousness → בִּרְצִינוּת – bi-retsinut – seriously
 - כַּעַס – ka'as – anger → בְּכַעַס – be-ka'as – angrily
@@ -30,13 +30,13 @@ Examples in sentences:
 - הוּא דִּבֵּר בְּשֶׁקֶט – hu diber be-sheket – he spoke quietly
 - הִיא נִכְנְסָה בִּזְהִירוּת – hi niknesa bi-zehirut – she entered carefully
 - אֲנַחְנוּ עוֹבְדִים בִּרְצִינוּת – anachnu ovdim bi-retsinut – we work seriously
-- הַיֶּלֶד יָשֵׁן בְּעֲדִינוּת – ha-yeled yashen be-adinut – the child sleeps softly
+- הִיא מְדַבֶּרֶת בַּעֲדִינוּת – hi medaberet ba-adinut – she speaks gently
 
 This is the most flexible pattern: almost any abstract noun expressing a quality can be used in this way.
 
-## An adjective used as an adverb: the short form
+## Short words without ב
 
-Some words have the same form when used as an adjective and as an adverb of manner. These are usually short, very common words.
+Some short words answer “how?” without a preposition. **מַהֵר** and **לְאַט** are adverbs. **טוֹב**, **רַע**, **חָזָק**, **חַלָּשׁ**, and **יָפֶה** can be adjectives in other sentences.
 
 - מַהֵר – maher – quickly
 - לְאַט – le'at – slowly
@@ -81,8 +81,8 @@ Some adverbial phrases are so common that it is best to learn them as complete u
 - בְּכַוָּנָה – be-kavana – deliberately; on purpose
 - בְּטָעוּת – be-ta'ut – by mistake
 - בְּפֹעַל – be-fo'al – in practice; actually
-- בְּסוֹף – be-sof – at the end
-- בְּאֱמֶת – be-emet – really; truly
+- בַּסּוֹף – ba-sof – at the end
+- בֶּאֱמֶת – be-emet – really; truly
 - מֵרָצוֹן – me-ratson – voluntarily
 - בְּמַזָּל – be-mazal – fortunately
 - לְמַרְבֵּה הַצַּעַר – le-marbe ha-tsa'ar – unfortunately
@@ -101,7 +101,7 @@ There is often more than one adverb of manner in a sentence:
 
 - הוּא דִּבֵּר בְּשֶׁקֶט וּבִזְהִירוּת – hu diber be-sheket u-vi-zehirut – he spoke quietly and carefully
 - אֲנַחְנוּ עוֹשִׂים זֹאת מַהֵר וּבְלִי הֲפוּגָה – anachnu osim zot maher u-vli hafuga – we are doing this quickly and without a break
-- הִיא הִגִּיבָה בְּעֲדִינוּת, אֲבָל בְּרָצוֹן – hi higi'a be-adinut, aval be-ratson – she responded gently, but willingly
+- הִיא הֵגִיבָה בַּעֲדִינוּת, אֲבָל בְּרָצוֹן – hi hegiva ba-adinut, aval be-ratson – she responded gently, but willingly
 
 An adverb usually comes after the verb, not at the start of the sentence. Moving it to the beginning makes it the focus (“quietly in particular,” “quickly in particular”) and sounds emphatic.
 
@@ -121,7 +121,7 @@ An adverb usually comes after the verb, not at the start of the sentence. Moving
 
 ## Common mistakes
 
-- Looking for one “adverb ending.” Hebrew does not have one: it has several patterns—**ב** + a noun, a short adjective form, and **בלי** + an infinitive. Together they cover the meanings expressed by English “how?” and *-ly* adverbs.
+- Looking for one “adverb ending.” Hebrew does not have one: it has several patterns—**ב** + a noun, a short word without **ב**, and **בלי** + an infinitive. Together they cover the meanings expressed by English “how?” and *-ly* adverbs.
 - Making an adverb agree with the subject in gender. An adverb of manner does not change: **הִיא רָצָה מַהֵר**, not *הִיא רָצָה מְהִירָה*.
 - Putting an adverb only at the beginning of a sentence. In neutral order, it follows the verb. At the beginning, it becomes an emphasis.
 - Translating “quickly” literally as **מָהִיר**. **מָהִיר** is the adjective “fast” (**אוטו מהיר** – “a fast car”). To mean “quickly” with a verb, use **מַהֵר** or **בִּמְהִירוּת**.

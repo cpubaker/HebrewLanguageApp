@@ -35,12 +35,13 @@ These words strengthen a negation: nobody, nothing, no.
 - שׁוּם דָּבָר – shum davar – nothing
 - שׁוּם + noun – no ... (שׁוּם סֵפֶר – no book)
 
-An important detail: these intensifiers always go with לא in the same sentence. Unlike English, where “nobody” is enough by itself, Hebrew needs the negative word too.
+An important detail: Hebrew needs a second negative word in the same sentence. Unlike English, where “nobody” is enough by itself, אַף אֶחָד and שׁוּם usually go with לא, or with אין when something is absent.
 
 - אַף אֶחָד לֹא בָּא – af ekhad lo ba – nobody came
 - שׁוּם דָּבָר לֹא הִשְׁתַּנָּה – shum davar lo hishtana – nothing changed
 - שׁוּם שְׁאֵלָה לֹא טִפְּשִׁית – shum she'ela lo tipshit – no question is stupid
 - אֲנִי לֹא אוֹמֵר שׁוּם דָּבָר – ani lo omer shum davar – I am not saying anything
+- אֵין כָּאן אַף אֶחָד – ein kan af ekhad – there is nobody here
 
 ## Negation over time: עדיין לא, כבר לא, עוד לא
 
@@ -96,6 +97,6 @@ Examples:
 
 - Using אין instead of לא. Use לא for an action or statement, and אין for absence. This is the basic boundary.
 - Confusing עדיין לא and כבר לא. The first means an action has not happened yet; the second means it existed before but not now.
-- Omitting לא in strengthened negations. In Hebrew, אַף אֶחָד and שׁוּם do not negate by themselves: לא is always needed in the same sentence. Correct: אַף אֶחָד לֹא בָּא, not *אַף אֶחָד בָּא.
+- Omitting לא in strengthened negations. In Hebrew, אַף אֶחָד and שׁוּם do not negate by themselves: the same sentence also needs לא or אין. Correct: אַף אֶחָד לֹא בָּא, not *אַף אֶחָד בָּא.
 - Making a word-for-word calque from Ukrainian. It is more reliable to rely on ready-made short Hebrew patterns than to translate word by word.
 - Avoiding strengthened forms. Forms such as אַף פַּעַם לֹא, בִּכְלָל לֹא, and אַף אֶחָד are very common in real speech, so do not avoid them.

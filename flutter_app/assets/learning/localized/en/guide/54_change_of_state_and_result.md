@@ -68,7 +68,7 @@ A useful pattern for a new role, status, or quality.
 
 - זֶה הָפַךְ לִבְעָיָה – ze hafakh li-v'aya – this became a problem
 - הַוִּיכּוּחַ הָפַךְ לְרִיב – ha-vikuakh hafakh le-riv – the argument turned into a fight
-- הַמָּקוֹם הָפַךְ לְפוֹפּוּלָרִי – ha-makom hafakh le-populari – this place became popular
+- הַמָּקוֹם הָפַךְ לְפוֹפּוּלָרִי – ha-makom hafakh le-populari – the place became popular
 
 ## קרה – happened, occurred
 

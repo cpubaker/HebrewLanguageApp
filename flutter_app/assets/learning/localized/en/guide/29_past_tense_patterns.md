@@ -101,7 +101,7 @@ Compare:
 - כָּתַבְתָּ – you wrote (to a man)
 - כָּתַבְתְּ – you wrote (to a woman)
 - הָיִיתָ – you were (to a man)
-- הָיִיתְ – you were (to a woman)
+- הָיִית – you were (to a woman)
 
 This pair causes difficulty very often in real reading, so it is worth learning as a distinct pair.
 

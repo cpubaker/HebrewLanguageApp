@@ -122,7 +122,7 @@ The person prefixes are easy to recognize, but the vowel in the prefix itself is
 
 ## A future pattern with final ה
 
-In verbs such as לִקְנוֹת, לִשְׁתּוֹת, and לִרְצוֹת, masculine forms in the future tense end in ֶה, while the feminine form ends in ־י.
+In verbs such as לִקְנוֹת, לִשְׁתּוֹת, and לִרְצוֹת, the future forms for “I,” “you” (to a man), “he,” “she,” and “we” end in ־ֶה. The form for “you” to a woman ends in ־ִי, while plural “you” and “they” end in ־וּ.
 
 ### לִקְנוֹת – to buy
 

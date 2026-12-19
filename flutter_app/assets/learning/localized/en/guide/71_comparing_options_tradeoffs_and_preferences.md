@@ -64,7 +64,7 @@ This is where a real weighing of options begins.
 
 In a natural comparison, it is very useful to show what exactly you must pay for an advantage.
 
-- בְּמְחִיר שֶׁל... – be-mkhir shel... – at the cost of...
+- בִּמְחִיר שֶׁל... – bi-mkhir shel... – at the cost of...
 - תְּמוּרַת... – tmurat... – in exchange for...
 - שָׁוֶה אֶת זֶה – shave et ze – it is worth it
 - לֹא שָׁוֶה אֶת הַטֹּרַח – lo shave et ha-torakh – it is not worth the trouble
@@ -72,7 +72,7 @@ In a natural comparison, it is very useful to show what exactly you must pay for
 
 Examples:
 
-- אֶפְשָׁר לְזָרֵז אֶת זֶה בְּמְחִיר שֶׁל אֵיכוּת – efshar lezarez et ze be-mkhir shel ekhut – it is possible to speed this up at the cost of quality
+- אֶפְשָׁר לְזָרֵז אֶת זֶה בִּמְחִיר שֶׁל אֵיכוּת – efshar lezarez et ze bi-mkhir shel ekhut – it is possible to speed this up at the cost of quality
 - אֲנַחְנוּ מְקַבְּלִים גְּמִישׁוּת תְּמוּרַת זְמַן – anakhnu mekablim gmishut tmurat zman – we gain flexibility in exchange for time
 - כֵּן, זֶה יוֹתֵר יָקָר, אֲבָל זֶה שָׁוֶה אֶת זֶה – ken, ze yoter yakar, aval ze shave et ze – yes, it is more expensive, but it is worth it
 - בַּמִּקְרֶה הַזֶּה לֹא שָׁוֶה אֶת הַטֹּרַח – ba-mikre ha-ze lo shave et ha-torakh – in this case, it is not worth the trouble
@@ -117,7 +117,7 @@ In natural Hebrew, a strong comparison often does not sound like a dry table of 
 - הַיִּתְרוֹן הוּא...
 - הַחִסָּרוֹן הוּא...
 - לְעֻמַּת זֹאת...
-- בְּמְחִיר שֶׁל...
+- בִּמְחִיר שֶׁל...
 - שָׁוֶה אֶת זֶה
 - בְּסוֹפוֹ שֶׁל דָּבָר...
 
@@ -129,4 +129,4 @@ These frames make an assessment both natural and structured.
 - Mixing up an advantage and a conclusion. Saying הַיִּתְרוֹן הוּא... is one step; saying לָכֵן אֲנִי בּוֹחֵר... is another. They are different steps.
 - Not seeing the trade-off. It is important to hold two sides together rather than seek only an “absolutely best” option.
 - Relying only on יותר / פחות. They are useful, but live comparisons also need עָדִיף, מִבְּחִינַת..., לְעֻמַּת זֹאת, and יִתְרוֹן / חִסָּרוֹן.
-- Not assessing the cost of the trade-off. Without שָׁוֶה אֶת זֶה or בְּמְחִיר שֶׁל..., the comparison remains maths without a decision: it does not say whether the option is worth it.
+- Not assessing the cost of the trade-off. Without שָׁוֶה אֶת זֶה or בִּמְחִיר שֶׁל..., the comparison remains maths without a decision: it does not say whether the option is worth it.

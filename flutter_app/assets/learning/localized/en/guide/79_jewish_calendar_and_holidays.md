@@ -80,7 +80,7 @@ When an event takes place:
 
 - בְּרֹאשׁ הַשָּׁנָה אוֹכְלִים תַּפּוּחַ בִּדְבַשׁ – be-Rosh ha-Shana ochlim tapuach bi-dvash – on Rosh HaShanah, people eat apple with honey
 - בְּפֶסַח לֹא אוֹכְלִים חָמֵץ – be-Pesach lo ochlim chamets – on Passover, people do not eat leavened food
-- בְּחֲנֻכָּה מַדְלִיקִים נֵרוֹת – be-Chanukah madlikim nerot – on Chanukah, people light candles
+- בַּחֲנֻכָּה מַדְלִיקִים נֵרוֹת – ba-Chanukah madlikim nerot – on Chanukah, people light candles
 - בְּיוֹם כִּפּוּר צָמִים – be-Yom Kippur tsamim – on Yom Kippur, people fast
 
 Asking when a holiday is:

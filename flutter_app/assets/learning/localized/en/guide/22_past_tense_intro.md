@@ -18,7 +18,7 @@ One of the most common past-tense words is “was.” It is a convenient startin
 
 - הָיִיתִי – hayiti – I was
 - הָיִיתָ – hayita – you were (to a man)
-- הָיִיתְ – hayit – you were (to a woman)
+- הָיִית – hayit – you were (to a woman)
 - הָיָה – haya – he was
 - הָיְתָה – hayta – she was
 - הָיִינוּ – hayinu – we were
@@ -42,11 +42,15 @@ After היה / היתה, it is helpful to look at an ordinary content verb and s
 
 - קָרָאתִי – karati – I read
 - קָרָאתָ – karata – you read (to a man)
-- קָרָאתְ – karat – you read (to a woman)
+- קָרָאת – karat – you read (to a woman)
 - קָרָא – kara – he read
 - קָרְאָה – kar'a – she read
 - קָרָאנוּ – karanu – we read
+- קְרָאתֶם – kratem – you read (masculine plural or a mixed group)
+- קְרָאתֶן – kraten – you read (feminine plural)
 - קָרְאוּ – kar'u – they read
+
+In conversation, קְרָאתֶם is often pronounced karatem.
 
 Examples:
 
@@ -62,25 +66,37 @@ There is no need to try to learn everything here. It is enough to recognize that
 ### לַעֲבֹד – to work
 
 - עָבַדְתִּי – avadti – I worked
+- עָבַדְתָּ – avadta – you worked (to a man)
+- עָבַדְתְּ – avadt – you worked (to a woman)
 - עָבַד – avad – he worked
 - עָבְדָה – avda – she worked
 - עָבַדְנוּ – avadnu – we worked
+- עֲבַדְתֶּם – avadtem – you worked (masculine plural or a mixed group)
+- עֲבַדְתֶּן – avadten – you worked (feminine plural)
 - עָבְדוּ – avdu – they worked
 
 ### לָגוּר – to live
 
 - גַּרְתִּי – garti – I lived
+- גַּרְתָּ – garta – you lived (to a man)
+- גַּרְתְּ – gart – you lived (to a woman)
 - גָּר – gar – he lived
 - גָּרָה – gara – she lived
 - גַּרְנוּ – garnu – we lived
+- גַּרְתֶּם – gartem – you lived (masculine plural or a mixed group)
+- גַּרְתֶּן – garten – you lived (feminine plural)
 - גָּרוּ – garu – they lived
 
 ### לֶאֱכֹל – to eat
 
 - אָכַלְתִּי – akhalti – I ate
+- אָכַלְתָּ – akhalta – you ate (to a man)
+- אָכַלְתְּ – akhalt – you ate (to a woman)
 - אָכַל – akhal – he ate
 - אָכְלָה – akhla – she ate
 - אָכַלְנוּ – akhalnu – we ate
+- אֲכַלְתֶּם – akhaltem – you ate (masculine plural or a mixed group)
+- אֲכַלְתֶּן – akhalten – you ate (feminine plural)
 - אָכְלוּ – akhlu – they ate
 
 ## Common time words
@@ -104,7 +120,7 @@ Examples:
 Questions are formed just as simply as in the present tense: an ordinary sentence plus question intonation.
 
 - הָיִיתָ בַּבַּיִת? – hayita ba-bayit? – were you at home? (to a man)
-- הָיִיתְ בַּבַּיִת? – hayit ba-bayit? – were you at home? (to a woman)
+- הָיִית בַּבַּיִת? – hayit ba-bayit? – were you at home? (to a woman)
 - הוּא עָבַד אֶתְמוֹל? – hu avad etmol? – did he work yesterday?
 - הִיא קָרְאָה אֶת הַסֵּפֶר? – hi kar'a et ha-sefer? – did she read the book?
 
@@ -117,5 +133,5 @@ Negation uses לא before the verb:
 ## Common mistakes
 
 - Trying to learn the entire past tense at once. At first, it is enough to recognize a few very common forms solidly, such as הָיִיתִי, הָיָה, הָיְתָה, קָרָאתִי, and עָבַדְתִּי.
-- Confusing the feminine and masculine second-person forms. הָיִיתָ is used to a man, while הָיִיתְ is used to a woman. The difference is subtle in writing and clearer in speech.
+- Confusing the feminine and masculine second-person forms. הָיִיתָ is used to a man, while הָיִית is used to a woman. The difference is subtle in writing and clearer in speech.
 - Focusing only on the translation instead of the form. It is better to memorize a pair right away: קָרָא – he read; קָרְאָה – she read.

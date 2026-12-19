@@ -97,6 +97,41 @@ These words really do occur in live Hebrew, but it is better to recognise them f
 - רָאִיתָ אֶת הַחֲבֵרָה שֶׁלִּי? – did you see my friend?
 - דֶּרֶךְ אַגַּב, רָאִיתָ אֶת הַחֲבֵרָה שֶׁלִּי? – by the way, did you see my friend? (a topic change)
 
+## More ways to thank, apologize, and say goodbye
+
+- צָהֳרַיִם טוֹבִים – tsohorayim tovim – good afternoon
+- מָה קוֹרֶה? – ma kore? – what is up? (literally, “what is happening?”; very conversational)
+- בְּסֵדֶר גָּמוּר – beseder gamur – completely fine; great
+- לֹא רַע – lo ra – not bad
+- תּוֹדָה עַל הָעֶזְרָה – toda al ha-ezra – thank you for the help
+- תּוֹדָה שֶׁבָּאתָ – toda she-bata – thank you for coming
+- בְּשִׂמְחָה – be-simkha – with pleasure
+- בְּכֵיף – be-kef – no problem; gladly (conversational)
+- סְלִיחָה, אֶפְשָׁר לִשְׁאֹל? – slikha, efshar lish'ol? – excuse me, may I ask?
+- סְלִיחָה עַל הָאִחוּר – slikha al ha-ikhur – sorry for being late
+- זֶה בְּסֵדֶר – ze beseder – it is okay
+- נְדַבֵּר אַחַר כָּךְ – nedaber akhar kakh – we will talk later
+
+## Good wishes
+
+- בְּהַצְלָחָה – be-hatslakha – good luck
+- תַּרְגִּישׁ טוֹב – targish tov – feel better; get well
+- מַזָּל טוֹב – mazal tov – congratulations
+- חַג שָׂמֵחַ – khag same'akh – happy holiday
+- בְּתֵאָבוֹן – bete'avon – enjoy your meal
+- לִבְרִיאוּת – li-vri'ut – bless you (after a sneeze); to health (in a toast)
+- חֲזַק וֶאֱמָץ – khazak ve'emats – stay strong; be strong
+- נְסִיעָה טוֹבָה – nesi'a tova – have a good trip
+
+## Short reactions
+
+- אֵיזֶה יֹפִי – eize yofi – how wonderful
+- חֲבָל – khaval – what a pity
+- יֹפִי – yofi – great; good
+- אֵיזֶה מַזָּל – eize mazal – how lucky
+- בֶּאֱמֶת? – be-emet? – really?
+- וַאוּ – vau – wow
+- אִי אֶפְשָׁר לְהַאֲמִין – i efshar leha'amin – unbelievable
 ## Common mistakes
 
 - Confusing conversational markers with links between sentences. ו, אבל, כי, and אחר כך primarily connect parts of an idea. אז, טוב, בעצם, and דרך אגב more often guide the course of conversation itself.

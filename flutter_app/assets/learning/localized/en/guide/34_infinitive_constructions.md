@@ -99,14 +99,17 @@ The infinitive also appears after several other function words that explain an a
 
 - בְּלִי + infinitive – without doing something
 - בִּמְקוֹם + infinitive – instead of doing something
-- לִפְנֵי + infinitive – before doing something
-- אַחֲרֵי + infinitive – after doing something
 
 Short examples:
 
 - הוּא יָצָא בְּלִי לוֹמַר שָׁלוֹם – hu yatsa bli lomar shalom – he left without saying goodbye
 - בִּמְקוֹם לִדְאֹג, תַּעֲבֹד – bimkom lid'og, ta'avod – instead of worrying, work
-- לִפְנֵי לָצֵאת, סְגֹר אֶת הַחַלּוֹן – lifnei latset, sgor et ha-khalon – before leaving, close the window
+
+In ordinary Hebrew, לִפְנֵי and אַחֲרֵי are not followed by an infinitive. Express “before doing” and “after doing” with שֶׁ + a conjugated verb, or with a noun:
+
+- לִפְנֵי שֶׁאַתָּה יוֹצֵא, סְגֹר אֶת הַחַלּוֹן – lifnei she-ata yotse, sgor et ha-khalon – before you leave, close the window
+- אַחֲרֵי שֶׁאָכַלְנוּ, יָצָאנוּ – akharei she-akhalnu, yatsanu – after we ate, we went out
+- אַחֲרֵי הָעֲבוֹדָה – akharei ha-avoda – after work
 
 These patterns are covered more broadly in a separate lesson on the infinitive, purpose, and choosing a pattern.
 
@@ -131,7 +134,8 @@ It is therefore better to learn an infinitive together with a natural constructi
 - For desire, ability, need, or permission: modal word + infinitive.
 - When one action begins, continues, or characterizes another: phase verb + infinitive.
 - To express a purpose: כדי + infinitive.
-- To say “without,” “instead of,” or “before”: בלי / במקום / לפני + infinitive.
+- To say “without” or “instead of”: בלי / במקום + infinitive.
+- To say “before” or “after” doing something: לפני ש... / אחרי ש... + a conjugated verb.
 
 ## Short pairs
 

@@ -38,7 +38,7 @@ Plural:
 - אוֹתָם – otam – them (men or a mixed group)
 - אוֹתָן – otan – them (a female group)
 
-Note that second-person plural forms are written אֶתְכֶם / אֶתְכֶן (without an extra ו), unlike the other forms, whose base has ו (אוֹת-). This is an isolated spelling exception in the table, but it is read naturally with the usual ת sound.
+Note that the plural “you” forms have a different base: אֶתְכֶם / אֶתְכֶן, etkhem / etkhen. All the other forms in the table use אוֹת-. You may hear אוֹתְכֶם, otkhem, in conversation, but the standard form is אֶתְכֶם.
 
 ## The forms are the same in all three tenses
 

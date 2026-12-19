@@ -1,182 +1,189 @@
 # The complete alphabet
 
-Hebrew has 22 main letters. Five of them have a special form at the end of a word. This is a short reference: each entry gives the letter, its name, an approximate pronunciation, and a simple example word.
-
-A few notes before you begin:
-
-- the English sound descriptions are only approximate;
-- some letters are pronounced differently depending on a dot inside the letter or their position in a word;
-- final forms are not new letters; they are different shapes of the same five letters at the end of a word.
+Hebrew has 22 letters, and five of them have a special form at the end of a word. You do not need to learn them all at once: come back here whenever you meet an unfamiliar letter.
 
 ## Main letters
 
 ### א – aleph
 
-It usually has no distinct sound of its own, but it is part of the word’s syllable.
+It has no sound of its own: you hear only the vowel.
 
 - אָב – av – father
 
 ### ב – bet
 
-With a dot inside (בּ), it has the sound b; without the dot (ב), it has the sound v.
+With a dot (בּ) it is “b”; without a dot (ב) it is “v.”
 
-- בַּיִת – bayit – home, house
-- אוֹהֵב – ohev – loves
+- בַּיִת – báyit – house
+- אָב – av – father
 
 ### ג – gimel
 
-Usually pronounced as a hard g, as in go.
+Read as “g” in “go.”
 
-- גָּדוֹל – gadol – big
+- גָּדוֹל – gadól – big
 
 ### ד – dalet
 
-Pronounced as d.
+Read as “d.”
 
-- דֶּלֶת – delet – door
+- דֶּלֶת – délet – door
 
 ### ה – he
 
-It gives a light h sound. At the end of a word it is often barely pronounced.
+Read as “h.” At the end of a word it is usually silent.
 
 - הַר – har – mountain
+- יַלְדָּה – yaldá – girl
 
 ### ו – vav
 
-It can be a consonant (the sound v) or part of a vowel (וֹ – o, וּ – u).
+It is “v” or a vowel: וֹ is “o,” וּ is “u.”
 
-- דָּוִד – David – David
+- וֶרֶד – véred – rose
 - יוֹם – yom – day
+- שׁוּק – shuk – market
 
 ### ז – zayin
 
-Pronounced as z.
+Read as “z.”
 
-- זָהָב – zahav – gold
+- זָהָב – zaháv – gold
 
 ### ח – het
 
-Pronounced as a guttural kh, similar to the ch in the German Bach.
+Read as “kh,” like “ch” in “Bach.”
 
-- חָלָב – khalav – milk
+- חָלָב – khaláv – milk
 
 ### ט – tet
 
-Pronounced as t.
+Read as “t.”
 
-- טוֹב – tov – good, well
+- טוֹב – tov – good; well
 
 ### י – yod
 
-As a consonant, it has the sound y; as part of a vowel, it helps form i or e.
+At the beginning of a word it is “y.” Inside a word it often marks “i.”
 
-- יֶלֶד – yeled – boy, child
+- יֶלֶד – yéled – boy
+- עִיר – ir – city
 
 ### כ – kaf
 
-With a dot inside (כּ), it has the sound k; without the dot (כ), it has the sound kh.
+With a dot (כּ) it is “k”; without a dot (כ) it is “kh.”
 
-- כֶּלֶב – kelev – dog
-- בָּכָה – bakha – he cried
+- כֶּלֶב – kélev – dog
+- אֹכֶל – ókhel – food
 
 ### ל – lamed
 
-Pronounced as l.
+Read as “l.”
 
-- לֶחֶם – lekhem – bread
+- לֶחֶם – lékhem – bread
 
 ### מ – mem
 
-Pronounced as m.
+Read as “m.”
 
-- מַיִם – mayim – water
+- מַיִם – máyim – water
 
 ### נ – nun
 
-Pronounced as n.
+Read as “n.”
 
-- נַעַר – na’ar – boy, young man
+- נֵר – ner – candle
 
 ### ס – samekh
 
-Pronounced as s.
+Read as “s.”
 
-- סֵפֶר – sefer – book
+- סֵפֶר – séfer – book
 
 ### ע – ayin
 
-In modern Hebrew, it usually has no clearly separate sound, but it is part of the word’s syllable.
+Today it usually has no sound of its own, just like א.
 
 - עִיר – ir – city
 
 ### פ – pe
 
-With a dot inside (פּ), it has the sound p; without the dot (פ), it has the sound f.
+With a dot (פּ) it is “p”; without a dot (פ) it is “f.”
 
 - פֶּה – pe – mouth
-- יָפֶה – yafe – beautiful
+- יָפֶה – yafé – beautiful
 
 ### צ – tsadi
 
-Pronounced as ts.
+Read as “ts” in “cats.”
 
 - צָב – tsav – turtle
 
-### ק – kuf
+### ק – kof
 
-Pronounced as a hard k. In modern Hebrew it is almost indistinguishable from כּ.
+Read as “k,” just like כּ.
 
 - קוֹל – kol – voice
 
 ### ר – resh
 
-Pronounced as r, but in modern Hebrew it is produced farther back in the throat than an English r.
+An “r” pronounced far back, close to the throat.
 
 - רֹאשׁ – rosh – head
 
-### ש – shin / sin
+### ש – shin
 
-With a dot on the right (שׁ), it has the sound sh; with a dot on the left (שׂ), it has the sound s.
+A dot on the right (שׁ) is “sh”; a dot on the left (שׂ) is “s.”
 
-- שֶׁמֶשׁ – shemesh – sun
-- שָׂמֵחַ – sameakh – happy
+- שֶׁמֶשׁ – shémesh – sun
+- שָׂמֵחַ – saméakh – glad
 
 ### ת – tav
 
-Pronounced as t. In modern Hebrew, it sounds the same as ט.
+Read as “t,” just like ט.
 
-- תּוֹדָה – toda – thank you
+- תּוֹדָה – todá – thank you
 
 ## Final forms
 
-Five letters have a special spelling when they stand at the very end of a word:
+Five letters are written differently at the end of a word. The sound stays the same, except that כ and פ are read there as “kh” and “f”:
 
-- כ → ך
-- מ → ם
-- נ → ן
-- פ → ף
-- צ → ץ
+כ → ך:
 
-They are not new letters, only different shapes of the same five.
+- מֶלֶךְ – mélekh – king
 
-Examples:
+מ → ם:
 
-- מֶלֶךְ – melekh – king
-- שָׁלוֹם – shalom – peace, hello, goodbye
-- יָשָׁן – yashan – old, ancient
-- עוֹף – of – bird, fowl
-- אֶרֶץ – erets – country, land
+- שָׁלוֹם – shalóm – peace; hello
 
-## Letters that are often confused
+נ → ן:
 
-- ב – b or v, depending on the dot;
-- כ – k or kh, depending on the dot;
-- פ – p or f, depending on the dot;
-- ש – sh or s, depending on the position of the dot;
-- ו – sometimes a consonant and sometimes part of a vowel.
+- יָשָׁן – yashán – old
 
-## Common mistakes
+פ → ף:
 
-- Treating the final forms (ך, ם, ן, ף, ץ) as a new alphabet. They are the same letters, only in their final position.
-- Expecting one letter always to make the same sound. That does not work for ב, כ, פ, ש, and ו.
-- Trying to find an exact English equivalent for every Hebrew sound. English transcription is only approximate, and that is completely enough at the beginning.
+- עוֹף – of – bird; chicken
+
+צ → ץ:
+
+- אֶרֶץ – érets – country; land
+
+## Different letters, the same sound
+
+These pairs usually sound the same today, so you need to remember the spelling of each word:
+
+- ט and ת – “t”
+- כּ and ק – “k”
+- כ and ח – “kh”
+- ב and ו – “v”
+- ס and שׂ – “s”
+
+## Common mistake
+
+- Confusing letters that look alike. Compare ד (d) and ר (r), ה (h) and ח (kh), ב (b, v) and כ (k, kh).
+
+## In short
+
+- A dot changes the sound of ב, כ, פ, and ש.
+- א and ע usually have no sound of their own.
+- ך, ם, ן, ף, ץ are final forms, not new letters.

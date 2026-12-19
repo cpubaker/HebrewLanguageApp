@@ -36,7 +36,7 @@ In the present tense, the same patterns sound like this:
 
 Some patterns stress that something was done to a person or object. If the person doing it does matter, add them with על-ידי (“by”).
 
-- הֻזְמַנְתִּי לִפְגִישָׁה – huzmanti la-pgisha – I was invited to a meeting
+- הֻזְמַנְתִּי לִפְגִישָׁה – huzmanti li-fgisha – I was invited to a meeting
 - הַמִּסְמָךְ תֻּרְגַּם לְעִבְרִית – ha-mismakh turgam le-ivrit – the document was translated into Hebrew
 - הַמַּאֲמָר פֻּרְסַם אֶתְמוֹל – ha-ma'amar pursam etmol – the article was published yesterday
 - הַכַּרְטִיסִים נִמְכְּרוּ מַהֵר – ha-kartisim nimkeru maher – the tickets sold quickly

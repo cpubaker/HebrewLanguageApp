@@ -13,7 +13,7 @@ The four basic patterns are:
 
 ## יותר – more
 
-יותר comes before an adjective or a word describing an action.
+יותר often comes before an adjective or a word describing an action.
 
 - הַבַּיִת הַזֶּה יוֹתֵר גָּדוֹל – ha-bayit ha-ze yoter gadol – this house is bigger
 - הַסֵּפֶר הַזֶּה יוֹתֵר מְעַנְיֵן – ha-sefer ha-ze yoter me'anyen – this book is more interesting
@@ -26,6 +26,10 @@ The four basic patterns are:
 - אֲנַחְנוּ לוֹמְדִים יוֹתֵר הַשָּׁנָה – anakhnu lomdim yoter ha-shana – we study more this year
 
 At the start, treat יותר as a universal “more.” It is a simple pattern that works in many situations.
+
+יותר can also follow the adjective, with the same meaning:
+
+- הַבַּיִת הַזֶּה גָּדוֹל יוֹתֵר – ha-bayit ha-ze gadol yoter – this house is bigger
 
 ## פחות – less
 

@@ -1,149 +1,80 @@
 # Prepositions with suffixes
 
-In Hebrew, a preposition often combines with a pronominal meaning into a single word. Rather than saying the literal equivalent of “with I” or “for he,” Hebrew uses ready-made forms such as אִתִּי, בִּשְׁבִילוֹ, and עָלָיו.
+“With me,” “for me,” and “about me” are each one word in Hebrew: the preposition takes an ending that shows the person. You already know many of these endings from לִי and שֶׁלִּי.
 
-This may look unfamiliar at first, but in real reading these forms soon begin to feel like whole words.
+- הוּא בָּא אִתִּי – hu ba ití – he is coming with me
+- זֶה בִּשְׁבִילִי – ze bishvilí – this is for me
+- הִיא מְדַבֶּרֶת עָלַי – hi medabéret alái – she is talking about me
 
-At the beginning, it is best to treat them not as “preposition + pronoun,” but as ready-made units:
+You do not need to learn all the lists at once. Start with “me,” “you,” and “him,” and come back for the rest when you need it.
 
-- אִתִּי – with me
-- אֶצְלִי – at my place; with me
-- בִּשְׁבִילִי – for me
-- עָלָיו – about him; on him
+## With someone: אִתִּי
 
-That is already enough to start recognizing the most common patterns without a complicated grammatical analysis.
+These forms replace עִם:
 
-Other groups are covered in separate lessons:
+- אִתִּי – ití – with me
+- אִתְּךָ – itkhá – with you (to a man)
+- אִתָּךְ – itákh – with you (to a woman)
+- אִתּוֹ – itó – with him
+- אִתָּהּ – itá – with her
+- אִתָּנוּ – itánu – with us
+- אִתְּכֶם / אִתְּכֶן – itkhém / itkhén – with you (men or a mixed group / women)
+- אִתָּם / אִתָּן – itám / itán – with them (men or a mixed group / women)
 
-- ל + pronoun (לִי, לְךָ, לוֹ, לָהּ...) – in the lesson on possession and יש ל;
-- את + pronoun (אוֹתִי, אוֹתְךָ, אוֹתוֹ...) – in the lessons on את and its pronominal forms.
+## For someone: בִּשְׁבִילִי
 
-## Forms with עם: איתי / איתך / איתו
+- בִּשְׁבִילִי – bishvilí – for me
+- בִּשְׁבִילְךָ – bishvilkhá – for you (to a man)
+- בִּשְׁבִילֵךְ – bishvilékh – for you (to a woman)
+- בִּשְׁבִילוֹ – bishviló – for him
+- בִּשְׁבִילָהּ – bishvilá – for her
+- בִּשְׁבִילֵנוּ – bishvilénu – for us
+- בִּשְׁבִילְכֶם / בִּשְׁבִילְכֶן – bishvilkhém / bishvilkhén – for you (men or a mixed group / women)
+- בִּשְׁבִילָם / בִּשְׁבִילָן – bishvilám / bishvilán – for them (men or a mixed group / women)
 
-In modern Hebrew, forms beginning with אִת... are very common for the meaning “with someone.”
+## At someone’s place: אֶצְלִי
 
-- אִתִּי – iti – with me
-- אִתְּךָ – itkha – with you (to a man)
-- אִתָּךְ – itakh – with you (to a woman)
-- אִתּוֹ – ito – with him
-- אִתָּהּ – ita – with her
-- אִתָּנוּ – itanu – with us
-- אִתְּכֶם – itkhem – with you (to men or a mixed group)
-- אִתְּכֶן – itkhen – with you (to women)
-- אִתָּם – itam – with them
-- אִתָּן – itan – with them (a female group)
+The endings are the same as in בִּשְׁבִילִי:
 
-Examples:
+- אֶצְלִי – etslí – at my place
+- אֶצְלְךָ – etslekhá – at your place (to a man)
+- אֶצְלֵךְ – etslékh – at your place (to a woman)
+- אֶצְלוֹ – etsló – at his place
+- אֶצְלֵנוּ – etslénu – at our place
 
-- הוּא בָּא אִתִּי – hu ba iti – he is coming with me
-- אֲנִי לוֹמֵד אִתְּךָ – ani lomed itkha – I study with you (to a man)
-- אֲנִי לוֹמֶדֶת אִתָּךְ – ani lomedet itakh – I study with you (to a woman)
-- אֲנַחְנוּ עוֹבְדִים אִתּוֹ – anakhnu ovdim ito – we work with him
-- הִיא גָּרָה אִתָּהּ – hi gara ita – she lives with her
+## On or about someone: עָלַי
 
-## Forms with אצל: אצלי / אצלך / אצלו
+- עָלַי – alái – on me; about me
+- עָלֶיךָ – alékha – on you; about you (to a man)
+- עָלַיִךְ – aláyikh – on you; about you (to a woman)
+- עָלָיו – aláv – on him; about him
+- עָלֶיהָ – aléha – on her; about her
+- עָלֵינוּ – aléinu – on us; about us
+- עֲלֵיכֶם / עֲלֵיכֶן – aleikhém / aleikhén – on you; about you (men or a mixed group / women)
+- עֲלֵיהֶם / עֲלֵיהֶן – aleihém / aleihén – on them; about them (men or a mixed group / women)
 
-Forms derived from אֶצֶל often mean “at someone’s place,” “with someone,” or “where someone is.”
+## From someone: מִמֶּנִּי
 
-- אֶצְלִי – etzli – at my place; with me
-- אֶצְלְךָ – etzlekha – at your place (to a man)
-- אֶצְלָךְ – etzlakh – at your place (to a woman)
-- אֶצְלוֹ – etzlo – at his place; with him
-- אֶצְלָהּ – etzla – at her place; with her
-- אֶצְלֵנוּ – etzleinu – at our place; with us
-- אֶצְלְכֶם – etzlekhem – at your place (to men or a mixed group)
-- אֶצְלְכֶן – etzlekhen – at your place (to women)
-- אֶצְלָם – etzlam – at their place; with them
-- אֶצְלָן – etzlan – at their place; with them (a female group)
+- מִמֶּנִּי – miméni – from me
+- מִמְּךָ – mimkhá – from you (to a man)
+- מִמֵּךְ – mimékh – from you (to a woman)
+- מִמֶּנּוּ – miménu – from him
+- מִמֶּנָּה – miména – from her
+- מֵאִתָּנוּ – me-itánu – from us
+- מִכֶּם / מִכֶּן – mikém / mikén – from you (men or a mixed group / women)
+- מֵהֶם / מֵהֶן – mehém / mehén – from them (men or a mixed group / women)
 
-Examples:
+## Compare
 
-- הַסֵּפֶר אֶצְלִי – ha-sefer etzli – the book is with me
-- אֲנִי אֶצְלְךָ הַיּוֹם – ani etzlekha ha-yom – I am at your place today (to a man)
-- אֲנִי אֶצְלָךְ מָחָר – ani etzlakh makhar – I will be at your place tomorrow (to a woman)
-- הַיֶּלֶד אֶצְלוֹ – ha-yeled etzlo – the child is at his place
-- אֲנַחְנוּ אֶצְלָם בָּעֶרֶב – anakhnu etzlam ba-erev – we are at their place in the evening
+- יֵשׁ לִי סֵפֶר – yesh li séfer – I have a book (it is mine)
+- הַסֵּפֶר אֶצְלִי – ha-séfer etslí – the book is at my place (it is here now)
 
-## Forms with בשביל: בשבילי / בשבילך / בשבילו
+## Common mistake
 
-Forms derived from בִּשְׁבִיל often mean “for someone.”
+- Putting an ordinary pronoun after the preposition. “With me” is אִתִּי, not עִם אֲנִי.
 
-- בִּשְׁבִילִי – bishvili – for me
-- בִּשְׁבִילְךָ – bishvilkha – for you (to a man)
-- בִּשְׁבִילָךְ – bishvilakh – for you (to a woman)
-- בִּשְׁבִילוֹ – bishvilo – for him
-- בִּשְׁבִילָהּ – bishvilah – for her
-- בִּשְׁבִילֵנוּ – bishvilenu – for us
-- בִּשְׁבִילְכֶם – bishvilkhem – for you (to men or a mixed group)
-- בִּשְׁבִילְכֶן – bishvilkhen – for you (to women)
-- בִּשְׁבִילָם – bishvilam – for them
-- בִּשְׁבִילָן – bishvilan – for them (a female group)
+## In short
 
-Examples:
-
-- זֶה בִּשְׁבִילִי – ze bishvili – this is for me
-- הַקָּפֶה בִּשְׁבִילְךָ – ha-kafe bishvilkha – the coffee is for you (to a man)
-- הַמַּתָּנָה בִּשְׁבִילָהּ – ha-matana bishvilah – the gift is for her
-- יֵשׁ מָקוֹם בִּשְׁבִילֵנוּ – yesh makom bishvilenu – there is room for us
-
-## Forms with על: עליי / עליך / עליו
-
-Forms derived from עַל often mean “about someone” or “on someone / something.”
-
-- עָלַי – alai – on me; about me
-- עָלֶיךָ – alekha – on you; about you (to a man)
-- עָלַיִךְ – alaikh – on you; about you (to a woman)
-- עָלָיו – alav – on him; about him
-- עָלֶיהָ – aleha – on her; about her
-- עָלֵינוּ – aleinu – on us; about us
-- עֲלֵיכֶם – aleikhem – on you; about you (to men or a mixed group)
-- עֲלֵיכֶן – aleikhen – on you; about you (to women)
-- עֲלֵיהֶם – aleihem – on them; about them
-- עֲלֵיהֶן – aleihen – on them; about them (a female group)
-
-Examples:
-
-- הוּא מְדַבֵּר עָלַי – hu medaber alai – he is talking about me
-- אֲנִי חוֹשֵׁב עָלֶיךָ – ani khoshev alekha – I am thinking about you (to a man)
-- הִיא מְדַבֶּרֶת עָלָיו – hi medaberet alav – she is talking about him
-- אֲנַחְנוּ קוֹרְאִים עָלֶיהָ – anakhnu kor'im aleha – we are reading about her
-
-## Forms with מ: ממני / ממך / ממנו
-
-Forms derived from מ express the meaning “from someone.” The first and third person forms have a characteristic doubled מ.
-
-- מִמֶּנִּי – mimeni – from me
-- מִמְּךָ – mimkha – from you (to a man)
-- מִמֵּךְ – mimekh – from you (to a woman)
-- מִמֶּנּוּ – mimenu – from him (and sometimes “from us”)
-- מִמֶּנָּה – mimena – from her
-- מֵאִתָּנוּ – me-itanu – from us (the more common form)
-- מִכֶּם – mikem – from you (to men or a mixed group)
-- מִכֶּן – miken – from you (to women)
-- מֵהֶם – mehem – from them
-- מֵהֶן – mehen – from them (a female group)
-
-Examples:
-
-- הוּא לוֹקֵחַ אֶת זֶה מִמֶּנִּי – hu loke'akh et ze mimeni – he takes this from me
-- אֲנִי שׁוֹמֵעַ מִמְּךָ – ani shome'a mimkha – I hear from you (to a man)
-- הִיא רְחוֹקָה מֵאִתָּנוּ – hi rekhoka me-itanu – she is far from us
-- הַמַּתָּנָה מֵהֶם – ha-matana mehem – the gift is from them
-
-## How to remember them
-
-At first, the most useful way to think about them is:
-
-- אִתִּי – a ready-made word meaning “with me”
-- אֶצְלִי – a ready-made word meaning “at my place” or “with me”
-- בִּשְׁבִילִי – a ready-made word meaning “for me”
-- עָלָיו – a ready-made word meaning “about him”
-- מִמֶּנִּי – a ready-made word meaning “from me”
-
-So at first, quick recognition of whole forms matters more than grammatical analysis. Once three or four basic forms from each group become automatic, the remaining suffixed forms follow the same pattern.
-
-## Common mistakes
-
-- Trying to translate the forms literally piece by piece. It is better to treat them as whole units, not as a mechanical sum of two words.
-- Confusing the masculine and feminine second-person forms. אִתְּךָ is used when speaking to a man, while אִתָּךְ is used when speaking to a woman. The same distinction appears in אֶצְלְךָ / אֶצְלָךְ and בִּשְׁבִילְךָ / בִּשְׁבִילָךְ.
-- Learning too many forms at once. At the start, it is enough to recognize three or four of the most common forms from each group confidently.
+- The ending ־ִי means “me”: אִתִּי, בִּשְׁבִילִי, אֶצְלִי.
+- “You” differs for a man and a woman.
+- “I have” is יֵשׁ לִי, not אֶצְלִי.

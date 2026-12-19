@@ -1,91 +1,57 @@
 # Possession with של
 
-של is one of the most common ways to express possession in modern Hebrew. It corresponds to meanings such as “whose?”, “of whom?”, or “belonging to whom?”
+The word שֶׁל (shel) shows whose something is. First comes the thing, then שֶׁל, then the owner.
 
-The basic pattern is:
+- הַסֵּפֶר שֶׁל דָּנָה – ha-séfer shel Dána – Dana’s book
+- הַסֵּפֶר שֶׁלִּי – ha-séfer shelí – my book
 
-- noun + של + owner
+You mean a specific thing, so the noun takes the article ה־.
 
-For example:
+## My, your, his
 
-- הַסֵּפֶר שֶׁל דָּנָה – ha-sefer shel Dana – Dana’s book
-- הַבַּיִת שֶׁל יוֹסִי – ha-bayit shel Yosi – Yosi’s house
+These words come after the noun. They do not change with the thing that is owned:
 
-## של with a name or noun
+- שֶׁלִּי – shelí – my; mine
+- שֶׁלְּךָ – shelkhá – your (to a man)
+- שֶׁלָּךְ – shelákh – your (to a woman)
+- שֶׁלּוֹ – sheló – his
+- שֶׁלָּהּ – shelá – her; hers
+- שֶׁלָּנוּ – shelánu – our
+- שֶׁלָּכֶם – shelakhém – your (men or a mixed group)
+- שֶׁלָּכֶן – shelakhén – your (women)
+- שֶׁלָּהֶם – shelahém – their (men or a mixed group)
+- שֶׁלָּהֶן – shelahén – their (women)
 
-When the owner is named by a proper name or a noun, של is straightforward.
+The endings are the same as in לִי, לְךָ, לוֹ.
 
-- הַסֵּפֶר שֶׁל דָּנָה – ha-sefer shel Dana – Dana’s book
-- הַחֶדֶר שֶׁל הַיֶּלֶד – ha-kheder shel ha-yeled – the boy’s room
-- הַמּוֹרָה שֶׁל נֹעַ – ha-mora shel Noa – Noa’s teacher
-- הַחֲבֵרָה שֶׁל יוֹסִי – ha-khavera shel Yosi – Yosi’s friend
+## In a sentence
 
-If the noun is definite, the article goes on the noun itself, not on של:
+- הַבַּיִת שֶׁלּוֹ גָּדוֹל – ha-báyit sheló gadól – his house is big
+- זֹאת הַמַּחְבֶּרֶת שֶׁלָּהּ – zot ha-makhbéret shelá – this is her notebook
+- הַחֲבֵרִים שֶׁלָּנוּ כָּאן – ha-khaverím shelánu kan – our friends are here
 
-- הַסֵּפֶר שֶׁל דָּנָה – Dana’s book
-- הַבַּיִת שֶׁל הַחָבֵר שֶׁלִּי – my friend’s house
+“This book is mine” works the same way:
 
-## Forms of של with pronouns
+- הַסֵּפֶר הַזֶּה שֶׁלִּי – ha-séfer ha-ze shelí – this book is mine
 
-Very often, the owner is expressed by a ready-made form of של with a suffix:
+## With an adjective
 
-- שֶׁלִּי – sheli – my, mine
-- שֶׁלְּךָ – shelkha – your, yours (to a man)
-- שֶׁלָּךְ – shelakh – your, yours (to a woman)
-- שֶׁלּוֹ – shelo – his
-- שֶׁלָּהּ – shela – her, hers
-- שֶׁלָּנוּ – shelanu – our, ours
-- שֶׁלָּכֶם – shelakhem – your, yours (men or a mixed group)
-- שֶׁלָּכֶן – shelakhen – your, yours (women)
-- שֶׁלָּהֶם – shelahem – their, theirs (men or a mixed group)
-- שֶׁלָּהֶן – shelahen – their, theirs (women)
+The adjective comes first, then שֶׁלִּי:
 
-Examples:
+- הַבַּיִת הֶחָדָשׁ שֶׁלִּי – ha-báyit he-khadásh shelí – my new house
+- הַחֲבֵרָה הַטּוֹבָה שֶׁלִּי – ha-khaverá ha-tová shelí – my good friend (female)
 
-- זֶה הַסֵּפֶר שֶׁלִּי – ze ha-sefer sheli – This is my book
-- זֹאת הַמַּחְבֶּרֶת שֶׁלָּךְ – zot ha-makhberet shelakh – This is your notebook (to a woman)
-- הַבַּיִת שֶׁלּוֹ גָּדוֹל – ha-bayit shelo gadol – His house is big
-- הַמּוֹרָה שֶׁלָּהּ כָּאן – ha-mora shela kan – Her teacher is here
-- הַחֲבֵרִים שֶׁלָּנוּ פֹּה – ha-khaverim shelanu po – Our friends are here
-- הַיְלָדִים שֶׁלָּכֶם בַּבַּיִת – ha-yeladim shelakhem ba-bayit – Your children are at home
+## Compare
 
-## Word order with an adjective
+- יֵשׁ לִי סֵפֶר – yesh li séfer – I have a book
+- הַסֵּפֶר שֶׁלִּי – ha-séfer shelí – my book
 
-If a noun has an adjective, the adjective comes immediately after the noun and של follows the adjective. English “my new house” is literally expressed as “the house new mine” in Hebrew.
+## Common mistake
 
-- הַבַּיִת הֶחָדָשׁ שֶׁלִּי – ha-bayit he-khadash sheli – my new house
-- הַסֵּפֶר הַטּוֹב שֶׁלִּי – ha-sefer ha-tov sheli – my good book
-- הַחֲבֵרָה הַטּוֹבָה שֶׁלִּי – ha-khavera ha-tova sheli – my good friend
+- Putting “my” before the noun, as in English, and leaving out the article. Correct: הַסֵּפֶר שֶׁלִּי, not שֶׁלִּי סֵפֶר.
 
-## של as a predicate
+## In short
 
-To say “this book is mine,” put the suffix form of של after the subject, with no extra word.
-
-- הַסֵּפֶר הַזֶּה שֶׁלִּי – ha-sefer ha-ze sheli – This book is mine
-- הַמַּפְתֵּחַ שֶׁלָּךְ? – ha-mafteakh shelakh? – Is the key yours?
-- הַבַּיִת שֶׁלּוֹ? לֹא, הוּא שֶׁל אַבָּא – ha-bayit shelo? lo, hu shel aba – His house? No, it is Dad’s
-
-## של and יש ל... are not the same
-
-Both patterns concern possession, but they do different jobs:
-
-- יֵשׁ לִי סֵפֶר – I have a book (availability)
-- הַסֵּפֶר שֶׁלִּי – My book (whose it is)
-
-The first construction says that a book is available to me. The second simply names the owner.
-
-## של and smikhut
-
-Both של and smikhut can link two nouns, but they are not the same pattern:
-
-- הַסֵּפֶר שֶׁל הַיֶּלֶד – the book of the boy, a particular boy’s book
-- סֵפֶר יְלָדִים – a children’s book; a book for children, a category
-
-Smikhut is often more compact and closer to fixed expressions (בֵּית סֵפֶר, שִׁיעוּר עִבְרִית). של is more universal and more transparent at a beginner level.
-
-## Common mistakes
-
-- Confusing של with יש ל. יֵשׁ לִי סֵפֶר means “I have a book”; הַסֵּפֶר שֶׁלִּי means “my book.” They are related but not identical.
-- Using English word order. The natural Hebrew pattern is הַסֵּפֶר שֶׁל דָּנָה, noun + של + owner.
-- Attaching the article to של. Definiteness is shown by the noun: הַסֵּפֶר שֶׁל דָּנָה, not שֶׁל הַסֵּפֶר.
-- Putting של between the noun and its adjective. Put the adjective first and של after it: הַבַּיִת הֶחָדָשׁ שֶׁלִּי, not הַבַּיִת שֶׁלִּי הֶחָדָשׁ.
+- Order: thing + שֶׁל + owner.
+- “My” is שֶׁלִּי, always after the noun.
+- With an adjective: הַבַּיִת הֶחָדָשׁ שֶׁלִּי.

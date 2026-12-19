@@ -84,7 +84,7 @@ Compare:
 - תִּשְׁלַח לִי אֶת הַקֹּבֶץ כְּשֶׁתּוּכַל – tishlakh li et ha-kovets ke-she-tukhal – send me the file when you can (softer)
 
 - אֲנִי צָרִיךְ תְּשׁוּבָה – ani tsarikh tshuva – I need an answer (direct)
-- אֶשְׂמַח לְתְשׁוּבָה קְצָרָה – esmakh li-tshuva ktsara – I would appreciate a brief answer (softer)
+- אֶשְׂמַח לִתְשׁוּבָה קְצָרָה – esmakh li-tshuva ktsara – I would appreciate a brief answer (softer)
 
 The second version sounds more natural when addressing another person.
 

@@ -77,7 +77,7 @@ For a learning context, these forms are especially common:
 - קִרְאוּ אֶת הַטֶּקְסְט – kir'u et ha-tekst – read the text
 - כִּתְבוּ אֶת הַמִּלָּה – kitvu et ha-mila – write the word
 - שִׁמְעוּ אֶת הַמִּשְׁפָּט – shim'u et ha-mishpat – listen to the sentence
-- חִזְרוּ בְּבַקָּשָׁה – khizru bevakasha – repeat, please
+- חִזְרוּ עַל הַמִּשְׁפָּט – khizru al ha-mishpat – repeat the sentence
 - עֲנוּ עַל הַשְּׁאֵלָה – anu al ha-she'ela – answer the question
 
 ## Prohibition: אל
