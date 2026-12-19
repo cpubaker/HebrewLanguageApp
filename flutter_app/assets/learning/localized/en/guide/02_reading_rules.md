@@ -36,7 +36,7 @@ Sheva – אְ. There is no vowel, or you hear a short “e”:
 - יַלְדָּה – yaldá – girl
 - יְלָדִים – yeladím – children
 
-Hatafs – אֲ, אֱ, אֳ. Today they are read as ordinary “a,” “e,” “o”:
+Hatafs – אֲ (“a”), אֱ (“e”), and אֳ (“o”). Today they are read as ordinary vowels:
 
 - אֲנִי – aní – I
 - אֱמֶת – emét – truth

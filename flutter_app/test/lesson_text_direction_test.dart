@@ -37,6 +37,34 @@ void main() {
     expect(prepared, endsWith('\u2066як alef\u2069'));
   });
 
+  test('keeps pairs of Hebrew forms in left-to-right order', () {
+    expect(
+      prepareBidirectionalLessonText('קורא / קוראת – корé / корéт'),
+      'קורא \u200E/\u200E קוראת – корé / корéт',
+    );
+    expect(
+      prepareBidirectionalLessonText('Форми: גדול – גדולה'),
+      'Форми: גדול \u200E–\u200E גדולה',
+    );
+  });
+
+  test('keeps punctuation with the Hebrew word before it', () {
+    expect(
+      prepareBidirectionalLessonText('מה זה? – ма зе? – що це?'),
+      'מה זה?\u200F – ма зе? – що це?',
+    );
+    expect(
+      prepareBidirectionalLessonText('בא? / באה? – ба? / баá?'),
+      'בא?\u200F \u200E/\u200E באה?\u200F – ба? / баá?',
+    );
+  });
+
+  test('keeps commas inside a Hebrew sentence right-to-left', () {
+    const text = 'אם יהיה זמן, אבוא – якщо буде час, прийду';
+
+    expect(prepareBidirectionalLessonText(text), text);
+  });
+
   test('leaves mixed text without em dash separator unchanged', () {
     const text = 'אות א всередині речення';
 

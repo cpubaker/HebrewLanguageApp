@@ -70,13 +70,13 @@ class _MarkdownLessonBodyState extends State<MarkdownLessonBody> {
   }
 
   Widget _buildHeading(BuildContext context, String title, int level) {
-    final textDirection = resolveLessonTextDirection(title);
+    final textDirection = preferredLessonTextDirectionForDisplay(title);
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: SizedBox(
         width: double.infinity,
         child: Text(
-          title,
+          prepareBidirectionalLessonText(title),
           style: _headingStyleForLevel(context, level),
           textAlign: _textAlignForDirection(textDirection),
           textDirection: textDirection,
