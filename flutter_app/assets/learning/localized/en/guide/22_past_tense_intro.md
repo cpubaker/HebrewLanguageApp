@@ -1,137 +1,56 @@
 # The past tense
 
-The Hebrew past tense shows exactly who performed an action in the past: I, you, he, she, we, they. For that reason, it can look more like a table of forms than many simple present-tense patterns. But at the beginning, there is no need to treat it as a large system of endings. It is much more useful to see a few common forms and learn to recognize them in real sentences.
+In the past tense, the verb takes an ending that shows who acted. The shortest form, with no ending, is “he.”
 
-In the past tense, a verb form often changes for:
+- הוּא כָּתַב – hu katáv – he wrote
+- כָּתַבְתִּי – katávti – I wrote
 
-- person;
-- gender;
-- number.
+## All the endings
 
-For basic orientation, it is most useful first to recognize the forms for “I,” “you,” “he,” “she,” “we,” and “they” well. Once these forms are easier to read confidently, it becomes useful to see how they relate to the infinitive, the root, and the general verb system.
+The verb לִכְתֹּב (to write):
 
-Broader recurring endings and patterns are covered in a separate lesson on past-tense models.
+- כָּתַבְתִּי – katávti – I wrote
+- כָּתַבְתָּ – katávta – you wrote (to a man)
+- כָּתַבְתְּ – katávt – you wrote (to a woman)
+- כָּתַב – katáv – he wrote
+- כָּתְבָה – katvá – she wrote
+- כָּתַבְנוּ – katávnu – we wrote
+- כְּתַבְתֶּם / כְּתַבְתֶּן – ktavtém / ktavtén – you wrote (men or a mixed group / women)
+- כָּתְבוּ – katvú – they wrote
 
-## A common verb: היה / היתה
+You can leave out the pronoun for “I,” “you,” and “we,” because the ending shows the person. With “he” and “she,” it is usually kept.
 
-One of the most common past-tense words is “was.” It is a convenient starting point because it immediately gives a sense of the topic’s overall logic.
+In conversation you will often hear katávtem instead of ktavtém.
 
-- הָיִיתִי – hayiti – I was
-- הָיִיתָ – hayita – you were (to a man)
-- הָיִית – hayit – you were (to a woman)
-- הָיָה – haya – he was
-- הָיְתָה – hayta – she was
-- הָיִינוּ – hayinu – we were
-- הֱיִיתֶם – heyitem – you were (masculine plural or a mixed group)
-- הֱיִיתֶן – heyiten – you were (feminine plural)
-- הָיוּ – hayu – they were
+## “Was,” “were”
 
-Examples:
+- הָיִיתִי – hayíti – I was
+- הָיִיתָ – hayíta – you were (to a man)
+- הָיִית – hayít – you were (to a woman)
+- הָיָה – hayá – he was
+- הָיְתָה – haytá – she was
+- הָיִינוּ – hayínu – we were
+- הֱיִיתֶם / הֱיִיתֶן – heyitém / heyitén – you were (men or a mixed group / women)
+- הָיוּ – hayú – they were
 
-- הוּא הָיָה בַּבַּיִת – hu haya ba-bayit – he was at home
-- הִיא הָיְתָה בַּבַּיִת – hi hayta ba-bayit – she was at home
-- אֲנִי הָיִיתִי בַּבַּיִת – ani hayiti ba-bayit – I was at home
-- אֲנַחְנוּ הָיִינוּ בַּבַּיִת – anakhnu hayinu ba-bayit – we were at home
-- הֵם הָיוּ בַּבַּיִת – hem hayu ba-bayit – they were at home
+## In a sentence
 
-## The past tense with a familiar verb
+- אֶתְמוֹל הָיִיתִי בַּבַּיִת – etmól hayíti ba-báyit – yesterday I was at home
+- הִיא לֹא כָּתְבָה לִי – hi lo katvá li – she did not write to me
+- לָמַדְתָּ עִבְרִית? – lamádta ivrít? – did you study Hebrew? (to a man)
 
-After היה / היתה, it is helpful to look at an ordinary content verb and see how its form moves from “I” to “he,” “she,” and “we.”
+Common time words:
 
-### לִקְרוֹא – to read
+- אֶתְמוֹל – etmól – yesterday
+- בַּשָּׁבוּעַ שֶׁעָבַר – ba-shavúa she-avár – last week
+- לִפְנֵי יוֹמַיִם – lifnéi yomáyim – two days ago
 
-- קָרָאתִי – karati – I read
-- קָרָאתָ – karata – you read (to a man)
-- קָרָאת – karat – you read (to a woman)
-- קָרָא – kara – he read
-- קָרְאָה – kar'a – she read
-- קָרָאנוּ – karanu – we read
-- קְרָאתֶם – kratem – you read (masculine plural or a mixed group)
-- קְרָאתֶן – kraten – you read (feminine plural)
-- קָרְאוּ – kar'u – they read
+## Common mistake
 
-In conversation, קְרָאתֶם is often pronounced karatem.
+- Adding a separate word for “did” or “was.” “I was writing” and “I wrote” are both כָּתַבְתִּי.
 
-Examples:
+## In short
 
-- אֶתְמוֹל קָרָאתִי סֵפֶר – etmol karati sefer – yesterday I read a book
-- הוּא קָרָא בַּבַּיִת – hu kara ba-bayit – he read at home
-- הִיא קָרְאָה בָּעֶרֶב – hi kar'a ba-erev – she read in the evening
-- אֲנַחְנוּ קָרָאנוּ בַּכִּתָּה – anakhnu karanu ba-kita – we read in the classroom
-
-## A few more common verbs
-
-There is no need to try to learn everything here. It is enough to recognize that the same logic also recurs with other familiar words.
-
-### לַעֲבֹד – to work
-
-- עָבַדְתִּי – avadti – I worked
-- עָבַדְתָּ – avadta – you worked (to a man)
-- עָבַדְתְּ – avadt – you worked (to a woman)
-- עָבַד – avad – he worked
-- עָבְדָה – avda – she worked
-- עָבַדְנוּ – avadnu – we worked
-- עֲבַדְתֶּם – avadtem – you worked (masculine plural or a mixed group)
-- עֲבַדְתֶּן – avadten – you worked (feminine plural)
-- עָבְדוּ – avdu – they worked
-
-### לָגוּר – to live
-
-- גַּרְתִּי – garti – I lived
-- גַּרְתָּ – garta – you lived (to a man)
-- גַּרְתְּ – gart – you lived (to a woman)
-- גָּר – gar – he lived
-- גָּרָה – gara – she lived
-- גַּרְנוּ – garnu – we lived
-- גַּרְתֶּם – gartem – you lived (masculine plural or a mixed group)
-- גַּרְתֶּן – garten – you lived (feminine plural)
-- גָּרוּ – garu – they lived
-
-### לֶאֱכֹל – to eat
-
-- אָכַלְתִּי – akhalti – I ate
-- אָכַלְתָּ – akhalta – you ate (to a man)
-- אָכַלְתְּ – akhalt – you ate (to a woman)
-- אָכַל – akhal – he ate
-- אָכְלָה – akhla – she ate
-- אָכַלְנוּ – akhalnu – we ate
-- אֲכַלְתֶּם – akhaltem – you ate (masculine plural or a mixed group)
-- אֲכַלְתֶּן – akhalten – you ate (feminine plural)
-- אָכְלוּ – akhlu – they ate
-
-## Common time words
-
-The past tense often appears with these words. They can help you understand a phrase even before you have fully analyzed the verb form:
-
-- אֶתְמוֹל – yesterday
-- פַּעַם – once; sometime in the past
-- בַּשָּׁבוּעַ שֶׁעָבַר – last week
-- לִפְנֵי יוֹמַיִם – two days ago
-
-Examples:
-
-- אֶתְמוֹל הָיִיתִי בַּבַּיִת – yesterday I was at home
-- פַּעַם גַּרְנוּ בָּעִיר – once we lived in the city
-- בַּשָּׁבוּעַ שֶׁעָבַר הוּא עָבַד הַרְבֵּה – last week he worked a lot
-- לִפְנֵי יוֹמַיִם אָכַלְנוּ יַחַד – two days ago we ate together
-
-## Questions and negation
-
-Questions are formed just as simply as in the present tense: an ordinary sentence plus question intonation.
-
-- הָיִיתָ בַּבַּיִת? – hayita ba-bayit? – were you at home? (to a man)
-- הָיִית בַּבַּיִת? – hayit ba-bayit? – were you at home? (to a woman)
-- הוּא עָבַד אֶתְמוֹל? – hu avad etmol? – did he work yesterday?
-- הִיא קָרְאָה אֶת הַסֵּפֶר? – hi kar'a et ha-sefer? – did she read the book?
-
-Negation uses לא before the verb:
-
-- אֲנִי לֹא הָיִיתִי בַּבַּיִת – ani lo hayiti ba-bayit – I was not at home
-- הוּא לֹא עָבַד אֶתְמוֹל – hu lo avad etmol – he did not work yesterday
-- הִיא לֹא קָרְאָה בָּעֶרֶב – hi lo kar'a ba-erev – she did not read in the evening
-
-## Common mistakes
-
-- Trying to learn the entire past tense at once. At first, it is enough to recognize a few very common forms solidly, such as הָיִיתִי, הָיָה, הָיְתָה, קָרָאתִי, and עָבַדְתִּי.
-- Confusing the feminine and masculine second-person forms. הָיִיתָ is used to a man, while הָיִית is used to a woman. The difference is subtle in writing and clearer in speech.
-- Focusing only on the translation instead of the form. It is better to memorize a pair right away: קָרָא – he read; קָרְאָה – she read.
+- ־תִּי is “I,” ־תָּ is “you” (to a man), ־תְּ is “you” (to a woman).
+- No ending is “he,” and “a” at the end is “she.”
+- ־נוּ is “we,” ־וּ is “they.”
