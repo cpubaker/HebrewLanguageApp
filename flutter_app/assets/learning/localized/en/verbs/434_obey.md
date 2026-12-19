@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): צִיַּתִּי (tsiyátti)
-- I (f.): צִיַּתִּי (tsiyátti)
-- you (m. sg.): צִיַּתָּ (tsiyátta)
-- you (f. sg.): צִיַּתְּ (tsiyátet)
+- I (m.): צִיַּתִּי (tsiyáti)
+- I (f.): צִיַּתִּי (tsiyáti)
+- you (m. sg.): צִיַּתָּ (tsiyáta)
+- you (f. sg.): צִיַּתְּ (tsiyát)
 - he: צִיֵּת (tsiyét)
 - she: צִיְּתָה (tsiytá)
 - we: צִיַּתְנוּ (tsiyátnu)
-- you (m./mixed pl.): צִיַּתֶּם (tsiyattém)
-- you (f. pl.): צִיַּתֶּן (tsiyattén)
+- you (m./mixed pl.): צִיַּתֶּם (tsiyatém)
+- you (f. pl.): צִיַּתֶּן (tsiyatén)
 - they: צִיְּתוּ (tsiytú)
 
 ## Future tense

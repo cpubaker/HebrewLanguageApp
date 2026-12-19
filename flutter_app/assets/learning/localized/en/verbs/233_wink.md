@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): קְרֹץ (króts)
+- (you, m. sg.): קְרֹץ (krots)
 - (you, f. sg.): קִרְצִי (kirtsí)
 - (you, pl.): קִרְצוּ (kirtsú)

@@ -20,8 +20,8 @@
 - he: סָחַט (sakhát)
 - she: סָחֲטָה (sakhatá)
 - we: סָחַטְנוּ (sakhátnu)
-- you (m./mixed pl.): סְחַטְתֶּם (skhatetém)
-- you (f. pl.): סְחַטְתֶּן (skhatetén)
+- you (m./mixed pl.): סְחַטְתֶּם (skhattém)
+- you (f. pl.): סְחַטְתֶּן (skhattén)
 - they: סָחֲטוּ (sakhatú)
 
 ## Future tense
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְחַט (skhát)
+- (you, m. sg.): סְחַט (skhat)
 - (you, f. sg.): סַחֲטִי (sakhatí)
 - (you, pl.): סַחֲטוּ (sakhatú)

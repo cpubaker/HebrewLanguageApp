@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: נִמְנָע (nimná)
-- feminine singular: נִמְנַעַת (nimnáat)
-- masculine plural: נִמְנָעִים (nimnaím)
-- feminine plural: נִמְנָעוֹת (nimnaót)
+- feminine singular: נִמְנַעַת (nimná’at)
+- masculine plural: נִמְנָעִים (nimna’ím)
+- feminine plural: נִמְנָעוֹת (nimna’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): נִמְנַעְתָּ (nimnáta)
 - you (f. sg.): נִמְנַעְתְּ (nimnát)
 - he: נִמְנַע (nimná)
-- she: נִמְנְעָה (nimneá)
+- she: נִמְנְעָה (nimne’á)
 - we: נִמְנַעְנוּ (nimnánu)
 - you (m./mixed pl.): נִמְנַעְתֶּם (nimnatém)
 - you (f. pl.): נִמְנַעְתֶּן (nimnatén)
-- they: נִמְנְעוּ (nimneú)
+- they: נִמְנְעוּ (nimne’ú)
 
 ## Future tense
 
 - I: אֶמָּנַע (emaná)
 - you (m. sg.): תִּמָּנַע (timaná)
-- you (f. sg.): תִּמָּנְעִי (timan'í)
+- you (f. sg.): תִּמָּנְעִי (timan’í)
 - he: יִמָּנַע (yimaná)
 - she: תִּמָּנַע (timaná)
 - we: נִמָּנַע (nimaná)
-- you (m./mixed pl.): תִּמָּנְעוּ (timan'ú)
+- you (m./mixed pl.): תִּמָּנְעוּ (timan’ú)
 - you (f. pl.): תִּמָּנַעְנָה (timanána)
-- they: יִמָּנְעוּ (yiman'ú)
+- they: יִמָּנְעוּ (yiman’ú)
 
 ## Imperative
 
 - (you, m. sg.): הִמָּנַע (himaná)
-- (you, f. sg.): הִמָּנְעִי (himan'í)
-- (you, pl.): הִמָּנְעוּ (himan'ú)
+- (you, f. sg.): הִמָּנְעִי (himan’í)
+- (you, pl.): הִמָּנְעוּ (himan’ú)

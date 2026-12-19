@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): מְשֹׁךְ (mshókh)
+- (you, m. sg.): מְשֹׁךְ (mshokh)
 - (you, f. sg.): מִשְׁכִי (mishkhí)
 - (you, pl.): מִשְׁכוּ (mishkhú)

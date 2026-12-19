@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְגַּעְגֵּעַ (lehitgaagéa)
+- לְהִתְגַּעְגֵּעַ (lehitga’agéa)
 
 ## Present tense
 
-- masculine singular: מִתְגַּעְגֵּעַ (mitgaagéa)
-- feminine singular: מִתְגַּעְגַּעַת (mitgaagáat)
-- masculine plural: מִתְגַּעְגְּעִים (mitgaagím)
-- feminine plural: מִתְגַּעְגְּעוֹת (mitgaagót)
+- masculine singular: מִתְגַּעְגֵּעַ (mitga’agéa)
+- feminine singular: מִתְגַּעְגַּעַת (mitga’agá’at)
+- masculine plural: מִתְגַּעְגְּעִים (mitga’ag’ím)
+- feminine plural: מִתְגַּעְגְּעוֹת (mitga’ag’ót)
 
 ## Past tense
 
-- I (m.): הִתְגַּעְגַּעְתִּי (hitgaagáti)
-- I (f.): הִתְגַּעְגַּעְתִּי (hitgaagáti)
-- you (m. sg.): הִתְגַּעְגַּעְתָּ (hitgaagáta)
-- you (f. sg.): הִתְגַּעְגַּעְתְּ (hitgaagát)
-- he: הִתְגַּעְגֵּעַ (hitgaagéa)
-- she: הִתְגַּעְגְּעָה (hitgaagá)
-- we: הִתְגַּעְגַּעְנוּ (hitgaagánu)
-- you (m./mixed pl.): הִתְגַּעְגַּעְתֶּם (hitgaagaatém)
-- you (f. pl.): הִתְגַּעְגַּעְתֶּן (hitgaagaatén)
-- they: הִתְגַּעְגְּעוּ (hitgaagú)
+- I (m.): הִתְגַּעְגַּעְתִּי (hitga’agá’ati)
+- I (f.): הִתְגַּעְגַּעְתִּי (hitga’agá’ati)
+- you (m. sg.): הִתְגַּעְגַּעְתָּ (hitga’agá’ata)
+- you (f. sg.): הִתְגַּעְגַּעְתְּ (hitga’agá’at)
+- he: הִתְגַּעְגֵּעַ (hitga’agéa)
+- she: הִתְגַּעְגְּעָה (hitga’ag’á)
+- we: הִתְגַּעְגַּעְנוּ (hitga’agá’anu)
+- you (m./mixed pl.): הִתְגַּעְגַּעְתֶּם (hitga’aga’atém)
+- you (f. pl.): הִתְגַּעְגַּעְתֶּן (hitga’aga’atén)
+- they: הִתְגַּעְגְּעוּ (hitga’ag’ú)
 
 ## Future tense
 
-- I: אֶתְגַּעְגֵּעַ (etgaagéa)
-- you (m. sg.): תִּתְגַּעְגֵּעַ (titgaagéa)
-- you (f. sg.): תִּתְגַּעְגְּעִי (titgaagí)
-- he: יִתְגַּעְגֵּעַ (yitgaagéa)
-- she: תִּתְגַּעְגֵּעַ (titgaagéa)
-- we: נִתְגַּעְגֵּעַ (nitgaagéa)
-- you (m./mixed pl.): תִּתְגַּעְגְּעוּ (titgaagú)
-- you (f. pl.): תִּתְגַּעְגַּעְנָה (titgaagána)
-- they: יִתְגַּעְגְּעוּ (yitgaagú)
+- I: אֶתְגַּעְגֵּעַ (etga’agéa)
+- you (m. sg.): תִּתְגַּעְגֵּעַ (titga’agéa)
+- you (f. sg.): תִּתְגַּעְגְּעִי (titga’ag’í)
+- he: יִתְגַּעְגֵּעַ (yitga’agéa)
+- she: תִּתְגַּעְגֵּעַ (titga’agéa)
+- we: נִתְגַּעְגֵּעַ (nitga’agéa)
+- you (m./mixed pl.): תִּתְגַּעְגְּעוּ (titga’ag’ú)
+- you (f. pl.): תִּתְגַּעְגַּעְנָה (titga’agá’ana)
+- they: יִתְגַּעְגְּעוּ (yitga’ag’ú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְגַּעְגֵּעַ (hitgaagéa)
-- (you, f. sg.): הִתְגַּעְגְּעִי (hitgaagí)
-- (you, pl.): הִתְגַּעְגְּעוּ (hitgaagú)
+- (you, m. sg.): הִתְגַּעְגֵּעַ (hitga’agéa)
+- (you, f. sg.): הִתְגַּעְגְּעִי (hitga’ag’í)
+- (you, pl.): הִתְגַּעְגְּעוּ (hitga’ag’ú)

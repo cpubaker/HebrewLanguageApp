@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַבְחֵן (leavkhén)
+- לְאַבְחֵן (le’avkhén)
 
 ## Present tense
 
-- masculine singular: מְאַבְחֵן (meavkhén)
-- feminine singular: מְאַבְחֶנֶת (meavkhénet)
-- masculine plural: מְאַבְחֲנִים (meavkhaním)
-- feminine plural: מְאַבְחֲנוֹת (meavkhanót)
+- masculine singular: מְאַבְחֵן (me’avkhén)
+- feminine singular: מְאַבְחֶנֶת (me’avkhénet)
+- masculine plural: מְאַבְחֲנִים (me’avkhaním)
+- feminine plural: מְאַבְחֲנוֹת (me’avkhanót)
 
 ## Past tense
 
@@ -19,22 +19,22 @@
 - you (f. sg.): אִבְחַנְתְּ (ivkhánt)
 - he: אִבְחֵן (ivkhén)
 - she: אִבְחֲנָה (ivkhaná)
-- we: אִבְחַנּוּ (ivkhánnu)
+- we: אִבְחַנּוּ (ivkhánu)
 - you (m./mixed pl.): אִבְחַנְתֶּם (ivkhantém)
 - you (f. pl.): אִבְחַנְתֶּן (ivkhantén)
 - they: אִבְחֲנוּ (ivkhanú)
 
 ## Future tense
 
-- I: אֲאַבְחֵן (aavkhén)
-- you (m. sg.): תְּאַבְחֵן (teavkhén)
-- you (f. sg.): תְּאַבְחֲנִי (teavkhaní)
-- he: יְאַבְחֵן (yeavkhén)
-- she: תְּאַבְחֵן (teavkhén)
-- we: נְאַבְחֵן (neavkhén)
-- you (m./mixed pl.): תְּאַבְחֲנוּ (teavkhanú)
-- you (f. pl.): תְּאַבְחֵנָּה (teavkhénna)
-- they: יְאַבְחֲנוּ (yeavkhanú)
+- I: אֲאַבְחֵן (a’avkhén)
+- you (m. sg.): תְּאַבְחֵן (te’avkhén)
+- you (f. sg.): תְּאַבְחֲנִי (te’avkhaní)
+- he: יְאַבְחֵן (ye’avkhén)
+- she: תְּאַבְחֵן (te’avkhén)
+- we: נְאַבְחֵן (ne’avkhén)
+- you (m./mixed pl.): תְּאַבְחֲנוּ (te’avkhanú)
+- you (f. pl.): תְּאַבְחֵנָּה (te’avkhéna)
+- they: יְאַבְחֲנוּ (ye’avkhanú)
 
 ## Imperative
 

@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱהֹב (leehóv)
+- לֶאֱהֹב (le’ehóv)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶאֱהַב (eeháv)
-- you (m. sg.): תֶּאֱהַב (teeháv)
-- you (f. sg.): תֶּאֶהֲבִי (teehaví)
-- he: יֶאֱהַב (yeeháv)
-- she: תֶּאֱהַב (teeháv)
-- we: נֶאֱהַב (neeháv)
-- you (m./mixed pl.): תֶּאֶהֲבוּ (teehavú)
-- you (f. pl.): תֶּאֱהַבְנָה (teehávna)
-- they: יֶאֶהֲבוּ (yeehavú)
+- I: אֶאֱהַב (e’eháv)
+- you (m. sg.): תֶּאֱהַב (te’eháv)
+- you (f. sg.): תֶּאֶהֲבִי (te’ehaví)
+- he: יֶאֱהַב (ye’eháv)
+- she: תֶּאֱהַב (te’eháv)
+- we: נֶאֱהַב (ne’eháv)
+- you (m./mixed pl.): תֶּאֶהֲבוּ (te’ehavú)
+- you (f. pl.): תֶּאֱהַבְנָה (te’ehávna)
+- they: יֶאֶהֲבוּ (ye’ehavú)
 
 ## Imperative
 

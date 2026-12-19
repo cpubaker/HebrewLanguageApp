@@ -33,7 +33,7 @@
 - she: תְּגַלֶּה (tegalé)
 - we: נְגַלֶּה (negalé)
 - you (m./mixed pl.): תְּגַלּוּ (tegalú)
-- you (f. pl.): תְּגַלֶּינָה (tegaléyna)
+- you (f. pl.): תְּגַלֶּינָה (tegaléna)
 - they: יְגַלּוּ (yegalú)
 
 ## Imperative

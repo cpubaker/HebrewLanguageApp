@@ -19,9 +19,9 @@
 - you (f. sg.): יָשַׁנְתְּ (yashánt)
 - he: יָשַׁן (yashán)
 - she: יָשְׁנָה (yashná)
-- we: יָשַׁנּוּ (yashánnu)
-- you (m./mixed pl.): יְשַׁנְתֶּם (yashantém)
-- you (f. pl.): יְשַׁנְתֶּן (yashantén)
+- we: יָשַׁנּוּ (yashánu)
+- you (m./mixed pl.): יְשַׁנְתֶּם (yeshantém)
+- you (f. pl.): יְשַׁנְתֶּן (yeshantén)
 - they: יָשְׁנוּ (yashnú)
 
 ## Future tense
@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): שַׁן (shan)
-- (you, f. sg.): שְׁנִי (shní)
-- (you, pl.): שְׁנוּ (shnú)
+- (you, f. sg.): שְׁנִי (shni)
+- (you, pl.): שְׁנוּ (shnu)

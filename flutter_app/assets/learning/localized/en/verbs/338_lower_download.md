@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הוֹרַדְתִּי (horadéti)
-- I (f.): הוֹרַדְתִּי (horadéti)
-- you (m. sg.): הוֹרַדְתָּ (horadéta)
-- you (f. sg.): הוֹרַדְתְּ (horadét)
+- I (m.): הוֹרַדְתִּי (horádti)
+- I (f.): הוֹרַדְתִּי (horádti)
+- you (m. sg.): הוֹרַדְתָּ (horádta)
+- you (f. sg.): הוֹרַדְתְּ (horádt)
 - he: הוֹרִיד (horíd)
 - she: הוֹרִידָה (horída)
-- we: הוֹרַדְנוּ (horadénu)
-- you (m./mixed pl.): הוֹרַדְתֶּם (horadetém)
-- you (f. pl.): הוֹרַדְתֶּן (horadetén)
+- we: הוֹרַדְנוּ (horádnu)
+- you (m./mixed pl.): הוֹרַדְתֶּם (horadtém)
+- you (f. pl.): הוֹרַדְתֶּן (horadtén)
 - they: הוֹרִידוּ (horídu)
 
 ## Future tense

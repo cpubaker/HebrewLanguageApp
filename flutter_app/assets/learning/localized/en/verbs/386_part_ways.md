@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): נִפְרַדְתִּי (nifradéti)
-- I (f.): נִפְרַדְתִּי (nifradéti)
-- you (m. sg.): נִפְרַדְתָּ (nifradéta)
-- you (f. sg.): נִפְרַדְתְּ (nifradét)
+- I (m.): נִפְרַדְתִּי (nifrádti)
+- I (f.): נִפְרַדְתִּי (nifrádti)
+- you (m. sg.): נִפְרַדְתָּ (nifrádta)
+- you (f. sg.): נִפְרַדְתְּ (nifrádt)
 - he: נִפְרַד (nifrád)
 - she: נִפְרְדָה (nifredá)
-- we: נִפְרַדְנוּ (nifradénu)
-- you (m./mixed pl.): נִפְרַדְתֶּם (nifradetém)
-- you (f. pl.): נִפְרַדְתֶּן (nifradetén)
+- we: נִפְרַדְנוּ (nifrádnu)
+- you (m./mixed pl.): נִפְרַדְתֶּם (nifradtém)
+- you (f. pl.): נִפְרַדְתֶּן (nifradtén)
 - they: נִפְרְדוּ (nifredú)
 
 ## Future tense

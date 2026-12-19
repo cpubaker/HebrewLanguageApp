@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): קְדַח (kdákh)
+- (you, m. sg.): קְדַח (kdakh)
 - (you, f. sg.): קִדְחִי (kidkhí)
 - (you, pl.): קִדְחוּ (kidkhú)

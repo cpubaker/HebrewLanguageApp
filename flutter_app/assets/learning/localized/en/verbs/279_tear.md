@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: קוֹרֵעַ (koréa)
-- feminine singular: קוֹרַעַת (koráat)
-- masculine plural: קוֹרְעִים (kor'ím)
-- feminine plural: קוֹרְעוֹת (kor'ót)
+- feminine singular: קוֹרַעַת (korá’at)
+- masculine plural: קוֹרְעִים (kor’ím)
+- feminine plural: קוֹרְעוֹת (kor’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): קָרַעְתָּ (karáta)
 - you (f. sg.): קָרַעְתְּ (karát)
 - he: קָרַע (kará)
-- she: קָרְעָה (kar'á)
+- she: קָרְעָה (kar’á)
 - we: קָרַעְנוּ (karánu)
-- you (m./mixed pl.): קְרַעְתֶּם (kraatém)
-- you (f. pl.): קְרַעְתֶּן (kraatén)
-- they: קָרְעוּ (kar'ú)
+- you (m./mixed pl.): קְרַעְתֶּם (kra’atém)
+- you (f. pl.): קְרַעְתֶּן (kra’atén)
+- they: קָרְעוּ (kar’ú)
 
 ## Future tense
 
 - I: אֶקְרַע (ekrá)
 - you (m. sg.): תִּקְרַע (tikrá)
-- you (f. sg.): תִּקְרְעִי (tikre'í)
+- you (f. sg.): תִּקְרְעִי (tikre’í)
 - he: יִקְרַע (yikrá)
 - she: תִּקְרַע (tikrá)
 - we: נִקְרַע (nikrá)
-- you (m./mixed pl.): תִּקְרְעוּ (tikre'ú)
+- you (m./mixed pl.): תִּקְרְעוּ (tikre’ú)
 - you (f. pl.): תִּקְרַעְנָה (tikrána)
-- they: יִקְרְעוּ (yikre'ú)
+- they: יִקְרְעוּ (yikre’ú)
 
 ## Imperative
 
-- (you, m. sg.): קְרַע (krá)
-- (you, f. sg.): קִרְעִי (kir'í)
-- (you, pl.): קִרְעוּ (kir'ú)
+- (you, m. sg.): קְרַע (kra)
+- (you, f. sg.): קִרְעִי (kir’í)
+- (you, pl.): קִרְעוּ (kir’ú)

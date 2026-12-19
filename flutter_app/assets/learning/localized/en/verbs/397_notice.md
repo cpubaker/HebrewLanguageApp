@@ -19,7 +19,7 @@
 - you (f. sg.): הִבְחַנְתְּ (hivkhánt)
 - he: הִבְחִין (hivkhín)
 - she: הִבְחִינָה (hivkhína)
-- we: הִבְחַנּוּ (hivkhánnu)
+- we: הִבְחַנּוּ (hivkhánu)
 - you (m./mixed pl.): הִבְחַנְתֶּם (hivkhantém)
 - you (f. pl.): הִבְחַנְתֶּן (hivkhantén)
 - they: הִבְחִינוּ (hivkhínu)
@@ -33,7 +33,7 @@
 - she: תַּבְחִין (tavkhín)
 - we: נַבְחִין (navkhín)
 - you (m./mixed pl.): תַּבְחִינוּ (tavkhínu)
-- you (f. pl.): תַּבְחֵנָּה (tavkhénna)
+- you (f. pl.): תַּבְחֵנָּה (tavkhéna)
 - they: יַבְחִינוּ (yavkhínu)
 
 ## Imperative

@@ -1,127 +1,51 @@
 # Comparisons and degrees: יותר, פחות, הכי
 
-Once the first adjectives such as “big,” “small,” and “good” appear, the need to compare comes almost immediately: to say something is bigger, smaller, the same, or best. In modern Hebrew, this is usually done not through separate endings, but through several very convenient function words.
+Hebrew has no separate forms like “bigger” or “biggest.” Put יוֹתֵר (“more”), פָּחוֹת (“less”), or הֲכִי (“most”) before the adjective.
 
-For Ukrainian learners, this is good news: instead of a large system of new forms, a few transparent patterns work and quickly become familiar.
+- הַבַּיִת הַזֶּה יוֹתֵר גָּדוֹל – ha-báyit ha-ze yotér gadól – this house is bigger
+- הַבַּיִת הַזֶּה הֲכִי גָּדוֹל – ha-báyit ha-ze hakhí gadól – this house is the biggest
 
-The four basic patterns are:
+## Bigger than: מִ
 
-- יותר + adjective – more; -er
-- פחות + adjective – less
-- הכי + adjective – most; -est
-- כמו – the same as; like
+“Than” is מִ:
 
-## יותר – more
+- הוּא יוֹתֵר גָּבוֹהַּ מִדָּנָה – hu yotér gavóa mi-Dána – he is taller than Dana
+- הִיא יוֹתֵר גְּבוֹהָה מִמֶּנִּי – hi yotér gvohá miméni – she is taller than me
+- הַקָּפֶה פָּחוֹת חַם מֵהַתֵּה – ha-kafé pakhót kham me-ha-te – the coffee is less hot than the tea
 
-יותר comes before an adjective or a word describing an action.
+The adjective still agrees: גָּבוֹהַּ for a man, גְּבוֹהָה for a woman.
 
-- הַבַּיִת הַזֶּה יוֹתֵר גָּדוֹל – ha-bayit ha-ze yoter gadol – this house is bigger
-- הַסֵּפֶר הַזֶּה יוֹתֵר מְעַנְיֵן – ha-sefer ha-ze yoter me'anyen – this book is more interesting
-- הִיא יוֹתֵר עֲיֵפָה הַיּוֹם – hi yoter ayefa ha-yom – she is more tired today
-- הוּא מְדַבֵּר יוֹתֵר לְאַט – hu medaber yoter le'at – he speaks more slowly
+The word יוֹתֵר can also follow the adjective:
 
-יותר also works with verbs, where it indicates a greater amount of action:
+- זֶה טוֹב יוֹתֵר – ze tov yotér – this is better
 
-- הוּא קוֹרֵא יוֹתֵר מִמֶּנִּי – hu kore yoter mimeni – he reads more than I do
-- אֲנַחְנוּ לוֹמְדִים יוֹתֵר הַשָּׁנָה – anakhnu lomdim yoter ha-shana – we study more this year
+## The best
 
-At the start, treat יותר as a universal “more.” It is a simple pattern that works in many situations.
+In conversation, use הֲכִי:
 
-## פחות – less
+- זֶה הַסֵּפֶר הֲכִי טוֹב – ze ha-séfer hakhí tov – this is the best book
 
-פחות follows the same logic but means “less.”
+In writing, בְּיוֹתֵר after the adjective is more common:
 
-- הַחֶדֶר הַזֶּה פָּחוֹת גָּדוֹל – ha-kheder ha-ze pakhot gadol – this room is smaller
-- הַתַּרְגִּיל הַזֶּה פָּחוֹת קָשֶׁה – ha-targil ha-ze pakhot kashe – this exercise is easier
-- הִיא פָּחוֹת עֲסוּקָה הַשָּׁבוּעַ – hi pakhot asuka ha-shavua – she is less busy this week
+- הַסֵּפֶר הַטּוֹב בְּיוֹתֵר – ha-séfer ha-tov beyotér – the best book
 
-This pattern is especially useful when you do not want to look for a separate antonym and only need to reduce a quality.
+## With a verb
 
-## הכי – most; -est
+- אֲנִי עוֹבֵד יוֹתֵר מִמֶּךָּ – aní ovéd yotér mimékha – I work more than you (to a man; said by a man)
+- הִיא מְדַבֶּרֶת פָּחוֹת – hi medabéret pakhót – she talks less
 
-In modern conversational Hebrew, הכי very often expresses the superlative.
+## The same as: כְּמוֹ
 
-- הוּא הֲכִי גָּבוֹהַּ בַּכִּתָּה – hu hakhi gavoha ba-kita – he is the tallest in the class
-- זֹאת הַדֶּרֶךְ הֲכִי טוֹבָה – zot ha-derekh hakhi tova – this is the best way
-- הִיא הֲכִי מְהִירָה בַּקְּבוּצָה – hi hakhi mehira ba-kvutsa – she is the fastest in the group
+- הוּא גָּבוֹהַּ כְּמוֹ אַבָּא שֶׁלּוֹ – hu gavóa kmo ába sheló – he is as tall as his father
+- הִיא חוֹשֶׁבֶת כָּמוֹנִי – hi khoshévet kamóni – she thinks like me
+- הוּא מְדַבֵּר כָּמוֹךָ – hu medabér kamókha – he talks like you (to a man)
 
-For practical language, this is the most convenient way to say “the most” or “-est.”
+## Common mistake
 
-## כמו – the same as; like
+- Using an ordinary pronoun after מִ or כְּמוֹ: מִן אֲנִי, כְּמוֹ אֲנִי. Correct: מִמֶּנִּי, כָּמוֹנִי.
 
-When you need to say that something or someone is the same rather than more or less, use the preposition כמו.
+## In short
 
-- אֲנִי כְּמוֹ אֲחוֹתִי – ani kmo akhoti – I am like my sister
-- הַסֵּפֶר הַזֶּה כְּמוֹ הַסֵּפֶר הַהוּא – ha-sefer ha-ze kmo ha-sefer ha-hu – this book is like that book
-- בְּדִיּוּק כְּמוֹ אַבָּא – be-diyuk kmo aba – exactly like Dad
-- אַתָּה מְדַבֵּר כְּמוֹ מוֹרֶה – ata medaber kmo more – you speak like a teacher
-
-To stress complete similarity, add בדיוק (“exactly”) before כמו.
-
-## How to say “than”
-
-When directly comparing two objects, people, or situations, מ appears in the phrase with the meaning “than.”
-
-- הַבַּיִת הַזֶּה יוֹתֵר גָּדוֹל מֵהַבַּיִת הַהוּא – ha-bayit ha-ze yoter gadol me-ha-bayit ha-hu – this house is bigger than that house
-- הִיא יוֹתֵר גְּבוֹהָה מִמֶּנִּי – hi yoter gvoha mimeni – she is taller than I am
-- הַתַּרְגִּיל הַזֶּה פָּחוֹת קָשֶׁה מֵהַתַּרְגִּיל הַקּוֹדֵם – ha-targil ha-ze pakhot kashe me-ha-targil ha-kodem – this exercise is easier than the previous one
-
-Ready-made pattern:
-
-- X + יותר / פחות + quality + מ + Y
-
-## Comparison without a second item
-
-You do not always need to name the second item of comparison. It is often enough simply to say something is now “better,” “less clear,” or “more difficult.”
-
-- עַכְשָׁו יוֹתֵר טוֹב – akhshav yoter tov – it is better now
-- כָּכָה פָּחוֹת בָּרוּר – kakha pakhot barur – this way it is less clear
-- הַיּוֹם אֲנִי יוֹתֵר עָיֵף – ha-yom ani yoter ayef – I am more tired today
-
-## Agreement does not disappear
-
-The words יותר, פחות, and הכי do not cancel adjective agreement with the noun. The adjective still takes the correct gender and number form.
-
-Compare:
-
-- יֶלֶד גָּבוֹהַּ – yeled gavoha – a tall boy
-- יַלְדָּה גְּבוֹהָה – yalda gvoha – a tall girl
-- הַיַּלְדָּה הַזֹּאת יוֹתֵר גְּבוֹהָה – ha-yalda ha-zot yoter gvoha – this girl is taller
-- הַבָּנוֹת הָאֵלֶּה הֲכִי גְּבוֹהוֹת – ha-banot ha-ele hakhi gvohot – these girls are the tallest
-
-In other words, it is the adjective after יותר that changes, not יותר itself.
-
-## Comparisons as part of a sentence
-
-In a neutral sentence, the pattern normally looks like this:
-
-- noun or pronoun;
-- יותר / פחות / הכי / כמו;
-- adjective;
-- if needed, מ / כמו + the second item of comparison.
-
-Examples:
-
-- הַמְּשִׂימָה הַזֹּאת יוֹתֵר קַלָּה – ha-mesima ha-zot yoter kala – this task is easier
-- הַמִּשְׁפָּט הַזֶּה הֲכִי פָּשׁוּט – ha-mishpat ha-ze hakhi pashut – this sentence is the simplest
-- אֲנִי יוֹתֵר מוּכָן הַיּוֹם – ani yoter mukhan ha-yom – I am more ready today
-- הוּא חָכָם כְּמוֹ אַבָּא שֶׁלּוֹ – hu khakham kmo aba shelo – he is smart like his father
-
-## Why this is convenient for Ukrainian learners
-
-Ukrainian has separate forms such as “better,” “bigger,” “smaller,” and “best.” Hebrew very often conveys the same thought with a simple transparent construction:
-
-- יוֹתֵר טוֹב – better; more good
-- פָּחוֹת טוֹב – worse in the sense of “less good”
-- הֲכִי טוֹב – best
-- כְּמוֹ – the same as; like
-
-That is why it is worth learning not only individual words but the ready-made comparison pattern: it moves into real speech faster.
-
-## Common mistakes
-
-- Looking for a separate form for every “bigger / smaller / best.” In modern Hebrew, it is often more natural to say יוֹתֵר גָּדוֹל, פָּחוֹת קָשֶׁה, הֲכִי טוֹב.
-- Forgetting מ when there is a second item of comparison. Correct: יוֹתֵר גָּדוֹל מֵהַבַּיִת הַהוּא. If a sentence has “than someone / something,” מ is needed.
-- Leaving the adjective in the wrong gender or number. Not הַיַּלְדָּה יוֹתֵר גָּבוֹהַּ, but הַיַּלְדָּה יוֹתֵר גְּבוֹהָה. יותר does not replace agreement.
-- Confusing “which?” with “-est.” אֵיזֶה סֵפֶר? – which book? (a question). הַסֵּפֶר הֲכִי טוֹב – the best book (a degree of quality).
-- Using יותר when the point is equality. If something is the same, not more, use כְּמוֹ: הוּא כְּמוֹ אָחִיו, not הוּא יוֹתֵר כְּמוֹ אָחִיו.
+- More is יוֹתֵר, less is פָּחוֹת, most is הֲכִי.
+- “Than” is מִ: יוֹתֵר גָּדוֹל מִ.
+- “Like” or “as” is כְּמוֹ, with a pronoun כָּמוֹנִי.

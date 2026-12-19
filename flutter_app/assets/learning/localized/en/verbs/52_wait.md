@@ -33,7 +33,7 @@
 - she: תְּחַכֶּה (tekhaké)
 - we: נְחַכֶּה (nekhaké)
 - you (m./mixed pl.): תְּחַכּוּ (tekhakú)
-- you (f. pl.): תְּחַכֶּינָה (tekhakéyna)
+- you (f. pl.): תְּחַכֶּינָה (tekhakéna)
 - they: יְחַכּוּ (yekhakú)
 
 ## Imperative

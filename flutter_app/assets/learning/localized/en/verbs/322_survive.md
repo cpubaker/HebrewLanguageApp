@@ -28,16 +28,16 @@
 
 - I: אֶשְׂרוֹד (esród)
 - you (m. sg.): תִּשְׂרוֹד (tisród)
-- you (f. sg.): תִּשְׂרְדִי (tisrdí)
+- you (f. sg.): תִּשְׂרְדִי (tisredí)
 - he: יִשְׂרוֹד (yisród)
 - she: תִּשְׂרוֹד (tisród)
 - we: נִשְׂרוֹד (nisród)
-- you (m./mixed pl.): תִּשְׂרְדוּ (tisrdú)
+- you (m./mixed pl.): תִּשְׂרְדוּ (tisredú)
 - you (f. pl.): תִּשְׂרֹדְנָה (tisródna)
-- they: יִשְׂרְדוּ (yisrdú)
+- they: יִשְׂרְדוּ (yisredú)
 
 ## Imperative
 
-- (you, m. sg.): שְׂרוֹד (sród)
+- (you, m. sg.): שְׂרוֹד (srod)
 - (you, f. sg.): שִׂרְדִי (sirdí)
 - (you, pl.): שִׂרְדוּ (sirdú)

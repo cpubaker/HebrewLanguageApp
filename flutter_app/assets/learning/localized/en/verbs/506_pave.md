@@ -8,8 +8,8 @@
 
 - masculine singular: סוֹלֵל (solél)
 - feminine singular: סוֹלֶלֶת (solélet)
-- masculine plural: סוֹלְלִים (sollím)
-- feminine plural: סוֹלְלוֹת (sollót)
+- masculine plural: סוֹלְלִים (solelím)
+- feminine plural: סוֹלְלוֹת (solelót)
 
 ## Past tense
 
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְלֹל (slól)
+- (you, m. sg.): סְלֹל (slol)
 - (you, f. sg.): סִלְלִי (silelí)
 - (you, pl.): סִלְלוּ (silelú)

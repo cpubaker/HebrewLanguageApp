@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲבוֹד (laavód)
+- לַעֲבוֹד (la’avód)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱבֹד (eevód)
-- you (m. sg.): תַּעֲבֹד (taavód)
-- you (f. sg.): תַּעַבְדִי (taavdí)
-- he: יַעֲבֹד (yaavód)
-- she: תַּעֲבֹד (taavód)
-- we: נַעֲבֹד (naavód)
-- you (m./mixed pl.): תַּעַבְדוּ (taavdú)
-- you (f. pl.): תַּעֲבֹדְנָה (taavódna)
-- they: יַעַבְדוּ (yaavdú)
+- I: אֶעֱבֹד (e’evód)
+- you (m. sg.): תַּעֲבֹד (ta’avód)
+- you (f. sg.): תַּעַבְדִי (ta’avdí)
+- he: יַעֲבֹד (ya’avód)
+- she: תַּעֲבֹד (ta’avód)
+- we: נַעֲבֹד (na’avód)
+- you (m./mixed pl.): תַּעַבְדוּ (ta’avdú)
+- you (f. pl.): תַּעֲבֹדְנָה (ta’avódna)
+- they: יַעַבְדוּ (ya’avdú)
 
 ## Imperative
 

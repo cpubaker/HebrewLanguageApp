@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַעֲרִיץ (lehaaríts)
+- לְהַעֲרִיץ (leha’aríts)
 
 ## Present tense
 
-- masculine singular: מַעֲרִיץ (maaríts)
-- feminine singular: מַעֲרִיצָה (maaritsá)
-- masculine plural: מַעֲרִיצִים (maaritsím)
-- feminine plural: מַעֲרִיצוֹת (maaritsót)
+- masculine singular: מַעֲרִיץ (ma’aríts)
+- feminine singular: מַעֲרִיצָה (ma’aritsá)
+- masculine plural: מַעֲרִיצִים (ma’aritsím)
+- feminine plural: מַעֲרִיצוֹת (ma’aritsót)
 
 ## Past tense
 
-- I (m.): הֶעֱרַצְתִּי (heerátsti)
-- I (f.): הֶעֱרַצְתִּי (heerátsti)
-- you (m. sg.): הֶעֱרַצְתָּ (heerátsta)
-- you (f. sg.): הֶעֱרַצְתְּ (heerátst)
-- he: הֶעֱרִיץ (heeríts)
-- she: הֶעֱרִיצָה (heerítsa)
-- we: הֶעֱרַצְנוּ (heerátsnu)
-- you (m./mixed pl.): הֶעֱרַצְתֶּם (heeratstém)
-- you (f. pl.): הֶעֱרַצְתֶּן (heeratstén)
-- they: הֶעֱרִיצוּ (heerítsu)
+- I (m.): הֶעֱרַצְתִּי (he’erátsti)
+- I (f.): הֶעֱרַצְתִּי (he’erátsti)
+- you (m. sg.): הֶעֱרַצְתָּ (he’erátsta)
+- you (f. sg.): הֶעֱרַצְתְּ (he’erátst)
+- he: הֶעֱרִיץ (he’eríts)
+- she: הֶעֱרִיצָה (he’erítsa)
+- we: הֶעֱרַצְנוּ (he’erátsnu)
+- you (m./mixed pl.): הֶעֱרַצְתֶּם (he’eratstém)
+- you (f. pl.): הֶעֱרַצְתֶּן (he’eratstén)
+- they: הֶעֱרִיצוּ (he’erítsu)
 
 ## Future tense
 
-- I: אַעֲרִיץ (aaríts)
-- you (m. sg.): תַּעֲרִיץ (taaríts)
-- you (f. sg.): תַּעֲרִיצִי (taarítsi)
-- he: יַעֲרִיץ (yaaríts)
-- she: תַּעֲרִיץ (taaríts)
-- we: נַעֲרִיץ (naaríts)
-- you (m./mixed pl.): תַּעֲרִיצוּ (taarítsu)
-- you (f. pl.): תַּעֲרֵצְנָה (taarétsna)
-- they: יַעֲרִיצוּ (yaarítsu)
+- I: אַעֲרִיץ (a’aríts)
+- you (m. sg.): תַּעֲרִיץ (ta’aríts)
+- you (f. sg.): תַּעֲרִיצִי (ta’arítsi)
+- he: יַעֲרִיץ (ya’aríts)
+- she: תַּעֲרִיץ (ta’aríts)
+- we: נַעֲרִיץ (na’aríts)
+- you (m./mixed pl.): תַּעֲרִיצוּ (ta’arítsu)
+- you (f. pl.): תַּעֲרֵצְנָה (ta’arétsna)
+- they: יַעֲרִיצוּ (ya’arítsu)
 
 ## Imperative
 
-- (you, m. sg.): הַעֲרֵץ (haaréts)
-- (you, f. sg.): הַעֲרִיצִי (haarítsi)
-- (you, pl.): הַעֲרִיצוּ (haarítsu)
+- (you, m. sg.): הַעֲרֵץ (ha’aréts)
+- (you, f. sg.): הַעֲרִיצִי (ha’arítsi)
+- (you, pl.): הַעֲרִיצוּ (ha’arítsu)

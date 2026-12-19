@@ -33,7 +33,7 @@
 - she: תִּרְצֶה (tirtsé)
 - we: נִרְצֶה (nirtsé)
 - you (m./mixed pl.): תִּרְצוּ (tirtsú)
-- you (f. pl.): תִּרְצֶינָה (tirtséyna)
+- you (f. pl.): תִּרְצֶינָה (tirtséna)
 - they: יִרְצוּ (yirtsú)
 
 ## Imperative

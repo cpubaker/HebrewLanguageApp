@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַזְכֵּר (leazkér)
+- לְאַזְכֵּר (le’azkér)
 
 ## Present tense
 
-- masculine singular: מְאַזְכֵּר (meazkér)
-- feminine singular: מְאַזְכֶּרֶת (meazkéret)
-- masculine plural: מְאַזְכְּרִים (meazkerím)
-- feminine plural: מְאַזְכְּרוֹת (meazkerót)
+- masculine singular: מְאַזְכֵּר (me’azkér)
+- feminine singular: מְאַזְכֶּרֶת (me’azkéret)
+- masculine plural: מְאַזְכְּרִים (me’azkerím)
+- feminine plural: מְאַזְכְּרוֹת (me’azkerót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַזְכֵּר (aazkér)
-- you (m. sg.): תְּאַזְכֵּר (teazkér)
-- you (f. sg.): תְּאַזְכְּרִי (teazkerí)
-- he: יְאַזְכֵּר (yeazkér)
-- she: תְּאַזְכֵּר (teazkér)
-- we: נְאַזְכֵּר (neazkér)
-- you (m./mixed pl.): תְּאַזְכְּרוּ (teazkerú)
-- you (f. pl.): תְּאַזְכֵּרְנָה (teazkérna)
-- they: יְאַזְכְּרוּ (yeazkerú)
+- I: אֲאַזְכֵּר (a’azkér)
+- you (m. sg.): תְּאַזְכֵּר (te’azkér)
+- you (f. sg.): תְּאַזְכְּרִי (te’azkerí)
+- he: יְאַזְכֵּר (ye’azkér)
+- she: תְּאַזְכֵּר (te’azkér)
+- we: נְאַזְכֵּר (ne’azkér)
+- you (m./mixed pl.): תְּאַזְכְּרוּ (te’azkerú)
+- you (f. pl.): תְּאַזְכֵּרְנָה (te’azkérna)
+- they: יְאַזְכְּרוּ (ye’azkerú)
 
 ## Imperative
 

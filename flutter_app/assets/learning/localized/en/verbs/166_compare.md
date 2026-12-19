@@ -18,8 +18,8 @@
 - you (m. sg.): הִשְׁוֵיתָ (hishvéta)
 - you (f. sg.): הִשְׁוֵית (hishvét)
 - he: הִשְׁוָה (hishvá)
-- she: הִשְׁוְתָה (hishvtá)
-- we: הִשְׁוֵינוּ (hishvéynu)
+- she: הִשְׁוְתָה (hishvetá)
+- we: הִשְׁוֵינוּ (hishvénu)
 - you (m./mixed pl.): הִשְׁוֵיתֶם (hishvetém)
 - you (f. pl.): הִשְׁוֵיתֶן (hishvetén)
 - they: הִשְׁווּ (hishvú)
@@ -33,7 +33,7 @@
 - she: תַּשְׁוֶה (tashvé)
 - we: נַשְׁוֶה (nashvé)
 - you (m./mixed pl.): תַּשְׁווּ (tashvú)
-- you (f. pl.): תַּשְׁוֶינָה (tashvéyna)
+- you (f. pl.): תַּשְׁוֶינָה (tashvéna)
 - they: יַשְׁווּ (yashvú)
 
 ## Imperative

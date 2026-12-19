@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִתְלַבַּטְתִּי (hitlabatéti)
-- I (f.): הִתְלַבַּטְתִּי (hitlabatéti)
-- you (m. sg.): הִתְלַבַּטְתָּ (hitlabatéta)
-- you (f. sg.): הִתְלַבַּטְתְּ (hitlabatét)
+- I (m.): הִתְלַבַּטְתִּי (hitlabátti)
+- I (f.): הִתְלַבַּטְתִּי (hitlabátti)
+- you (m. sg.): הִתְלַבַּטְתָּ (hitlabátta)
+- you (f. sg.): הִתְלַבַּטְתְּ (hitlabátt)
 - he: הִתְלַבֵּט (hitlabét)
 - she: הִתְלַבְּטָה (hitlabtá)
-- we: הִתְלַבַּטְנוּ (hitlabaténu)
-- you (m./mixed pl.): הִתְלַבַּטְתֶּם (hitlabatetém)
-- you (f. pl.): הִתְלַבַּטְתֶּן (hitlabatetén)
+- we: הִתְלַבַּטְנוּ (hitlabátnu)
+- you (m./mixed pl.): הִתְלַבַּטְתֶּם (hitlabattém)
+- you (f. pl.): הִתְלַבַּטְתֶּן (hitlabattén)
 - they: הִתְלַבְּטוּ (hitlabtú)
 
 ## Future tense

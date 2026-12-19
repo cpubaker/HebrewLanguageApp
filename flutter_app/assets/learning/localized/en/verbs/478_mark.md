@@ -19,7 +19,7 @@
 - you (f. sg.): סִמַּנְתְּ (simánt)
 - he: סִמֵּן (simén)
 - she: סִמְּנָה (simná)
-- we: סִמַּנּוּ (simánnu)
+- we: סִמַּנּוּ (simánu)
 - you (m./mixed pl.): סִמַּנְתֶּם (simantém)
 - you (f. pl.): סִמַּנְתֶּן (simantén)
 - they: סִמְּנוּ (simnú)
@@ -33,7 +33,7 @@
 - she: תְּסַמֵּן (tesamén)
 - we: נְסַמֵּן (nesamén)
 - you (m./mixed pl.): תְּסַמְּנוּ (tesamnú)
-- you (f. pl.): תְּסַמֵּנָּה (tesaménna)
+- you (f. pl.): תְּסַמֵּנָּה (tesaména)
 - they: יְסַמְּנוּ (yesamnú)
 
 ## Imperative

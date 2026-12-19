@@ -33,7 +33,7 @@
 - she: תְּשַׁפְשֵׁף (teshafshéf)
 - we: נְשַׁפְשֵׁף (neshafshéf)
 - you (m./mixed pl.): תְּשַׁפְשְׁפוּ (teshafshefú)
-- you (f. pl.): תְּשַׁפְשֵׁפְנָה (teshafsheféna)
+- you (f. pl.): תְּשַׁפְשֵׁפְנָה (teshafshéfna)
 - they: יְשַׁפְשְׁפוּ (yeshafshefú)
 
 ## Imperative

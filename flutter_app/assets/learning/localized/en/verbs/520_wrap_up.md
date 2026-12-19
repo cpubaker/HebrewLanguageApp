@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): גְּמֹר (gmór)
+- (you, m. sg.): גְּמֹר (gmor)
 - (you, f. sg.): גִּמְרִי (gimrí)
 - (you, pl.): גִּמְרוּ (gimrú)

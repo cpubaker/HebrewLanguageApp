@@ -16,7 +16,7 @@
 - I (m.): זַזְתִּי (zázti)
 - I (f.): זַזְתִּי (zázti)
 - you (m. sg.): זַזְתָּ (zázta)
-- you (f. sg.): זַזְתְּ (zázt)
+- you (f. sg.): זַזְתְּ (zazt)
 - he: זָז (zaz)
 - she: זָזָה (záza)
 - we: זַזְנוּ (záznu)
@@ -33,7 +33,7 @@
 - she: תָּזוּז (tazúz)
 - we: נָזוּז (nazúz)
 - you (m./mixed pl.): תָּזוּזוּ (tazúzu)
-- you (f. pl.): תְּזוּזֶינָה (tezuzéyna)
+- you (f. pl.): תְּזוּזֶינָה (tezuzéna)
 - they: יָזוּזוּ (yazúzu)
 
 ## Imperative

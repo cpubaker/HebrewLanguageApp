@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲזֹב (laazóv)
+- לַעֲזֹב (la’azóv)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱזֹב (eezóv)
-- you (m. sg.): תַּעֲזֹב (taazóv)
-- you (f. sg.): תַּעַזְבִי (taazví)
-- he: יַעֲזֹב (yaazóv)
-- she: תַּעֲזֹב (taazóv)
-- we: נַעֲזֹב (naazóv)
-- you (m./mixed pl.): תַּעַזְבוּ (taazvú)
-- you (f. pl.): תַּעֲזֹבְנָה (taazóvna)
-- they: יַעַזְבוּ (yaazvú)
+- I: אֶעֱזֹב (e’ezóv)
+- you (m. sg.): תַּעֲזֹב (ta’azóv)
+- you (f. sg.): תַּעַזְבִי (ta’azví)
+- he: יַעֲזֹב (ya’azóv)
+- she: תַּעֲזֹב (ta’azóv)
+- we: נַעֲזֹב (na’azóv)
+- you (m./mixed pl.): תַּעַזְבוּ (ta’azvú)
+- you (f. pl.): תַּעֲזֹבְנָה (ta’azóvna)
+- they: יַעַזְבוּ (ya’azvú)
 
 ## Imperative
 

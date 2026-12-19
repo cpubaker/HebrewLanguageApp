@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): צְרֹךְ (tsrókh)
+- (you, m. sg.): צְרֹךְ (tsrokh)
 - (you, f. sg.): צִרְכִי (tsirkhí)
 - (you, pl.): צִרְכוּ (tsirkhú)

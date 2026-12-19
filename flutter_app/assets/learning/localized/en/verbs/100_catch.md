@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): תְּפֹס (tfós)
+- (you, m. sg.): תְּפֹס (tfos)
 - (you, f. sg.): תִּפְסִי (tifsí)
 - (you, pl.): תִּפְסוּ (tifsú)

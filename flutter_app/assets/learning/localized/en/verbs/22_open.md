@@ -28,13 +28,13 @@
 
 - I: אֶפְתַּח (eftákh)
 - you (m. sg.): תִּפְתַּח (tiftákh)
-- you (f. sg.): תִּפְתְּחִי (tiftkhí)
+- you (f. sg.): תִּפְתְּחִי (tiftekhí)
 - he: יִפְתַּח (yiftákh)
 - she: תִּפְתַּח (tiftákh)
 - we: נִפְתַּח (niftákh)
-- you (m./mixed pl.): תִּפְתְּחוּ (tiftkhú)
+- you (m./mixed pl.): תִּפְתְּחוּ (tiftekhú)
 - you (f. pl.): תִּפְתַּחְנָה (tiftákhna)
-- they: יִפְתְּחוּ (yiftkhú)
+- they: יִפְתְּחוּ (yiftekhú)
 
 ## Imperative
 

@@ -18,11 +18,11 @@
 - you (m. sg.): צִיַּרְתָּ (tsiyárta)
 - you (f. sg.): צִיַּרְתְּ (tsiyárt)
 - he: צִיֵּר (tsiyér)
-- she: צִיְּרָה (tsiyerá)
+- she: צִיְּרָה (tsiyrá)
 - we: צִיַּרְנוּ (tsiyárnu)
 - you (m./mixed pl.): צִיַּרְתֶּם (tsiyartém)
 - you (f. pl.): צִיַּרְתֶּן (tsiyartén)
-- they: צִיְּרוּ (tsiyerú)
+- they: צִיְּרוּ (tsiyrú)
 
 ## Future tense
 

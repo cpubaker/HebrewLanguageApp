@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְדַמְיֵן (ledam'yén)
+- לְדַמְיֵן (ledamyén)
 
 ## Present tense
 
-- masculine singular: מְדַמְיֵן (medam'yén)
-- feminine singular: מְדַמְיֶנֶת (medam'yénet)
-- masculine plural: מְדַמְיְנִים (medam'yením)
-- feminine plural: מְדַמְיְנוֹת (medam'yenót)
+- masculine singular: מְדַמְיֵן (medamyén)
+- feminine singular: מְדַמְיֶנֶת (medamyénet)
+- masculine plural: מְדַמְיְנִים (medamyením)
+- feminine plural: מְדַמְיְנוֹת (medamyenót)
 
 ## Past tense
 
-- I (m.): דִּמְיַנְתִּי (dim'yánti)
-- I (f.): דִּמְיַנְתִּי (dim'yánti)
-- you (m. sg.): דִּמְיַנְתָּ (dim'yánta)
-- you (f. sg.): דִּמְיַנְתְּ (dim'yánt)
-- he: דִּמְיֵן (dim'yén)
-- she: דִּמְיְנָה (dim'yená)
-- we: דִּמְיַנּוּ (dim'yánu)
-- you (m./mixed pl.): דִּמְיַנְתֶּם (dim'yantém)
-- you (f. pl.): דִּמְיַנְתֶּן (dim'yantén)
-- they: דִּמְיְנוּ (dim'yenú)
+- I (m.): דִּמְיַנְתִּי (dimyánti)
+- I (f.): דִּמְיַנְתִּי (dimyánti)
+- you (m. sg.): דִּמְיַנְתָּ (dimyánta)
+- you (f. sg.): דִּמְיַנְתְּ (dimyánt)
+- he: דִּמְיֵן (dimyén)
+- she: דִּמְיְנָה (dimyená)
+- we: דִּמְיַנּוּ (dimyánu)
+- you (m./mixed pl.): דִּמְיַנְתֶּם (dimyantém)
+- you (f. pl.): דִּמְיַנְתֶּן (dimyantén)
+- they: דִּמְיְנוּ (dimyenú)
 
 ## Future tense
 
-- I: אֲדַמְיֵן (adam'yén)
-- you (m. sg.): תְּדַמְיֵן (tedam'yén)
-- you (f. sg.): תְּדַמְיְנִי (tedam'yení)
-- he: יְדַמְיֵן (yedam'yén)
-- she: תְּדַמְיֵן (tedam'yén)
-- we: נְדַמְיֵן (nedam'yén)
-- you (m./mixed pl.): תְּדַמְיְנוּ (tedam'yenú)
-- you (f. pl.): תְּדַמְיֵנָּה (tedam'yéna)
-- they: יְדַמְיְנוּ (yedam'yenú)
+- I: אֲדַמְיֵן (adamyén)
+- you (m. sg.): תְּדַמְיֵן (tedamyén)
+- you (f. sg.): תְּדַמְיְנִי (tedamyení)
+- he: יְדַמְיֵן (yedamyén)
+- she: תְּדַמְיֵן (tedamyén)
+- we: נְדַמְיֵן (nedamyén)
+- you (m./mixed pl.): תְּדַמְיְנוּ (tedamyenú)
+- you (f. pl.): תְּדַמְיֵנָּה (tedamyéna)
+- they: יְדַמְיְנוּ (yedamyenú)
 
 ## Imperative
 
-- (you, m. sg.): דַּמְיֵן (dam'yén)
-- (you, f. sg.): דַּמְיְנִי (dam'yení)
-- (you, pl.): דַּמְיְנוּ (dam'yenú)
+- (you, m. sg.): דַּמְיֵן (damyén)
+- (you, f. sg.): דַּמְיְנִי (damyení)
+- (you, pl.): דַּמְיְנוּ (damyenú)

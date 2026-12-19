@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): סְפֹר (sfór)
+- (you, m. sg.): סְפֹר (sfor)
 - (you, f. sg.): סִפְרִי (sifrí)
 - (you, pl.): סִפְרוּ (sifrú)

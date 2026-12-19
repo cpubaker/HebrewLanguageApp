@@ -33,11 +33,11 @@
 - she: תִּקְרֶה (tikré)
 - we: נִקְרֶה (nikré)
 - you (m./mixed pl.): תִּקְרוּ (tikrú)
-- you (f. pl.): תִּקְרֶינָה (tikréyna)
+- you (f. pl.): תִּקְרֶינָה (tikréna)
 - they: יִקְרוּ (yikrú)
 
 ## Imperative
 
-- (you, m. sg.): קְרֵה (kré)
-- (you, f. sg.): קְרִי (krí)
-- (you, pl.): קְרוּ (krú)
+- (you, m. sg.): קְרֵה (kre)
+- (you, f. sg.): קְרִי (kri)
+- (you, pl.): קְרוּ (kru)

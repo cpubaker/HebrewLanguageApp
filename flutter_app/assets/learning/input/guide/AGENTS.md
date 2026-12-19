@@ -21,6 +21,21 @@
 - Favor correctness, natural phrasing, and retrievable explanations over flourish or long paraphrase.
 - Call out Ukrainian-to-Hebrew interference when it prevents mistakes.
 
+## Transliteration (Ukrainian)
+- ה = г, ג = ґ: הַר – гар, גַּם – ґам. ח and soft כ = х. Use і, not и: שִׁיר – шір.
+- Mark stress in words of two or more syllables, as in the verb lessons: á, é, í, ó, ý are precomposed Latin letters; for є, ї, ю, я add U+0301. Do not mark one-syllable words; a hyphenated prefix does not count (га-зе).
+- Write prefixes with a hyphen, as they sound: га-сéфер, ге-хавéр, ба-бáїт.
+- All lessons follow this standard. The verb lessons use the same letters and stress marks.
+
+## Basic Lesson Template
+- Order: rule in one to three sentences with examples, short sections, `## Порівняй` when a contrast helps, `## Типова помилка` with one real Hebrew mistake, `## Коротко` with two to four points.
+- Every example has three parts: Hebrew, transliteration, translation.
+- Do not use grammar that earlier lessons have not covered unless the line is fully glossed.
+- Aim for 300-350 words. Do not indent nested lists: the app shows them flat.
+- Show a nikud sign on a letter (אַ), never on its own.
+- Update the English copy in the same change; it keeps the same Hebrew examples and section count.
+- After edits, run `python -X utf8 scripts/guide_audit.py`; the Python tests run the same checks.
+
 ## Avoid
 - Generic AI explainer tone, translation-engine phrasing, note dumps, or interchangeable paragraphs.
 - Stiff meta-phrases, repeated framing formulas, inflated textbook wording, marketing tone, exaggerated friendliness, and direct calques when simpler Ukrainian exists.

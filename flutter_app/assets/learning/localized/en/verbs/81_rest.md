@@ -16,7 +16,7 @@
 - I (m.): נַחְתִּי (nákhti)
 - I (f.): נַחְתִּי (nákhti)
 - you (m. sg.): נַחְתָּ (nákhta)
-- you (f. sg.): נַחְתְּ (nákht)
+- you (f. sg.): נַחְתְּ (nakht)
 - he: נָח (nakh)
 - she: נָחָה (nákha)
 - we: נַחְנוּ (nákhnu)

@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַחֵל (leakhél)
+- לְאַחֵל (le’akhél)
 
 ## Present tense
 
-- masculine singular: מְאַחֵל (meakhél)
-- feminine singular: מְאַחֶלֶת (meakhélet)
-- masculine plural: מְאַחֲלִים (meakhalím)
-- feminine plural: מְאַחֲלוֹת (meakhalót)
+- masculine singular: מְאַחֵל (me’akhél)
+- feminine singular: מְאַחֶלֶת (me’akhélet)
+- masculine plural: מְאַחֲלִים (me’akhalím)
+- feminine plural: מְאַחֲלוֹת (me’akhalót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַחֵל (aakhél)
-- you (m. sg.): תְּאַחֵל (teakhél)
-- you (f. sg.): תְּאַחֲלִי (teakhalí)
-- he: יְאַחֵל (yeakhél)
-- she: תְּאַחֵל (teakhél)
-- we: נְאַחֵל (neakhél)
-- you (m./mixed pl.): תְּאַחֲלוּ (teakhalú)
-- you (f. pl.): תְּאַחֵלְנָה (teakhélna)
-- they: יְאַחֲלוּ (yeakhalú)
+- I: אֲאַחֵל (a’akhél)
+- you (m. sg.): תְּאַחֵל (te’akhél)
+- you (f. sg.): תְּאַחֲלִי (te’akhalí)
+- he: יְאַחֵל (ye’akhél)
+- she: תְּאַחֵל (te’akhél)
+- we: נְאַחֵל (ne’akhél)
+- you (m./mixed pl.): תְּאַחֲלוּ (te’akhalú)
+- you (f. pl.): תְּאַחֵלְנָה (te’akhélna)
+- they: יְאַחֲלוּ (ye’akhalú)
 
 ## Imperative
 

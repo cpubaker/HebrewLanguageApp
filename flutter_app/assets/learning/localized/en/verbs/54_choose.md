@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): בְּחַר (bkhár)
+- (you, m. sg.): בְּחַר (bkhar)
 - (you, f. sg.): בַּחֲרִי (bakharí)
 - (you, pl.): בַּחֲרוּ (bakharú)

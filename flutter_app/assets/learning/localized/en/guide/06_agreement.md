@@ -1,60 +1,49 @@
 # Agreement
 
-In Hebrew, an adjective agrees with its noun in gender and number. When the noun changes gender or number, the adjective changes too. This is one of the first foundations you need to read and build even simple phrases.
+A Hebrew adjective comes after the noun and has the same gender and number.
 
-## Four adjective forms
+- יֶלֶד טוֹב – yéled tov – a good boy
+- יַלְדָּה טוֹבָה – yaldá tová – a good girl
 
-A Hebrew adjective has four basic forms—one for each combination of gender and number:
+## Four forms
 
 - טוֹב – tov – good (masculine singular)
-- טוֹבָה – tova – good (feminine singular)
-- טוֹבִים – tovim – good (masculine plural)
-- טוֹבוֹת – tovot – good (feminine plural)
+- טוֹבָה – tová – good (feminine singular)
+- טוֹבִים – tovím – good (masculine plural)
+- טוֹבוֹת – tovót – good (feminine plural)
 
-For most adjectives, the endings follow this useful starting pattern:
+Most adjectives take the same endings: ־ָה, ־ִים, ־וֹת.
 
-- masculine singular: the basic form, without a special ending;
-- feminine singular: often ה;
-- masculine plural: often ־ים;
-- feminine plural: often ־ות.
+## Adjective and noun
 
-The pattern is not absolute, but it is a very dependable guide at the beginning.
+- סֵפֶר חָדָשׁ – séfer khadásh – a new book
+- סְפָרִים חֲדָשִׁים – sfarím khadashím – new books
+- מַחְבֶּרֶת חֲדָשָׁה – makhbéret khadashá – a new notebook
+- יְלָדוֹת קְטַנּוֹת – yeladót ktanót – little girls
 
-## The adjective comes after the noun
+The adjective follows the gender of the noun, not its ending:
 
-In a simple noun phrase, an adjective usually comes after the noun, and both words have the same gender and number.
+- עִיר גְּדוֹלָה – ir gdolá – a big city
+- לַיְלָה אָרוֹךְ – láyla arókh – a long night
+- נָשִׁים טוֹבוֹת – nashím tovót – good women
 
-- יֶלֶד טוֹב – yeled tov – a good boy
-- יַלְדָּה טוֹבָה – yalda tova – a good girl
-- יְלָדִים טוֹבִים – yeladim tovim – good boys; good children
-- יְלָדוֹת טוֹבוֹת – yeladot tovot – good girls
+## The article on both words
 
-- סֵפֶר חָדָשׁ – sefer khadash – a new book
-- מִלָּה חֲדָשָׁה – mila khadasha – a new word
-- סְפָרִים חֲדָשִׁים – sfarim khadashim – new books
-- מִלִּים חֲדָשׁוֹת – milim khadashot – new words
+If the noun has ה־, the adjective takes it too:
 
-- עִיר גְּדוֹלָה – ir gdola – a large city
-- בָּתִּים גְּדוֹלִים – batim gdolim – large houses
-- מִלִּים חֲשׁוּבוֹת – milim khashuvot – important words
+- הַבַּיִת הַגָּדוֹל – ha-báyit ha-gadól – the big house
+- הַסֵּפֶר הֶחָדָשׁ – ha-séfer he-khadásh – the new book
 
-## Compare
+Without the article on the adjective, it becomes a full sentence:
 
-Changing a noun to one with a different gender or number immediately changes the adjective form:
+- הַבַּיִת גָּדוֹל – ha-báyit gadól – the house is big
 
-- יֶלֶד קָטָן – a small boy
-- יַלְדָּה קְטַנָּה – a small girl
+## Common mistake
 
-- בַּיִת גָּדוֹל – a large house
-- עִיר גְּדוֹלָה – a large city
+- Putting the adjective before the noun, as in English. Correct: סֵפֶר חָדָשׁ, not חָדָשׁ סֵפֶר.
 
-- יְלָדִים קְטַנִּים – small children
-- יְלָדוֹת קְטַנּוֹת – small girls
+## In short
 
-## Common mistakes
-
-- Leaving an adjective in its basic form with every noun. Incorrect: יַלְדָּה טוֹב. Correct: יַלְדָּה טוֹבָה.
-- Relying on the English translation instead of the Hebrew noun’s form. Look at the Hebrew word next to the adjective.
-- Confusing agreement with smikhut. In סֵפֶר טוֹב, the second word is an adjective: “a good book.” In סֵפֶר יְלָדִים, the second word is a noun in a smikhut construction: “a children’s book,” a book for children.
-
-At first, learn a few core sets: יֶלֶד טוֹב, יַלְדָּה טוֹבָה, יְלָדִים טוֹבִים, יְלָדוֹת טוֹבוֹת. Then agreement will start to feel almost automatic.
+- The noun comes first, then the adjective.
+- Gender and number match: יַלְדָּה טוֹבָה, יְלָדִים טוֹבִים.
+- The article is repeated: הַבַּיִת הַגָּדוֹל.

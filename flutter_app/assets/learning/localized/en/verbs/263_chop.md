@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): קְצֹץ (ktsóts)
-- (you, f. sg.): קִצְצִי (kitstsí)
-- (you, pl.): קִצְצוּ (kitstsú)
+- (you, m. sg.): קְצֹץ (ktsots)
+- (you, f. sg.): קִצְצִי (kitsetsí)
+- (you, pl.): קִצְצוּ (kitsetsú)

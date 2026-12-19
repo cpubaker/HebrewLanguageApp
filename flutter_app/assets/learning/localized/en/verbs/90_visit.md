@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לְבַקֵּר (lebakér)
+- לְבַקֵּר (levakér)
 
 ## Present tense
 

@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): צָבַטְתִּי (tsaváteti)
-- I (f.): צָבַטְתִּי (tsaváteti)
-- you (m. sg.): צָבַטְתָּ (tsaváteta)
-- you (f. sg.): צָבַטְתְּ (tsavátet)
+- I (m.): צָבַטְתִּי (tsavátti)
+- I (f.): צָבַטְתִּי (tsavátti)
+- you (m. sg.): צָבַטְתָּ (tsavátta)
+- you (f. sg.): צָבַטְתְּ (tsavátt)
 - he: צָבַט (tsavát)
 - she: צָבְטָה (tsavtá)
 - we: צָבַטְנוּ (tsavátnu)
-- you (m./mixed pl.): צְבַטְתֶּם (tsvatetém)
-- you (f. pl.): צְבַטְתֶּן (tsvatetén)
+- you (m./mixed pl.): צְבַטְתֶּם (tsvattém)
+- you (f. pl.): צְבַטְתֶּן (tsvattén)
 - they: צָבְטוּ (tsavtú)
 
 ## Future tense
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): צְבֹט (tsvót)
+- (you, m. sg.): צְבֹט (tsvot)
 - (you, f. sg.): צִבְטִי (tsivtí)
 - (you, pl.): צִבְטוּ (tsivtú)

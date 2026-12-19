@@ -26,7 +26,7 @@
 
 ## Future tense
 
-- I: אֲבַטֵּל (evatél)
+- I: אֲבַטֵּל (avatél)
 - you (m. sg.): תְּבַטֵּל (tevatél)
 - you (f. sg.): תְּבַטְּלִי (tevatlí)
 - he: יְבַטֵּל (yevatél)

@@ -28,16 +28,16 @@
 
 - I: אֶשְׁלֹט (eshlót)
 - you (m. sg.): תִּשְׁלֹט (tishlót)
-- you (f. sg.): תִּשְׁלְטִי (tishltí)
+- you (f. sg.): תִּשְׁלְטִי (tishletí)
 - he: יִשְׁלֹט (yishlót)
 - she: תִּשְׁלֹט (tishlót)
 - we: נִשְׁלֹט (nishlót)
-- you (m./mixed pl.): תִּשְׁלְטוּ (tishltú)
+- you (m./mixed pl.): תִּשְׁלְטוּ (tishletú)
 - you (f. pl.): תִּשְׁלֹטְנָה (tishlótna)
-- they: יִשְׁלְטוּ (yishltú)
+- they: יִשְׁלְטוּ (yishletú)
 
 ## Imperative
 
-- (you, m. sg.): שְׁלֹט (shlót)
+- (you, m. sg.): שְׁלֹט (shlot)
 - (you, f. sg.): שִׁלְטִי (shiltí)
 - (you, pl.): שִׁלְטוּ (shiltú)

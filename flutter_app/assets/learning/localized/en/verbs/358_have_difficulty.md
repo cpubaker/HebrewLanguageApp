@@ -19,7 +19,7 @@
 - you (f. sg.): הִתְקַשֵּׁית (hitkashét)
 - he: הִתְקַשָּׁה (hitkashá)
 - she: הִתְקַשְּׁתָה (hitkashtá)
-- we: הִתְקַשֵּׁינוּ (hitkashéynu)
+- we: הִתְקַשֵּׁינוּ (hitkashénu)
 - you (m./mixed pl.): הִתְקַשֵּׁיתֶם (hitkashetém)
 - you (f. pl.): הִתְקַשֵּׁיתֶן (hitkashetén)
 - they: הִתְקַשּׁוּ (hitkashú)
@@ -33,7 +33,7 @@
 - she: תִּתְקַשֶּׁה (titkashé)
 - we: נִתְקַשֶּׁה (nitkashé)
 - you (m./mixed pl.): תִּתְקַשּׁוּ (titkashú)
-- you (f. pl.): תִּתְקַשֶּׁינָה (titkashéyna)
+- you (f. pl.): תִּתְקַשֶּׁינָה (titkashéna)
 - they: יִתְקַשּׁוּ (yitkashú)
 
 ## Imperative

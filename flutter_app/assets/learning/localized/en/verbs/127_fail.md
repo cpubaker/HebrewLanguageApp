@@ -18,11 +18,11 @@
 - you (m. sg.): נִכְשַׁלְתָּ (nikhshálta)
 - you (f. sg.): נִכְשַׁלְתְּ (nikhshált)
 - he: נִכְשַׁל (nikhshál)
-- she: נִכְשְׁלָה (nikhshlá)
+- she: נִכְשְׁלָה (nikhshelá)
 - we: נִכְשַׁלְנוּ (nikhshálnu)
 - you (m./mixed pl.): נִכְשַׁלְתֶּם (nikhshaltém)
 - you (f. pl.): נִכְשַׁלְתֶּן (nikhshaltén)
-- they: נִכְשְׁלוּ (nikhshlú)
+- they: נִכְשְׁלוּ (nikhshelú)
 
 ## Future tense
 

@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַשֵּׁר (leashér)
+- לְאַשֵּׁר (le’ashér)
 
 ## Present tense
 
-- masculine singular: מְאַשֵּׁר (meashér)
-- feminine singular: מְאַשֶּׁרֶת (meashéret)
-- masculine plural: מְאַשְּׁרִים (meashrím)
-- feminine plural: מְאַשְּׁרוֹת (meashrót)
+- masculine singular: מְאַשֵּׁר (me’ashér)
+- feminine singular: מְאַשֶּׁרֶת (me’ashéret)
+- masculine plural: מְאַשְּׁרִים (me’ashrím)
+- feminine plural: מְאַשְּׁרוֹת (me’ashrót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַשֵּׁר (aashér)
-- you (m. sg.): תְּאַשֵּׁר (teashér)
-- you (f. sg.): תְּאַשְּׁרִי (teashrí)
-- he: יְאַשֵּׁר (yeashér)
-- she: תְּאַשֵּׁר (teashér)
-- we: נְאַשֵּׁר (neashér)
-- you (m./mixed pl.): תְּאַשְּׁרוּ (teashrú)
-- you (f. pl.): תְּאַשֵּׁרְנָה (teashérna)
-- they: יְאַשְּׁרוּ (yeashrú)
+- I: אֲאַשֵּׁר (a’ashér)
+- you (m. sg.): תְּאַשֵּׁר (te’ashér)
+- you (f. sg.): תְּאַשְּׁרִי (te’ashrí)
+- he: יְאַשֵּׁר (ye’ashér)
+- she: תְּאַשֵּׁר (te’ashér)
+- we: נְאַשֵּׁר (ne’ashér)
+- you (m./mixed pl.): תְּאַשְּׁרוּ (te’ashrú)
+- you (f. pl.): תְּאַשֵּׁרְנָה (te’ashérna)
+- they: יְאַשְּׁרוּ (ye’ashrú)
 
 ## Imperative
 

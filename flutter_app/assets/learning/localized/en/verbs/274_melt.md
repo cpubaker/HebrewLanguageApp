@@ -33,7 +33,7 @@
 - she: תָּמִיס (tamís)
 - we: נָמִיס (namís)
 - you (m./mixed pl.): תָּמִיסוּ (tamísu)
-- you (f. pl.): תְּמִיסֶינָה (temiséyna)
+- you (f. pl.): תְּמִיסֶינָה (temiséna)
 - they: יָמִיסוּ (yamísu)
 
 ## Imperative

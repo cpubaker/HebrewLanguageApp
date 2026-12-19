@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): זְחַל (zkhál)
+- (you, m. sg.): זְחַל (zkhal)
 - (you, f. sg.): זַחֲלִי (zakhalí)
 - (you, pl.): זַחֲלוּ (zakhalú)

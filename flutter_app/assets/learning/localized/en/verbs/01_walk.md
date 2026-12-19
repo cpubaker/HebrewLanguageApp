@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): לֵךְ (lékh)
-- (you, f. sg.): לְכִי (lkhí)
-- (you, pl.): לְכוּ (lkhú)
+- (you, m. sg.): לֵךְ (lekh)
+- (you, f. sg.): לְכִי (lekhí)
+- (you, pl.): לְכוּ (lekhú)

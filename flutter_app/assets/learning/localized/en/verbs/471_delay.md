@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְעַכֵּב (leakév)
+- לְעַכֵּב (le’akév)
 
 ## Present tense
 
-- masculine singular: מְעַכֵּב (meakév)
-- feminine singular: מְעַכֶּבֶת (meakévet)
-- masculine plural: מְעַכְּבִים (meakvím)
-- feminine plural: מְעַכְּבוֹת (meakvót)
+- masculine singular: מְעַכֵּב (me’akév)
+- feminine singular: מְעַכֶּבֶת (me’akévet)
+- masculine plural: מְעַכְּבִים (me’akvím)
+- feminine plural: מְעַכְּבוֹת (me’akvót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲעַכֵּב (aakév)
-- you (m. sg.): תְּעַכֵּב (teakév)
-- you (f. sg.): תְּעַכְּבִי (teakví)
-- he: יְעַכֵּב (yeakév)
-- she: תְּעַכֵּב (teakév)
-- we: נְעַכֵּב (neakév)
-- you (m./mixed pl.): תְּעַכְּבוּ (teakvú)
-- you (f. pl.): תְּעַכֵּבְנָה (teakévna)
-- they: יְעַכְּבוּ (yeakvú)
+- I: אֲעַכֵּב (a’akév)
+- you (m. sg.): תְּעַכֵּב (te’akév)
+- you (f. sg.): תְּעַכְּבִי (te’akví)
+- he: יְעַכֵּב (ye’akév)
+- she: תְּעַכֵּב (te’akév)
+- we: נְעַכֵּב (ne’akév)
+- you (m./mixed pl.): תְּעַכְּבוּ (te’akvú)
+- you (f. pl.): תְּעַכֵּבְנָה (te’akévna)
+- they: יְעַכְּבוּ (ye’akvú)
 
 ## Imperative
 

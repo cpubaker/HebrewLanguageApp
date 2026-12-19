@@ -8,8 +8,8 @@
 
 - masculine singular: מְפַרְסֵם (mefarsém)
 - feminine singular: מְפַרְסֶמֶת (mefarsémet)
-- masculine plural: מְפַרְסְמִים (mefarsmím)
-- feminine plural: מְפַרְסְמוֹת (mefarsmót)
+- masculine plural: מְפַרְסְמִים (mefarsemím)
+- feminine plural: מְפַרְסְמוֹת (mefarsemót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): פִּרְסַמְתָּ (pirsámta)
 - you (f. sg.): פִּרְסַמְתְּ (pirsámt)
 - he: פִּרְסֵם (pirsém)
-- she: פִּרְסְמָה (pirsmá)
+- she: פִּרְסְמָה (pirsemá)
 - we: פִּרְסַמְנוּ (pirsámnu)
 - you (m./mixed pl.): פִּרְסַמְתֶּם (pirsamtém)
 - you (f. pl.): פִּרְסַמְתֶּן (pirsamtén)
-- they: פִּרְסְמוּ (pirsmú)
+- they: פִּרְסְמוּ (pirsemú)
 
 ## Future tense
 
 - I: אֲפַרְסֵם (afarsém)
 - you (m. sg.): תְּפַרְסֵם (tefarsém)
-- you (f. sg.): תְּפַרְסְמִי (tefarsmí)
+- you (f. sg.): תְּפַרְסְמִי (tefarsemí)
 - he: יְפַרְסֵם (yefarsém)
 - she: תְּפַרְסֵם (tefarsém)
 - we: נְפַרְסֵם (nefarsém)
-- you (m./mixed pl.): תְּפַרְסְמוּ (tefarsmú)
+- you (m./mixed pl.): תְּפַרְסְמוּ (tefarsemú)
 - you (f. pl.): תְּפַרְסֵמְנָה (tefarsémna)
-- they: יְפַרְסְמוּ (yefarsmú)
+- they: יְפַרְסְמוּ (yefarsemú)
 
 ## Imperative
 
-- (you, m. sg.): פַּרְסֵם (farsém)
-- (you, f. sg.): פַּרְסְמִי (farsmí)
-- (you, pl.): פַּרְסְמוּ (farsmú)
+- (you, m. sg.): פַּרְסֵם (parsém)
+- (you, f. sg.): פַּרְסְמִי (parsemí)
+- (you, pl.): פַּרְסְמוּ (parsemú)

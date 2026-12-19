@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לְהַכִּין (lehakhín)
+- לְהַכִּין (lehakín)
 
 ## Present tense
 

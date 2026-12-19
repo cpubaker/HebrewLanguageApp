@@ -33,11 +33,11 @@
 - she: תִּתְלֶה (titlé)
 - we: נִתְלֶה (nitlé)
 - you (m./mixed pl.): תִּתְלוּ (titlú)
-- you (f. pl.): תִּתְלֶינָה (titléyna)
+- you (f. pl.): תִּתְלֶינָה (titléna)
 - they: יִתְלוּ (yitlú)
 
 ## Imperative
 
-- (you, m. sg.): תְּלֵה (tlé)
-- (you, f. sg.): תְּלִי (tlí)
-- (you, pl.): תְּלוּ (tlú)
+- (you, m. sg.): תְּלֵה (tle)
+- (you, f. sg.): תְּלִי (tli)
+- (you, pl.): תְּלוּ (tlu)

@@ -16,7 +16,7 @@
 - I (m.): רַצְתִּי (rátsti)
 - I (f.): רַצְתִּי (rátsti)
 - you (m. sg.): רַצְתָּ (rátsta)
-- you (f. sg.): רַצְתְּ (rátst)
+- you (f. sg.): רַצְתְּ (ratst)
 - he: רָץ (rats)
 - she: רָצָה (rátsa)
 - we: רַצְנוּ (rátsnu)

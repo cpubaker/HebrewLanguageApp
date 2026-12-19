@@ -1,120 +1,63 @@
 # Verbs with prepositions
 
-In Hebrew, knowing the verb itself is not enough. You also need to know which preposition naturally follows it. If the preposition is chosen poorly, a phrase sounds unnatural even when every individual word is familiar.
+Many verbs need a particular preposition, and it is often not the one English uses. Learn them together: “to wait for” is לְחַכּוֹת לְ.
 
-That is why this topic is almost always more practical than it seems. A few well-learned pairs are more useful in real speech than a long list of isolated verbs.
+- אֲנִי מְחַכֶּה לָאוֹטוֹבּוּס – aní mekhaké la-otobús – I am waiting for the bus (said by a man)
+- אֲנִי מְחַכֶּה לְךָ – aní mekhaké lekhá – I am waiting for you (to a man; said by a man)
 
-## Why this is difficult
+## With לְ
 
-Many learners automatically use a preposition from their first language. The logic is often: if a particular preposition is used in English, Hebrew must always use the same one.
+- לְחַכּוֹת לְ – lekhakót le – to wait for
+- לַעֲזֹר לְ – la’azór le – to help
+- הִיא עוֹזֶרֶת לוֹ – hi ozéret lo – she helps him
 
-But many frequent Hebrew verbs have their own established pairs, which do not always match a direct translation. You need to get used to hearing them as a single block.
+## With אֶל
 
-## The core idea
+This means “to,” mostly about people. It is very common with pronouns:
 
-The best way to learn them is in blocks: verb + preposition + short example. This makes it easier to remember the natural pattern, rather than a literal translation.
+- אֵלַי – elái – to me
+- אֵלֶיךָ – elékha – to you (to a man)
+- אֵלַיִךְ – eláyikh – to you (to a woman)
+- אֵלָיו / אֵלֶיהָ – eláv / eléha – to him / to her
+- תִּתְקַשֵּׁר אֵלַי – titkashér elái – call me (to a man)
 
-## The most common pairs by preposition
+## With עַל
 
-### With ל
+- לַחֲשֹׁב עַל – lakhshóv al – to think about
+- לְהִסְתַּכֵּל עַל – lehistakél al – to look at
+- לְוַתֵּר עַל – levatér al – to give up
+- אֲנִי חוֹשֶׁבֶת עָלֶיךָ – aní khoshévet alékha – I am thinking about you (to a man; said by a woman)
 
-- לְחַכּוֹת לְ... – to wait for ...
-- לַעֲזֹר לְ... – to help someone
-- לְהַגִּיעַ לְ... – to reach; to get to ...
-- לַחֲזֹר לְ... – to return to ...
-- לְהִתְקַשֵּׁר לְ... – to call someone
-- לֶאֱמוֹר לְ... – to say to someone
-- לָתֵת לְ... – to give to someone
+## With בְּ
 
-### With עם
+- לְהִשְׁתַּמֵּשׁ בְּ – lehishtamésh be – to use
+- לְטַפֵּל בְּ – letapél be – to take care of
+- לִתְמֹךְ בְּ – litmókh be – to support
+- הִיא מִשְׁתַּמֶּשֶׁת בַּמִּלּוֹן – hi mishtaméshet ba-milón – she is using the dictionary
 
-- לְדַבֵּר עִם ... – to speak with ...
-- לְהִיפָּגֵשׁ עִם ... – to meet with ...
-- לַעֲבֹד עִם ... – to work with ...
-- לְהַמְשִׁיךְ עִם ... – to continue with ...
+With pronouns:
 
-### With על
+- הִיא תּוֹמֶכֶת בִּי – hi tomékhet bi – she supports me
+- אֲנִי מִשְׁתַּמֵּשׁ בּוֹ – aní mishtamésh bo – I use it (said by a man)
 
-- לְדַבֵּר עַל ... – to talk about ...
-- לַחֲשֹׁב עַל ... – to think about ...
-- לְהִסְתַּכֵּל עַל ... – to look at ...
-- לִשְׁמֹעַ עַל ... – to hear about ...
-- לְהַחְלִיט עַל ... – to decide on ...
-- לִסְמֹךְ עַל ... – to rely on ...
-- לְוַתֵּר עַל ... – to give up ...
-- לַחֲלֹם עַל ... – to dream about ...
+## With מִ
 
-### With ב
+- לִפְחֹד מִ – lifkhód mi – to be afraid of
+- לְבַקֵּשׁ מִ – levakésh mi – to ask someone for something
+- הוּא פּוֹחֵד מִכְּלָבִים – hu pokhéd mi-klavím – he is afraid of dogs
+- בִּקַּשְׁתִּי מִמֶּנָּה מַיִם – bikáshti miména máyim – I asked her for water
 
-- לְהִשְׁתַּמֵּשׁ בְּ... – to use something
-- לְהַתְחִיל בְּ... – to begin with ...
-- לְטַפֵּל בְּ... – to care for someone; to look after ...
-- לִתְמֹךְ בְּ... – to support someone
+## The preposition changes the meaning
 
-### With מ
+- אֲנִי מְדַבֵּר עִם דָּנָה – aní medabér im Dána – I am talking with Dana (said by a man)
+- אֲנִי מְדַבֵּר עַל דָּנָה – aní medabér al Dána – I am talking about Dana (said by a man)
 
-- לְבַקֵּשׁ מִ... – to ask someone for something
-- לִקְנוֹת מִ... – to buy from someone
-- לִפְחֹד מִ... – to be afraid of ...
-- לְהִתְרַחֵק מִ... – to move away from ...
+## Common mistake
 
-## Traps where English and Hebrew differ
+- Using את with a verb that needs a preposition: אֲנִי מִשְׁתַּמֵּשׁ אֶת הַמִּלּוֹן. Correct: אֲנִי מִשְׁתַּמֵּשׁ בַּמִּלּוֹן.
 
-The riskiest patterns are ones where English suggests one preposition but Hebrew uses another:
+## In short
 
-- לְחַכּוֹת לְ... – to wait for ... (Hebrew uses ל)
-- לְהִשְׁתַּמֵּשׁ בְּ... – to use ... (Hebrew uses ב)
-- לְהַתְחִיל בְּ... – to begin with ... (Hebrew uses ב)
-- לִפְחֹד מִ... – to be afraid of ... (Hebrew uses מ)
-- לְטַפֵּל בְּ... – to care for / look after ... (Hebrew uses ב)
-- לְוַתֵּר עַל ... – to give up ... (Hebrew uses על)
-
-It is worth paying particular attention to these pairs.
-
-## One trap that is easy to confuse
-
-- לְדַבֵּר עִם מִישֶׁהוּ – to speak with someone
-- לְדַבֵּר עַל מַשֶּׁהוּ – to talk about something
-
-Here, not only the preposition changes, but the whole meaning of the phrase. Pairs like these clearly show why literal translation does not work.
-
-## Practical examples
-
-- אֲנִי מְחַכֶּה לָאוֹטוֹבּוּס – ani mekhake la-otobus – I am waiting for the bus
-- אֲנַחְנוּ מְדַבְּרִים עַל הָעֲבוֹדָה – anakhnu medabrim al ha-avoda – we are talking about work
-- אֲנִי מְדַבֵּר עִם הַמּוֹרֶה – ani medaber im ha-more – I am talking with the teacher
-- הִיא מִשְׁתַּמֶּשֶׁת בְּמִלּוֹן חָדָשׁ – hi mishtameshet be-milon khadash – she uses a new dictionary
-- תַּתְחִילוּ בְּשְׁאֵלָה קַלָּה – tatkhilu bi-she'ela kala – begin with an easy question
-- אֲנִי לֹא פּוֹחֵד מִכְּלָבִים – ani lo pokhed mi-klavim – I am not afraid of dogs
-- הוּא מְטַפֵּל בְּהוֹרָיו – hu metapel be-horav – he takes care of his parents
-
-## How to learn them so they stick
-
-A reliable method:
-
-1. Take one verb.
-2. Learn it immediately with the correct preposition.
-3. Add a short phrase from life.
-
-For example, do not learn just לְחַכּוֹת, but learn it right away like this:
-
-- לְחַכּוֹת לְ... → אֲנִי מְחַכֶּה לְחָבֵר – I am waiting for a friend
-
-## Short pairs
-
-- אֲנִי מְדַבֵּר עִם דָּנָה – I am talking with Dana
-- אֲנִי מְדַבֵּר עַל דָּנָה – I am talking about Dana
-
-- אֲנִי חוֹשֵׁב עַל זֶה – I am thinking about this
-- אֲנִי מְחַכֶּה לָזֶה – I am waiting for this
-
-- אֲנִי קוֹנֶה מֵהֶם – I buy from them
-- אֲנִי נוֹתֵן לָהֶם – I give to them
-
-## Common mistakes
-
-- Choosing a preposition by habit from English. This is the most common mistake. It is more reliable to get used to the Hebrew pair than to translate literally.
-- Learning the verb without its pair. If you remember only the word, the correct construction is missing later in conversation.
-- Confusing לְדַבֵּר עִם and לְדַבֵּר עַל. One form refers to the conversation partner; the other refers to the topic.
-- Taking too many pairs at once. Five to ten common pairs learned confidently are better than thirty that later get mixed up.
-- Focusing only on familiar-looking pairs and skipping unusual ones. The pairs most unlike English (לְחַכּוֹת לְ, לִפְחֹד מִ, לְהִשְׁתַּמֵּשׁ בְּ) have the greatest impact in real speech.
+- Learn the verb and its preposition as one unit.
+- With a pronoun they merge: לְךָ, אֵלַי, עָלֶיךָ, בּוֹ, מִמֶּנָּה.
+- The most different ones are לְחַכּוֹת לְ, לְוַתֵּר עַל, and לְהִשְׁתַּמֵּשׁ בְּ.

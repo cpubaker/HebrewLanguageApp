@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): לוּשׁ (lúsh)
+- (you, m. sg.): לוּשׁ (lush)
 - (you, f. sg.): לוּשִׁי (lúshi)
 - (you, pl.): לוּשׁוּ (lúshu)

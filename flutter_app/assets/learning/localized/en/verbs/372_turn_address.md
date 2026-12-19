@@ -33,11 +33,11 @@
 - she: תִּפְנֶה (tifné)
 - we: נִפְנֶה (nifné)
 - you (m./mixed pl.): תִּפְנוּ (tifnú)
-- you (f. pl.): תִּפְנֶינָה (tifnéyna)
+- you (f. pl.): תִּפְנֶינָה (tifnéna)
 - they: יִפְנוּ (yifnú)
 
 ## Imperative
 
-- (you, m. sg.): פְּנֵה (pné)
-- (you, f. sg.): פְּנִי (pní)
-- (you, pl.): פְּנוּ (pnú)
+- (you, m. sg.): פְּנֵה (pne)
+- (you, f. sg.): פְּנִי (pni)
+- (you, pl.): פְּנוּ (pnu)

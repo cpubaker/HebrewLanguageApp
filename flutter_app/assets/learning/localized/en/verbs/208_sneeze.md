@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְעַטֵּשׁ (lehitatésh)
+- לְהִתְעַטֵּשׁ (lehit’atésh)
 
 ## Present tense
 
-- masculine singular: מִתְעַטֵּשׁ (mitatésh)
-- feminine singular: מִתְעַטֶּשֶׁת (mitatéshet)
-- masculine plural: מִתְעַטְּשִׁים (mitatshím)
-- feminine plural: מִתְעַטְּשׁוֹת (mitatshót)
+- masculine singular: מִתְעַטֵּשׁ (mit’atésh)
+- feminine singular: מִתְעַטֶּשֶׁת (mit’atéshet)
+- masculine plural: מִתְעַטְּשִׁים (mit’atshím)
+- feminine plural: מִתְעַטְּשׁוֹת (mit’atshót)
 
 ## Past tense
 
-- I (m.): הִתְעַטַּשְׁתִּי (hitatáshti)
-- I (f.): הִתְעַטַּשְׁתִּי (hitatáshti)
-- you (m. sg.): הִתְעַטַּשְׁתָּ (hitatáshta)
-- you (f. sg.): הִתְעַטַּשְׁתְּ (hitatásht)
-- he: הִתְעַטֵּשׁ (hitatésh)
-- she: הִתְעַטְּשָׁה (hitatshá)
-- we: הִתְעַטַּשְׁנוּ (hitatáshnu)
-- you (m./mixed pl.): הִתְעַטַּשְׁתֶּם (hitatashtém)
-- you (f. pl.): הִתְעַטַּשְׁתֶּן (hitatashtén)
-- they: הִתְעַטְּשׁוּ (hitatshú)
+- I (m.): הִתְעַטַּשְׁתִּי (hit’atáshti)
+- I (f.): הִתְעַטַּשְׁתִּי (hit’atáshti)
+- you (m. sg.): הִתְעַטַּשְׁתָּ (hit’atáshta)
+- you (f. sg.): הִתְעַטַּשְׁתְּ (hit’atásht)
+- he: הִתְעַטֵּשׁ (hit’atésh)
+- she: הִתְעַטְּשָׁה (hit’atshá)
+- we: הִתְעַטַּשְׁנוּ (hit’atáshnu)
+- you (m./mixed pl.): הִתְעַטַּשְׁתֶּם (hit’atashtém)
+- you (f. pl.): הִתְעַטַּשְׁתֶּן (hit’atashtén)
+- they: הִתְעַטְּשׁוּ (hit’atshú)
 
 ## Future tense
 
-- I: אֶתְעַטֵּשׁ (etatésh)
-- you (m. sg.): תִּתְעַטֵּשׁ (titatésh)
-- you (f. sg.): תִּתְעַטְּשִׁי (titatshí)
-- he: יִתְעַטֵּשׁ (yitatésh)
-- she: תִּתְעַטֵּשׁ (titatésh)
-- we: נִתְעַטֵּשׁ (nitatésh)
-- you (m./mixed pl.): תִּתְעַטְּשׁוּ (titatshú)
-- you (f. pl.): תִּתְעַטֵּשְׁנָה (titatéshna)
-- they: יִתְעַטְּשׁוּ (yitatshú)
+- I: אֶתְעַטֵּשׁ (et’atésh)
+- you (m. sg.): תִּתְעַטֵּשׁ (tit’atésh)
+- you (f. sg.): תִּתְעַטְּשִׁי (tit’atshí)
+- he: יִתְעַטֵּשׁ (yit’atésh)
+- she: תִּתְעַטֵּשׁ (tit’atésh)
+- we: נִתְעַטֵּשׁ (nit’atésh)
+- you (m./mixed pl.): תִּתְעַטְּשׁוּ (tit’atshú)
+- you (f. pl.): תִּתְעַטֵּשְׁנָה (tit’atéshna)
+- they: יִתְעַטְּשׁוּ (yit’atshú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְעַטֵּשׁ (hitatésh)
-- (you, f. sg.): הִתְעַטְּשִׁי (hitatshí)
-- (you, pl.): הִתְעַטְּשׁוּ (hitatshú)
+- (you, m. sg.): הִתְעַטֵּשׁ (hit’atésh)
+- (you, f. sg.): הִתְעַטְּשִׁי (hit’atshí)
+- (you, pl.): הִתְעַטְּשׁוּ (hit’atshú)

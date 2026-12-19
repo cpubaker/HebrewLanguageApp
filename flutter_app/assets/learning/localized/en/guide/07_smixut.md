@@ -1,105 +1,62 @@
 # Smikhut: the construct state
 
-Smikhut is a way of joining two nouns so that they form one complete meaning: a teacher’s book, a Hebrew lesson, the door of a house. English usually expresses this relationship with “of,” a possessive, or a compound noun; Hebrew simply places two nouns next to each other.
+Smikhut is two nouns side by side that together name one thing. The second word narrows down the first: “house” + “book” = “school.”
 
-In smikhut:
+- בֵּית סֵפֶר – beit séfer – a school
+- שִׁיעוּר עִבְרִית – shi’úr ivrít – a Hebrew lesson
+- כּוֹס מַיִם – kos máyim – a glass of water
 
-- two nouns stand next to each other;
-- the second word specifies the first: whose it is, what it concerns, or what it is for;
-- the first word often changes form and sounds different from its dictionary form.
+## The first word changes
 
-## Basic examples
+The second word stays the same, but the first often has a different form.
 
-- סֵפֶר מוֹרֶה – sefer more – a teacher’s book
-- שִׁיעוּר עִבְרִית – shiur ivrit – a Hebrew lesson
-- חֶדֶר יְלָדִים – kheder yeladim – a children’s room; a room for children
-- בֵּית סֵפֶר – beit sefer – school
+Feminine words in ה take ת:
 
-## How the first word changes
+- מִשְׁפָּחָה – mishpakhá – family
+- מִשְׁפַּחַת כֹּהֵן – mishpákhat kohén – the Cohen family
+- עוּגָה – ugá – cake
+- עוּגַת שׁוֹקוֹלָד – ugát shokolád – chocolate cake
 
-The second word in smikhut usually sounds as it does in the dictionary. The first often takes a special linked form. The change depends on the gender and number of the first word.
+In the plural, ־ִים becomes ־ֵי:
 
-### Masculine singular
+- סְפָרִים – sfarím – books
+- סִפְרֵי יְלָדִים – sifréi yeladím – children’s books
 
-The first word may change very little, or it may change its vowels noticeably.
+The ending ־וֹת stays:
 
-- סֵפֶר מוֹרֶה – sefer more – a teacher’s book
-- חֶדֶר יְלָדִים – kheder yeladim – a children’s room
+- שְׁאֵלוֹת תַּלְמִידִים – she’elót talmidím – students’ questions
 
-The clearest example is בַּיִת → בֵּית:
+In some words the vowels change:
 
-- בַּיִת – bayit – house
-- בֵּית סֵפֶר – beit sefer – school
+- בַּיִת / בֵּית קָפֶה – báyit / beit kafé – house / café
+- חֶדֶר / חֲדַר יְלָדִים – khéder / khadár yeladím – room / children’s room
 
-### Feminine singular
+## The article goes on the second word
 
-Words ending in ה often change to a form ending in ת:
+- בֵּית סֵפֶר – beit séfer – a school
+- בֵּית הַסֵּפֶר – beit ha-séfer – the school
+- רֹאשׁ הָעִיר – rosh ha-ir – the mayor, literally “head of the city”
 
-- מִשְׁפָּחָה – mishpakha – family
-- מִשְׁפַּחַת יֶלֶד – mishpakhat yeled – a boy’s family
+## Compare
 
-- שָׁנָה – shana – year
-- שְׁנַת לִמּוּד – shnat limud – an academic year
+The second word is an adjective:
 
-- מְדִינָה – medina – state, country
-- מְדִינַת יִשְׂרָאֵל – medinat Yisrael – the State of Israel
+- סֵפֶר טוֹב – séfer tov – a good book
 
-In feminine singular forms, notice not only the final letter but the change in the whole sound: מִשְׁפָּחָה → מִשְׁפַּחַת, שָׁנָה → שְׁנַת, מְדִינָה → מְדִינַת.
+The second word is a noun, so this is smikhut:
 
-### Masculine plural
+- סֵפֶר יְלָדִים – séfer yeladím – a children’s book
 
-Words ending in ־ים very often change to a form ending in ־י in smikhut:
+In conversation, belonging to a person is more often expressed with שֶׁל:
 
-- יְלָדִים – yeladim – children
-- יַלְדֵי הַכִּתָּה – yaldei ha-kita – the children of the class
+- הַסֵּפֶר שֶׁל הַיֶּלֶד – ha-séfer shel ha-yéled – the boy’s book
 
-- סְפָרִים – sfarim – books
-- סִפְרֵי יְלָדִים – sifrei yeladim – children’s books; books for children
+## Common mistake
 
-This is one of the most useful patterns for recognizing smikhut in a text.
+- Putting the article on the first word. Correct: בֵּית הַסֵּפֶר, not הַבֵּית סֵפֶר.
 
-### Feminine plural
+## In short
 
-In writing, the ending ־ות often stays the same, although the pronunciation may change slightly:
-
-- שְׁאֵלוֹת – she’elot – questions
-- שְׁאֵלוֹת תַּלְמִידִים – she’elot talmidim – students’ questions
-
-- דְּלָתוֹת – dlatot – doors
-- דַּלְתוֹת הַבַּיִת – daltot ha-bayit – the doors of the house
-
-The important point is not to look for a separate new ending, but to become familiar with complete forms inside phrases.
-
-## Definiteness in smikhut
-
-When the whole phrase is definite, the article ה appears on the second word, not the first.
-
-- דֶּלֶת בַּיִת – delet bayit – a house door
-- דֶּלֶת הַבַּיִת – delet ha-bayit – the door of the house
-
-- רֹאשׁ עִיר – rosh ir – head of a city
-- רֹאשׁ הָעִיר – rosh ha-ir – the mayor; head of the city
-
-## Smikhut and an adjective are not the same
-
-This is one of the most important distinctions. In similar-looking pairs, the second word can be either an adjective or a noun:
-
-- סֵפֶר טוֹב – sefer tov – a good book (the second word is an adjective)
-- סֵפֶר יְלָדִים – sefer yeladim – a children’s book; a book for children (the second word is a noun, so this is smikhut)
-
-## Common patterns
-
-- בֵּית סֵפֶר – school
-- בֵּית חוֹלִים – hospital
-- שִׁיעוּר עִבְרִית – Hebrew lesson
-- סֵפֶר יְלָדִים – children’s book
-- דֶּלֶת הַבַּיִת – the door of the house
-- מְדִינַת יִשְׂרָאֵל – the State of Israel
-- סִפְרֵי יְלָדִים – children’s books
-
-## Common mistakes
-
-- Confusing smikhut with a noun-plus-adjective phrase. In סֵפֶר טוֹב the second word is an adjective; in סֵפֶר יְלָדִים it is a noun in smikhut.
-- Expecting the article on the first word. In smikhut, definiteness is normally marked on the second word: דֶּלֶת הַבַּיִת.
-- Translating word by word too mechanically. שִׁיעוּר עִבְרִית is “a Hebrew lesson,” not “Hebrew lesson” in Hebrew word order. בֵּית חוֹלִים is “hospital,” not literally a “house of sick people” in ordinary English.
-- Reading the first word as if it stood alone. In smikhut it often changes form: בַּיִת → בֵּית, מִשְׁפָּחָה → מִשְׁפַּחַת, יְלָדִים → יַלְדֵי.
+- Smikhut is two nouns side by side, with no word for “of” or “for.”
+- The first word changes: בַּיִת – בֵּית, מִשְׁפָּחָה – מִשְׁפַּחַת.
+- The article goes only on the second word.

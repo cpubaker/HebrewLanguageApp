@@ -2,39 +2,39 @@
 
 ## Infinitive
 
-- לְאוֹתֵת (leotét)
+- לְאוֹתֵת (le’otét)
 
 ## Present tense
 
-- masculine singular: מְאוֹתֵת (meotét)
-- feminine singular: מְאוֹתֶתֶת (meotétet)
-- masculine plural: מְאוֹתְתִים (meotetím)
-- feminine plural: מְאוֹתְתוֹת (meotetót)
+- masculine singular: מְאוֹתֵת (me’otét)
+- feminine singular: מְאוֹתֶתֶת (me’otétet)
+- masculine plural: מְאוֹתְתִים (me’otetím)
+- feminine plural: מְאוֹתְתוֹת (me’otetót)
 
 ## Past tense
 
-- I (m.): אוֹתַתִּי (otátti)
-- I (f.): אוֹתַתִּי (otátti)
-- you (m. sg.): אוֹתַתָּ (otátta)
-- you (f. sg.): אוֹתַתְּ (otátet)
+- I (m.): אוֹתַתִּי (otáti)
+- I (f.): אוֹתַתִּי (otáti)
+- you (m. sg.): אוֹתַתָּ (otáta)
+- you (f. sg.): אוֹתַתְּ (otát)
 - he: אוֹתֵת (otét)
 - she: אוֹתְתָה (otetá)
 - we: אוֹתַתְנוּ (otátnu)
-- you (m./mixed pl.): אוֹתַתֶּם (otattém)
-- you (f. pl.): אוֹתַתֶּן (otattén)
+- you (m./mixed pl.): אוֹתַתֶּם (otatém)
+- you (f. pl.): אוֹתַתֶּן (otatén)
 - they: אוֹתְתוּ (otetú)
 
 ## Future tense
 
-- I: אֲאוֹתֵת (aotét)
-- you (m. sg.): תְּאוֹתֵת (teotét)
-- you (f. sg.): תְּאוֹתְתִי (teotetí)
-- he: יְאוֹתֵת (yeotét)
-- she: תְּאוֹתֵת (teotét)
-- we: נְאוֹתֵת (neotét)
-- you (m./mixed pl.): תְּאוֹתְתוּ (teotetú)
-- you (f. pl.): תְּאוֹתֵתְנָה (teotétna)
-- they: יְאוֹתְתוּ (yeotetú)
+- I: אֲאוֹתֵת (a’otét)
+- you (m. sg.): תְּאוֹתֵת (te’otét)
+- you (f. sg.): תְּאוֹתְתִי (te’otetí)
+- he: יְאוֹתֵת (ye’otét)
+- she: תְּאוֹתֵת (te’otét)
+- we: נְאוֹתֵת (ne’otét)
+- you (m./mixed pl.): תְּאוֹתְתוּ (te’otetú)
+- you (f. pl.): תְּאוֹתֵתְנָה (te’otétna)
+- they: יְאוֹתְתוּ (ye’otetú)
 
 ## Imperative
 

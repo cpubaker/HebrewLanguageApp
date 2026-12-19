@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): פְּגֹשׁ (pgósh)
+- (you, m. sg.): פְּגֹשׁ (pgosh)
 - (you, f. sg.): פִּגְשִׁי (pigshí)
 - (you, pl.): פִּגְשׁוּ (pigshú)

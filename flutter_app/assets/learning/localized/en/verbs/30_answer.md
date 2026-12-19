@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲנוֹת (laanót)
+- לַעֲנוֹת (la’anót)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱנֶה (eené)
-- you (m. sg.): תַּעֲנֶה (taané)
-- you (f. sg.): תַּעֲנִי (taaní)
-- he: יַעֲנֶה (yaané)
-- she: תַּעֲנֶה (taané)
-- we: נַעֲנֶה (naané)
-- you (m./mixed pl.): תַּעֲנוּ (taanú)
-- you (f. pl.): תַּעֲנֶינָה (taanéyna)
-- they: יַעֲנוּ (yaanú)
+- I: אֶעֱנֶה (e’ené)
+- you (m. sg.): תַּעֲנֶה (ta’ané)
+- you (f. sg.): תַּעֲנִי (ta’aní)
+- he: יַעֲנֶה (ya’ané)
+- she: תַּעֲנֶה (ta’ané)
+- we: נַעֲנֶה (na’ané)
+- you (m./mixed pl.): תַּעֲנוּ (ta’anú)
+- you (f. pl.): תַּעֲנֶינָה (ta’anéna)
+- they: יַעֲנוּ (ya’anú)
 
 ## Imperative
 

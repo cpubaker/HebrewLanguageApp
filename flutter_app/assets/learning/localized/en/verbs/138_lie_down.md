@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): שְׁכַב (shkháv)
+- (you, m. sg.): שְׁכַב (shkhav)
 - (you, f. sg.): שִׁכְבִי (shikhví)
 - (you, pl.): שִׁכְבוּ (shikhvú)

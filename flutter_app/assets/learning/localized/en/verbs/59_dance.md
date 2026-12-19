@@ -28,16 +28,16 @@
 
 - I: אֶרְקֹד (erkód)
 - you (m. sg.): תִּרְקֹד (tirkód)
-- you (f. sg.): תִּרְקְדִי (tirkdí)
+- you (f. sg.): תִּרְקְדִי (tirkedí)
 - he: יִרְקֹד (yirkód)
 - she: תִּרְקֹד (tirkód)
 - we: נִרְקֹד (nirkód)
-- you (m./mixed pl.): תִּרְקְדוּ (tirkdú)
+- you (m./mixed pl.): תִּרְקְדוּ (tirkedú)
 - you (f. pl.): תִּרְקֹדְנָה (tirkódna)
-- they: יִרְקְדוּ (yirkdú)
+- they: יִרְקְדוּ (yirkedú)
 
 ## Imperative
 
-- (you, m. sg.): רְקֹד (rkód)
+- (you, m. sg.): רְקֹד (rkod)
 - (you, f. sg.): רִקְדִי (rikdí)
 - (you, pl.): רִקְדוּ (rikdú)

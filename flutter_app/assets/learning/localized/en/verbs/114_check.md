@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): בְּדֹק (bdók)
+- (you, m. sg.): בְּדֹק (bdok)
 - (you, f. sg.): בִּדְקִי (bidkí)
 - (you, pl.): בִּדְקוּ (bidkú)

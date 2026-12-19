@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְתָאֵר (letaér)
+- לְתָאֵר (leta’ér)
 
 ## Present tense
 
-- masculine singular: מְתָאֵר (metaér)
-- feminine singular: מְתָאֶרֶת (metaéret)
-- masculine plural: מְתָאֲרִים (metaarím)
-- feminine plural: מְתָאֲרוֹת (metaarót)
+- masculine singular: מְתָאֵר (meta’ér)
+- feminine singular: מְתָאֶרֶת (meta’éret)
+- masculine plural: מְתָאֲרִים (meta’arím)
+- feminine plural: מְתָאֲרוֹת (meta’arót)
 
 ## Past tense
 
-- I (m.): תֵּאַרְתִּי (teárti)
-- I (f.): תֵּאַרְתִּי (teárti)
-- you (m. sg.): תֵּאַרְתָּ (teárta)
-- you (f. sg.): תֵּאַרְתְּ (teárt)
-- he: תֵּאֵר (teér)
-- she: תֵּאֲרָה (teará)
-- we: תֵּאַרְנוּ (teárnu)
-- you (m./mixed pl.): תֵּאַרְתֶּם (teartém)
-- you (f. pl.): תֵּאַרְתֶּן (teartén)
-- they: תֵּאֲרוּ (tearú)
+- I (m.): תֵּאַרְתִּי (te’árti)
+- I (f.): תֵּאַרְתִּי (te’árti)
+- you (m. sg.): תֵּאַרְתָּ (te’árta)
+- you (f. sg.): תֵּאַרְתְּ (te’árt)
+- he: תֵּאֵר (te’ér)
+- she: תֵּאֲרָה (te’ará)
+- we: תֵּאַרְנוּ (te’árnu)
+- you (m./mixed pl.): תֵּאַרְתֶּם (te’artém)
+- you (f. pl.): תֵּאַרְתֶּן (te’artén)
+- they: תֵּאֲרוּ (te’arú)
 
 ## Future tense
 
-- I: אֲתָאֵר (ataér)
-- you (m. sg.): תְּתָאֵר (tetaér)
-- you (f. sg.): תְּתָאֲרִי (tetaarí)
-- he: יְתָאֵר (yetaér)
-- she: תְּתָאֵר (tetaér)
-- we: נְתָאֵר (netaér)
-- you (m./mixed pl.): תְּתָאֲרוּ (tetaarú)
-- you (f. pl.): תְּתָאֵרְנָה (tetaérna)
-- they: יְתָאֲרוּ (yetaarú)
+- I: אֲתָאֵר (ata’ér)
+- you (m. sg.): תְּתָאֵר (teta’ér)
+- you (f. sg.): תְּתָאֲרִי (teta’arí)
+- he: יְתָאֵר (yeta’ér)
+- she: תְּתָאֵר (teta’ér)
+- we: נְתָאֵר (neta’ér)
+- you (m./mixed pl.): תְּתָאֲרוּ (teta’arú)
+- you (f. pl.): תְּתָאֵרְנָה (teta’érna)
+- they: יְתָאֲרוּ (yeta’arú)
 
 ## Imperative
 
-- (you, m. sg.): תָּאֵר (taér)
-- (you, f. sg.): תָּאֲרִי (taarí)
-- (you, pl.): תָּאֲרוּ (taarú)
+- (you, m. sg.): תָּאֵר (ta’ér)
+- (you, f. sg.): תָּאֲרִי (ta’arí)
+- (you, pl.): תָּאֲרוּ (ta’arú)

@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲקֹב (laakóv)
+- לַעֲקֹב (la’akóv)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱקֹב (eekóv)
-- you (m. sg.): תַּעֲקֹב (taakóv)
-- you (f. sg.): תַּעַקְבִי (taakví)
-- he: יַעֲקֹב (yaakóv)
-- she: תַּעֲקֹב (taakóv)
-- we: נַעֲקֹב (naakóv)
-- you (m./mixed pl.): תַּעַקְבוּ (taakvú)
-- you (f. pl.): תַּעֲקֹבְנָה (taakóvna)
-- they: יַעַקְבוּ (yaakvú)
+- I: אֶעֱקֹב (e’ekóv)
+- you (m. sg.): תַּעֲקֹב (ta’akóv)
+- you (f. sg.): תַּעַקְבִי (ta’akví)
+- he: יַעֲקֹב (ya’akóv)
+- she: תַּעֲקֹב (ta’akóv)
+- we: נַעֲקֹב (na’akóv)
+- you (m./mixed pl.): תַּעַקְבוּ (ta’akvú)
+- you (f. pl.): תַּעֲקֹבְנָה (ta’akóvna)
+- they: יַעַקְבוּ (ya’akvú)
 
 ## Imperative
 

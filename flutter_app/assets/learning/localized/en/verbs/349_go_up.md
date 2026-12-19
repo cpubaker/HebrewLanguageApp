@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לַעֲלוֹת (laalót)
+- לַעֲלוֹת (la’alót)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶעֱלֶה (eelé)
-- you (m. sg.): תַּעֲלֶה (taalé)
-- you (f. sg.): תַּעֲלִי (taalí)
-- he: יַעֲלֶה (yaalé)
-- she: תַּעֲלֶה (taalé)
-- we: נַעֲלֶה (naalé)
-- you (m./mixed pl.): תַּעֲלוּ (taalú)
-- you (f. pl.): תַּעֲלֶינָה (taaléyna)
-- they: יַעֲלוּ (yaalú)
+- I: אֶעֱלֶה (e’elé)
+- you (m. sg.): תַּעֲלֶה (ta’alé)
+- you (f. sg.): תַּעֲלִי (ta’alí)
+- he: יַעֲלֶה (ya’alé)
+- she: תַּעֲלֶה (ta’alé)
+- we: נַעֲלֶה (na’alé)
+- you (m./mixed pl.): תַּעֲלוּ (ta’alú)
+- you (f. pl.): תַּעֲלֶינָה (ta’aléna)
+- they: יַעֲלוּ (ya’alú)
 
 ## Imperative
 

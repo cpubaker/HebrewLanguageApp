@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): פְּרֹס (prós)
+- (you, m. sg.): פְּרֹס (pros)
 - (you, f. sg.): פִּרְסִי (pirsí)
 - (you, pl.): פִּרְסוּ (pirsú)

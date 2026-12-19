@@ -8,8 +8,8 @@
 
 - masculine singular: כּוֹלֵל (kolél)
 - feminine singular: כּוֹלֶלֶת (kolélet)
-- masculine plural: כּוֹלְלִים (kollím)
-- feminine plural: כּוֹלְלוֹת (kollót)
+- masculine plural: כּוֹלְלִים (kolelím)
+- feminine plural: כּוֹלְלוֹת (kolelót)
 
 ## Past tense
 
@@ -18,11 +18,11 @@
 - you (m. sg.): כָּלַלְתָּ (kalálta)
 - you (f. sg.): כָּלַלְתְּ (kalált)
 - he: כָּלַל (kalál)
-- she: כָּלְלָה (kallá)
+- she: כָּלְלָה (kalelá)
 - we: כָּלַלְנוּ (kalálnu)
 - you (m./mixed pl.): כְּלַלְתֶּם (klaltém)
 - you (f. pl.): כְּלַלְתֶּן (klaltén)
-- they: כָּלְלוּ (kallú)
+- they: כָּלְלוּ (kalelú)
 
 ## Future tense
 
@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): כְּלֹל (klól)
-- (you, f. sg.): כִּלְלִי (killí)
-- (you, pl.): כִּלְלוּ (killú)
+- (you, m. sg.): כְּלֹל (klol)
+- (you, f. sg.): כִּלְלִי (kilelí)
+- (you, pl.): כִּלְלוּ (kilelú)

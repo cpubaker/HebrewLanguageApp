@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַבְטֵחַ (leavtéakh)
+- לְאַבְטֵחַ (le’avtéakh)
 
 ## Present tense
 
-- masculine singular: מְאַבְטֵחַ (meavtéakh)
-- feminine singular: מְאַבְטַחַת (meavtákhat)
-- masculine plural: מְאַבְטְחִים (meavtekhím)
-- feminine plural: מְאַבְטְחוֹת (meavtekhót)
+- masculine singular: מְאַבְטֵחַ (me’avtéakh)
+- feminine singular: מְאַבְטַחַת (me’avtákhat)
+- masculine plural: מְאַבְטְחִים (me’avtekhím)
+- feminine plural: מְאַבְטְחוֹת (me’avtekhót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַבְטֵחַ (aavtéakh)
-- you (m. sg.): תְּאַבְטֵחַ (teavtéakh)
-- you (f. sg.): תְּאַבְטְחִי (teavtekhí)
-- he: יְאַבְטֵחַ (yeavtéakh)
-- she: תְּאַבְטֵחַ (teavtéakh)
-- we: נְאַבְטֵחַ (neavtéakh)
-- you (m./mixed pl.): תְּאַבְטְחוּ (teavtekhú)
-- you (f. pl.): תְּאַבְטַחְנָה (teavtákhna)
-- they: יְאַבְטְחוּ (yeavtekhú)
+- I: אֲאַבְטֵחַ (a’avtéakh)
+- you (m. sg.): תְּאַבְטֵחַ (te’avtéakh)
+- you (f. sg.): תְּאַבְטְחִי (te’avtekhí)
+- he: יְאַבְטֵחַ (ye’avtéakh)
+- she: תְּאַבְטֵחַ (te’avtéakh)
+- we: נְאַבְטֵחַ (ne’avtéakh)
+- you (m./mixed pl.): תְּאַבְטְחוּ (te’avtekhú)
+- you (f. pl.): תְּאַבְטַחְנָה (te’avtákhna)
+- they: יְאַבְטְחוּ (ye’avtekhú)
 
 ## Imperative
 

@@ -28,13 +28,13 @@
 
 - I: אֶחְשֹׁב (ekhshóv)
 - you (m. sg.): תַּחְשֹׁב (takhshóv)
-- you (f. sg.): תַּחְשְׁבִי (takhshví)
+- you (f. sg.): תַּחְשְׁבִי (takhsheví)
 - he: יַחְשֹׁב (yakhshóv)
 - she: תַּחְשֹׁב (takhshóv)
 - we: נַחְשֹׁב (nakhshóv)
-- you (m./mixed pl.): תַּחְשְׁבוּ (takhshvú)
+- you (m./mixed pl.): תַּחְשְׁבוּ (takhshevú)
 - you (f. pl.): תַּחְשֹׁבְנָה (takhshóvna)
-- they: יַחְשְׁבוּ (yakhshvú)
+- they: יַחְשְׁבוּ (yakhshevú)
 
 ## Imperative
 

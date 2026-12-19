@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַאֲמִין (lehaamín)
+- לְהַאֲמִין (leha’amín)
 
 ## Present tense
 
-- masculine singular: מַאֲמִין (maamín)
-- feminine singular: מַאֲמִינָה (maaminá)
-- masculine plural: מַאֲמִינִים (maaminím)
-- feminine plural: מַאֲמִינוֹת (maaminót)
+- masculine singular: מַאֲמִין (ma’amín)
+- feminine singular: מַאֲמִינָה (ma’aminá)
+- masculine plural: מַאֲמִינִים (ma’aminím)
+- feminine plural: מַאֲמִינוֹת (ma’aminót)
 
 ## Past tense
 
-- I (m.): הֶאֱמַנְתִּי (heemánti)
-- I (f.): הֶאֱמַנְתִּי (heemánti)
-- you (m. sg.): הֶאֱמַנְתָּ (heemánta)
-- you (f. sg.): הֶאֱמַנְתְּ (heemánt)
-- he: הֶאֱמִין (heemín)
-- she: הֶאֱמִינָה (heemína)
-- we: הֶאֱמַנּוּ (heemánu)
-- you (m./mixed pl.): הֶאֱמַנְתֶּם (heemantém)
-- you (f. pl.): הֶאֱמַנְתֶּן (heemantén)
-- they: הֶאֱמִינוּ (heemínu)
+- I (m.): הֶאֱמַנְתִּי (he’emánti)
+- I (f.): הֶאֱמַנְתִּי (he’emánti)
+- you (m. sg.): הֶאֱמַנְתָּ (he’emánta)
+- you (f. sg.): הֶאֱמַנְתְּ (he’emánt)
+- he: הֶאֱמִין (he’emín)
+- she: הֶאֱמִינָה (he’emína)
+- we: הֶאֱמַנּוּ (he’emánu)
+- you (m./mixed pl.): הֶאֱמַנְתֶּם (he’emantém)
+- you (f. pl.): הֶאֱמַנְתֶּן (he’emantén)
+- they: הֶאֱמִינוּ (he’emínu)
 
 ## Future tense
 
-- I: אַאֲמִין (aamín)
-- you (m. sg.): תַּאֲמִין (taamín)
-- you (f. sg.): תַּאֲמִינִי (taamíni)
-- he: יַאֲמִין (yaamín)
-- she: תַּאֲמִין (taamín)
-- we: נַאֲמִין (naamín)
-- you (m./mixed pl.): תַּאֲמִינוּ (taamínu)
-- you (f. pl.): תַּאֲמֵנָּה (taaména)
-- they: יַאֲמִינוּ (yaamínu)
+- I: אַאֲמִין (a’amín)
+- you (m. sg.): תַּאֲמִין (ta’amín)
+- you (f. sg.): תַּאֲמִינִי (ta’amíni)
+- he: יַאֲמִין (ya’amín)
+- she: תַּאֲמִין (ta’amín)
+- we: נַאֲמִין (na’amín)
+- you (m./mixed pl.): תַּאֲמִינוּ (ta’amínu)
+- you (f. pl.): תַּאֲמֵנָּה (ta’aména)
+- they: יַאֲמִינוּ (ya’amínu)
 
 ## Imperative
 
-- (you, m. sg.): הַאֲמֵן (haamén)
-- (you, f. sg.): הַאֲמִינִי (haamíni)
-- (you, pl.): הַאֲמִינוּ (haamínu)
+- (you, m. sg.): הַאֲמֵן (ha’amén)
+- (you, f. sg.): הַאֲמִינִי (ha’amíni)
+- (you, pl.): הַאֲמִינוּ (ha’amínu)

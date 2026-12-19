@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַאֲזִין (lehaazín)
+- לְהַאֲזִין (leha’azín)
 
 ## Present tense
 
-- masculine singular: מַאֲזִין (maazín)
-- feminine singular: מַאֲזִינָה (maaziná)
-- masculine plural: מַאֲזִינִים (maaziním)
-- feminine plural: מַאֲזִינוֹת (maazinót)
+- masculine singular: מַאֲזִין (ma’azín)
+- feminine singular: מַאֲזִינָה (ma’aziná)
+- masculine plural: מַאֲזִינִים (ma’aziním)
+- feminine plural: מַאֲזִינוֹת (ma’azinót)
 
 ## Past tense
 
-- I (m.): הֶאֱזַנְתִּי (heezánti)
-- I (f.): הֶאֱזַנְתִּי (heezánti)
-- you (m. sg.): הֶאֱזַנְתָּ (heezánta)
-- you (f. sg.): הֶאֱזַנְתְּ (heezánt)
-- he: הֶאֱזִין (heezín)
-- she: הֶאֱזִינָה (heezína)
-- we: הֶאֱזַנּוּ (heezánu)
-- you (m./mixed pl.): הֶאֱזַנְתֶּם (heezantém)
-- you (f. pl.): הֶאֱזַנְתֶּן (heezantén)
-- they: הֶאֱזִינוּ (heezínu)
+- I (m.): הֶאֱזַנְתִּי (he’ezánti)
+- I (f.): הֶאֱזַנְתִּי (he’ezánti)
+- you (m. sg.): הֶאֱזַנְתָּ (he’ezánta)
+- you (f. sg.): הֶאֱזַנְתְּ (he’ezánt)
+- he: הֶאֱזִין (he’ezín)
+- she: הֶאֱזִינָה (he’ezína)
+- we: הֶאֱזַנּוּ (he’ezánu)
+- you (m./mixed pl.): הֶאֱזַנְתֶּם (he’ezantém)
+- you (f. pl.): הֶאֱזַנְתֶּן (he’ezantén)
+- they: הֶאֱזִינוּ (he’ezínu)
 
 ## Future tense
 
-- I: אַאֲזִין (aazín)
-- you (m. sg.): תַּאֲזִין (taazín)
-- you (f. sg.): תַּאֲזִינִי (taazíni)
-- he: יַאֲזִין (yaazín)
-- she: תַּאֲזִין (taazín)
-- we: נַאֲזִין (naazín)
-- you (m./mixed pl.): תַּאֲזִינוּ (taazínu)
-- you (f. pl.): תַּאֲזֵנָּה (taazéna)
-- they: יַאֲזִינוּ (yaazínu)
+- I: אַאֲזִין (a’azín)
+- you (m. sg.): תַּאֲזִין (ta’azín)
+- you (f. sg.): תַּאֲזִינִי (ta’azíni)
+- he: יַאֲזִין (ya’azín)
+- she: תַּאֲזִין (ta’azín)
+- we: נַאֲזִין (na’azín)
+- you (m./mixed pl.): תַּאֲזִינוּ (ta’azínu)
+- you (f. pl.): תַּאֲזֵנָּה (ta’azéna)
+- they: יַאֲזִינוּ (ya’azínu)
 
 ## Imperative
 
-- (you, m. sg.): הַאֲזֵן (haazén)
-- (you, f. sg.): הַאֲזִינִי (haazíni)
-- (you, pl.): הַאֲזִינוּ (haazínu)
+- (you, m. sg.): הַאֲזֵן (ha’azén)
+- (you, f. sg.): הַאֲזִינִי (ha’azíni)
+- (you, pl.): הַאֲזִינוּ (ha’azínu)

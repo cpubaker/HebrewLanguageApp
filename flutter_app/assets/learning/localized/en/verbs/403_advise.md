@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְיַעֵץ (leyaéts)
+- לְיַעֵץ (leya’éts)
 
 ## Present tense
 
-- masculine singular: מְיַעֵץ (meyaéts)
-- feminine singular: מְיַעֶצֶת (meyaétset)
-- masculine plural: מְיַעֲצִים (meyaatsím)
-- feminine plural: מְיַעֲצוֹת (meyaatsót)
+- masculine singular: מְיַעֵץ (meya’éts)
+- feminine singular: מְיַעֶצֶת (meya’étset)
+- masculine plural: מְיַעֲצִים (meya’atsím)
+- feminine plural: מְיַעֲצוֹת (meya’atsót)
 
 ## Past tense
 
-- I (m.): יִעַצְתִּי (yiátsti)
-- I (f.): יִעַצְתִּי (yiátsti)
-- you (m. sg.): יִעַצְתָּ (yiátsta)
-- you (f. sg.): יִעַצְתְּ (yiátst)
-- he: יִעֵץ (yiéts)
-- she: יִעֲצָה (yiatsá)
-- we: יִעַצְנוּ (yiátsnu)
-- you (m./mixed pl.): יִעַצְתֶּם (yiatstém)
-- you (f. pl.): יִעַצְתֶּן (yiatstén)
-- they: יִעֲצוּ (yiatsú)
+- I (m.): יִעַצְתִּי (yi’átsti)
+- I (f.): יִעַצְתִּי (yi’átsti)
+- you (m. sg.): יִעַצְתָּ (yi’átsta)
+- you (f. sg.): יִעַצְתְּ (yi’átst)
+- he: יִעֵץ (yi’éts)
+- she: יִעֲצָה (yi’atsá)
+- we: יִעַצְנוּ (yi’átsnu)
+- you (m./mixed pl.): יִעַצְתֶּם (yi’atstém)
+- you (f. pl.): יִעַצְתֶּן (yi’atstén)
+- they: יִעֲצוּ (yi’atsú)
 
 ## Future tense
 
-- I: אֲיַעֵץ (ayaéts)
-- you (m. sg.): תְּיַעֵץ (teyaéts)
-- you (f. sg.): תְּיַעֲצִי (teyaatsí)
-- he: יְיַעֵץ (yeyaéts)
-- she: תְּיַעֵץ (teyaéts)
-- we: נְיַעֵץ (neyaéts)
-- you (m./mixed pl.): תְּיַעֲצוּ (teyaatsú)
-- you (f. pl.): תְּיַעֵצְנָה (teyaétsna)
-- they: יְיַעֲצוּ (yeyaatsú)
+- I: אֲיַעֵץ (aya’éts)
+- you (m. sg.): תְּיַעֵץ (teya’éts)
+- you (f. sg.): תְּיַעֲצִי (teya’atsí)
+- he: יְיַעֵץ (yeya’éts)
+- she: תְּיַעֵץ (teya’éts)
+- we: נְיַעֵץ (neya’éts)
+- you (m./mixed pl.): תְּיַעֲצוּ (teya’atsú)
+- you (f. pl.): תְּיַעֵצְנָה (teya’étsna)
+- they: יְיַעֲצוּ (yeya’atsú)
 
 ## Imperative
 
-- (you, m. sg.): יַעֵץ (yaéts)
-- (you, f. sg.): יַעֲצִי (yaatsí)
-- (you, pl.): יַעֲצוּ (yaatsú)
+- (you, m. sg.): יַעֵץ (ya’éts)
+- (you, f. sg.): יַעֲצִי (ya’atsí)
+- (you, pl.): יַעֲצוּ (ya’atsú)

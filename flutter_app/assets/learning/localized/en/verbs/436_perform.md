@@ -7,9 +7,9 @@
 ## Present tense
 
 - masculine singular: מְבַצֵּעַ (mevatséa)
-- feminine singular: מְבַצַּעַת (mevatsáat)
-- masculine plural: מְבַצְּעִים (mevatsím)
-- feminine plural: מְבַצְּעוֹת (mevatsót)
+- feminine singular: מְבַצַּעַת (mevatsá’at)
+- masculine plural: מְבַצְּעִים (mevats’ím)
+- feminine plural: מְבַצְּעוֹת (mevats’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): בִּצַּעְתָּ (bitsáta)
 - you (f. sg.): בִּצַּעְתְּ (bitsát)
 - he: בִּצֵּעַ (bitséa)
-- she: בִּצְּעָה (bitsá)
+- she: בִּצְּעָה (bits’á)
 - we: בִּצַּעְנוּ (bitsánu)
-- you (m./mixed pl.): בִּצַּעְתֶּם (bitsaatém)
-- you (f. pl.): בִּצַּעְתֶּן (bitsaatén)
-- they: בִּצְּעוּ (bitsú)
+- you (m./mixed pl.): בִּצַּעְתֶּם (bitsa’atém)
+- you (f. pl.): בִּצַּעְתֶּן (bitsa’atén)
+- they: בִּצְּעוּ (bits’ú)
 
 ## Future tense
 
 - I: אֲבַצֵּעַ (avatséa)
 - you (m. sg.): תְּבַצֵּעַ (tevatséa)
-- you (f. sg.): תְּבַצְּעִי (tevatsí)
+- you (f. sg.): תְּבַצְּעִי (tevats’í)
 - he: יְבַצֵּעַ (yevatséa)
 - she: תְּבַצֵּעַ (tevatséa)
 - we: נְבַצֵּעַ (nevatséa)
-- you (m./mixed pl.): תְּבַצְּעוּ (tevatsú)
+- you (m./mixed pl.): תְּבַצְּעוּ (tevats’ú)
 - you (f. pl.): תְּבַצַּעְנָה (tevatsána)
-- they: יְבַצְּעוּ (yevatsú)
+- they: יְבַצְּעוּ (yevats’ú)
 
 ## Imperative
 
 - (you, m. sg.): בַּצֵּעַ (batséa)
-- (you, f. sg.): בַּצְּעִי (batsí)
-- (you, pl.): בַּצְּעוּ (batsú)
+- (you, f. sg.): בַּצְּעִי (bats’í)
+- (you, pl.): בַּצְּעוּ (bats’ú)

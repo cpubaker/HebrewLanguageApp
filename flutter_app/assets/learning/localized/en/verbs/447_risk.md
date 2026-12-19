@@ -19,7 +19,7 @@
 - you (f. sg.): הִסְתַּכַּנְתְּ (histakánt)
 - he: הִסְתַּכֵּן (histakén)
 - she: הִסְתַּכְּנָה (histakná)
-- we: הִסְתַּכַּנּוּ (histakánnu)
+- we: הִסְתַּכַּנּוּ (histakánu)
 - you (m./mixed pl.): הִסְתַּכַּנְתֶּם (histakantém)
 - you (f. pl.): הִסְתַּכַּנְתֶּן (histakantén)
 - they: הִסְתַּכְּנוּ (histaknú)
@@ -33,7 +33,7 @@
 - she: תִּסְתַּכֵּן (tistakén)
 - we: נִסְתַּכֵּן (nistakén)
 - you (m./mixed pl.): תִּסְתַּכְּנוּ (tistaknú)
-- you (f. pl.): תִּסְתַּכֵּנָּה (tistakénna)
+- you (f. pl.): תִּסְתַּכֵּנָּה (tistakéna)
 - they: יִסְתַּכְּנוּ (yistaknú)
 
 ## Imperative

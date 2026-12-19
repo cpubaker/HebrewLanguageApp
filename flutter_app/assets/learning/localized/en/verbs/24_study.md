@@ -20,24 +20,24 @@
 - he: לָמַד (lamád)
 - she: לָמְדָה (lamdá)
 - we: לָמַדְנוּ (lamádnu)
-- you (m./mixed pl.): לְמַדְתֶּם (lmadtém)
-- you (f. pl.): לְמַדְתֶּן (lmadtén)
+- you (m./mixed pl.): לְמַדְתֶּם (lemadtém)
+- you (f. pl.): לְמַדְתֶּן (lemadtén)
 - they: לָמְדוּ (lamdú)
 
 ## Future tense
 
 - I: אֶלְמַד (elmád)
 - you (m. sg.): תִּלְמַד (tilmád)
-- you (f. sg.): תִּלְמְדִי (tilmdí)
+- you (f. sg.): תִּלְמְדִי (tilmedí)
 - he: יִלְמַד (yilmád)
 - she: תִּלְמַד (tilmád)
 - we: נִלְמַד (nilmád)
-- you (m./mixed pl.): תִּלְמְדוּ (tilmdú)
+- you (m./mixed pl.): תִּלְמְדוּ (tilmedú)
 - you (f. pl.): תִּלְמַדְנָה (tilmádna)
-- they: יִלְמְדוּ (yilmdú)
+- they: יִלְמְדוּ (yilmedú)
 
 ## Imperative
 
-- (you, m. sg.): לְמַד (lmad)
+- (you, m. sg.): לְמַד (lemád)
 - (you, f. sg.): לִמְדִי (limdí)
 - (you, pl.): לִמְדוּ (limdú)

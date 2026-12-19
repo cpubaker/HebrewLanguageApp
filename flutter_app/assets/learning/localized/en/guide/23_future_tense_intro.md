@@ -1,129 +1,61 @@
 # The future tense
 
-The future tense in Hebrew is used for plans, intentions, promises, and actions that will happen later: I will come, we will go, she will work, there will be a lesson tomorrow. At first it can seem intimidating because of the number of forms, but a first feel for the topic really comes from a few very noticeable beginnings of words.
+In the future tense, the beginning of the word shows the person: א is “I,” ת is “you” or “she,” י is “he,” and נ is “we.”
 
-In the future tense, the verb has a characteristic prefix at the beginning of the word. This is the best thing to rely on at the first stages.
+- אֶכְתֹּב – ekhtóv – I will write
+- הוּא יִכְתֹּב – hu yikhtóv – he will write
 
-To start, it is useful to recognize these prefixes:
+## All the forms
 
-- א... – I will ...
-- ת... – you will ... / she will ...
-- י... – he will ...
-- נ... – we will ...
+The verb לִכְתֹּב (to write):
 
-This is not the whole system, but it is enough to make forms feel less chaotic. A broader recurring future-tense pattern can be added later, once these first anchors feel familiar.
+- אֶכְתֹּב – ekhtóv – I will write
+- תִּכְתֹּב – tikhtóv – you will write (to a man); she will write
+- תִּכְתְּבִי – tikhteví – you will write (to a woman)
+- יִכְתֹּב – yikhtóv – he will write
+- נִכְתֹּב – nikhtóv – we will write
+- תִּכְתְּבוּ – tikhtevú – you will write (to a group)
+- יִכְתְּבוּ – yikhtevú – they will write
 
-## A common verb: to be
+The form תִּכְתֹּב has two meanings, so “she” needs the pronoun:
 
-In modern Hebrew, a separate word for “to be” is often not used in the present tense, but it is very active in the future. This makes this group of forms a good introduction to the topic.
+- הִיא תִּכְתֹּב לִי – hi tikhtóv li – she will write to me
 
-- אֶהְיֶה – eheye – I will be
-- תִּהְיֶה – tihye – you will be (to a man) / she will be
-- תִּהְיִי – tihyi – you will be (to a woman)
-- יִהְיֶה – yihye – he will be
-- נִהְיֶה – nihye – we will be
-- תִּהְיוּ – tihyu – you will be
-- יִהְיוּ – yihyu – they will be
+## “Will be”
 
-Examples:
+- אֶהְיֶה – ehyé – I will be
+- תִּהְיֶה – tihyé – you will be (to a man); she will be
+- תִּהְיִי – tihyí – you will be (to a woman)
+- יִהְיֶה – yihyé – he will be
+- נִהְיֶה – nihyé – we will be
+- תִּהְיוּ – tihyú – you will be (to a group)
+- יִהְיוּ – yihyú – they will be
 
-- מָחָר יִהְיֶה שִׁיעוּר – makhar yihye shi'ur – there will be a lesson tomorrow
-- מָחָר תִּהְיֶה פְּגִישָׁה – makhar tihye pgisha – there will be a meeting tomorrow
-- מָחָר אֲנִי אֶהְיֶה בַּבַּיִת – makhar ani eheye ba-bayit – tomorrow I will be at home
-- מָחָר אֲנַחְנוּ נִהְיֶה בַּבַּיִת – makhar anakhnu nihye ba-bayit – tomorrow we will be at home
+## In a sentence
 
-## The future tense with a familiar verb
+- מָחָר אֶהְיֶה בַּבַּיִת – makhár ehyé ba-báyit – tomorrow I will be at home
+- מָתַי תָּבוֹא? – matái tavó? – when will you come? (to a man)
+- הוּא לֹא יִכְתֹּב הַיּוֹם – hu lo yikhtóv ha-yom – he will not write today
 
-After אֶהְיֶה / יִהְיֶה, it is useful to move to a familiar verb and see how the beginning of the form changes.
+Common time words:
 
-### לָלֶכֶת – to go
+- מָחָר – makhár – tomorrow
+- אַחַר כָּךְ – akhár kakh – later; then
+- בַּשָּׁבוּעַ הַבָּא – ba-shavúa ha-ba – next week
 
-- אֵלֵךְ – elekh – I will go
-- תֵּלֵךְ – telekh – you will go (to a man) / she will go
-- תֵּלְכִי – telkhi – you will go (to a woman)
-- יֵלֵךְ – yelekh – he will go
-- נֵלֵךְ – nelekh – we will go
-- תֵּלְכוּ – telkhu – you will go
-- יֵלְכוּ – yelkhu – they will go
+## Saying “don’t”
 
-Examples:
+אַל is followed by the same form as “you” in the future tense:
 
-- מָחָר אֵלֵךְ לְבֵית הַסֵּפֶר – makhar elekh le-veit ha-sefer – tomorrow I will go to school
-- הוּא יֵלֵךְ לָעֲבוֹדָה – hu yelekh la-avoda – he will go to work
-- הִיא תֵּלֵךְ הַבַּיְתָה – hi telekh ha-bayta – she will go home
-- אֲנַחְנוּ נֵלֵךְ יַחַד – anakhnu nelekh yakhad – we will go together
+- אַל תִּכְתֹּב – al tikhtóv – don’t write (to a man)
+- אַל תִּכְתְּבִי – al tikhteví – don’t write (to a woman)
 
-## A few more common verbs
+## Common mistake
 
-These examples are not meant for memorizing a full table immediately. They help your eye get used to the recurring logic of prefixes.
+- Adding a separate word for “will”: אֶהְיֶה לִכְתֹּב. In Hebrew it is one word: אֶכְתֹּב.
 
-### לִקְרוֹא – to read
+## In short
 
-- אֶקְרָא – ekra – I will read
-- תִּקְרָא – tikra – you will read (to a man) / she will read
-- תִּקְרְאִי – tikre'i – you will read (to a woman)
-- יִקְרָא – yikra – he will read
-- נִקְרָא – nikra – we will read
-- תִּקְרְאוּ – tikre'u – you will read
-- יִקְרְאוּ – yikre'u – they will read
-
-### לִכְתֹּב – to write
-
-- אֶכְתֹּב – ekhtov – I will write
-- תִּכְתֹּב – tikhtov – you will write / she will write
-- תִּכְתְּבִי – tikhtevi – you will write (to a woman)
-- יִכְתֹּב – yikhtov – he will write
-- נִכְתֹּב – nikhtov – we will write
-- תִּכְתְּבוּ – tikhtevu – you will write
-- יִכְתְּבוּ – yikhtevu – they will write
-
-### לֶאֱכֹל – to eat
-
-- אֹכַל – okhal – I will eat
-- תֹּאכַל – tokhal – you will eat / she will eat
-- תֹּאכְלִי – tokhli – you will eat (to a woman)
-- יֹאכַל – yokhal – he will eat
-- נֹאכַל – nokhal – we will eat
-- תֹּאכְלוּ – tokhlu – you will eat
-- יֹאכְלוּ – yokhlu – they will eat
-
-## Common time words
-
-The future tense often appears with these words. In real reading, they greatly help establish the time frame:
-
-- מָחָר – tomorrow
-- אַחַר כָּךְ – afterwards; then
-- בַּשָּׁבוּעַ הַבָּא – next week
-- בָּעָתִיד – in the future
-
-Examples:
-
-- מָחָר נִקְרָא אֶת הַטֶּקְסְט – makhar nikra et ha-tekst – tomorrow we will read the text
-- אַחַר כָּךְ נִכְתֹּב – akhar kakh nikhtov – then we will write
-- בַּשָּׁבוּעַ הַבָּא הוּא יַעֲבֹד בַּבַּיִת – ba-shavua ha-ba hu ya'avod ba-bayit – next week he will work at home
-- בָּעָתִיד אֲנִי אֶלְמַד עִבְרִית טוֹב יוֹתֵר – ba-atid ani elmad ivrit tov yoter – in the future I will learn Hebrew better
-
-## Questions and negation
-
-Questions in the future tense are simple: use intonation without changing word order.
-
-- מָחָר תֵּלֵךְ לָעֲבוֹדָה? – makhar telekh la-avoda? – will you go to work tomorrow?
-- מָתַי תָּבוֹא? – matai tavo? – when will you come?
-- הוּא יִקְרָא אֶת הַסֵּפֶר? – hu yikra et ha-sefer? – will he read the book?
-- אֲנַחְנוּ נִהְיֶה בַּבַּיִת? – anakhnu nihye ba-bayit? – will we be at home?
-
-Use לא before the verb for negation:
-
-- מָחָר לֹא אֵלֵךְ לָעֲבוֹדָה – makhar lo elekh la-avoda – tomorrow I will not go to work
-- הוּא לֹא יִקְרָא עַכְשָׁו – hu lo yikra akhshav – he will not read now
-- הִיא לֹא תָּבוֹא מָחָר – hi lo tavo makhar – she will not come tomorrow
-- אֲנַחְנוּ לֹא נִהְיֶה שָׁם – anakhnu lo nihye sham – we will not be there
-
-Separately, when you need to say “don’t do it” (a prohibition or command), use אַל rather than לא with the same future form: אַל תֵּלֵךְ – don’t go.
-
-## Common mistakes
-
-- Trying to learn the entire prefix system at once. At first, it is enough to recognize a few frequent models firmly, such as אֶהְיֶה, יִהְיֶה, אֵלֵךְ, and אֶקְרָא.
-- Not noticing that ת... covers different persons. Forms beginning with ת... often mean both “you” (to a man) and “she.” Context and a pronoun in the sentence help distinguish them.
-- Confusing the future and present tense of one verb. קוֹרֵא means “reads / is reading”; יִקְרָא means “will read.”
-- Forgetting that prohibitions (“don’t do it”) use אַל, not לא: אַל תֵּלֵךְ – don’t go, not לֹא תֵּלֵךְ.
+- Beginning of the word: א is “I,” ת is “you” or “she,” י is “he,” נ is “we.”
+- Plural “you” and “they” also end in “u.”
+- “I will write” and “I will be writing” are the same form.

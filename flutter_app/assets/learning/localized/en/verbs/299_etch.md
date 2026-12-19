@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): חָרַטְתִּי (kharatéti)
-- I (f.): חָרַטְתִּי (kharatéti)
-- you (m. sg.): חָרַטְתָּ (kharatéta)
-- you (f. sg.): חָרַטְתְּ (kharatét)
+- I (m.): חָרַטְתִּי (kharátti)
+- I (f.): חָרַטְתִּי (kharátti)
+- you (m. sg.): חָרַטְתָּ (kharátta)
+- you (f. sg.): חָרַטְתְּ (kharátt)
 - he: חָרַט (kharát)
 - she: חָרְטָה (khartá)
 - we: חָרַטְנוּ (kharátnu)
-- you (m./mixed pl.): חֲרַטְתֶּם (kharatetém)
-- you (f. pl.): חֲרַטְתֶּן (kharatetén)
+- you (m./mixed pl.): חֲרַטְתֶּם (kharattém)
+- you (f. pl.): חֲרַטְתֶּן (kharattén)
 - they: חָרְטוּ (khartú)
 
 ## Future tense

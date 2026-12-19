@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהַאֲכִיל (lehaakhíl)
+- לְהַאֲכִיל (leha’akhíl)
 
 ## Present tense
 
-- masculine singular: מַאֲכִיל (maakhíl)
-- feminine singular: מַאֲכִילָה (maakhilá)
-- masculine plural: מַאֲכִילִים (maakhilím)
-- feminine plural: מַאֲכִילוֹת (maakhilót)
+- masculine singular: מַאֲכִיל (ma’akhíl)
+- feminine singular: מַאֲכִילָה (ma’akhilá)
+- masculine plural: מַאֲכִילִים (ma’akhilím)
+- feminine plural: מַאֲכִילוֹת (ma’akhilót)
 
 ## Past tense
 
-- I (m.): הֶאֱכַלְתִּי (heekhálti)
-- I (f.): הֶאֱכַלְתִּי (heekhálti)
-- you (m. sg.): הֶאֱכַלְתָּ (heekhálta)
-- you (f. sg.): הֶאֱכַלְתְּ (heekhált)
-- he: הֶאֱכִיל (heekhíl)
-- she: הֶאֱכִילָה (heekhíla)
-- we: הֶאֱכַלְנוּ (heekhálnu)
-- you (m./mixed pl.): הֶאֱכַלְתֶּם (heekhaltém)
-- you (f. pl.): הֶאֱכַלְתֶּן (heekhaltén)
-- they: הֶאֱכִילוּ (heekhílu)
+- I (m.): הֶאֱכַלְתִּי (he’ekhálti)
+- I (f.): הֶאֱכַלְתִּי (he’ekhálti)
+- you (m. sg.): הֶאֱכַלְתָּ (he’ekhálta)
+- you (f. sg.): הֶאֱכַלְתְּ (he’ekhált)
+- he: הֶאֱכִיל (he’ekhíl)
+- she: הֶאֱכִילָה (he’ekhíla)
+- we: הֶאֱכַלְנוּ (he’ekhálnu)
+- you (m./mixed pl.): הֶאֱכַלְתֶּם (he’ekhaltém)
+- you (f. pl.): הֶאֱכַלְתֶּן (he’ekhaltén)
+- they: הֶאֱכִילוּ (he’ekhílu)
 
 ## Future tense
 
-- I: אַאֲכִיל (aakhíl)
-- you (m. sg.): תַּאֲכִיל (taakhíl)
-- you (f. sg.): תַּאֲכִילִי (taakhíli)
-- he: יַאֲכִיל (yaakhíl)
-- she: תַּאֲכִיל (taakhíl)
-- we: נַאֲכִיל (naakhíl)
-- you (m./mixed pl.): תַּאֲכִילוּ (taakhílu)
-- you (f. pl.): תַּאֲכֵלְנָה (taakhélna)
-- they: יַאֲכִילוּ (yaakhílu)
+- I: אַאֲכִיל (a’akhíl)
+- you (m. sg.): תַּאֲכִיל (ta’akhíl)
+- you (f. sg.): תַּאֲכִילִי (ta’akhíli)
+- he: יַאֲכִיל (ya’akhíl)
+- she: תַּאֲכִיל (ta’akhíl)
+- we: נַאֲכִיל (na’akhíl)
+- you (m./mixed pl.): תַּאֲכִילוּ (ta’akhílu)
+- you (f. pl.): תַּאֲכֵלְנָה (ta’akhélna)
+- they: יַאֲכִילוּ (ya’akhílu)
 
 ## Imperative
 
-- (you, m. sg.): הַאֲכֵל (haakhél)
-- (you, f. sg.): הַאֲכִילִי (haakhíli)
-- (you, pl.): הַאֲכִילוּ (haakhílu)
+- (you, m. sg.): הַאֲכֵל (ha’akhél)
+- (you, f. sg.): הַאֲכִילִי (ha’akhíli)
+- (you, pl.): הַאֲכִילוּ (ha’akhílu)

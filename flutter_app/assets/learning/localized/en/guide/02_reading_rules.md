@@ -1,73 +1,101 @@
 # Reading Hebrew
 
-Reading Hebrew can feel unfamiliar at first, not because the letters themselves are unusual, but because a written word gives less detail than an English one. In English, vowels are almost always visible. In Hebrew, consonants form the core of a word, while vowels are either indicated by small signs or left unwritten altogether.
+Hebrew letters mostly stand for consonants. Vowels are shown by nikkud, small signs next to the letters. You will see nikkud in textbooks, dictionaries, and children’s books, but newspapers and messages usually leave it out.
 
-## Nikkud: vowel signs
+## Vowel signs
 
-These small signs are called nikkud. They are diacritics above, below, or inside a letter that directly show how to read a word. You will see nikkud in textbooks, dictionaries, children’s books, and learning materials. Ordinary modern texts—newspapers, books, notices, and messages—usually do not include it. Readers recognize words from their shape, familiar patterns, and context.
+The signs are shown here on the letter א, but they can go with any letter.
 
-Compare the same word with and without nikkud:
+The sound “a” – אַ or אָ:
 
-- שָׁלוֹם with nikkud is immediately read as shalom
-- שלום without nikkud looks barer, but it is the same word
+- יַד – yad – hand
+- אָב – av – father
 
-Once you know a word, that is not a problem. When you do not, you need to do more than sound out one letter after another: you have to work out which word you are looking at.
+The sound “e” – אֶ or אֵ:
 
-At the beginning, it is enough to know the most common signs. The marks are small; in each example, the sign appears directly in the word:
+- יֶלֶד – yéled – boy
+- בֵּן – ben – son
 
-- ַ or ָ usually give the sound a:
-  - יַד – yad – hand
-  - אָב – av – father
-- ֶ or ֵ usually give the sound e:
-  - יֶלֶד – yeled – boy
-  - בֵּן – ben – son
-- ִ gives the sound i:
-  - עִיר – ir – city
-  - שִׁיר – shir – song
-- ֹ or וֹ give the sound o:
-  - לֹא – lo – no
-  - תּוֹדָה – toda – thank you
-- ֻ or וּ give the sound u:
-  - שֻׁלְחָן – shulkhan – table
-  - שׁוּק – shuk – market
-- ְ is called sheva: it either gives a very short vowel sound or marks the absence of a vowel:
-  - שְׁמַע – shma – listen
+The sound “i” – אִ:
 
-## Dots in the letters themselves
+- עִיר – ir – city
+- שִׁיר – shir – song
 
-Apart from nikkud, a few dots affect the consonant rather than the vowel. A small dot inside a letter is called a dagesh and changes its sound:
+The sound “o” – אֹ or וֹ:
 
-- בּ – b, while ב – v
-- כּ – k, while כ – kh
-- פּ – p, while פ – f
+- לֹא – lo – no; not
+- תּוֹדָה – todá – thank you
 
-For the letter ש, the dot is above the letter and tells you which sound it has:
+The sound “u” – אֻ or וּ:
 
-- שׁ (dot on the right) – sh
-- שׂ (dot on the left) – s
+- שֻׁלְחָן – shulkhán – table
+- שׁוּק – shuk – market
 
-## Reading without nikkud
+Sheva – אְ. There is no vowel, or you hear a short “e”:
 
-When nikkud is present, it is best to remember a word as a whole: how it looks, how it sounds, and where the stress falls. This is faster than rebuilding it letter by letter every time.
+- יַלְדָּה – yaldá – girl
+- יְלָדִים – yeladím – children
 
-Without nikkud, the letters ו and י suggest some vowels, and many words simply become familiar through experience. For an unfamiliar word without nikkud, try this strategy:
+Hatafs – אֲ (“a”), אֱ (“e”), and אֳ (“o”). Today they are read as ordinary vowels:
 
-- first identify the letters themselves;
-- check whether there is a ו or י inside the word: they often point to part of a vowel;
-- think about what fits the meaning: a noun, a verb, or an adjective;
-- recall whether you have seen the word with nikkud or heard it in audio;
-- as a last resort, read it approximately and check a dictionary or audio.
+- אֲנִי – aní – I
+- אֱמֶת – emét – truth
+- צָהֳרַיִם – tsohoráyim – noon
 
-## When spelling is ambiguous
+## Two exceptions
 
-Sometimes you really cannot know the correct pronunciation without context. That is not your mistake; it is an ordinary feature of Hebrew writing. The same spelling can stand for different words.
+In some words, אָ is read as “o”:
 
-- ספר can be read as sefer – book, or safar – he counted
-- מלך can be read as melekh – king, or malakh – he reigned
-- מורה can be read as more – teacher, or mora – female teacher
+- כָּל – kol – every; all
+- חָכְמָה – khokhmá – wisdom
 
-That is why Hebrew is read as words in a sentence, not as isolated words in a vacuum. Context usually resolves the ambiguity at once: if the sentence already contains another verb, your word is probably a noun; if an action is needed, the same spelling is more likely to be a verb.
+In a final חַ or עַ, the “a” is heard before the letter, not after it:
 
-## How the skill develops
+- שָׂמֵחַ – saméakh – glad
+- יוֹדֵעַ – yodéa – knows
 
-In practice, reading develops in two stages. First, you read words with nikkud and get used to the way Hebrew marks vowels. Then you gradually begin to recognize the same words without it. This is a normal path. Reading modern Hebrew well means more than knowing the letters: it means quickly recognizing familiar words and calmly accepting uncertainty where context cannot yet settle it.
+## Dots in letters
+
+A dot inside a letter changes the sound of only three letters:
+
+- בּ – b, ב – v
+- כּ – k, כ – kh
+- פּ – p, פ – f
+
+In other letters, such as דּ or לּ, it does not affect pronunciation.
+
+The letter ש has its dot on top:
+
+- שׁ (on the right) – sh
+- שׂ (on the left) – s
+
+## Stress and transliteration
+
+Stress usually falls on the last syllable, less often on the one before it. An accent marks it in the transliteration:
+
+- שָׁלוֹם – shalóm – peace; hello
+- סֵפֶר – séfer – book
+
+The letter ה is written “h,” and ג is written “g”:
+
+- הַר – har – mountain
+- גַּם – gam – also
+
+## Text without nikkud
+
+Without nikkud, readers recognize a word from its letters and the meaning of the sentence. The letter ו often stands for “o” or “u,” and י for “i.”
+
+The spelling ספר can stand for different words:
+
+- סֵפֶר – séfer – book
+- סָפַר – safár – he counted
+
+## Common mistake
+
+- Guessing a word without nikkud apart from its sentence. First check what fits the meaning: a thing or an action.
+
+## In short
+
+- Letters give the consonants, nikkud gives the vowels.
+- A dot inside changes the sound only in ב, כ, פ.
+- Learn each new word together with its stress.

@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): פּוֹל (pól)
+- (you, m. sg.): פּוֹל (pol)
 - (you, f. sg.): פִּלִי (pilí)
 - (you, pl.): פִּלוּ (pilú)

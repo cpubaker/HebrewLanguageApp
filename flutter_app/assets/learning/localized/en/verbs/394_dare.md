@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהָעֵז (lehaéz)
+- לְהָעֵז (leha’éz)
 
 ## Present tense
 
-- masculine singular: מֵעֵז (meéz)
-- feminine singular: מְעִזָּה (meizá)
-- masculine plural: מְעִזִּים (meizím)
-- feminine plural: מְעִזּוֹת (meizót)
+- masculine singular: מֵעֵז (me’éz)
+- feminine singular: מְעִזָּה (me’izá)
+- masculine plural: מְעִזִּים (me’izím)
+- feminine plural: מְעִזּוֹת (me’izót)
 
 ## Past tense
 
-- I (m.): הֵעַזְתִּי (heázti)
-- I (f.): הֵעַזְתִּי (heázti)
-- you (m. sg.): הֵעַזְתָּ (heázta)
-- you (f. sg.): הֵעַזְתְּ (heázt)
-- he: הֵעֵז (heéz)
-- she: הֵעֵזָּה (heezá)
-- we: הֵעַזְנוּ (heáznu)
-- you (m./mixed pl.): הֵעַזְתֶּם (heaztém)
-- you (f. pl.): הֵעַזְתֶּן (heaztén)
-- they: הֵעֵזּוּ (heezú)
+- I (m.): הֵעַזְתִּי (he’ázti)
+- I (f.): הֵעַזְתִּי (he’ázti)
+- you (m. sg.): הֵעַזְתָּ (he’ázta)
+- you (f. sg.): הֵעַזְתְּ (he’ázt)
+- he: הֵעֵז (he’éz)
+- she: הֵעֵזָּה (he’ezá)
+- we: הֵעַזְנוּ (he’áznu)
+- you (m./mixed pl.): הֵעַזְתֶּם (he’aztém)
+- you (f. pl.): הֵעַזְתֶּן (he’aztén)
+- they: הֵעֵזּוּ (he’ezú)
 
 ## Future tense
 
-- I: אָעֵז (aaéz)
-- you (m. sg.): תָּעֵז (taéz)
-- you (f. sg.): תָּעֵזִּי (taezí)
-- he: יָעֵז (yaáz)
-- she: תָּעֵז (taéz)
-- we: נָעֵז (naéz)
-- you (m./mixed pl.): תָּעֵזּוּ (taezú)
-- you (f. pl.): תָּעֵזְנָה (taézna)
-- they: יָעֵזּוּ (yaezú)
+- I: אָעֵז (a’éz)
+- you (m. sg.): תָּעֵז (ta’éz)
+- you (f. sg.): תָּעֵזִּי (ta’ezí)
+- he: יָעֵז (ya’éz)
+- she: תָּעֵז (ta’éz)
+- we: נָעֵז (na’éz)
+- you (m./mixed pl.): תָּעֵזּוּ (ta’ezú)
+- you (f. pl.): תָּעֵזְנָה (ta’ézna)
+- they: יָעֵזּוּ (ya’ezú)
 
 ## Imperative
 
-- (you, m. sg.): הָעֵז (haaéz)
-- (you, f. sg.): הָעֵזִּי (haezí)
-- (you, pl.): הָעֵזּוּ (haezú)
+- (you, m. sg.): הָעֵז (ha’éz)
+- (you, f. sg.): הָעֵזִּי (ha’ezí)
+- (you, pl.): הָעֵזּוּ (ha’ezú)

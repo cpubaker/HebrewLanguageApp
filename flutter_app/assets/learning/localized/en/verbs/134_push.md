@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): דְּחֹף (dkhóf)
+- (you, m. sg.): דְּחֹף (dkhof)
 - (you, f. sg.): דִּחֲפִי (dikhafí)
 - (you, pl.): דִּחֲפוּ (dikhafú)

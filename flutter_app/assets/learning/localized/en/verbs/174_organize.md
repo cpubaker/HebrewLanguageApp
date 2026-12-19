@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַרְגֵּן (leargén)
+- לְאַרְגֵּן (le’argén)
 
 ## Present tense
 
-- masculine singular: מְאַרְגֵּן (meargén)
-- feminine singular: מְאַרְגֶּנֶת (meargénet)
-- masculine plural: מְאַרְגְּנִים (meargením)
-- feminine plural: מְאַרְגְּנוֹת (meargenót)
+- masculine singular: מְאַרְגֵּן (me’argén)
+- feminine singular: מְאַרְגֶּנֶת (me’argénet)
+- masculine plural: מְאַרְגְּנִים (me’argením)
+- feminine plural: מְאַרְגְּנוֹת (me’argenót)
 
 ## Past tense
 
@@ -18,23 +18,23 @@
 - you (m. sg.): אִרְגַּנְתָּ (irgánta)
 - you (f. sg.): אִרְגַּנְתְּ (irgánt)
 - he: אִרְגֵּן (irgén)
-- she: אִרְגְּנָה (irgná)
+- she: אִרְגְּנָה (irgená)
 - we: אִרְגַּנּוּ (irgánu)
 - you (m./mixed pl.): אִרְגַּנְתֶּם (irgantém)
 - you (f. pl.): אִרְגַּנְתֶּן (irgantén)
-- they: אִרְגְּנוּ (irgnú)
+- they: אִרְגְּנוּ (irgenú)
 
 ## Future tense
 
-- I: אֲאַרְגֵּן (eargén)
-- you (m. sg.): תְּאַרְגֵּן (teargén)
-- you (f. sg.): תְּאַרְגְּנִי (teargení)
-- he: יְאַרְגֵּן (yeargén)
-- she: תְּאַרְגֵּן (teargén)
-- we: נְאַרְגֵּן (neargén)
-- you (m./mixed pl.): תְּאַרְגְּנוּ (teargenú)
-- you (f. pl.): תְּאַרְגֵּנָּה (teargénna)
-- they: יְאַרְגְּנוּ (yeargenú)
+- I: אֲאַרְגֵּן (a’argén)
+- you (m. sg.): תְּאַרְגֵּן (te’argén)
+- you (f. sg.): תְּאַרְגְּנִי (te’argení)
+- he: יְאַרְגֵּן (ye’argén)
+- she: תְּאַרְגֵּן (te’argén)
+- we: נְאַרְגֵּן (ne’argén)
+- you (m./mixed pl.): תְּאַרְגְּנוּ (te’argenú)
+- you (f. pl.): תְּאַרְגֵּנָּה (te’argéna)
+- they: יְאַרְגְּנוּ (ye’argenú)
 
 ## Imperative
 

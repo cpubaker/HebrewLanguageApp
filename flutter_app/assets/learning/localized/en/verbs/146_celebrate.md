@@ -8,8 +8,8 @@
 
 - masculine singular: חוֹגֵג (khogég)
 - feminine singular: חוֹגֶגֶת (khogéget)
-- masculine plural: חוֹגְגִים (khoggím)
-- feminine plural: חוֹגְגוֹת (khoggót)
+- masculine plural: חוֹגְגִים (khogegím)
+- feminine plural: חוֹגְגוֹת (khogegót)
 
 ## Past tense
 
@@ -18,11 +18,11 @@
 - you (m. sg.): חָגַגְתָּ (khagágta)
 - you (f. sg.): חָגַגְתְּ (khagágt)
 - he: חָגַג (khagág)
-- she: חָגְגָה (khaggá)
+- she: חָגְגָה (khagegá)
 - we: חָגַגְנוּ (khagágnu)
 - you (m./mixed pl.): חֲגַגְתֶּם (khagagtém)
 - you (f. pl.): חֲגַגְתֶּן (khagagtén)
-- they: חָגְגוּ (khaggú)
+- they: חָגְגוּ (khagegú)
 
 ## Future tense
 
@@ -39,5 +39,5 @@
 ## Imperative
 
 - (you, m. sg.): חֲגֹג (khagóg)
-- (you, f. sg.): חִגְגִי (khiggí)
-- (you, pl.): חִגְגוּ (khiggú)
+- (you, f. sg.): חִגְגִי (khigegí)
+- (you, pl.): חִגְגוּ (khigegú)

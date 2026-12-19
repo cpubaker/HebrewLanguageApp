@@ -8,8 +8,8 @@
 
 - masculine singular: שׂוֹנֵא (soné)
 - feminine singular: שׂוֹנֵאת (sonét)
-- masculine plural: שׂוֹנְאִים (son'ím)
-- feminine plural: שׂוֹנְאוֹת (son'ót)
+- masculine plural: שׂוֹנְאִים (son’ím)
+- feminine plural: שׂוֹנְאוֹת (son’ót)
 
 ## Past tense
 
@@ -18,26 +18,26 @@
 - you (m. sg.): שָׂנֵאתָ (sanéta)
 - you (f. sg.): שָׂנֵאת (sanét)
 - he: שָׂנֵא (sané)
-- she: שָׂנְאָה (san'á)
+- she: שָׂנְאָה (san’á)
 - we: שָׂנֵאנוּ (sanénu)
 - you (m./mixed pl.): שְׂנֵאתֶם (snetém)
 - you (f. pl.): שְׂנֵאתֶן (snetén)
-- they: שָׂנְאוּ (san'ú)
+- they: שָׂנְאוּ (san’ú)
 
 ## Future tense
 
 - I: אֶשְׂנָא (esná)
 - you (m. sg.): תִּשְׂנָא (tisná)
-- you (f. sg.): תִּשְׂנְאִי (tisne'í)
+- you (f. sg.): תִּשְׂנְאִי (tisne’í)
 - he: יִשְׂנָא (yisná)
 - she: תִּשְׂנָא (tisná)
 - we: נִשְׂנָא (nisná)
-- you (m./mixed pl.): תִּשְׂנְאוּ (tisne'ú)
-- you (f. pl.): תִּשְׂנֶאנָה (tisne'ána)
-- they: יִשְׂנְאוּ (yisne'ú)
+- you (m./mixed pl.): תִּשְׂנְאוּ (tisne’ú)
+- you (f. pl.): תִּשְׂנֶאנָה (tisnéna)
+- they: יִשְׂנְאוּ (yisne’ú)
 
 ## Imperative
 
-- (you, m. sg.): שְׂנָא (sná)
-- (you, f. sg.): שִׂנְאִי (sin'í)
-- (you, pl.): שִׂנְאוּ (sin'ú)
+- (you, m. sg.): שְׂנָא (sna)
+- (you, f. sg.): שִׂנְאִי (sin’í)
+- (you, pl.): שִׂנְאוּ (sin’ú)

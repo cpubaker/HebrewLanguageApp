@@ -1,147 +1,68 @@
 # Present tense: forms and usage
 
-The Hebrew present tense is best learned not as an abstract table, but as a system of forms that immediately show who is performing an action. The key is not to derive a rule from scratch every time, but to learn to recognize gender and number quickly in the word itself.
+This is a reference. You already know the four present-tense forms: עוֹבֵד, עוֹבֶדֶת, עוֹבְדִים, עוֹבְדוֹת. Here you can see how they look in different groups of verbs.
 
-In practice, this is one of the most convenient verb topics: once your eye gets used to a few typical endings, forms begin to read quite naturally.
+## Root ending in א
 
-The Hebrew present tense works somewhat differently from English:
+In the feminine form you hear only “t”:
 
-- a form often resembles an adjective;
-- person is not marked in the form itself; only the pronoun shows it;
-- gender and number are visible directly in the word.
+- קוֹרֵא / קוֹרֵאת – koré / korét – reads (man / woman)
+- קוֹרְאִים / קוֹרְאוֹת – kor’ím / kor’ót – read (men / women)
 
-Most common verbs have four basic forms:
+## Root ending in ע or ח
 
-- masculine singular;
-- feminine singular;
-- masculine plural;
-- feminine plural.
+An “a” appears before the final letter:
 
-Typical ending clues:
+- יוֹדֵעַ / יוֹדַעַת – yodéa / yodá’at – knows (man / woman)
+- יוֹדְעִים / יוֹדְעוֹת – yod’ím / yod’ót – know (men / women)
 
-- feminine singular often ends in ת;
-- masculine plural often ends in ־ים;
-- feminine plural often ends in ־ות.
+## Root ending in ה
 
-## The basic פָּעַל (קַל) pattern
+The feminine form ends in “a,” without ת:
 
-This is the most common pattern. The feminine form usually gains a ת ending, while the plural adds ־ים / ־ות.
+- קוֹנֶה / קוֹנָה – koné / koná – buys (man / woman)
+- קוֹנִים / קוֹנוֹת – koním / konót – buy (men / women)
 
-### לִלְמֹד – to study
+The same goes for רוֹצֶה (wants), שׁוֹתֶה (drinks), and רוֹאֶה (sees).
 
-- לוֹמֵד – lomed – studies; is studying (masculine singular)
-- לוֹמֶדֶת – lomedet – studies; is studying (feminine singular)
-- לוֹמְדִים – lomdim – study; are studying (masculine plural)
-- לוֹמְדוֹת – lomdot – study; are studying (feminine plural)
+## Short verbs
 
-### לִכְתֹּב – to write
+- גָּר / גָּרָה – gar / gará – lives (man / woman)
+- בָּא / בָּאָה – ba / ba’á – comes (man / woman)
 
-- כּוֹתֵב – kotev – writes; is writing (masculine singular)
-- כּוֹתֶבֶת – kotevet – writes; is writing (feminine singular)
-- כּוֹתְבִים – kotvim – write; are writing (masculine plural)
-- כּוֹתְבוֹת – kotvot – write; are writing (feminine plural)
+## Forms that begin with מ
 
-### לַעֲבֹד – to work
+In three other binyanim, the present tense begins with מ.
 
-- עוֹבֵד – oved – works; is working (masculine singular)
-- עוֹבֶדֶת – ovedet – works; is working (feminine singular)
-- עוֹבְדִים – ovdim – work; are working (masculine plural)
-- עוֹבְדוֹת – ovdot – work; are working (feminine plural)
+The binyan פִּעֵל:
 
-## Verbs with a final ה present-tense pattern
+- מְדַבֵּר / מְדַבֶּרֶת – medabér / medabéret – speaks (man / woman)
+- מְדַבְּרִים / מְדַבְּרוֹת – medabrím / medabrót – speak (men / women)
 
-In a group of verbs such as לִשְׁתּוֹת, לִרְצוֹת, and לִקְנוֹת, the masculine and feminine singular present forms end in ה rather than following the more common feminine ת pattern:
+The binyan הִפְעִיל, with a feminine form in “a”:
 
-### לִשְׁתּוֹת – to drink
+- מַתְחִיל / מַתְחִילָה – matkhíl / matkhilá – begins (man / woman)
+- מַתְחִילִים / מַתְחִילוֹת – matkhilím / matkhilót – begin (men / women)
 
-- שׁוֹתֶה – shote
-- שׁוֹתָה – shota
-- שׁוֹתִים – shotim
-- שׁוֹתוֹת – shotot
+The binyan הִתְפַּעֵל:
 
-### לִרְצוֹת – to want
+- מִתְלַבֵּשׁ / מִתְלַבֶּשֶׁת – mitlabésh / mitlabéshet – gets dressed (man / woman)
+- מִתְלַבְּשִׁים / מִתְלַבְּשׁוֹת – mitlabshím / mitlabshót – get dressed (men / women)
 
-- רוֹצֶה – rotse
-- רוֹצָה – rotsa
-- רוֹצִים – rotsim
-- רוֹצוֹת – rotsot
+## The same form as a noun
 
-### לִקְנוֹת – to buy
+Some forms name both the action and the person. The sentence shows which is meant:
 
-- קוֹנֶה – kone
-- קוֹנָה – kona
-- קוֹנִים – konim
-- קוֹנוֹת – konot
+- שׁוֹמֵר – shomér – guards; a guard
+- מוֹרֶה – moré – teaches; a teacher
+- עוֹבֵד – ovéd – works; a worker
 
-Here, the masculine form ends in ֶה (e) and the feminine form in ָה (a), without an additional ת.
+## Common mistake
 
-## Patterns from other binyanim
+- Adding ת everywhere: מַתְחִילֶת. Verbs like מַתְחִיל have a feminine form in “a”: מַתְחִילָה.
 
-In פִּעֵל, הִפְעִיל, and הִתְפַּעֵל, present-tense forms begin with מ. This is one of the most visible clues.
+## In short
 
-### פִּעֵל – active verbs beginning with מ
-
-- מְדַבֵּר / מְדַבֶּרֶת – medaber / medaberet – speaks (לְדַבֵּר)
-- מְבַקֵּשׁ / מְבַקֶּשֶׁת – mevakesh / mevakeshet – asks; requests (לְבַקֵּשׁ)
-- מְסַפֵּר / מְסַפֶּרֶת – mesaper / mesaperet – tells (לְסַפֵּר)
-
-### הִפְעִיל – often a causative action
-
-- מַסְבִּיר / מַסְבִּירָה – masbir / masbira – explains (לְהַסְבִּיר)
-- מַתְחִיל / מַתְחִילָה – matkhil / matkhila – begins (לְהַתְחִיל)
-- מַכְנִיס / מַכְנִיסָה – makhnis / makhnisa – brings in; puts inside (לְהַכְנִיס)
-
-### הִתְפַּעֵל – often directed at oneself, beginning with מִת
-
-- מִתְלַבֵּשׁ / מִתְלַבֶּשֶׁת – mitlabesh / mitlabeshet – gets dressed (לְהִתְלַבֵּשׁ)
-- מִתְרַחֵץ / מִתְרַחֶצֶת – mitrakhets / mitrakhetset – washes oneself (לְהִתְרַחֵץ)
-- מִתְעוֹרֵר / מִתְעוֹרֶרֶת – mit'orer / mit'oreret – wakes up (לְהִתְעוֹרֵר)
-
-The prefix מ / מִת is a very useful binyan clue, especially when the infinitive is not nearby in the sentence.
-
-## Verb or adjective?
-
-Some present-tense forms look like adjectives.
-
-Compare:
-
-- הוּא עוֹבֵד – hu oved – he works (an action)
-- הוּא עָיֵף – hu ayef – he is tired (a state)
-
-The words can look similar, but they play different roles in the sentence:
-
-- עובד answers “what is he doing?”;
-- עייף answers “what is he like?” or “what state is he in?”
-
-If a word shows an action, it is a verb. If it describes a state or quality, it is an adjective.
-
-## Word order and focus
-
-Neutral word order is very simple:
-
-- subject + present-tense form + object or adverbial phrase
-
-Examples:
-
-- אֲנִי קוֹרֵא סֵפֶר בַּבַּיִת – ani kore sefer ba-bayit – I read a book at home
-- הִיא כּוֹתֶבֶת הוֹדָעָה עַכְשָׁו – hi kotevet hoda'a akhshav – she is writing a message now
-- אֲנַחְנוּ עוֹבְדִים בָּעֶרֶב – anakhnu ovdim ba-erev – we work in the evening
-
-## Short pairs
-
-- אֲנִי לוֹמֵד עִבְרִית – I study Hebrew (said by a man)
-- אֲנִי לוֹמֶדֶת עִבְרִית – I study Hebrew (said by a woman)
-
-- הֵם עוֹבְדִים כָּאן – they work here (men or a mixed group)
-- הֵן עוֹבְדוֹת כָּאן – they work here (a female group)
-
-- אַתָּה כּוֹתֵב מַהֵר – you write quickly (to a man)
-- אַתְּ כּוֹתֶבֶת מַהֵר – you write quickly (to a woman)
-
-## Common mistakes
-
-- Using the masculine form as universal. This is a common beginner habit, but it prevents precise, natural speech.
-- Confusing a verb with an adjective. The problem is usually not vocabulary, but failing to check whether the word is an action or a description of a state.
-- Mechanically transferring plural endings. Not every form follows one pattern. It is safer to memorize several common verbs completely than to guess every new form.
-- Ignoring feminine plural. For a group made up only of women, the form ending in ות is normal and important for meaning.
-- Not noticing the מ / מִת prefix. In פיעל, הפעיל, and התפעל forms, the beginning of the word often reveals the binyan and helps prevent confusion with a similar adjective.
+- The feminine form has ת or “a”: עוֹבֶדֶת, קוֹנָה.
+- The plural always ends in ־ִים and ־וֹת.
+- An initial מ often points to the binyan.

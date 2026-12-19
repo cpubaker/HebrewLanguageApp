@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהֵיעָלֵם (lehealém)
+- לְהֵיעָלֵם (lehe’além)
 
 ## Present tense
 
-- masculine singular: נֶעְלָם (neelám)
-- feminine singular: נֶעְלֶמֶת (neelémet)
-- masculine plural: נֶעְלָמִים (neelamím)
-- feminine plural: נֶעְלָמוֹת (neelamót)
+- masculine singular: נֶעְלָם (ne’elám)
+- feminine singular: נֶעְלֶמֶת (ne’elémet)
+- masculine plural: נֶעְלָמִים (ne’elamím)
+- feminine plural: נֶעְלָמוֹת (ne’elamót)
 
 ## Past tense
 
-- I (m.): נֶעְלַמְתִּי (neelámti)
-- I (f.): נֶעְלַמְתִּי (neelámti)
-- you (m. sg.): נֶעְלַמְתָּ (neelámta)
-- you (f. sg.): נֶעְלַמְתְּ (neelámt)
-- he: נֶעְלָם (neelám)
-- she: נֶעְלְמָה (neelmá)
-- we: נֶעְלַמְנוּ (neelámnu)
-- you (m./mixed pl.): נֶעְלַמְתֶּם (neelamtém)
-- you (f. pl.): נֶעְלַמְתֶּן (neelamtén)
-- they: נֶעְלְמוּ (neelmú)
+- I (m.): נֶעְלַמְתִּי (ne’elámti)
+- I (f.): נֶעְלַמְתִּי (ne’elámti)
+- you (m. sg.): נֶעְלַמְתָּ (ne’elámta)
+- you (f. sg.): נֶעְלַמְתְּ (ne’elámt)
+- he: נֶעְלָם (ne’elám)
+- she: נֶעְלְמָה (ne’elmá)
+- we: נֶעְלַמְנוּ (ne’elámnu)
+- you (m./mixed pl.): נֶעְלַמְתֶּם (ne’elamtém)
+- you (f. pl.): נֶעְלַמְתֶּן (ne’elamtén)
+- they: נֶעְלְמוּ (ne’elmú)
 
 ## Future tense
 
-- I: אֵעָלֵם (ealém)
-- you (m. sg.): תֵּעָלֵם (tealém)
-- you (f. sg.): תֵּעָלְמִי (tealmí)
-- he: יֵעָלֵם (yealém)
-- she: תֵּעָלֵם (tealém)
-- we: נֵעָלֵם (nealém)
-- you (m./mixed pl.): תֵּעָלְמוּ (tealmú)
-- you (f. pl.): תֵּעָלֵמְנָה (tealémna)
-- they: יֵעָלְמוּ (yealmú)
+- I: אֵעָלֵם (e’além)
+- you (m. sg.): תֵּעָלֵם (te’além)
+- you (f. sg.): תֵּעָלְמִי (te’almí)
+- he: יֵעָלֵם (ye’além)
+- she: תֵּעָלֵם (te’além)
+- we: נֵעָלֵם (ne’além)
+- you (m./mixed pl.): תֵּעָלְמוּ (te’almú)
+- you (f. pl.): תֵּעָלֵמְנָה (te’alémna)
+- they: יֵעָלְמוּ (ye’almú)
 
 ## Imperative
 
-- (you, m. sg.): הֵעָלֵם (healém)
-- (you, f. sg.): הֵעָלְמִי (healmí)
-- (you, pl.): הֵעָלְמוּ (healmú)
+- (you, m. sg.): הֵעָלֵם (he’além)
+- (you, f. sg.): הֵעָלְמִי (he’almí)
+- (you, pl.): הֵעָלְמוּ (he’almú)

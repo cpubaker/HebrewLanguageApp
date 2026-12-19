@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לְהִתְעַסֵּק (lehitasék)
+- לְהִתְעַסֵּק (lehit’asék)
 
 ## Present tense
 
-- masculine singular: מִתְעַסֵּק (mitasék)
-- feminine singular: מִתְעַסֶּקֶת (mitaséket)
-- masculine plural: מִתְעַסְּקִים (mitaskím)
-- feminine plural: מִתְעַסְּקוֹת (mitaskót)
+- masculine singular: מִתְעַסֵּק (mit’asék)
+- feminine singular: מִתְעַסֶּקֶת (mit’aséket)
+- masculine plural: מִתְעַסְּקִים (mit’askím)
+- feminine plural: מִתְעַסְּקוֹת (mit’askót)
 
 ## Past tense
 
-- I (m.): הִתְעַסַּקְתִּי (hitasákti)
-- I (f.): הִתְעַסַּקְתִּי (hitasákti)
-- you (m. sg.): הִתְעַסַּקְתָּ (hitasákta)
-- you (f. sg.): הִתְעַסַּקְתְּ (hitasákt)
-- he: הִתְעַסֵּק (hitasék)
-- she: הִתְעַסְּקָה (hitaská)
-- we: הִתְעַסַּקְנוּ (hitasáknu)
-- you (m./mixed pl.): הִתְעַסַּקְתֶּם (hitasaktém)
-- you (f. pl.): הִתְעַסַּקְתֶּן (hitasaktén)
-- they: הִתְעַסְּקוּ (hitaskú)
+- I (m.): הִתְעַסַּקְתִּי (hit’asákti)
+- I (f.): הִתְעַסַּקְתִּי (hit’asákti)
+- you (m. sg.): הִתְעַסַּקְתָּ (hit’asákta)
+- you (f. sg.): הִתְעַסַּקְתְּ (hit’asákt)
+- he: הִתְעַסֵּק (hit’asék)
+- she: הִתְעַסְּקָה (hit’aská)
+- we: הִתְעַסַּקְנוּ (hit’asáknu)
+- you (m./mixed pl.): הִתְעַסַּקְתֶּם (hit’asaktém)
+- you (f. pl.): הִתְעַסַּקְתֶּן (hit’asaktén)
+- they: הִתְעַסְּקוּ (hit’askú)
 
 ## Future tense
 
-- I: אֶתְעַסֵּק (etasék)
-- you (m. sg.): תִּתְעַסֵּק (titasék)
-- you (f. sg.): תִּתְעַסְּקִי (titaskí)
-- he: יִתְעַסֵּק (yitasék)
-- she: תִּתְעַסֵּק (titasék)
-- we: נִתְעַסֵּק (nitasék)
-- you (m./mixed pl.): תִּתְעַסְּקוּ (titaskú)
-- you (f. pl.): תִּתְעַסֵּקְנָה (titasékna)
-- they: יִתְעַסְּקוּ (yitaskú)
+- I: אֶתְעַסֵּק (et’asék)
+- you (m. sg.): תִּתְעַסֵּק (tit’asék)
+- you (f. sg.): תִּתְעַסְּקִי (tit’askí)
+- he: יִתְעַסֵּק (yit’asék)
+- she: תִּתְעַסֵּק (tit’asék)
+- we: נִתְעַסֵּק (nit’asék)
+- you (m./mixed pl.): תִּתְעַסְּקוּ (tit’askú)
+- you (f. pl.): תִּתְעַסֵּקְנָה (tit’asékna)
+- they: יִתְעַסְּקוּ (yit’askú)
 
 ## Imperative
 
-- (you, m. sg.): הִתְעַסֵּק (hitasék)
-- (you, f. sg.): הִתְעַסְּקִי (hitaskí)
-- (you, pl.): הִתְעַסְּקוּ (hitaskú)
+- (you, m. sg.): הִתְעַסֵּק (hit’asék)
+- (you, f. sg.): הִתְעַסְּקִי (hit’askí)
+- (you, pl.): הִתְעַסְּקוּ (hit’askú)

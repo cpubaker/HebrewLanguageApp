@@ -13,20 +13,20 @@
 
 ## Past tense
 
-- I (m.): סֵרַבְתִּי (seyrávti)
-- I (f.): סֵרַבְתִּי (seyrávti)
-- you (m. sg.): סֵרַבְתָּ (seyrávta)
-- you (f. sg.): סֵרַבְתְּ (seyrávt)
-- he: סֵרֵב (seyrév)
-- she: סֵרְבָה (seyrvá)
-- we: סֵרַבְנוּ (seyrávnu)
-- you (m./mixed pl.): סֵרַבְתֶּם (seyravtém)
-- you (f. pl.): סֵרַבְתֶּן (seyravtén)
-- they: סֵרְבוּ (seyrvú)
+- I (m.): סֵרַבְתִּי (serávti)
+- I (f.): סֵרַבְתִּי (serávti)
+- you (m. sg.): סֵרַבְתָּ (serávta)
+- you (f. sg.): סֵרַבְתְּ (serávt)
+- he: סֵרֵב (serév)
+- she: סֵרְבָה (servá)
+- we: סֵרַבְנוּ (serávnu)
+- you (m./mixed pl.): סֵרַבְתֶּם (seravtém)
+- you (f. pl.): סֵרַבְתֶּן (seravtén)
+- they: סֵרְבוּ (servú)
 
 ## Future tense
 
-- I: אֲסָרֵב (esarév)
+- I: אֲסָרֵב (asarév)
 - you (m. sg.): תְּסָרֵב (tesarév)
 - you (f. sg.): תְּסָרְבִי (tesarví)
 - he: יְסָרֵב (yesarév)

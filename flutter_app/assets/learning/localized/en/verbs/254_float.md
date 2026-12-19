@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): צוּף (tsúf)
+- (you, m. sg.): צוּף (tsuf)
 - (you, f. sg.): צוּפִי (tsúfi)
 - (you, pl.): צוּפוּ (tsúfu)

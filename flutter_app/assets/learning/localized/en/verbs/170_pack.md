@@ -2,7 +2,7 @@
 
 ## Infinitive
 
-- לֶאֱרֹז (leeróz)
+- לֶאֱרֹז (le’eróz)
 
 ## Present tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֶאֱרֹז (eeróz)
-- you (m. sg.): תֶּאֱרֹז (teeróz)
-- you (f. sg.): תֶּאֶרְזִי (teerzí)
-- he: יֶאֱרֹז (yeeróz)
-- she: תֶּאֱרֹז (teeróz)
-- we: נֶאֱרֹז (neeróz)
-- you (m./mixed pl.): תֶּאֶרְזוּ (teerzú)
-- you (f. pl.): תֶּאֱרֹזְנָה (teerózna)
-- they: יֶאֶרְזוּ (yeerzú)
+- I: אֶאֱרֹז (e’eróz)
+- you (m. sg.): תֶּאֱרֹז (te’eróz)
+- you (f. sg.): תֶּאֶרְזִי (te’erzí)
+- he: יֶאֱרֹז (ye’eróz)
+- she: תֶּאֱרֹז (te’eróz)
+- we: נֶאֱרֹז (ne’eróz)
+- you (m./mixed pl.): תֶּאֶרְזוּ (te’erzú)
+- you (f. pl.): תֶּאֱרֹזְנָה (te’erózna)
+- they: יֶאֶרְזוּ (ye’erzú)
 
 ## Imperative
 

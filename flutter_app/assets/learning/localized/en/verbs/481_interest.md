@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְעַנְיֵן (leanyén)
+- לְעַנְיֵן (le’anyén)
 
 ## Present tense
 
-- masculine singular: מְעַנְיֵן (meanyén)
-- feminine singular: מְעַנְיֶנֶת (meanyénet)
-- masculine plural: מְעַנְיְנִים (meanyením)
-- feminine plural: מְעַנְיְנוֹת (meanyenót)
+- masculine singular: מְעַנְיֵן (me’anyén)
+- feminine singular: מְעַנְיֶנֶת (me’anyénet)
+- masculine plural: מְעַנְיְנִים (me’anyením)
+- feminine plural: מְעַנְיְנוֹת (me’anyenót)
 
 ## Past tense
 
@@ -19,22 +19,22 @@
 - you (f. sg.): עִנְיַנְתְּ (inyánt)
 - he: עִנְיֵן (inyén)
 - she: עִנְיְנָה (inyená)
-- we: עִנְיַנּוּ (inyánnu)
+- we: עִנְיַנּוּ (inyánu)
 - you (m./mixed pl.): עִנְיַנְתֶּם (inyantém)
 - you (f. pl.): עִנְיַנְתֶּן (inyantén)
 - they: עִנְיְנוּ (inyenú)
 
 ## Future tense
 
-- I: אֲעַנְיֵן (aanyén)
-- you (m. sg.): תְּעַנְיֵן (teanyén)
-- you (f. sg.): תְּעַנְיְנִי (teanyení)
-- he: יְעַנְיֵן (yeanyén)
-- she: תְּעַנְיֵן (teanyén)
-- we: נְעַנְיֵן (neanyén)
-- you (m./mixed pl.): תְּעַנְיְנוּ (teanyenú)
-- you (f. pl.): תְּעַנְיֵנָּה (teanyénna)
-- they: יְעַנְיְנוּ (yeanyenú)
+- I: אֲעַנְיֵן (a’anyén)
+- you (m. sg.): תְּעַנְיֵן (te’anyén)
+- you (f. sg.): תְּעַנְיְנִי (te’anyení)
+- he: יְעַנְיֵן (ye’anyén)
+- she: תְּעַנְיֵן (te’anyén)
+- we: נְעַנְיֵן (ne’anyén)
+- you (m./mixed pl.): תְּעַנְיְנוּ (te’anyenú)
+- you (f. pl.): תְּעַנְיֵנָּה (te’anyéna)
+- they: יְעַנְיְנוּ (ye’anyenú)
 
 ## Imperative
 

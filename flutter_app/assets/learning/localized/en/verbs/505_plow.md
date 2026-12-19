@@ -28,13 +28,13 @@
 
 - I: אֶחֱרֹשׁ (ekherósh)
 - you (m. sg.): תַּחֲרֹשׁ (takharósh)
-- you (f. sg.): תַּחְרְשִׁי (takhrshí)
+- you (f. sg.): תַּחְרְשִׁי (takhreshí)
 - he: יַחֲרֹשׁ (yakharósh)
 - she: תַּחֲרֹשׁ (takharósh)
 - we: נַחֲרֹשׁ (nakharósh)
-- you (m./mixed pl.): תַּחְרְשׁוּ (takhrshú)
+- you (m./mixed pl.): תַּחְרְשׁוּ (takhreshú)
 - you (f. pl.): תַּחֲרֹשְׁנָה (takharóshna)
-- they: יַחְרְשׁוּ (yakhrshú)
+- they: יַחְרְשׁוּ (yakhreshú)
 
 ## Imperative
 

@@ -2,14 +2,14 @@
 
 ## Infinitive
 
-- לְאַחֵר (leakhér)
+- לְאַחֵר (le’akhér)
 
 ## Present tense
 
-- masculine singular: מְאַחֵר (meakhér)
-- feminine singular: מְאַחֶרֶת (meakhéret)
-- masculine plural: מְאַחֲרִים (meakharím)
-- feminine plural: מְאַחֲרוֹת (meakharót)
+- masculine singular: מְאַחֵר (me’akhér)
+- feminine singular: מְאַחֶרֶת (me’akhéret)
+- masculine plural: מְאַחֲרִים (me’akharím)
+- feminine plural: מְאַחֲרוֹת (me’akharót)
 
 ## Past tense
 
@@ -26,15 +26,15 @@
 
 ## Future tense
 
-- I: אֲאַחֵר (aakhér)
-- you (m. sg.): תְּאַחֵר (teakhér)
-- you (f. sg.): תְּאַחֲרִי (teakharí)
-- he: יְאַחֵר (yeakhér)
-- she: תְּאַחֵר (teakhér)
-- we: נְאַחֵר (neakhér)
-- you (m./mixed pl.): תְּאַחֲרוּ (teakharú)
-- you (f. pl.): תְּאַחֵרְנָה (teakhérna)
-- they: יְאַחֲרוּ (yeakharú)
+- I: אֲאַחֵר (a’akhér)
+- you (m. sg.): תְּאַחֵר (te’akhér)
+- you (f. sg.): תְּאַחֲרִי (te’akharí)
+- he: יְאַחֵר (ye’akhér)
+- she: תְּאַחֵר (te’akhér)
+- we: נְאַחֵר (ne’akhér)
+- you (m./mixed pl.): תְּאַחֲרוּ (te’akharú)
+- you (f. pl.): תְּאַחֵרְנָה (te’akhérna)
+- they: יְאַחֲרוּ (ye’akharú)
 
 ## Imperative
 

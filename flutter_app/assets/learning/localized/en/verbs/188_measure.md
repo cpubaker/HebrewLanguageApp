@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): מָדַדְתִּי (madádeti)
-- I (f.): מָדַדְתִּי (madádeti)
-- you (m. sg.): מָדַדְתָּ (madádeta)
-- you (f. sg.): מָדַדְתְּ (madádet)
+- I (m.): מָדַדְתִּי (madádti)
+- I (f.): מָדַדְתִּי (madádti)
+- you (m. sg.): מָדַדְתָּ (madádta)
+- you (f. sg.): מָדַדְתְּ (madádt)
 - he: מָדַד (madád)
 - she: מָדְדָה (madedá)
 - we: מָדַדְנוּ (madádnu)
-- you (m./mixed pl.): מְדַדְתֶּם (madadetém)
-- you (f. pl.): מְדַדְתֶּן (madadetén)
+- you (m./mixed pl.): מְדַדְתֶּם (mdadtém)
+- you (f. pl.): מְדַדְתֶּן (mdadtén)
 - they: מָדְדוּ (madedú)
 
 ## Future tense

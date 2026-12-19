@@ -2,42 +2,42 @@
 
 ## Infinitive
 
-- לִנְעֹל (linól)
+- לִנְעֹל (lin’ól)
 
 ## Present tense
 
-- masculine singular: נוֹעֵל (noél)
-- feminine singular: נוֹעֶלֶת (noélet)
-- masculine plural: נוֹעֲלִים (noalím)
-- feminine plural: נוֹעֲלוֹת (noalót)
+- masculine singular: נוֹעֵל (no’él)
+- feminine singular: נוֹעֶלֶת (no’élet)
+- masculine plural: נוֹעֲלִים (no’alím)
+- feminine plural: נוֹעֲלוֹת (no’alót)
 
 ## Past tense
 
-- I (m.): נָעַלְתִּי (naálti)
-- I (f.): נָעַלְתִּי (naálti)
-- you (m. sg.): נָעַלְתָּ (naálta)
-- you (f. sg.): נָעַלְתְּ (naált)
-- he: נָעַל (naál)
-- she: נָעֲלָה (naalá)
-- we: נָעַלְנוּ (naálnu)
-- you (m./mixed pl.): נְעַלְתֶּם (nealtém)
-- you (f. pl.): נְעַלְתֶּן (nealtén)
-- they: נָעֲלוּ (naalú)
+- I (m.): נָעַלְתִּי (na’álti)
+- I (f.): נָעַלְתִּי (na’álti)
+- you (m. sg.): נָעַלְתָּ (na’álta)
+- you (f. sg.): נָעַלְתְּ (na’ált)
+- he: נָעַל (na’ál)
+- she: נָעֲלָה (na’alá)
+- we: נָעַלְנוּ (na’álnu)
+- you (m./mixed pl.): נְעַלְתֶּם (ne’altém)
+- you (f. pl.): נְעַלְתֶּן (ne’altén)
+- they: נָעֲלוּ (na’alú)
 
 ## Future tense
 
-- I: אֶנְעֹל (enól)
-- you (m. sg.): תִּנְעֹל (tinól)
-- you (f. sg.): תִּנְעֲלִי (tinalí)
-- he: יִנְעֹל (yinól)
-- she: תִּנְעֹל (tinól)
-- we: נִנְעֹל (ninól)
-- you (m./mixed pl.): תִּנְעֲלוּ (tinalú)
-- you (f. pl.): תִּנְעֹלְנָה (tinólna)
-- they: יִנְעֲלוּ (yinalú)
+- I: אֶנְעֹל (en’ól)
+- you (m. sg.): תִּנְעֹל (tin’ól)
+- you (f. sg.): תִּנְעֲלִי (tin’alí)
+- he: יִנְעֹל (yin’ól)
+- she: תִּנְעֹל (tin’ól)
+- we: נִנְעֹל (nin’ól)
+- you (m./mixed pl.): תִּנְעֲלוּ (tin’alú)
+- you (f. pl.): תִּנְעֹלְנָה (tin’ólna)
+- they: יִנְעֲלוּ (yin’alú)
 
 ## Imperative
 
-- (you, m. sg.): נְעֹל (neól)
-- (you, f. sg.): נַעֲלִי (naalí)
-- (you, pl.): נַעֲלוּ (naalú)
+- (you, m. sg.): נְעֹל (ne’ól)
+- (you, f. sg.): נַעֲלִי (na’alí)
+- (you, pl.): נַעֲלוּ (na’alú)

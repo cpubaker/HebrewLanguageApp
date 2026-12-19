@@ -33,11 +33,11 @@
 - she: תִּצְפֶּה (titspé)
 - we: נִצְפֶּה (nitspé)
 - you (m./mixed pl.): תִּצְפּוּ (titspú)
-- you (f. pl.): תִּצְפֶּינָה (titspéyna)
+- you (f. pl.): תִּצְפֶּינָה (titspéna)
 - they: יִצְפּוּ (yitspú)
 
 ## Imperative
 
-- (you, m. sg.): צְפֵה (tsfé)
-- (you, f. sg.): צְפִי (tsfí)
-- (you, pl.): צְפוּ (tsfú)
+- (you, m. sg.): צְפֵה (tsfe)
+- (you, f. sg.): צְפִי (tsfi)
+- (you, pl.): צְפוּ (tsfu)

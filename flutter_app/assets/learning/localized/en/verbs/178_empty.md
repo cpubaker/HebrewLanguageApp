@@ -33,7 +33,7 @@
 - she: תְּרוֹקֵן (terokén)
 - we: נְרוֹקֵן (nerokén)
 - you (m./mixed pl.): תְּרוֹקְנוּ (teroknú)
-- you (f. pl.): תְּרוֹקֵנָּה (terokénna)
+- you (f. pl.): תְּרוֹקֵנָּה (terokéna)
 - they: יְרוֹקְנוּ (yeroknú)
 
 ## Imperative

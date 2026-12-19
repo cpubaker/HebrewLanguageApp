@@ -28,16 +28,16 @@
 
 - I: אֶזְרֹק (ezrók)
 - you (m. sg.): תִּזְרֹק (tizrók)
-- you (f. sg.): תִּזְרְקִי (tizrkí)
+- you (f. sg.): תִּזְרְקִי (tizrekí)
 - he: יִזְרֹק (yizrók)
 - she: תִּזְרֹק (tizrók)
 - we: נִזְרֹק (nizrók)
-- you (m./mixed pl.): תִּזְרְקוּ (tizrkú)
+- you (m./mixed pl.): תִּזְרְקוּ (tizrekú)
 - you (f. pl.): תִּזְרֹקְנָה (tizrókna)
-- they: יִזְרְקוּ (yizrkú)
+- they: יִזְרְקוּ (yizrekú)
 
 ## Imperative
 
-- (you, m. sg.): זְרֹק (zrók)
+- (you, m. sg.): זְרֹק (zrok)
 - (you, f. sg.): זִרְקִי (zirkí)
 - (you, pl.): זִרְקוּ (zirkú)

@@ -19,7 +19,7 @@
 - you (f. sg.): נִגַּנְתְּ (nigánt)
 - he: נִגֵּן (nigén)
 - she: נִגְּנָה (nigná)
-- we: נִגַּנּוּ (nigánnu)
+- we: נִגַּנּוּ (nigánu)
 - you (m./mixed pl.): נִגַּנְתֶּם (nigantém)
 - you (f. pl.): נִגַּנְתֶּן (nigantén)
 - they: נִגְּנוּ (nignú)
@@ -33,7 +33,7 @@
 - she: תְּנַגֵּן (tenagén)
 - we: נְנַגֵּן (nenagén)
 - you (m./mixed pl.): תְּנַגְּנוּ (tenagnú)
-- you (f. pl.): תְּנַגֵּנָּה (tenagénna)
+- you (f. pl.): תְּנַגֵּנָּה (tenagéna)
 - they: יְנַגְּנוּ (yenagnú)
 
 ## Imperative

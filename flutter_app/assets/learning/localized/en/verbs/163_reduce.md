@@ -13,15 +13,15 @@
 
 ## Past tense
 
-- I (m.): הִפְחַתִּי (hifkhátti)
-- I (f.): הִפְחַתִּי (hifkhátti)
-- you (m. sg.): הִפְחַתָּ (hifkhátta)
-- you (f. sg.): הִפְחַתְּ (hifkhátt)
+- I (m.): הִפְחַתִּי (hifkháti)
+- I (f.): הִפְחַתִּי (hifkháti)
+- you (m. sg.): הִפְחַתָּ (hifkháta)
+- you (f. sg.): הִפְחַתְּ (hifkhát)
 - he: הִפְחִית (hifkhít)
 - she: הִפְחִיתָה (hifkhíta)
 - we: הִפְחַתְנוּ (hifkhátnu)
-- you (m./mixed pl.): הִפְחַתֶּם (hifkhattém)
-- you (f. pl.): הִפְחַתֶּן (hifkhattén)
+- you (m./mixed pl.): הִפְחַתֶּם (hifkhatém)
+- you (f. pl.): הִפְחַתֶּן (hifkhatén)
 - they: הִפְחִיתוּ (hifkhítu)
 
 ## Future tense

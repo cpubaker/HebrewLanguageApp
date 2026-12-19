@@ -1,106 +1,48 @@
 # Introduction to verbs
 
-In Hebrew, a verb expresses an action, state, or process: to do, to go, to read, to live, to want. Most complete sentences cannot be built without a verb, so this is one of the central topics in the whole system.
+In a dictionary or word list, a Hebrew verb is often given in the infinitive, the form that means “to write” or “to read.” The infinitive always begins with ל.
 
-This lesson is a first look at the subject. It introduces the infinitive, the basic logic of changing forms, and a few initial pointers. The root, binyan, and full tense patterns are covered in separate later lessons.
+- לִכְתֹּב – likhtóv – to write
+- לִקְרוֹא – likró – to read
 
-For a start, the three most important things to understand are:
+## Common verbs
 
-- a verb has a dictionary form: the infinitive;
-- a verb changes for tense;
-- in many forms, a verb also changes for gender and number.
+- לִלְמֹד – lilmód – to study; to learn
+- לַעֲבֹד – la’avód – to work
+- לָגוּר – lagúr – to live; to reside
+- לָלֶכֶת – lalékhet – to go; to walk
+- לָבוֹא – lavó – to come
+- לֶאֱכֹל – le’ekhól – to eat
+- לִשְׁתּוֹת – lishtót – to drink
+- לִרְצוֹת – lirtsót – to want
+- לַעֲשׂוֹת – la’asót – to do; to make
+- לָתֵת – latét – to give
+- לָקַחַת – lakákhat – to take
 
-## The infinitive
+The vowel after ל varies, so learn the infinitive as a whole word.
 
-An infinitive is a form such as “to write,” “to read,” “to go,” or “to study.” It is the form usually given in dictionaries and verb lists. In Hebrew, the infinitive begins with the prefix ל.
+## The form changes in a sentence
 
-- לִכְתֹּב – likhtov – to write
-- לִקְרוֹא – likro – to read
-- לָלֶכֶת – lalekhet – to go
-- לִלְמֹד – lilmod – to study; to learn
-- לַעֲבֹד – la'avod – to work
+To say who is doing the action, you need another form, without the initial ל:
 
-## Why the infinitive matters
+- הוּא כּוֹתֵב – hu kotév – he is writing
+- הִיא כּוֹתֶבֶת – hi kotévet – she is writing
 
-The infinitive helps you:
+In the present tense, a verb has masculine and feminine forms, like an adjective. The next lesson covers this.
 
-- recognize a verb’s dictionary form;
-- find a verb in a reference;
-- build patterns after words such as “want,” “can,” and “need.”
+For now, just recognize the past and the future:
 
-Examples:
+- כָּתַבְתִּי – katávti – I wrote
+- אֶכְתֹּב – ekhtóv – I will write
 
-- אֲנִי רוֹצֶה לִלְמֹד – ani rotze lilmod – I want to study
-- הִיא יְכוֹלָה לִכְתֹּב – hi yekhola likhtov – she can write
-- אֲנַחְנוּ צְרִיכִים לָלֶכֶת – anakhnu tsrikhim lalekhet – we need to go
+All these words share the letters כ, ת, ב. They tell you that the meaning has to do with writing.
 
-## Verbs and tense
+## Common mistake
 
-The same verb does not exist in just one form. The infinitive is only an entry point, not the only form.
+- Using the infinitive instead of the right form. “He is writing” is הוּא כּוֹתֵב, not הוּא לִכְתֹּב.
 
-Using לִכְתֹּב (to write) as an example:
+## In short
 
-- לִכְתֹּב – likhtov – to write (infinitive)
-- כּוֹתֵב / כּוֹתֶבֶת – kotev / kotevet – writes; is writing (present)
-- כָּתַבְתִּי – katavti – I wrote
-- אֶכְתֹּב – ekhtov – I will write
-
-Past- and future-tense patterns are covered in separate later lessons.
-
-## Verbs and gender
-
-In many forms, especially in the present tense, a verb changes according to who is speaking or being discussed. Here are the four basic present-tense forms of לִכְתֹּב:
-
-- כּוֹתֵב – kotev – writes; is writing (masculine singular)
-- כּוֹתֶבֶת – kotevet – writes; is writing (feminine singular)
-- כּוֹתְבִים – kotvim – write; are writing (masculine plural or a mixed group)
-- כּוֹתְבוֹת – kotvot – write; are writing (feminine plural)
-
-Another example for contrast is לִלְמֹד (to study):
-
-- לוֹמֵד – lomed
-- לוֹמֶדֶת – lomedet
-- לוֹמְדִים – lomdim
-- לוֹמְדוֹת – lomdot
-
-## Common starter verbs
-
-- לִהְיוֹת – lihyot – to be
-- לַעֲשׂוֹת – la'asot – to do; to make
-- לָלֶכֶת – lalekhet – to go
-- לָבוֹא – lavo – to come
-- לִקְרוֹא – likro – to read
-- לִכְתֹּב – likhtov – to write
-- לִלְמֹד – lilmod – to study; to learn
-- לְלַמֵּד – lelamed – to teach
-- לַעֲבֹד – la'avod – to work
-- לָגוּר – lagur – to live; to reside
-- לֶאֱהֹב – le'ehov – to love
-- לִרְצוֹת – lirtsot – to want
-- לֶאֱכֹל – le'ekhol – to eat
-- לִשְׁתּוֹת – lishtot – to drink
-- לָתֵת – latet – to give
-- לָקַחַת – lakakhat – to take
-
-## What to notice in a verb reference
-
-When you see a new verb, it is best to notice right away:
-
-- the infinitive;
-- one real present-tense form;
-- whether it has a separate feminine form;
-- what the verb looks like in a short sentence.
-
-Example notes for לִכְתֹּב:
-
-- לִכְתֹּב – to write (infinitive)
-- כּוֹתֵב – writes; is writing (masculine singular)
-- כּוֹתֶבֶת – writes; is writing (feminine singular)
-- הוּא כּוֹתֵב – he writes; he is writing
-- הִיא כּוֹתֶבֶת – she writes; she is writing
-
-## Common mistakes
-
-- Learning only the infinitive. Knowing only לִכְתֹּב is not enough. For real language use, immediately learn to recognize at least one real present-tense form as well.
-- Assuming one form works for everyone. Many verbs depend on gender and number: כּוֹתֵב vs כּוֹתֶבֶת, לוֹמֵד vs לוֹמֶדֶת.
-- Confusing the infinitive with the present-tense form. לִלְמֹד is the infinitive “to study”; לוֹמֵד is the present form “studies / is studying.” The prefix ל- appears only in the infinitive.
+- The infinitive begins with ל: לִכְתֹּב.
+- In a sentence, the form depends on who acts and when.
+- Learn a new verb as a pair: לִכְתֹּב – כּוֹתֵב.

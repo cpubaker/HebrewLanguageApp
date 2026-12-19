@@ -33,7 +33,7 @@
 - she: תְּשַׁנֶּה (teshané)
 - we: נְשַׁנֶּה (neshané)
 - you (m./mixed pl.): תְּשַׁנּוּ (teshanú)
-- you (f. pl.): תְּשַׁנֶּינָה (teshanéyna)
+- you (f. pl.): תְּשַׁנֶּינָה (teshanéna)
 - they: יְשַׁנּוּ (yeshanú)
 
 ## Imperative

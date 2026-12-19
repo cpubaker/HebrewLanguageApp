@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): דְּפֹק (dfók)
+- (you, m. sg.): דְּפֹק (dfok)
 - (you, f. sg.): דִּפְקִי (difkí)
 - (you, pl.): דִּפְקוּ (difkú)

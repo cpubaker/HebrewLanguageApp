@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): קְטֹף (któf)
+- (you, m. sg.): קְטֹף (ktof)
 - (you, f. sg.): קִטְפִי (kitfí)
 - (you, pl.): קִטְפוּ (kitfú)

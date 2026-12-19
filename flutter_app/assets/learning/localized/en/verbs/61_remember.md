@@ -38,6 +38,6 @@
 
 ## Imperative
 
-- (you, m. sg.): זְכֹר (zkhór)
+- (you, m. sg.): זְכֹר (zkhor)
 - (you, f. sg.): זִכְרִי (zikhrí)
 - (you, pl.): זִכְרוּ (zikhrú)
