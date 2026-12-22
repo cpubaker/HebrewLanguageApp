@@ -2,7 +2,7 @@ param(
     [ValidateSet("all", "flutter", "content", "python")]
     [string]$Mode = "all",
 
-    [string]$Flutter = "C:\src\Flutter\3.50.3\flutter\bin\flutter.bat"
+    [string]$Flutter = "C:\src\Flutter\3.50.4\flutter\bin\flutter.bat"
 )
 
 $ErrorActionPreference = "Stop"

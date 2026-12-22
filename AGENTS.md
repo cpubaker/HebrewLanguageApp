@@ -29,5 +29,5 @@
 ## Validation
 - Preferred entrypoint: `powershell -ExecutionPolicy Bypass -File .\scripts\validate.ps1 <flutter|content|python|all>`.
 - After Flutter, content, or Python/backend changes, run the matching mode when feasible.
-- Flutter SDK: `C:\src\Flutter\3.50.3\flutter`; prefer `C:\src\Flutter\3.50.3\flutter\bin\flutter.bat` in automation.
+- Flutter SDK: `C:\src\Flutter\3.50.4\flutter`; prefer `C:\src\Flutter\3.50.4\flutter\bin\flutter.bat` in automation.
 - Flutter commands in Codex may need elevated permission because SDK cache/lock files live outside the repo.
