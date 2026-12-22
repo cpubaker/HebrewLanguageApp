@@ -29,11 +29,11 @@ then open only the files needed for the task.
 
 ## Flutter Map
 
-- Local Flutter SDK: `C:\src\Flutter\3.50.3\flutter`.
+- Local Flutter SDK: `C:\src\Flutter\3.50.4\flutter`.
 - Prefer explicit Flutter command path in automation:
-  `C:\src\Flutter\3.50.3\flutter\bin\flutter.bat`.
+  `C:\src\Flutter\3.50.4\flutter\bin\flutter.bat`.
 - Codex sandbox note: Flutter writes SDK cache/lock files outside the repo,
-  especially `C:\src\Flutter\3.50.3\flutter\bin\cache\lockfile`; Flutter commands may
+  especially `C:\src\Flutter\3.50.4\flutter\bin\cache\lockfile`; Flutter commands may
   need elevated permission. A timeout on `flutter --version` usually means SDK
   cache access is blocked, not that the app is broken.
 - Android emulator often runs in parallel. `flutter devices` should usually see
@@ -175,7 +175,7 @@ then open only the files needed for the task.
 - After verb content changes:
   `python scripts/verb_audit.py templates` (or `verb_audit.py all` for a
   full sweep), then regenerate the lesson catalog if lesson files changed.
-- Last known Flutter validation on 2026-12-19: Flutter 3.50.3, Dart 3.14.3,
+- Last known Flutter validation on 2026-12-22: Flutter 3.50.4, Dart 3.14.4,
   `flutter analyze` passed, `flutter test` passed with 255 tests.
 - `flutter doctor -v` still reports Android `cmdline-tools`/license warnings
   and missing Visual Studio C++ workload; these are not blockers for
