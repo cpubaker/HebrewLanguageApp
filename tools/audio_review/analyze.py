@@ -362,6 +362,9 @@ def main() -> int:
               f"pause={r.pause_ms}ms  tail_end={r.tail_end_s}s  "
               f"ratio={r.tail_ratio_db}dB  cut@{r.cut_at_s}s")
 
+    for output in (args.json, args.csv):
+        if output:
+            output.parent.mkdir(parents=True, exist_ok=True)
     if args.json:
         args.json.write_text(json.dumps([asdict(r) for r in reports],
                                          indent=2, ensure_ascii=False),

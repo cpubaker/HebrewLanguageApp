@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import hashlib
 import html
 import json
 import subprocess
@@ -53,8 +54,11 @@ function play(b){L.forEach(l=>l.classList.remove('on'));const l=b.closest('li');
 A.onended=()=>{q.length?timer=setTimeout(()=>play(q.shift()),900):reset()};
 document.querySelectorAll('li button').forEach(b=>b.onclick=()=>{reset();play(b)});
 document.querySelectorAll('#bar button').forEach(b=>{b.dataset.t=b.textContent;b.onclick=()=>{const same=btn===b;reset();if(same)return;btn=b;b.textContent='Зупинити';q=L.slice(0,b.id==='m'?FIRST:L.length).map(l=>l.querySelector('.p'));play(q.shift())}});
-function upd(){const s=L.filter(l=>l.querySelector('input').checked);O.value=s.map(l=>l.querySelector('.t').textContent+' ('+l.dataset.id+')').join(', ');localStorage.setItem(K,JSON.stringify(s.map(l=>l.dataset.id)))}
-const saved=JSON.parse(localStorage.getItem(K)||'[]');L.forEach(l=>{const c=l.querySelector('input');c.checked=saved.includes(l.dataset.id);c.onchange=upd});upd();
+// Marks of words from other pages stay saved, so change only the clicked one.
+const saved=new Set(JSON.parse(localStorage.getItem(K)||'[]'));
+function upd(){O.value=L.filter(l=>l.querySelector('input').checked).map(l=>l.querySelector('.t').textContent+' ('+l.dataset.id+')').join(', ')}
+L.forEach(l=>{const c=l.querySelector('input'),k=l.dataset.mark;c.checked=saved.has(k);c.onchange=()=>{c.checked?saved.add(k):saved.delete(k);localStorage.setItem(K,JSON.stringify([...saved]));upd()}});
+upd();
 """
 
 
@@ -81,6 +85,8 @@ def data_uri(audio: bytes) -> str:
 def render_row(word: dict, before: str) -> str:
     word_id = word["word_id"]
     current = (ROOT / AUDIO_DIR / f"{word_id}.mp3").read_bytes()
+    # A new recording gets a new mark, so an old "bad" does not stick to it.
+    mark = f"{word_id}:{hashlib.sha256(current).hexdigest()[:12]}"
     old = old_recording(word_id, before)
     old_button = ""
     if old is not None and old != current:
@@ -89,7 +95,7 @@ def render_row(word: dict, before: str) -> str:
         html.escape(word[key]) for key in ("hebrew", "transcription", "ukrainian")
     )
     return (
-        f'<li data-id="{word_id}"><button class="p" aria-label="Слухати {sound}" '
+        f'<li data-id="{word_id}" data-mark="{mark}"><button class="p" aria-label="Слухати {sound}" '
         f'data-src="{data_uri(current)}">▶</button><div><b dir="rtl" lang="he">{hebrew}</b>'
         f'<span class="t">{sound}</span><span>{meaning}</span>{old_button}</div>'
         '<label><input type="checkbox"> погано</label></li>'
