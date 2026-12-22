@@ -113,3 +113,12 @@ If asset packaging or Flutter behavior changed, also run:
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\validate.ps1 flutter
 ```
+
+Then listen to the new recordings. This builds a page with every word whose
+audio changed compared with `main`:
+
+```powershell
+python tools/audio_review/word_check.py --before origin/main
+```
+
+More audio checks: `tools/audio_review/README.md`.
