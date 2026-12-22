@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hebrew_language_flutter/screens/widgets/practice_stat_pill.dart';
 import 'package:hebrew_language_flutter/screens/widgets/practice_stats_row.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const double _scrollToTopThreshold = 240;
 const Duration _scrollToTopDuration = Duration(milliseconds: 320);
