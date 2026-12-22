@@ -38,5 +38,5 @@ Thumbs.db
 # Local conference drafts (contain personal contact details)
 docs/conference/
 
-# Generated audio tail previews
-tools/audio_tail/preview/
+# Generated audio review pages and reports
+tools/audio_review/preview/
