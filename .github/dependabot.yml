@@ -1,0 +1,27 @@
+# Gradle, the Android Gradle Plugin and Kotlin are left out on purpose: they
+# must stay within the versions that the current Flutter release supports.
+version: 2
+updates:
+  - package-ecosystem: pub
+    directory: /flutter_app
+    schedule:
+      interval: monthly
+    groups:
+      flutter-packages:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      python-packages:
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]

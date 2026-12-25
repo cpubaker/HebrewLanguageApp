@@ -32,6 +32,8 @@ then open only the files needed for the task.
 - Local Flutter SDK: `C:\src\Flutter\3.50.4\flutter`.
 - Prefer explicit Flutter command path in automation:
   `C:\src\Flutter\3.50.4\flutter\bin\flutter.bat`.
+- When changing the Flutter version, also update `flutter-version` in
+  `.github/workflows/ci.yml`.
 - Codex sandbox note: Flutter writes SDK cache/lock files outside the repo,
   especially `C:\src\Flutter\3.50.4\flutter\bin\cache\lockfile`; Flutter commands may
   need elevated permission. A timeout on `flutter --version` usually means SDK
