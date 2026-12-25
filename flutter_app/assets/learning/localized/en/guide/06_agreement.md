@@ -12,7 +12,7 @@ A Hebrew adjective comes after the noun and has the same gender and number.
 - טוֹבִים – tovím – good (masculine plural)
 - טוֹבוֹת – tovót – good (feminine plural)
 
-Most adjectives take the same endings: ־ָה, ־ִים, ־וֹת.
+Most adjectives take the same endings: ־ָה, ־ִים, ־וֹת. The first vowel may change as well: חָדָשׁ, but חֲדָשָׁה. The lesson “How gender changes the sound of a word” explains this.
 
 ## Adjective and noun
 

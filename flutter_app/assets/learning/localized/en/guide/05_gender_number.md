@@ -1,6 +1,6 @@
 # Gender and number
 
-Every Hebrew noun is either masculine or feminine. You can often tell from the end of the word: feminine nouns mostly end in ה or ת.
+Every Hebrew noun is either masculine or feminine. You can often tell from the end of the word: feminine nouns mostly end in ־ָה or ת.
 
 - יֶלֶד – yéled – boy (masculine)
 - יַלְדָּה – yaldá – girl (feminine)
@@ -12,16 +12,20 @@ Things have gender too: סֵפֶר, “book,” is masculine, and מַחְבֶּ
 
 Masculine nouns usually take the ending ־ִים:
 
+- תַּלְמִיד – talmíd – student (male)
+- תַּלְמִידִים – talmidím – students
 - סֵפֶר – séfer – book
 - סְפָרִים – sfarím – books
 - יְלָדִים – yeladím – boys; children
 
-Feminine nouns usually take the ending ־וֹת:
+Feminine nouns usually take the ending ־וֹת, which replaces a final ־ָה:
 
+- תַּלְמִידָה – talmidá – student (female)
+- תַּלְמִידוֹת – talmidót – students (female)
 - יַלְדָּה – yaldá – girl
 - יְלָדוֹת – yeladót – girls
 
-Sometimes the vowels inside the word change too, so it is best to learn the plural together with the singular.
+The vowels inside the word often change too, so it is best to learn the plural together with the singular.
 
 ## Unexpected plurals
 
@@ -34,11 +38,15 @@ Some common words take the “other” ending. Their gender stays the same:
 
 ## Words with a misleading ending
 
-These words are masculine although they end in ה or ת:
+These words are masculine although they end in ־ָה or ת:
 
 - לַיְלָה – láyla – night
 - בַּיִת – báyit – house
+
+The ending ־ֶה, by contrast, is usually masculine:
+
 - קָפֶה – kafé – coffee
+- מוֹרֶה – moré – teacher (male)
 
 These words are feminine although the ending does not show it:
 
@@ -58,6 +66,6 @@ You can see the gender of such a word from the words around it. With a feminine 
 
 ## In short
 
-- An ending in ה or ת often means feminine.
+- An ending in ־ָה or ת often means feminine.
 - Plural: ־ִים for masculine nouns, ־וֹת for feminine nouns.
 - Learn exceptions in pairs: אִשָּׁה – נָשִׁים.

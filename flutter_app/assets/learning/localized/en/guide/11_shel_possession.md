@@ -5,7 +5,10 @@ The word שֶׁל (shel) shows whose something is. First comes the thing, then �
 - הַסֵּפֶר שֶׁל דָּנָה – ha-séfer shel Dána – Dana’s book
 - הַסֵּפֶר שֶׁלִּי – ha-séfer shelí – my book
 
-You mean a specific thing, so the noun takes the article ה־.
+You mean a specific thing, so the noun takes the article ה־. The words for “mom” and “dad” go without it:
+
+- אִמָּא שֶׁלִּי – íma shelí – my mom
+- אַבָּא שֶׁלִּי – ába shelí – my dad
 
 ## My, your, his
 

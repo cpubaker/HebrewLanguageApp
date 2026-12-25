@@ -40,6 +40,10 @@ With a name, ל is attached to it:
 - יֵשׁ לְךָ זְמַן? – yesh lekhá zman? – do you have time? (to a man)
 - יֵשׁ לָךְ זְמַן? – yesh lakh zman? – do you have time? (to a woman)
 
+When the thing is specific, people often add את in conversation. Avoid this in writing:
+
+- יֵשׁ לִי אֶת הַסֵּפֶר – yesh li et ha-séfer – I have the book
+
 ## Past and future
 
 Here the verb “to be” replaces יֵשׁ. For now, just recognize these forms:
