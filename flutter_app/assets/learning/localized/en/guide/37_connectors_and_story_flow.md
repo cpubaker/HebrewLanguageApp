@@ -16,6 +16,8 @@ Before ב, מ, and פ it is usually read “u”:
 
 - סֵפֶר וּמַחְבֶּרֶת – séfer u-makhbéret – a book and a notebook
 
+The standard also requires “u” before a letter with shva: וּקְצָת (u-ktsat, “and a little”). In conversation people often say “ve.”
+
 “And also” is וְגַם:
 
 - יֵשׁ לִי תֵּה וְגַם קָפֶה – yesh li te ve-gam kafé – I have tea and also coffee

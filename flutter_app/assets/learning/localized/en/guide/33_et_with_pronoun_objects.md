@@ -43,6 +43,7 @@ The spelling אותך is the same for a man and a woman, but the pronunciation d
 ## Common mistake
 
 - Translating “I know him” with יוֹדֵעַ. For people, use מַכִּיר: אֲנִי מַכִּיר אוֹתוֹ. The verb יוֹדֵעַ is for facts.
+- Confusing אוֹתִי (otí, “me”) with אִתִּי (ití, “with me”). Without nikkud, the second word is written אתי or איתי.
 
 ## In short
 
