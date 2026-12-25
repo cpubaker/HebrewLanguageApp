@@ -18,6 +18,10 @@ Each number from 1 to 10 has two forms, masculine and feminine. For counting, ph
 - תֵּשַׁע – tésha – nine
 - עֶשֶׂר – éser – ten
 
+For phone numbers you also need zero:
+
+- אֶפֶס – éfes – zero
+
 In conversation you will often hear árba and shmóne, with the stress at the beginning.
 
 ## With masculine nouns
@@ -51,6 +55,8 @@ The other numbers come before a plural noun:
 
 - חֲמִשָּׁה יְלָדִים – khamishá yeladím – five children
 - חָמֵשׁ דַּקּוֹת – khamésh dakót – five minutes
+
+Numbers above ten are in the lesson “Numbers and ordinal forms.”
 
 ## Common mistake
 
