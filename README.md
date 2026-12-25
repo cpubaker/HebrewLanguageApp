@@ -52,6 +52,19 @@ Before a broad handoff or PR:
 powershell -ExecutionPolicy Bypass -File .\scripts\validate.ps1 all
 ```
 
+## Python Helper Scripts
+
+The backend, validation and tests need only Python 3.12 or newer. Word audio
+generation and audio review also need packages from `requirements.txt`. Install
+them in a virtual environment:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+```
+
+Then run those scripts with `.\.venv\Scripts\python`.
+
 ## OpenAI API Key
 
 The optional backend/API tooling reads `OPENAI_API_KEY` from the environment.

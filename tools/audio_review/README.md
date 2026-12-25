@@ -2,7 +2,7 @@
 
 Local helpers for checking recordings by ear. They only read audio files and
 never call paid services. `ffmpeg` must be on `PATH` for the first two scripts,
-and `analyze.py` also needs `numpy`.
+and `analyze.py` also needs `numpy` from the root `requirements.txt`.
 
 | Script | Purpose |
 |---|---|

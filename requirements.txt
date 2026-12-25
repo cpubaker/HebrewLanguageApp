@@ -1,0 +1,11 @@
+# Python packages for the optional helper scripts. The backend, the content
+# validation and the tests use only the standard library.
+
+# scripts/generate_word_audio_openai.py
+openai==3.76.1
+
+# tools/audio_review/analyze.py
+numpy==2.5.5
+
+# Local document drafts
+python-docx==1.2.0

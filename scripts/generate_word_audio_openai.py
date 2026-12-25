@@ -163,7 +163,9 @@ def main() -> int:
             error_count += 1
             error_message = str(error)
             print(f"Failed to generate {job.word_id}: {error_message}", file=sys.stderr)
-            if "insufficient_quota" in error_message:
+            # openai 3.x leaves the error code out of the message text.
+            error_code = getattr(error, "code", None)
+            if error_code == "insufficient_quota" or "insufficient_quota" in error_message:
                 exhausted_quota = True
                 print(
                     "Stopping early because the API reported insufficient quota.",
