@@ -27,6 +27,8 @@ To single out a person, say “I am the one who...”:
 
 Use זֹאת for a woman and זֶה for a man. You cannot leave out שֶׁ.
 
+The verb after שֶׁ takes the “he” or “she” form, even when you mean “I”: שֶׁהִתְקַשֵּׁר, not שֶׁהִתְקַשַּׁרְתִּי.
+
 ## “Not... but...”
 
 The word אֶלָּא corrects information:

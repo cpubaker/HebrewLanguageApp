@@ -1,6 +1,6 @@
 # What changed and what remained
 
-These verbs show a change, not a state: “it got cold,” “there is time left,” “the coffee ran out.” They agree with the thing that changed.
+These verbs show a change, not a state: “it got cold,” “there is time left,” “the milk ran out.” They agree with the thing that changed.
 
 - נִהְיָה קַר – nihyá kar – it got cold
 - הֶחָלָב נִגְמַר – he-khaláv nigmár – the milk ran out
@@ -9,6 +9,8 @@ These verbs show a change, not a state: “it got cold,” “there is time left
 
 - נִהְיָה מְאֻחָר – nihyá me’ukhár – it got late
 - הוּא נִהְיָה רוֹפֵא – hu nihyá rofé – he became a doctor
+
+The word נִהְיָה is usual in conversation. In writing, נַעֲשָׂה (na’asá) is more common: נַעֲשָׂה קַר.
 
 For a new state or role, you can also use הָפַךְ לְ:
 
