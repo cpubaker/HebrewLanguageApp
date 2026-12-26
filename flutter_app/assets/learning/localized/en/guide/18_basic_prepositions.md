@@ -29,9 +29,17 @@ Before a word with the article, בְּ and לְ merge with ה־. The article doe
 - הִיא הוֹלֶכֶת לְבֵית הַסֵּפֶר – hi holékhet le-veit ha-séfer – she is going to school
 - הוּא נוֹתֵן סֵפֶר לַיֶּלֶד – hu notén séfer la-yéled – he gives a book to the boy
 
+“Home,” as in “go home,” is a separate word without לְ:
+
+- אֲנִי הוֹלֵךְ הַבַּיְתָה – aní holékh ha-báyta – I am going home (said by a man)
+
 ## מִ: “from”
 
 - אֲנִי יוֹצֵא מֵהַבַּיִת – aní yotsé me-ha-báyit – I am leaving the house (said by a man)
+
+Before א, ה, ח, ע, and ר, it is מֵ:
+
+- הִיא מֵאוֹדֶסָה – hi me-Odésa – she is from Odesa
 
 ## עִם: “with”
 

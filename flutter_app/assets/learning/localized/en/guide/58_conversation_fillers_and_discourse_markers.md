@@ -27,7 +27,7 @@ These are useful to recognize, but avoid them in formal situations:
 - סַבַּבָּה – sabába – cool; fine
 - כְּאִלּוּ – ke-ílu – like; as if
 
-## Thanking, apologizing, saying goodbye
+## Greeting, thanking, apologizing, saying goodbye
 
 - מָה קוֹרֶה? – ma koré? – what’s up? (very informal)
 - תּוֹדָה עַל הָעֶזְרָה – todá al ha-ezrá – thank you for the help
@@ -43,7 +43,7 @@ These are useful to recognize, but avoid them in formal situations:
 - מַזָּל טוֹב – mazál tov – congratulations
 - תַּרְגִּישׁ טוֹב – targísh tov – get well soon (to a man)
 - בְּתֵאָבוֹן – be-te’avón – enjoy your meal
-- לִבְרִיאוּת – li-vri’út – bless you (after a sneeze)
+- לַבְּרִיאוּת / לִבְרִיאוּת – la-bri’út / li-vri’út – bless you (after a sneeze)
 - נְסִיעָה טוֹבָה – nesi’á tová – have a good trip
 
 ## Reactions

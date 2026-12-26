@@ -17,7 +17,7 @@ What kind. The adjective has a masculine and a feminine form:
 - הוּא עָיֵף – hu ayéf – he is tired
 - הִיא עֲיֵפָה – hi ayefá – she is tired
 
-Where:
+Where. The preposition ב (“in,” “at”) is written as part of the next word:
 
 - אֲנִי בָּעֲבוֹדָה – aní ba-avodá – I am at work
 - הוּא כָּאן – hu kan – he is here
@@ -36,7 +36,7 @@ The word order stays the same. Intonation makes it a question:
 - אַתָּה עָיֵף? – atá ayéf? – are you tired? (to a man)
 - הִיא בַּבַּיִת? – hi ba-báyit? – is she at home?
 
-## David is the teacher
+## When to add הוּא or הִיא
 
 When both parts of the sentence name a specific person, Hebrew often puts הוּא or הִיא between them:
 

@@ -46,6 +46,14 @@ The week starts on Sunday. The days are named in order: “first day,” “seco
 - שַׁבָּת – shabát – Saturday
 - אֲנִי עוֹבֵד בְּיוֹם שֵׁנִי – aní ovéd be-yom shení – I work on Monday (said by a man)
 
+## Dates
+
+The month takes בְּ, and the number is in the masculine form:
+
+- בַּחֲמִשָּׁה בְּמַאי – ba-khamishá be-mai – on the fifth of May
+
+The months and more dates are in the lesson “Numbers and ordinal forms.”
+
 ## Age
 
 A man uses בֶּן, a woman uses בַּת. The number is again in the feminine form:

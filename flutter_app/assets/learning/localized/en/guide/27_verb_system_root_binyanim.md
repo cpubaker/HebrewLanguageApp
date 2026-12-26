@@ -29,7 +29,7 @@ The same root in another binyan gives a different but related verb:
 
 ## The four most common binyanim
 
-You can recognize them by how the infinitive begins.
+You can usually recognize them by how the infinitive or the present tense begins.
 
 פָּעַל (pa’ál) is the simplest pattern:
 

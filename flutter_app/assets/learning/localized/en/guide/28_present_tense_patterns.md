@@ -11,10 +11,11 @@ In the feminine form you hear only “t”:
 
 ## Root ending in ע or ח
 
-An “a” appears before the final letter:
+The final guttural brings in an “a”:
 
 - יוֹדֵעַ / יוֹדַעַת – yodéa / yodá’at – knows (man / woman)
 - יוֹדְעִים / יוֹדְעוֹת – yod’ím / yod’ót – know (men / women)
+- שׁוֹכֵחַ / שׁוֹכַחַת – shokhéakh / shokhákhat – forgets (man / woman)
 
 ## Root ending in ה
 

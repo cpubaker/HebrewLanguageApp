@@ -20,6 +20,8 @@ In Hebrew, the pronouns for “you” and “they” have separate masculine and
 
 “I” and “we” are the same for everyone. Unlike English, Hebrew has different words for “you” to one person and “you” to a group.
 
+In conversation, people often use אַתֶּם and הֵם for women too. The forms אַתֶּן and הֵן are more common in writing and formal speech.
+
 ## Pronouns in a sentence
 
 In the present tense, nothing is added between the pronoun and the noun:

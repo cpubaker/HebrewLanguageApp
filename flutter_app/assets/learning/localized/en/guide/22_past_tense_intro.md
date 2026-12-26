@@ -53,4 +53,4 @@ Common time words:
 
 - ־תִּי is “I,” ־תָּ is “you” (to a man), ־תְּ is “you” (to a woman).
 - No ending is “he,” and “a” at the end is “she.”
-- ־נוּ is “we,” ־וּ is “they.”
+- ־נוּ is “we,” ־תֶּם or ־תֶּן is plural “you,” ־וּ is “they.”

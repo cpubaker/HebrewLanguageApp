@@ -60,10 +60,10 @@ Both sentences start with אֲנִי. Age needs בֶּן or בַּת:
 
 Incorrect: לִי צָרִיךְ לָלֶכֶת, לִי עֶשְׂרִים.
 
-## A different preposition
+## A different preposition, or none
 
 - אֲנִי מְחַכֶּה לָאוֹטוֹבּוּס – aní mekhaké la-otobús – I am waiting for the bus (said by a man)
-- הַשִּׁיעוּר בְּיוֹם שֵׁנִי – ha-shi’úr be-yom shení – the lesson is on Monday
+- אֲנִי הוֹלֵךְ הַבַּיְתָה – aní holékh ha-báyta – I am going home (said by a man)
 
 Incorrect: אֲנִי מְחַכֶּה עַל הָאוֹטוֹבּוּס.
 

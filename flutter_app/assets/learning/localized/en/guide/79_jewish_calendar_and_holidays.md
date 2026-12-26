@@ -9,7 +9,7 @@ Israeli holidays follow the Jewish calendar, so their dates change every year in
 
 - רֹאשׁ הַשָּׁנָה – rosh ha-shaná – New Year; people eat apple with honey
 - יוֹם כִּפּוּר – yom kipúr – Day of Atonement; a fast, everything is closed
-- סֻכּוֹת – sukót – Feast of Tabernacles; people build huts (sukkah)
+- סֻכּוֹת – sukót – Feast of Tabernacles; people build huts (סֻכָּה)
 - שִׂמְחַת תּוֹרָה – simkhát torá – Rejoicing of the Torah; ends the autumn holidays
 
 ## Winter and spring
@@ -35,7 +35,7 @@ Israeli holidays follow the Jewish calendar, so their dates change every year in
 
 ## Shabbat
 
-Shabbat lasts from Friday evening to Saturday evening. Many shops are closed, and buses do not run in most cities.
+Shabbat lasts from Friday evening to Saturday evening. Many shops are closed, and buses do not run in most cities. The new week begins on Sunday, which is a working day.
 
 - שַׁבָּת שָׁלוֹם – shabát shalóm – have a peaceful Shabbat (from Friday)
 - שָׁבוּעַ טוֹב – shavúa tov – have a good week (on Saturday evening)

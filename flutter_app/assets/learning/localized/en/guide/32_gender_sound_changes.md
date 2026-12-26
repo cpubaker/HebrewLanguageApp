@@ -21,12 +21,14 @@ Common two-syllable adjectives change this way:
 - קָצָר – katsár – short (masculine)
 - קְצָרָה – ktsará – short (feminine)
 
-After ח and ע, a short “a” remains:
+After ח and ע, the vowel does not disappear but stays as a short “a”:
 
 - חָדָשׁ – khadásh – new (masculine)
 - חֲדָשָׁה – khadashá – new (feminine)
 - חָכָם – khakhám – smart (masculine)
 - חֲכָמָה – khakhamá – smart (feminine)
+- עָיֵף – ayéf – tired (masculine)
+- עֲיֵפָה – ayefá – tired (feminine)
 
 ## The last vowel changes
 
@@ -37,7 +39,7 @@ Without nikkud, these pairs look identical, so you need the sentence to read the
 - מוֹרֶה – moré – teacher (male)
 - מוֹרָה – morá – teacher (female)
 
-## The whole word changes
+## The vowels inside change
 
 - מֶלֶךְ – mélekh – king
 - מַלְכָּה – malká – queen

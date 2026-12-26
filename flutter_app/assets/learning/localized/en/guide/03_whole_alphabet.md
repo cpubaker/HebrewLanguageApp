@@ -64,10 +64,11 @@ Read as “t.”
 
 ### י – yod
 
-At the beginning of a word it is “y.” Inside a word it often marks “i.”
+At the beginning of a word it is “y.” Inside a word it is “i” or “y.”
 
 - יֶלֶד – yéled – boy
 - עִיר – ir – city
+- בַּיִת – báyit – house
 
 ### כ – kaf
 
@@ -168,6 +169,18 @@ Five letters are written differently at the end of a word. The sound stays the s
 
 - אֶרֶץ – érets – country; land
 
+## The sounds “j,” “zh,” and “ch”
+
+They occur mostly in borrowed words. A small stroke after the letter marks them:
+
+- ג׳ – j
+- ז׳ – zh, like “s” in “measure”
+- צ׳ – ch, as in “chair”
+
+For example:
+
+- צִ׳יפְּס – chips – French fries
+
 ## Different letters, the same sound
 
 These pairs usually sound the same today, so you need to remember the spelling of each word:
@@ -180,7 +193,7 @@ These pairs usually sound the same today, so you need to remember the spelling o
 
 ## Common mistake
 
-- Confusing letters that look alike. Compare ד (d) and ר (r), ה (h) and ח (kh), ב (b, v) and כ (k, kh).
+- Confusing letters that look alike. Compare ד (d) and ר (r), ה (h) and ח (kh), ב (b, v) and כ (k, kh), ו (v) and ז (z), ס (s) and final ם (m).
 
 ## In short
 

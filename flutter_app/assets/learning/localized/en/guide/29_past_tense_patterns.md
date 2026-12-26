@@ -1,6 +1,6 @@
 # Past tense: forms and usage
 
-This is a reference. The past-tense endings are the same in all verbs: ־תִּי, ־תָּ, ־תְּ, ־נוּ, ־תֶּם, ־וּ. Only the beginning of the word differs.
+This is a reference. The past-tense endings are the same in all verbs: ־תִּי, ־תָּ, ־תְּ, ־ָה, ־נוּ, ־תֶּם, ־תֶּן, ־וּ. Only the stem they attach to differs.
 
 Each group shows the forms for “I,” “he,” “she,” and “they.” Build the forms for “you” and “we” from “I”: כָּתַבְתִּי – כָּתַבְתָּ – כָּתַבְנוּ.
 

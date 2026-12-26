@@ -55,9 +55,9 @@ The past endings and the initial letters of the future are the usual ones; only 
 
 ## To say
 
-In the future tense, conversation uses a different verb, אַגִּיד:
+In conversation, the future tense and often the infinitive come from a different verb, לְהַגִּיד:
 
-- לוֹמַר – lomár – to say
+- לוֹמַר / לְהַגִּיד – lomár / lehagíd – to say
 - אוֹמֵר / אוֹמֶרֶת – omér / oméret – says (man / woman)
 - אָמַרְתִּי – amárti – I said
 - אַגִּיד / יַגִּיד – agíd / yagíd – I will say / he will say

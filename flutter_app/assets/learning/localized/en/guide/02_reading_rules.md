@@ -8,13 +8,17 @@ The signs are shown here on the letter א, but they can go with any letter.
 
 The sound “a” – אַ or אָ:
 
-- יַד – yad – hand
+- גַּן – gan – garden
 - אָב – av – father
 
 The sound “e” – אֶ or אֵ:
 
 - יֶלֶד – yéled – boy
 - בֵּן – ben – son
+
+The combination אֵי usually sounds like “ei” in “vein”:
+
+- אֵין – ein – there is no
 
 The sound “i” – אִ:
 
@@ -90,9 +94,11 @@ The spelling ספר can stand for different words:
 - סֵפֶר – séfer – book
 - סָפַר – safár – he counted
 
+To choose, check what fits the meaning: a thing or an action.
+
 ## Common mistake
 
-- Guessing a word without nikkud apart from its sentence. First check what fits the meaning: a thing or an action.
+- Reading the “a” after a final ח. The word שָׂמֵחַ is “saméakh,” not “samékha.”
 
 ## In short
 

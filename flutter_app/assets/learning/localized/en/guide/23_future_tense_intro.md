@@ -17,6 +17,10 @@ The verb לִכְתֹּב (to write):
 - תִּכְתְּבוּ – tikhtevú – you will write (to a group)
 - יִכְתְּבוּ – yikhtevú – they will write
 
+Many verbs have “a” instead of “o”:
+
+- אֶלְמַד – elmád – I will study
+
 The form תִּכְתֹּב has two meanings, so “she” needs the pronoun:
 
 - הִיא תִּכְתֹּב לִי – hi tikhtóv li – she will write to me
@@ -57,5 +61,5 @@ Common time words:
 ## In short
 
 - Beginning of the word: א is “I,” ת is “you” or “she,” י is “he,” נ is “we.”
-- Plural “you” and “they” also end in “u.”
+- “You” to a woman ends in “i,” plural “you” and “they” end in “u.”
 - “I will write” and “I will be writing” are the same form.

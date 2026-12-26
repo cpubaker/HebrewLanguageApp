@@ -31,7 +31,7 @@ On the phone, three steps are enough: greet, give the reason, make the request. 
 
 ## Emergencies
 
-In Israel, the ambulance number is 101 and the police number is 100.
+In Israel, the ambulance number is 101, the police number is 100, and the fire service number is 102.
 
 - הַצִּילוּ! – hatsílu! – help!
 - אֲנִי צָרִיךְ אַמְבּוּלַנְס – aní tsaríkh ámbulans – I need an ambulance (said by a man)

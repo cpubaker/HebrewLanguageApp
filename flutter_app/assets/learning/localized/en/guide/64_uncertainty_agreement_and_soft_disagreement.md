@@ -12,7 +12,8 @@ From weakest to strongest:
 - אוּלַי הוּא בַּבַּיִת – ulái hu ba-báyit – maybe he is at home
 - נִרְאֶה לִי שֶׁהוּא בַּבַּיִת – nir’é li she-hu ba-báyit – I think he is at home
 - הוּא כַּנִּרְאֶה בַּבַּיִת – hu kanir’é ba-báyit – he is probably at home
-- הוּא בֶּטַח בַּבַּיִת – hu bétakh ba-báyit – he is surely at home (informal)
+- הוּא בֶּטַח בַּבַּיִת – hu bétakh ba-báyit – he must be at home (informal)
+- אֲנִי בָּטוּחַ שֶׁהוּא בַּבַּיִת – aní batúakh she-hu ba-báyit – I am sure that he is at home (said by a man)
 
 ## Agreeing
 

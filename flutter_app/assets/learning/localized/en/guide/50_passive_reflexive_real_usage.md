@@ -7,7 +7,7 @@ When it does not matter who did something, English says “the door opened” or
 
 ## “Opened,” “closed”: נִפְעַל
 
-The form begins with נִ:
+In the past and present tenses the form begins with נִ:
 
 - הַחֲנוּת נִסְגֶּרֶת בְּשֶׁבַע – ha-khanút nisgéret be-shéva – the shop closes at seven
 - הַכּוֹס נִשְׁבְּרָה – ha-kos nishberá – the glass broke
@@ -17,6 +17,8 @@ Compare an event and a state:
 
 - הַחֲנוּת נִסְגְּרָה – ha-khanút nisgerá – the shop closed (an event)
 - הַחֲנוּת סְגוּרָה – ha-khanút sgurá – the shop is closed (a state)
+
+The infinitive and the future tense do not have this נִ: לְהִכָּנֵס (lehikanés, “to go in”), יִכָּנֵס (yikanés, “he will go in”).
 
 ## “Was invited,” “was translated”: the vowel “u”
 

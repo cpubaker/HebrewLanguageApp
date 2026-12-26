@@ -42,6 +42,7 @@ The tens are the same for both genders:
 - שְׁלוֹשׁ מֵאוֹת – shlosh me’ót – 300
 - אֶלֶף – élef – 1000
 - אַלְפַּיִם – alpáyim – 2000
+- שְׁלוֹשֶׁת אֲלָפִים – shlóshet alafím – 3000
 
 Units are added with וְ:
 

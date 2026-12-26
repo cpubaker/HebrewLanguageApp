@@ -8,7 +8,7 @@ Hebrew is written from right to left. Its alphabet has 22 letters, and nearly al
 
 ## How to read the examples
 
-Each example has three parts: the Hebrew word, its pronunciation in Latin letters, and the translation. An accent on a vowel shows the stress.
+Each example has three parts: the Hebrew word, its pronunciation in Latin letters, and the translation. An accent on a vowel shows the stress. One-syllable words have no accent.
 
 - יֶלֶד – yéled – boy
 - יָד – yad – hand
@@ -23,6 +23,8 @@ Start reading from the letter on the right. The word שָׁלוֹם is made up o
 - ם – m
 
 The small signs next to the letters show the vowels. The lesson on reading explains them.
+
+Numbers are written from left to right, as in English.
 
 ## Letters at the end of a word
 

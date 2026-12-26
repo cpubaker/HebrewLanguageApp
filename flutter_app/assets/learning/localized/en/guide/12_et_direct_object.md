@@ -44,6 +44,13 @@ With pronouns, את has its own forms:
 
 All these forms are collected in the separate lesson on את with pronouns.
 
+## Compare
+
+Without nikkud, these two words look identical. The sentence tells you which one it is:
+
+- אֶת – et – the particle before an object
+- אַתְּ – at – you (to a woman)
+
 ## Common mistake
 
 - Leaving out את because English has no such word. Correct: אֲנִי קוֹרֵא אֶת הַסֵּפֶר, not אֲנִי קוֹרֵא הַסֵּפֶר.

@@ -16,7 +16,7 @@
 
 ## Before, after
 
-- לִפְנֵי שֶׁאַתָּה יוֹצֵא, סְגֹר אֶת הַחַלּוֹן – lifnéi she-atá yotsé, sgor et ha-khalón – before you go out, close the window (to a man)
+- לִפְנֵי שֶׁאַתָּה יוֹצֵא, תִּסְגֹּר אֶת הַחַלּוֹן – lifnéi she-atá yotsé, tisgór et ha-khalón – before you go out, close the window (to a man)
 - אַחֲרֵי שֶׁהִיא חָזְרָה, אָכַלְנוּ – akharéi she-hi khazrá, akhálnu – after she came back, we ate
 
 ## If: אִם

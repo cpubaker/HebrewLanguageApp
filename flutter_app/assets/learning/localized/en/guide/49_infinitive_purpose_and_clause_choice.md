@@ -11,6 +11,8 @@ The same person: כְּדֵי לֹא and an infinitive:
 
 - אֲנִי יוֹצֵאת מֻקְדָּם כְּדֵי לֹא לְאַחֵר – aní yotsét mukdám kdei lo le’akhér – I am leaving early so as not to be late (said by a woman)
 
+Formal Hebrew uses שֶׁלֹּא here too: כְּדֵי שֶׁלֹּא לְאַחֵר.
+
 Different people: כְּדֵי שֶׁלֹּא and the future tense:
 
 - אֲנִי בָּא עַכְשָׁו כְּדֵי שֶׁלֹּא תְּחַכֶּה – aní ba akhsháv kdei she-lo tekhaké – I am coming now so that you do not have to wait (to a man; said by a man)

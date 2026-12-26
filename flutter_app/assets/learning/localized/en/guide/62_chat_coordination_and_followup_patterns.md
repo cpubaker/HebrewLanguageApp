@@ -16,7 +16,7 @@ In chat people write briefly: “on my way,” “does that work?”, “deal.�
 - סָגוּר – sagúr – deal
 - מְעֻלֶּה – me’ulé – great
 - בְּסֵדֶר גָּמוּר – beséder gamúr – absolutely fine
-- קִבַּלְתִּי, תּוֹדָה – kibálti, todá – got it, thanks
+- קִבַּלְתִּי, תּוֹדָה – kibálti, todá – received, thanks
 
 ## Delays and changes
 

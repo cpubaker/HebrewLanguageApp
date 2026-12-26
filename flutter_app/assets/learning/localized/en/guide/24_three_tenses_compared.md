@@ -40,7 +40,7 @@ For a definite plan, Hebrew often uses the present tense, much like English “I
 
 ## Common mistake
 
-- Leaving out the pronoun in the present tense because the past does not need it. Compare: עָבַדְתִּי is “I worked,” but “I am working” is אֲנִי עוֹבֵד.
+- Leaving out the pronoun in the present tense because “I” and “you” are clear without it in the past. Compare: עָבַדְתִּי is “I worked,” but “I am working” is אֲנִי עוֹבֵד.
 
 ## In short
 

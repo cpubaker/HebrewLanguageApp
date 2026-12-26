@@ -10,7 +10,7 @@ The verb depends on the direction: הוֹלֵךְ is away from here, בָּא is
 - הָלַכְנוּ בָּרֶגֶל – halákhnu ba-régel – we went on foot
 - אֲנַחְנוּ נוֹסְעִים לְחֵיפָה – anákhnu nos’ím le-khéifa – we are going to Haifa (by car, bus, or train)
 
-The word לָלֶכֶת can also mean “go” in general, while לִנְסֹעַ is only for travelling by transport.
+The word לָלֶכֶת can also mean “go” in general, while לִנְסֹעַ is only for travelling by transport. To fly is לָטוּס (latús).
 
 ## Arrive and return
 
