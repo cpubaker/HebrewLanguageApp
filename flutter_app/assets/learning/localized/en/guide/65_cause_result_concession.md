@@ -7,7 +7,7 @@ For a bad or ordinary cause, use בִּגְלַל (“because of”); for a good
 
 ## A cause as a full clause
 
-When the cause comes first, use מִכֵּיוָן שֶׁ, because כִּי does not open a sentence:
+When the cause comes first, use מִכֵּיוָן שֶׁ, because כִּי does not usually open a sentence:
 
 - מִכֵּיוָן שֶׁיָּרַד גֶּשֶׁם, נִשְׁאַרְנוּ בַּבַּיִת – mikeván she-yarád géshem, nish’árnu ba-báyit – since it rained, we stayed at home
 
