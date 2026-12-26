@@ -53,7 +53,7 @@ In conversation, belonging to a person is more often expressed with שֶׁל:
 
 ## Common mistake
 
-- Putting the article on the first word. Correct: בֵּית הַסֵּפֶר, not הַבֵּית סֵפֶר.
+- Putting the article on the first word. Correct: בֵּית הַסֵּפֶר, not הַבֵּית סֵפֶר. You will often hear the second version in conversation, but it is not standard.
 
 ## In short
 

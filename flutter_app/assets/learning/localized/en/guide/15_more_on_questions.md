@@ -48,6 +48,8 @@ The word for “which” agrees with the noun:
 
 In conversation, אֵיזֶה is often used with any noun.
 
+“Whose?” is two words, שֶׁל מִי, the same for any gender:
+
 - שֶׁל מִי הַסֵּפֶר הַזֶּה? – shel mi ha-séfer ha-ze? – whose book is this?
 
 ## Common mistake

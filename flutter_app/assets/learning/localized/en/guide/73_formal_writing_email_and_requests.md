@@ -5,6 +5,8 @@ A formal email has four parts: a greeting, the reason, the request, and the clos
 - שָׁלוֹם רַב – shalóm rav – greetings
 - אֲנִי פּוֹנֶה אֲלֵיכֶם בְּנוֹגֵעַ לַקּוּרְס – aní poné aleikhém be-nogéa la-kurs – I am writing to you regarding the course (said by a man)
 
+A woman writes the same word but reads it as פּוֹנָה (poná).
+
 ## The greeting
 
 - לִכְבוֹד מַחְלֶקֶת הַשֵּׁרוּת – likhvód makhléket ha-sherút – to the service department

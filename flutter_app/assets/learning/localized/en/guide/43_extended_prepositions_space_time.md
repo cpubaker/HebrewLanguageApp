@@ -37,6 +37,8 @@ These prepositions take endings too:
 - לִפְנֵי שָׁעָה – lifnéi sha’á – an hour ago
 - בְּעוֹד שָׁעָה – be’ód sha’á – in an hour
 
+In conversation people often say just עוֹד שָׁעָה (od sha’á).
+
 ## Without and because of
 
 - קָפֶה בְּלִי סֻכָּר – kafé bli sukár – coffee without sugar

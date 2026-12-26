@@ -40,7 +40,10 @@ The endings are the same as in בִּשְׁבִילִי:
 - אֶצְלְךָ – etslekhá – at your place (to a man)
 - אֶצְלֵךְ – etslékh – at your place (to a woman)
 - אֶצְלוֹ – etsló – at his place
+- אֶצְלָהּ – etslá – at her place
 - אֶצְלֵנוּ – etslénu – at our place
+- אֶצְלְכֶם / אֶצְלְכֶן – etslekhém / etslekhén – at your place (men or a mixed group / women)
+- אֶצְלָם / אֶצְלָן – etslám / etslán – at their place (men or a mixed group / women)
 
 ## On or about someone: עָלַי
 

@@ -8,6 +8,7 @@ Learn these short phrases whole, without taking each word apart. They are enough
 - בֹּקֶר טוֹב – bóker tov – good morning
 - עֶרֶב טוֹב – érev tov – good evening
 - שָׁלוֹם, אֲנִי יוֹסִי – shalóm, aní Yósi – hello, I am Yosi
+- נָעִים מְאוֹד – na’ím me’ód – nice to meet you
 
 ## “How are you?”
 
@@ -54,7 +55,7 @@ More good wishes and short reactions are in the lesson on conversational markers
 
 ## Common mistake
 
-- Asking a woman מָה שְׁלוֹמְךָ?. To a woman, say מָה שְׁלוֹמֵךְ?
+- Asking a woman “ma shlomkhá?” That is how you ask a man. To a woman, say מָה שְׁלוֹמֵךְ?
 
 ## In short
 

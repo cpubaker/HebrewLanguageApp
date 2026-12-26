@@ -35,7 +35,7 @@ For now, just recognize the past and the future:
 - כָּתַבְתִּי – katávti – I wrote
 - אֶכְתֹּב – ekhtóv – I will write
 
-All these words share the letters כ, ת, ב. They tell you that the meaning has to do with writing.
+The forms לִכְתֹּב, כּוֹתֵב, כָּתַבְתִּי, and אֶכְתֹּב share the letters כ, ת, ב. They tell you that the meaning has to do with writing.
 
 ## Common mistake
 

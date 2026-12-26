@@ -10,8 +10,10 @@ In Hebrew, “nobody,” “nothing,” and “never” are used together with �
 - אַף אֶחָד – af ekhád – nobody; not one
 - כְּלוּם – klum – nothing (conversational, very common)
 - שׁוּם דָּבָר – shum davár – nothing
+- אַף פַּעַם – af pá’am – never
 - שׁוּם – shum – no, not any, before a noun
 - אֵין לִי שׁוּם רַעְיוֹן – ein li shum ra’ayón – I have no idea at all
+- הִיא אַף פַּעַם לֹא מְאַחֶרֶת – hi af pá’am lo me’akhéret – she is never late
 
 The negative word can also be אֵין:
 
@@ -42,6 +44,6 @@ Simply repeat לֹא:
 
 ## In short
 
-- “Nobody” and “nothing” need לֹא or אֵין.
+- “Nobody,” “nothing,” and “never” need לֹא or אֵין.
 - “Not yet” is עוֹד לֹא, “no longer” is כְּבָר לֹא.
 - “Not at all” is בִּכְלָל לֹא.

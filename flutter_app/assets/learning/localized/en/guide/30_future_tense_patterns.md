@@ -2,7 +2,10 @@
 
 This is a reference. The initial letters א, ת, י, נ are the same in all verbs. The vowels change.
 
-Each group shows the forms for “I,” “you” (to a woman), “he,” and “they.” Build the others from “he”: יִכְתֹּב – תִּכְתֹּב – נִכְתֹּב.
+Each group shows the forms for “I,” “you” (to a woman), “he,” and “they.” Build the others like this:
+
+- from “he”: יִכְתֹּב – תִּכְתֹּב (you, she) – נִכְתֹּב (we)
+- from “they”: יִכְתְּבוּ – תִּכְתְּבוּ (plural “you”)
 
 ## Verbs with “a”
 

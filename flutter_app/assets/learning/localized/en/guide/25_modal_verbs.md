@@ -51,6 +51,10 @@ The word לֹא comes before “want,” “can,” or “need”:
 - אֲנִי לֹא רוֹצֶה קָפֶה – aní lo rotsé kafé – I do not want coffee (said by a man)
 - הִיא לֹא יְכוֹלָה לָבוֹא – hi lo yekholá lavó – she cannot come
 
+With אֶפְשָׁר, use אִי instead of לֹא:
+
+- אִי אֶפְשָׁר לָשֶׁבֶת כָּאן – i efshár lashévet kan – you can’t sit here
+
 ## Common mistake
 
 - Using one form for everyone. A woman says אֲנִי צְרִיכָה לָלֶכֶת, not אֲנִי צָרִיךְ לָלֶכֶת.

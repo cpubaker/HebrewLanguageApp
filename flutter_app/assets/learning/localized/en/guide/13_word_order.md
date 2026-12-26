@@ -19,7 +19,7 @@ Time words often come first:
 
 ## How often?
 
-These words come before the verb:
+These words usually come before the verb:
 
 - אֲנִי תָּמִיד קוֹרֵא בָּעֶרֶב – aní tamíd koré ba-érev – I always read in the evening
 - הִיא לִפְעָמִים עוֹבֶדֶת בַּבַּיִת – hi lif’amím ovédet ba-báyit – she sometimes works at home
@@ -42,4 +42,4 @@ The word לֹא comes before the verb:
 
 - Basic order: who + does + what or where.
 - A time word can come first.
-- “Always,” “sometimes,” and “not” come before the verb.
+- “Not” comes before the verb, and “always” and “sometimes” usually do too.

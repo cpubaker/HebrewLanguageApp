@@ -19,6 +19,11 @@ The verbs לִלְמֹד (to study), לִכְתֹּב (to write), and לֶאֱכ
 - הִיא אוֹכֶלֶת לֶחֶם – hi okhélet lékhem – she eats bread
 - אֲנַחְנוּ לוֹמְדִים עִבְרִית – anákhnu lomdím ivrít – we study Hebrew
 
+In לִקְרוֹא (to read), א is silent, so the feminine form is shorter:
+
+- הוּא קוֹרֵא – hu koré – he reads
+- הִיא קוֹרֵאת – hi korét – she reads
+
 ## Verbs with a feminine form in “a”
 
 Some common verbs do not have ת in the feminine form:

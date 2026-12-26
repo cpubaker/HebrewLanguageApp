@@ -5,12 +5,13 @@ Words such as “already,” “still,” “only,” “also,” and “almost�
 - אֲנִי כְּבָר בַּבַּיִת – aní kvar ba-báyit – I am already at home
 - הוּא עוֹבֵד רַק בָּעֶרֶב – hu ovéd rak ba-érev – he works only in the evening
 
-## Already, still, again
+## Already, still, again, always
 
 - הִיא כְּבָר יוֹדַעַת – hi kvar yodá’at – she already knows
 - הִיא עֲדַיִן בָּעֲבוֹדָה – hi adáyin ba-avodá – she is still at work
 - אֶפְשָׁר עוֹד קָפֶה? – efshár od kafé? – could I have more coffee?
 - הוּא שׁוּב מְאַחֵר – hu shuv me’akhér – he is late again
+- הִיא תָּמִיד מְאַחֶרֶת – hi tamíd me’akhéret – she is always late
 
 The word עֲדַיִן shows that something continues, while עוֹד more often means “another” or “some more.”
 

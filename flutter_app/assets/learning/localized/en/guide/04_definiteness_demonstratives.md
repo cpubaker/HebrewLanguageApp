@@ -17,7 +17,7 @@ The article is written as part of the word and is usually read “ha”:
 - בַּיִת – báyit – a house
 - הַבַּיִת – ha-báyit – the house
 
-Before some words it is read “he”:
+If the word begins with חָ, the article is read “he”:
 
 - הֶחָבֵר – he-khavér – the friend
 

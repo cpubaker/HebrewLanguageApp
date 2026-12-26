@@ -13,6 +13,10 @@ Hebrew has no separate forms like “bigger” or “biggest.” Put יוֹתֵ�
 - הִיא יוֹתֵר גְּבוֹהָה מִמֶּנִּי – hi yotér gvohá miméni – she is taller than me
 - הַקָּפֶה פָּחוֹת חַם מֵהַתֵּה – ha-kafé pakhót kham me-ha-te – the coffee is less hot than the tea
 
+When you compare times, places, or whole actions rather than things, “than” is מֵאֲשֶׁר:
+
+- הַיּוֹם יוֹתֵר חַם מֵאֲשֶׁר אֶתְמוֹל – ha-yom yotér kham me’ashér etmól – today is warmer than yesterday
+
 The adjective still agrees: גָּבוֹהַּ for a man, גְּבוֹהָה for a woman.
 
 The word יוֹתֵר can also follow the adjective:

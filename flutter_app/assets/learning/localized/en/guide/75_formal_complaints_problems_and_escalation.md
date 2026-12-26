@@ -1,6 +1,6 @@
 # Formal complaints, problems, and escalation
 
-A complaint needs three things: what happened, the reference number, and what you want. Facts work better than emotions.
+A complaint needs three things: what happened, the order number, and what you want. Facts work better than emotions.
 
 - הַמּוּצָר הִגִּיעַ שָׁבוּר – ha-mutsár higía shavúr – the product arrived broken
 - אֲבַקֵּשׁ לְקַבֵּל הֶחְזֵר כַּסְפִּי – avakésh lekabél hekhzér kaspí – I request a refund
@@ -12,7 +12,7 @@ A complaint needs three things: what happened, the reference number, and what yo
 - חִיַּבְתֶּם אוֹתִי פַּעֲמַיִם – khiyávtem otí pa’amáyim – you charged me twice
 - הַמַּכְשִׁיר לֹא עוֹבֵד – ha-makhshír lo ovéd – the device does not work
 
-## Reference number and earlier contact
+## Order number and earlier contact
 
 - מִסְפַּר הַהַזְמָנָה שֶׁלִּי הוּא – mispár ha-hazmaná shelí hu – my order number is
 - פָּנִיתִי אֲלֵיכֶם לִפְנֵי שָׁבוּעַ – paníti aleikhém lifnéi shavúa – I contacted you a week ago
