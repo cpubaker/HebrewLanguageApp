@@ -1,0 +1,236 @@
+{
+  "tasks": [
+    {
+      "id": "the_water",
+      "type": "choose",
+      "prompt": {
+        "uk": "Про яку воду йдеться?",
+        "en": "Which water is this about?"
+      },
+      "phrase": {
+        "text": "הִיא שׁוֹתָה אֶת הַמַּיִם",
+        "say": {
+          "uk": "гі шотá ет га-мáїм",
+          "en": "hi shotá et ha-máyim"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "uk": "про конкретну",
+            "en": "specific water: “the water”"
+          },
+          "correct": true
+        },
+        {
+          "label": {
+            "uk": "про будь-яку",
+            "en": "any water: just “water”"
+          }
+        }
+      ],
+      "result": {
+        "text": "הִיא שׁוֹתָה אֶת הַמַּיִם",
+        "say": {
+          "uk": "гі шотá ет га-мáїм",
+          "en": "hi shotá et ha-máyim"
+        },
+        "meaning": {
+          "uk": "вона п’є воду (ту, про яку йдеться)",
+          "en": "she is drinking the water"
+        }
+      },
+      "why": {
+        "uk": "Це видно з אֶת і ה־: вони вказують на конкретну воду.",
+        "en": "אֶת and ה־ show it: they point to specific water."
+      }
+    },
+    {
+      "id": "i_see_dana",
+      "type": "choose",
+      "prompt": {
+        "uk": "Яке слово пропущено?\n“Я бачу Дану”",
+        "en": "Which word is missing?\n“I see Dana”"
+      },
+      "phrase": {
+        "text": "אֲנִי רוֹאֶה ___ דָּנָה",
+        "say": {
+          "uk": "анí роé ___ Дáна",
+          "en": "aní roé ___ Dána"
+        }
+      },
+      "options": [
+        {
+          "text": "אֶת",
+          "say": {
+            "uk": "ет",
+            "en": "et"
+          },
+          "correct": true
+        },
+        {
+          "text": "אַתְּ",
+          "say": {
+            "uk": "ат",
+            "en": "at"
+          }
+        }
+      ],
+      "result": {
+        "text": "אֲנִי רוֹאֶה אֶת דָּנָה",
+        "say": {
+          "uk": "анí роé ет Дáна",
+          "en": "aní roé et Dána"
+        },
+        "meaning": {
+          "uk": "я бачу Дану (каже чоловік)",
+          "en": "I see Dana (said by a man)"
+        }
+      },
+      "why": {
+        "uk": "Ім’я вже вказує на конкретну людину, тому перед ним стоїть אֶת. А אַתְּ – це “ти” до жінки.",
+        "en": "A name already points to a specific person, so it needs אֶת. The word אַתְּ means “you” to a woman."
+      }
+    },
+    {
+      "id": "any_water",
+      "type": "choose",
+      "prompt": {
+        "uk": "Як сказати “вона п’є воду”, коли неважливо, яку саме?",
+        "en": "How do you say “she is drinking water,” with no specific water in mind?"
+      },
+      "options": [
+        {
+          "text": "הִיא שׁוֹתָה מַיִם",
+          "say": {
+            "uk": "гі шотá мáїм",
+            "en": "hi shotá máyim"
+          },
+          "correct": true
+        },
+        {
+          "text": "הִיא שׁוֹתָה אֶת מַיִם",
+          "say": {
+            "uk": "гі шотá ет мáїм",
+            "en": "hi shotá et máyim"
+          }
+        }
+      ],
+      "result": {
+        "text": "הִיא שׁוֹתָה מַיִם",
+        "say": {
+          "uk": "гі шотá мáїм",
+          "en": "hi shotá máyim"
+        },
+        "meaning": {
+          "uk": "вона п’є воду",
+          "en": "she is drinking water"
+        }
+      },
+      "why": {
+        "uk": "Вода не конкретна, артикля немає, тому אֶת не потрібне.",
+        "en": "The water is not specific and has no article, so אֶת is not needed."
+      }
+    },
+    {
+      "id": "he_sees_the_boy",
+      "type": "build",
+      "prompt": {
+        "uk": "Як сказати “він бачить хлопчика”, про якого вже йшлося?",
+        "en": "How do you say “he sees the boy”?"
+      },
+      "tiles": [
+        {
+          "text": "הוּא",
+          "say": {
+            "uk": "гу",
+            "en": "hu"
+          }
+        },
+        {
+          "text": "רוֹאֶה",
+          "say": {
+            "uk": "роé",
+            "en": "roé"
+          }
+        },
+        {
+          "text": "אֶת",
+          "say": {
+            "uk": "ет",
+            "en": "et"
+          }
+        },
+        {
+          "text": "הַיֶּלֶד",
+          "say": {
+            "uk": "га-є́лед",
+            "en": "ha-yéled"
+          }
+        },
+        {
+          "text": "יֶלֶד",
+          "say": {
+            "uk": "є́лед",
+            "en": "yéled"
+          }
+        }
+      ],
+      "result": {
+        "text": "הוּא רוֹאֶה אֶת הַיֶּלֶד",
+        "say": {
+          "uk": "гу роé ет га-є́лед",
+          "en": "hu roé et ha-yéled"
+        },
+        "meaning": {
+          "uk": "він бачить хлопчика (конкретного)",
+          "en": "he sees the boy"
+        }
+      },
+      "why": {
+        "uk": "Хлопчик конкретний, тому потрібні й ה־, і אֶת перед ним.",
+        "en": "It is a specific boy, so you need ה־ and also אֶת before it."
+      }
+    },
+    {
+      "id": "i_read_the_book",
+      "type": "choose",
+      "prompt": {
+        "uk": "Чоловік читає конкретну книжку. Як він про це скаже?",
+        "en": "A man is reading a specific book. How does he say it?"
+      },
+      "options": [
+        {
+          "text": "אֲנִי קוֹרֵא אֶת הַסֵּפֶר",
+          "say": {
+            "uk": "анí корé ет га-сéфер",
+            "en": "aní koré et ha-séfer"
+          },
+          "correct": true
+        },
+        {
+          "text": "אֲנִי קוֹרֵא הַסֵּפֶר",
+          "say": {
+            "uk": "анí корé га-сéфер",
+            "en": "aní koré ha-séfer"
+          }
+        }
+      ],
+      "result": {
+        "text": "אֲנִי קוֹרֵא אֶת הַסֵּפֶר",
+        "say": {
+          "uk": "анí корé ет га-сéфер",
+          "en": "aní koré et ha-séfer"
+        },
+        "meaning": {
+          "uk": "я читаю книжку (конкретну; каже чоловік)",
+          "en": "I am reading the book (said by a man)"
+        }
+      },
+      "why": {
+        "uk": "В українській такого слова немає, тому אֶת легко пропустити. Перед ה־ воно потрібне.",
+        "en": "English has no such word, so אֶת is easy to leave out. Before ה־ it is needed."
+      }
+    }
+  ]
+}

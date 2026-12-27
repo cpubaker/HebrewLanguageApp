@@ -2080,6 +2080,102 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Ви досягли свого рекорду: {count} вірних відповідей.'**
   String sprintRecordMatchedBody(Object count);
+
+  /// No description provided for @exerciseTitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Перевірте себе'**
+  String get exerciseTitle;
+
+  /// No description provided for @exerciseCardBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Короткі завдання за цим уроком. Їх можна пропустити.'**
+  String get exerciseCardBody;
+
+  /// No description provided for @exerciseStart.
+  ///
+  /// In uk, this message translates to:
+  /// **'Почати'**
+  String get exerciseStart;
+
+  /// No description provided for @exerciseAgain.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пройти ще раз'**
+  String get exerciseAgain;
+
+  /// No description provided for @exerciseBest.
+  ///
+  /// In uk, this message translates to:
+  /// **'Найкращий результат: {correct} із {total}'**
+  String exerciseBest(int correct, int total);
+
+  /// No description provided for @exerciseStep.
+  ///
+  /// In uk, this message translates to:
+  /// **'Завдання {current} із {total}'**
+  String exerciseStep(int current, int total);
+
+  /// No description provided for @exerciseRetryStep.
+  ///
+  /// In uk, this message translates to:
+  /// **'Ще раз те, що не вийшло'**
+  String get exerciseRetryStep;
+
+  /// No description provided for @exerciseShowPronunciation.
+  ///
+  /// In uk, this message translates to:
+  /// **'Показати вимову'**
+  String get exerciseShowPronunciation;
+
+  /// No description provided for @exerciseHidePronunciation.
+  ///
+  /// In uk, this message translates to:
+  /// **'Сховати вимову'**
+  String get exerciseHidePronunciation;
+
+  /// No description provided for @exerciseBuildHint.
+  ///
+  /// In uk, this message translates to:
+  /// **'Торкайтеся слів у потрібному порядку. Одне може бути зайвим.'**
+  String get exerciseBuildHint;
+
+  /// No description provided for @exerciseShowAnswer.
+  ///
+  /// In uk, this message translates to:
+  /// **'Показати відповідь'**
+  String get exerciseShowAnswer;
+
+  /// No description provided for @exerciseDonePerfect.
+  ///
+  /// In uk, this message translates to:
+  /// **'Усе правильно з першого разу'**
+  String get exerciseDonePerfect;
+
+  /// No description provided for @exerciseDoneTitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'З першого разу: {correct} із {total}'**
+  String exerciseDoneTitle(int correct, int total);
+
+  /// No description provided for @exerciseDoneBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Якщо щось іще плутається, поверніться до уроку й перечитайте потрібне місце.'**
+  String get exerciseDoneBody;
+
+  /// No description provided for @exerciseDoneBadge.
+  ///
+  /// In uk, this message translates to:
+  /// **'Завдання виконано'**
+  String get exerciseDoneBadge;
+
+  /// No description provided for @exerciseBackToLesson.
+  ///
+  /// In uk, this message translates to:
+  /// **'До уроку'**
+  String get exerciseBackToLesson;
 }
 
 class _AppLocalizationsDelegate

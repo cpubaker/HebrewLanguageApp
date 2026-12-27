@@ -1156,4 +1156,61 @@ class AppLocalizationsUk extends AppLocalizations {
   String sprintRecordMatchedBody(Object count) {
     return 'Ви досягли свого рекорду: $count вірних відповідей.';
   }
+
+  @override
+  String get exerciseTitle => 'Перевірте себе';
+
+  @override
+  String get exerciseCardBody =>
+      'Короткі завдання за цим уроком. Їх можна пропустити.';
+
+  @override
+  String get exerciseStart => 'Почати';
+
+  @override
+  String get exerciseAgain => 'Пройти ще раз';
+
+  @override
+  String exerciseBest(int correct, int total) {
+    return 'Найкращий результат: $correct із $total';
+  }
+
+  @override
+  String exerciseStep(int current, int total) {
+    return 'Завдання $current із $total';
+  }
+
+  @override
+  String get exerciseRetryStep => 'Ще раз те, що не вийшло';
+
+  @override
+  String get exerciseShowPronunciation => 'Показати вимову';
+
+  @override
+  String get exerciseHidePronunciation => 'Сховати вимову';
+
+  @override
+  String get exerciseBuildHint =>
+      'Торкайтеся слів у потрібному порядку. Одне може бути зайвим.';
+
+  @override
+  String get exerciseShowAnswer => 'Показати відповідь';
+
+  @override
+  String get exerciseDonePerfect => 'Усе правильно з першого разу';
+
+  @override
+  String exerciseDoneTitle(int correct, int total) {
+    return 'З першого разу: $correct із $total';
+  }
+
+  @override
+  String get exerciseDoneBody =>
+      'Якщо щось іще плутається, поверніться до уроку й перечитайте потрібне місце.';
+
+  @override
+  String get exerciseDoneBadge => 'Завдання виконано';
+
+  @override
+  String get exerciseBackToLesson => 'До уроку';
 }

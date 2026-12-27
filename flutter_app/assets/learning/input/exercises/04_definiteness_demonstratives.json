@@ -1,0 +1,230 @@
+{
+  "tasks": [
+    {
+      "id": "this_is_a_book",
+      "type": "choose",
+      "prompt": {
+        "uk": "Що означає ця фраза?",
+        "en": "What does this phrase mean?"
+      },
+      "phrase": {
+        "text": "זֶה סֵפֶר",
+        "say": {
+          "uk": "зе сéфер",
+          "en": "ze séfer"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "uk": "це книга",
+            "en": "this is a book"
+          },
+          "correct": true
+        },
+        {
+          "label": {
+            "uk": "ця книга",
+            "en": "this book"
+          }
+        }
+      ],
+      "result": {
+        "text": "זֶה סֵפֶר",
+        "say": {
+          "uk": "зе сéфер",
+          "en": "ze séfer"
+        },
+        "meaning": {
+          "uk": "це книга",
+          "en": "this is a book"
+        }
+      },
+      "why": {
+        "uk": "זֶה на початку означає “це”, і виходить ціле речення.",
+        "en": "זֶה at the start means “this is,” so it is a whole sentence."
+      }
+    },
+    {
+      "id": "this_is_a_girl",
+      "type": "choose",
+      "prompt": {
+        "uk": "Яке слово пропущено?\n“Це дівчинка”",
+        "en": "Which word is missing?\n“This is a girl”"
+      },
+      "phrase": {
+        "text": "___ יַלְדָּה",
+        "say": {
+          "uk": "___ ялдá",
+          "en": "___ yaldá"
+        }
+      },
+      "options": [
+        {
+          "text": "זֹאת",
+          "say": {
+            "uk": "зот",
+            "en": "zot"
+          },
+          "correct": true
+        },
+        {
+          "text": "זֶה",
+          "say": {
+            "uk": "зе",
+            "en": "ze"
+          }
+        },
+        {
+          "text": "אֵלֶּה",
+          "say": {
+            "uk": "éле",
+            "en": "éle"
+          }
+        }
+      ],
+      "result": {
+        "text": "זֹאת יַלְדָּה",
+        "say": {
+          "uk": "зот ялдá",
+          "en": "zot yaldá"
+        },
+        "meaning": {
+          "uk": "це дівчинка",
+          "en": "this is a girl"
+        }
+      },
+      "why": {
+        "uk": "יַלְדָּה жіночого роду, тому “це” тут – זֹאת.",
+        "en": "יַלְדָּה is feminine, so “this is” here is זֹאת."
+      }
+    },
+    {
+      "id": "the_friend",
+      "type": "choose",
+      "prompt": {
+        "uk": "Як сказати “друг, про якого йдеться”?",
+        "en": "How do you say “the friend”?"
+      },
+      "options": [
+        {
+          "text": "הֶחָבֵר",
+          "say": {
+            "uk": "ге-хавéр",
+            "en": "he-khavér"
+          },
+          "correct": true
+        },
+        {
+          "text": "הַחָבֵר",
+          "say": {
+            "uk": "га-хавéр",
+            "en": "ha-khavér"
+          },
+          "not_a_word": true
+        }
+      ],
+      "result": {
+        "text": "הֶחָבֵר",
+        "say": {
+          "uk": "ге-хавéр",
+          "en": "he-khavér"
+        },
+        "meaning": {
+          "uk": "друг, про якого йдеться",
+          "en": "the friend"
+        }
+      },
+      "why": {
+        "uk": "Перед חָ артикль читається “ге”.",
+        "en": "Before חָ, the article is read “he.”"
+      }
+    },
+    {
+      "id": "these_children",
+      "type": "build",
+      "prompt": {
+        "uk": "Як сказати “ці діти”?",
+        "en": "How do you say “these children”?"
+      },
+      "tiles": [
+        {
+          "text": "הַיְלָדִים",
+          "say": {
+            "uk": "га-єладíм",
+            "en": "ha-yeladím"
+          }
+        },
+        {
+          "text": "הָאֵלֶּה",
+          "say": {
+            "uk": "га-éле",
+            "en": "ha-éle"
+          }
+        },
+        {
+          "text": "יְלָדִים",
+          "say": {
+            "uk": "єладíм",
+            "en": "yeladím"
+          }
+        }
+      ],
+      "result": {
+        "text": "הַיְלָדִים הָאֵלֶּה",
+        "say": {
+          "uk": "га-єладíм га-éле",
+          "en": "ha-yeladím ha-éle"
+        },
+        "meaning": {
+          "uk": "ці діти",
+          "en": "these children"
+        }
+      },
+      "why": {
+        "uk": "Спершу “діти”, потім “ці”, і ה־ є в обох словах.",
+        "en": "First “children,” then “these,” and both words have ה־."
+      }
+    },
+    {
+      "id": "this_book",
+      "type": "choose",
+      "prompt": {
+        "uk": "Як сказати “ця книга”?",
+        "en": "How do you say “this book”?"
+      },
+      "options": [
+        {
+          "text": "הַסֵּפֶר הַזֶּה",
+          "say": {
+            "uk": "га-сéфер га-зе",
+            "en": "ha-séfer ha-ze"
+          },
+          "correct": true
+        },
+        {
+          "text": "הַזֶּה הַסֵּפֶר",
+          "say": {
+            "uk": "га-зе га-сéфер",
+            "en": "ha-ze ha-séfer"
+          }
+        }
+      ],
+      "result": {
+        "text": "הַסֵּפֶר הַזֶּה",
+        "say": {
+          "uk": "га-сéфер га-зе",
+          "en": "ha-séfer ha-ze"
+        },
+        "meaning": {
+          "uk": "ця книга",
+          "en": "this book"
+        }
+      },
+      "why": {
+        "uk": "“Цей” і “ця” в івриті стоять після іменника.",
+        "en": "In Hebrew, “this” comes after the noun."
+      }
+    }
+  ]
+}
