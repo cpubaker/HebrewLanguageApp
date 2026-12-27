@@ -1,6 +1,6 @@
-# Infinitive constructions
+# I am starting to study, I like to read
 
-The infinitive is not only for “want” and “can.” It also follows “begin,” “like,” and “forgot,” and it can express a purpose.
+You have already used forms like “to study” and “to read” (the infinitive) after “want” and “can.” They also follow “begin,” “like,” and “forgot,” and they can say why you do something.
 
 - אֲנִי מַתְחִיל לִלְמֹד – aní matkhíl lilmód – I am beginning to study (said by a man)
 - בָּאתִי לְדַבֵּר – báti ledabér – I came to talk

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "flutter_app/assets/learning/input",
-  "counts": {"vocabulary":1805,"context_sentences":1568,"guide_lessons":80,"reading_lessons":502,"verb_lessons":534},
+  "counts": {"vocabulary":1805,"context_sentences":1568,"guide_lessons":82,"reading_lessons":502,"verb_lessons":534},
   "guide_sections": {"script":"Письмо і читання","foundations":"Базові моделі","verbs":"Дієслівна система","grammar":"Розширена граматика","communication":"Живе спілкування","discourse":"Аргументація і письмо"},
   "guide_lessons": [
     {"id":"intro_alphabet","path":"guide/01_intro_alphabet.md","title":"Знайомство з івритом","section":"script"},
@@ -31,14 +31,14 @@
     {"id":"modal_verbs","path":"guide/25_modal_verbs.md","title":"Модальні слова і конструкції","section":"foundations"},
     {"id":"imperative_requests","path":"guide/26_imperative_requests.md","title":"Напиши мені, не йди: прохання і накази","section":"verbs"},
     {"id":"verb_system_root_binyanim","path":"guide/27_verb_system_root_binyanim.md","title":"Корінь і біньян у дієслові","section":"verbs"},
-    {"id":"present_tense_patterns","path":"guide/28_present_tense_patterns.md","title":"Теперішній час: форми і вживання","section":"verbs"},
-    {"id":"past_tense_patterns","path":"guide/29_past_tense_patterns.md","title":"Минулий час: форми і вживання","section":"verbs"},
-    {"id":"future_tense_patterns","path":"guide/30_future_tense_patterns.md","title":"Майбутній час: форми і вживання","section":"verbs"},
-    {"id":"irregular_common_verbs","path":"guide/31_irregular_common_verbs.md","title":"Дієслова з особливими формами","section":"verbs"},
+    {"id":"present_tense_patterns","path":"guide/28_present_tense_patterns.md","title":"Читає, знає, живе: ще про теперішній час","section":"verbs"},
+    {"id":"past_tense_patterns","path":"guide/29_past_tense_patterns.md","title":"Прочитав, почув, жив: ще про минулий час","section":"verbs"},
+    {"id":"future_tense_patterns","path":"guide/30_future_tense_patterns.md","title":"Вчитиметься, працюватиме: ще про майбутній час","section":"verbs"},
+    {"id":"irregular_common_verbs","path":"guide/31_irregular_common_verbs.md","title":"Йти, прийти, знати, сказати, могти","section":"verbs"},
     {"id":"gender_sound_changes","path":"guide/32_gender_sound_changes.md","title":"Як рід змінює звучання слова","section":"foundations"},
     {"id":"et_with_pronoun_objects","path":"guide/33_et_with_pronoun_objects.md","title":"Бачу тебе, чую її: אותי, אותך, אותו","section":"verbs"},
-    {"id":"infinitive_constructions","path":"guide/34_infinitive_constructions.md","title":"Інфінітивні конструкції","section":"verbs"},
-    {"id":"common_verb_preposition_pairs","path":"guide/35_common_verb_preposition_pairs.md","title":"Дієслова з прийменниками","section":"verbs"},
+    {"id":"infinitive_constructions","path":"guide/34_infinitive_constructions.md","title":"Починаю вчитися, люблю читати","section":"verbs"},
+    {"id":"common_verb_preposition_pairs","path":"guide/35_common_verb_preposition_pairs.md","title":"Чекати на, думати про: дієслова з прийменниками","section":"verbs"},
     {"id":"typical_mistakes_ukrainians","path":"guide/36_typical_mistakes_ukrainians.md","title":"Типові помилки україномовних","section":"foundations"},
     {"id":"connectors_story_flow","path":"guide/37_connectors_and_story_flow.md","title":"Сполучники між реченнями","section":"grammar"},
     {"id":"subordinate_clauses_basics","path":"guide/38_subordinate_clauses_basics.md","title":"Підрядні речення","section":"grammar"},
@@ -83,7 +83,9 @@
     {"id":"reported_speech","path":"guide/77_reported_speech.md","title":"Непряма мова","section":"grammar"},
     {"id":"manner_adverbs","path":"guide/78_manner_adverbs.md","title":"Прислівники способу дії","section":"grammar"},
     {"id":"jewish_calendar_holidays","path":"guide/79_jewish_calendar_and_holidays.md","title":"Єврейський календар і свята","section":"communication"},
-    {"id":"was_is_will_be","path":"guide/80_was_is_will_be.md","title":"Був, є, буде","section":"verbs"}
+    {"id":"was_is_will_be","path":"guide/80_was_is_will_be.md","title":"Був, є, буде","section":"verbs"},
+    {"id":"take_give_do_see","path":"guide/81_take_give_do_see.md","title":"Брати, давати, робити, бачити","section":"verbs"},
+    {"id":"buy_drink_want","path":"guide/82_buy_drink_want.md","title":"Купити, пити, хотіти: одна група в трьох часах","section":"verbs"}
   ],
   "reading_lessons": [
     {"path":"reading/advanced/01_neighborhood_library.md","level":"advanced","title":"Районна бібліотека"},

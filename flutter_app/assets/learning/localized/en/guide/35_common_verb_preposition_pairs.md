@@ -1,6 +1,6 @@
-# Verbs with prepositions
+# Wait for, think about: verbs with prepositions
 
-Many verbs need a particular preposition, and it is often not the one English uses. Learn them together: “to wait for” is לְחַכּוֹת לְ.
+In English you wait “for” someone and think “about” someone. Hebrew has pairs like these too, but the small word is often different. Learn them together: “to wait for” is לְחַכּוֹת לְ.
 
 - אֲנִי מְחַכֶּה לָאוֹטוֹבּוּס – aní mekhaké la-otobús – I am waiting for the bus (said by a man)
 - אֲנִי מְחַכֶּה לְךָ – aní mekhaké lekhá – I am waiting for you (to a man; said by a man)
