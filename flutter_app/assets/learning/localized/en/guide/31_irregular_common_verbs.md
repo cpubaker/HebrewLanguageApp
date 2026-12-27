@@ -84,4 +84,4 @@ This verb has no infinitive:
 
 - Learn these verbs as ready forms, not by rule.
 - In the future tense, the first root letter often disappears: אֵלֵךְ, אֵדַע, אֶתֵּן.
-- The forms for “was” and “will be” are in the lessons on the past and future tenses.
+- “Was” and “will be” are in the lesson “Was, is, will be.”

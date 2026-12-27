@@ -412,15 +412,17 @@
         },
         "22_past_tense_intro.md": {
             "id": "past_tense_intro",
-            "order": 28,
+            "order": 26,
             "section": "verbs",
             "aliases": [
-                "минулий час"
+                "минулий час",
+                "писав",
+                "закінчення"
             ],
             "related_ids": [
                 "past_tense_patterns",
                 "three_tenses_compared",
-                "irregular_common_verbs"
+                "was_is_will_be"
             ],
             "aliases_en": [
                 "past tense"
@@ -428,15 +430,16 @@
         },
         "23_future_tense_intro.md": {
             "id": "future_tense_intro",
-            "order": 30,
+            "order": 27,
             "section": "verbs",
             "aliases": [
-                "майбутній час"
+                "майбутній час",
+                "напишу"
             ],
             "related_ids": [
                 "future_tense_patterns",
                 "three_tenses_compared",
-                "irregular_common_verbs"
+                "was_is_will_be"
             ],
             "aliases_en": [
                 "future tense"
@@ -444,11 +447,13 @@
         },
         "24_three_tenses_compared.md": {
             "id": "three_tenses_compared",
-            "order": 32,
+            "order": 29,
             "section": "verbs",
             "aliases": [
                 "три часи",
-                "порівняння часів"
+                "порівняння часів",
+                "теперішній, минулий і майбутній час",
+                "часи"
             ],
             "related_ids": [
                 "present_tense_patterns",
@@ -457,7 +462,8 @@
             ],
             "aliases_en": [
                 "three tenses",
-                "comparing tenses"
+                "comparing tenses",
+                "tenses"
             ]
         },
         "25_modal_verbs.md": {
@@ -485,11 +491,14 @@
         },
         "26_imperative_requests.md": {
             "id": "imperative_requests",
-            "order": 35,
+            "order": 30,
             "section": "verbs",
             "aliases": [
                 "наказовий",
-                "прохання"
+                "прохання",
+                "наказовий спосіб",
+                "заборона",
+                "не роби"
             ],
             "related_ids": [
                 "modal_verbs",
@@ -499,12 +508,13 @@
             "aliases_en": [
                 "imperative",
                 "requests",
-                "commands"
+                "commands",
+                "don't"
             ]
         },
         "27_verb_system_root_binyanim.md": {
             "id": "verb_system_root_binyanim",
-            "order": 26,
+            "order": 35,
             "section": "verbs",
             "aliases": [
                 "біньяни",
@@ -525,7 +535,7 @@
         },
         "28_present_tense_patterns.md": {
             "id": "present_tense_patterns",
-            "order": 27,
+            "order": 36,
             "section": "verbs",
             "aliases": [
                 "теперішній час",
@@ -543,7 +553,7 @@
         },
         "29_past_tense_patterns.md": {
             "id": "past_tense_patterns",
-            "order": 29,
+            "order": 37,
             "section": "verbs",
             "aliases": [
                 "шаблони минулого часу"
@@ -560,7 +570,7 @@
         },
         "30_future_tense_patterns.md": {
             "id": "future_tense_patterns",
-            "order": 31,
+            "order": 38,
             "section": "verbs",
             "aliases": [
                 "шаблони майбутнього часу"
@@ -577,7 +587,7 @@
         },
         "31_irregular_common_verbs.md": {
             "id": "irregular_common_verbs",
-            "order": 33,
+            "order": 32,
             "section": "verbs",
             "aliases": [
                 "неправильні дієслова"
@@ -612,13 +622,14 @@
         },
         "33_et_with_pronoun_objects.md": {
             "id": "et_with_pronoun_objects",
-            "order": 36,
+            "order": 31,
             "section": "verbs",
             "aliases": [
                 "את з займенниками",
                 "мене",
                 "тебе",
-                "його"
+                "його",
+                "прямий додаток"
             ],
             "related_ids": [
                 "et_direct_object",
@@ -630,12 +641,13 @@
                 "oti",
                 "otcha",
                 "oto",
-                "object pronouns"
+                "object pronouns",
+                "direct object"
             ]
         },
         "34_infinitive_constructions.md": {
             "id": "infinitive_constructions",
-            "order": 34,
+            "order": 33,
             "section": "verbs",
             "aliases": [
                 "інфінітив",
@@ -655,7 +667,7 @@
         },
         "35_common_verb_preposition_pairs.md": {
             "id": "common_verb_preposition_pairs",
-            "order": 37,
+            "order": 34,
             "section": "verbs",
             "aliases": [
                 "дієслово плюс прийменник",
@@ -693,7 +705,7 @@
         },
         "37_connectors_and_story_flow.md": {
             "id": "connectors_story_flow",
-            "order": 38,
+            "order": 39,
             "section": "grammar",
             "aliases": [
                 "зв'язки",
@@ -713,7 +725,7 @@
         },
         "38_subordinate_clauses_basics.md": {
             "id": "subordinate_clauses_basics",
-            "order": 39,
+            "order": 40,
             "section": "grammar",
             "aliases": [
                 "підрядні",
@@ -735,7 +747,7 @@
         },
         "39_relative_and_she.md": {
             "id": "relative_and_she",
-            "order": 40,
+            "order": 41,
             "section": "grammar",
             "aliases": [
                 "відносні речення",
@@ -757,7 +769,7 @@
         },
         "40_negation_advanced.md": {
             "id": "negation_advanced",
-            "order": 43,
+            "order": 44,
             "section": "grammar",
             "aliases": [
                 "складне заперечення",
@@ -777,7 +789,7 @@
         },
         "41_comparison_and_degrees.md": {
             "id": "comparison_and_degrees",
-            "order": 44,
+            "order": 45,
             "section": "grammar",
             "aliases": [
                 "порівняння",
@@ -798,7 +810,7 @@
         },
         "42_extended_numbers_and_ordinals.md": {
             "id": "extended_numbers_ordinals",
-            "order": 45,
+            "order": 46,
             "section": "grammar",
             "aliases": [
                 "порядкові числівники",
@@ -819,7 +831,7 @@
         },
         "43_extended_prepositions_space_time.md": {
             "id": "extended_prepositions_space_time",
-            "order": 47,
+            "order": 48,
             "section": "grammar",
             "aliases": [
                 "простір",
@@ -840,7 +852,7 @@
         },
         "44_adverbs_and_particles.md": {
             "id": "adverbs_particles",
-            "order": 48,
+            "order": 49,
             "section": "grammar",
             "aliases": [
                 "прислівники",
@@ -861,7 +873,7 @@
         },
         "45_construct_state_advanced.md": {
             "id": "construct_state_advanced",
-            "order": 50,
+            "order": 51,
             "section": "grammar",
             "aliases": [
                 "сміхут далі",
@@ -879,7 +891,7 @@
         },
         "46_being_existence_beyond_present.md": {
             "id": "being_existence_beyond_present",
-            "order": 51,
+            "order": 52,
             "section": "grammar",
             "aliases": [
                 "бути",
@@ -895,7 +907,7 @@
             "related_ids": [
                 "nominal_sentences",
                 "possession",
-                "past_tense_intro"
+                "was_is_will_be"
             ],
             "aliases_en": [
                 "to be",
@@ -907,7 +919,7 @@
         },
         "47_dative_experiencer_patterns.md": {
             "id": "dative_experiencer_patterns",
-            "order": 52,
+            "order": 53,
             "section": "grammar",
             "aliases": [
                 "мені холодно",
@@ -930,7 +942,7 @@
         },
         "48_predicative_words_and_complements.md": {
             "id": "predicative_words_complements",
-            "order": 53,
+            "order": 54,
             "section": "grammar",
             "aliases": [
                 "כדאי",
@@ -956,7 +968,7 @@
         },
         "49_infinitive_purpose_and_clause_choice.md": {
             "id": "infinitive_purpose_clause_choice",
-            "order": 54,
+            "order": 55,
             "section": "grammar",
             "aliases": [
                 "щоб",
@@ -980,7 +992,7 @@
         },
         "50_passive_reflexive_real_usage.md": {
             "id": "passive_reflexive_real_usage",
-            "order": 55,
+            "order": 56,
             "section": "grammar",
             "aliases": [
                 "пасив",
@@ -1000,7 +1012,7 @@
         },
         "51_word_order_focus_and_emphasis.md": {
             "id": "word_order_focus_emphasis",
-            "order": 56,
+            "order": 57,
             "section": "grammar",
             "aliases": [
                 "фокус",
@@ -1022,7 +1034,7 @@
         },
         "52_action_timing_and_phase.md": {
             "id": "action_timing_phase",
-            "order": 57,
+            "order": 58,
             "section": "grammar",
             "aliases": [
                 "вже",
@@ -1048,7 +1060,7 @@
         },
         "53_motion_direction_and_transfer.md": {
             "id": "motion_direction_transfer",
-            "order": 58,
+            "order": 59,
             "section": "grammar",
             "aliases": [
                 "рух",
@@ -1072,7 +1084,7 @@
         },
         "54_change_of_state_and_result.md": {
             "id": "change_of_state_result",
-            "order": 59,
+            "order": 60,
             "section": "grammar",
             "aliases": [
                 "зміна стану",
@@ -1119,7 +1131,7 @@
         },
         "56_soft_requests_and_polite_mitigation.md": {
             "id": "soft_requests_polite_mitigation",
-            "order": 61,
+            "order": 62,
             "section": "communication",
             "aliases": [
                 "м'які прохання",
@@ -1143,7 +1155,7 @@
         },
         "57_question_particles_and_intonation.md": {
             "id": "question_particles_intonation",
-            "order": 60,
+            "order": 61,
             "section": "communication",
             "aliases": [
                 "питальні частки",
@@ -1161,7 +1173,7 @@
         },
         "58_conversation_fillers_and_discourse_markers.md": {
             "id": "conversation_fillers",
-            "order": 62,
+            "order": 63,
             "section": "communication",
             "aliases": [
                 "розмовні маркери",
@@ -1188,7 +1200,7 @@
         },
         "59_register_formal_vs_spoken.md": {
             "id": "register_formal_spoken",
-            "order": 65,
+            "order": 66,
             "section": "communication",
             "aliases": [
                 "формально",
@@ -1209,7 +1221,7 @@
         },
         "60_bookish_vs_natural_syntax.md": {
             "id": "bookish_vs_natural_syntax",
-            "order": 66,
+            "order": 67,
             "section": "communication",
             "aliases": [
                 "книжково",
@@ -1230,7 +1242,7 @@
         },
         "61_phone_service_and_help_patterns.md": {
             "id": "phone_service_help_patterns",
-            "order": 63,
+            "order": 64,
             "section": "communication",
             "aliases": [
                 "телефон",
@@ -1252,7 +1264,7 @@
         },
         "62_chat_coordination_and_followup_patterns.md": {
             "id": "chat_coordination_followup_patterns",
-            "order": 64,
+            "order": 65,
             "section": "communication",
             "aliases": [
                 "чат",
@@ -1274,7 +1286,7 @@
         },
         "63_perception_thought_speech_patterns.md": {
             "id": "perception_thought_speech",
-            "order": 41,
+            "order": 42,
             "section": "grammar",
             "aliases": [
                 "я думаю",
@@ -1296,7 +1308,7 @@
         },
         "64_uncertainty_agreement_and_soft_disagreement.md": {
             "id": "uncertainty_agreement_soft_disagreement",
-            "order": 68,
+            "order": 69,
             "section": "discourse",
             "aliases": [
                 "може",
@@ -1320,7 +1332,7 @@
         },
         "65_cause_result_concession.md": {
             "id": "cause_result_concession",
-            "order": 70,
+            "order": 71,
             "section": "discourse",
             "aliases": [
                 "тому",
@@ -1342,7 +1354,7 @@
         },
         "66_conditions_beyond_basic_im.md": {
             "id": "conditions_beyond_basic_im",
-            "order": 71,
+            "order": 72,
             "section": "discourse",
             "aliases": [
                 "умова",
@@ -1363,7 +1375,7 @@
         },
         "67_quantity_approximation_and_scope.md": {
             "id": "quantity_approximation_scope",
-            "order": 46,
+            "order": 47,
             "section": "grammar",
             "aliases": [
                 "кількість",
@@ -1387,7 +1399,7 @@
         },
         "68_position_argument_and_stance_markers.md": {
             "id": "position_argument_stance_markers",
-            "order": 72,
+            "order": 73,
             "section": "discourse",
             "aliases": [
                 "позиція",
@@ -1409,7 +1421,7 @@
         },
         "69_clarification_reformulation_and_precision.md": {
             "id": "clarification_reformulation_precision",
-            "order": 69,
+            "order": 70,
             "section": "discourse",
             "aliases": [
                 "уточнення",
@@ -1431,7 +1443,7 @@
         },
         "70_examples_evidence_and_supporting_points.md": {
             "id": "examples_evidence_supporting_points",
-            "order": 73,
+            "order": 74,
             "section": "discourse",
             "aliases": [
                 "приклад",
@@ -1453,7 +1465,7 @@
         },
         "71_comparing_options_tradeoffs_and_preferences.md": {
             "id": "comparing_options_tradeoffs_preferences",
-            "order": 74,
+            "order": 75,
             "section": "discourse",
             "aliases": [
                 "порівняння варіантів",
@@ -1475,7 +1487,7 @@
         },
         "72_constraints_requirements_and_priorities.md": {
             "id": "constraints_requirements_priorities",
-            "order": 75,
+            "order": 76,
             "section": "discourse",
             "aliases": [
                 "обмеження",
@@ -1499,7 +1511,7 @@
         },
         "73_formal_writing_email_and_requests.md": {
             "id": "formal_writing_email_requests",
-            "order": 76,
+            "order": 77,
             "section": "discourse",
             "aliases": [
                 "лист",
@@ -1522,7 +1534,7 @@
         },
         "74_followups_attachments_status_and_reminders.md": {
             "id": "formal_followups_status_attachments",
-            "order": 77,
+            "order": 78,
             "section": "discourse",
             "aliases": [
                 "follow-up",
@@ -1546,7 +1558,7 @@
         },
         "75_formal_complaints_problems_and_escalation.md": {
             "id": "formal_complaints_escalation",
-            "order": 78,
+            "order": 79,
             "section": "discourse",
             "aliases": [
                 "скарга",
@@ -1568,7 +1580,7 @@
         },
         "76_summaries_conclusions_and_next_steps.md": {
             "id": "summaries_conclusions_next_steps",
-            "order": 79,
+            "order": 80,
             "section": "discourse",
             "aliases": [
                 "підсумок",
@@ -1590,7 +1602,7 @@
         },
         "77_reported_speech.md": {
             "id": "reported_speech",
-            "order": 42,
+            "order": 43,
             "section": "grammar",
             "aliases": [
                 "непряма мова",
@@ -1614,7 +1626,7 @@
         },
         "78_manner_adverbs.md": {
             "id": "manner_adverbs",
-            "order": 49,
+            "order": 50,
             "section": "grammar",
             "aliases": [
                 "прислівники",
@@ -1639,7 +1651,7 @@
         },
         "79_jewish_calendar_and_holidays.md": {
             "id": "jewish_calendar_holidays",
-            "order": 67,
+            "order": 68,
             "section": "communication",
             "aliases": [
                 "єврейський календар",
@@ -1663,6 +1675,31 @@
                 "Hanukkah",
                 "Shabbat",
                 "Tishrei"
+            ]
+        },
+        "80_was_is_will_be.md": {
+            "id": "was_is_will_be",
+            "order": 28,
+            "section": "verbs",
+            "aliases": [
+                "бути",
+                "був",
+                "була",
+                "буду",
+                "буде",
+                "היה",
+                "יהיה"
+            ],
+            "related_ids": [
+                "past_tense_intro",
+                "future_tense_intro",
+                "being_existence_beyond_present"
+            ],
+            "aliases_en": [
+                "to be",
+                "was",
+                "were",
+                "will be"
             ]
         }
     }

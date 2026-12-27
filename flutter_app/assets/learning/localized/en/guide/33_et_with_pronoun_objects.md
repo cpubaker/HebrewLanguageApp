@@ -1,4 +1,4 @@
-# Direct objects with אותי, אותך, and אותו
+# I see you, I hear her: אותי, אותך, אותו
 
 When you say “her” instead of “Dana,” the particle את takes an ending: אֶת דָּנָה becomes אוֹתָהּ.
 
@@ -16,7 +16,7 @@ When you say “her” instead of “Dana,” the particle את takes an ending:
 - אֶתְכֶם / אֶתְכֶן – etkhém / etkhén – you (men or a mixed group / women)
 - אוֹתָם / אוֹתָן – otám / otán – them (men or a mixed group / women)
 
-The plural “you” has a different base: אֶתְכֶם. In conversation you may hear otkhém, but the standard form is etkhém.
+The plural “you” begins differently, with “et”: אֶתְכֶם. In conversation you may hear otkhém, but the standard form is etkhém.
 
 ## In three tenses
 
@@ -48,5 +48,5 @@ The spelling אותך is the same for a man and a woman, but the pronunciation d
 ## In short
 
 - את + a person = אוֹתִי, אוֹתוֹ, אוֹתָהּ.
-- Plural “you” is אֶתְכֶם, with a different base.
+- Plural “you” is אֶתְכֶם, with “et” at the beginning.
 - For things, follow the gender of the Hebrew word.

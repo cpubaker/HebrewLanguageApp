@@ -58,13 +58,6 @@ The word begins with הִתְ:
 - הִתְלַבְּשָׁה – hitlabshá – she got dressed
 - הִתְלַבְּשׁוּ – hitlabshú – they got dressed
 
-## One form, several meanings
-
-Hebrew does not distinguish “wrote,” “was writing,” and “have written.” The sentence shows the meaning:
-
-- כָּתַבְתִּי כָּל הַיּוֹם – katávti kol ha-yom – I was writing all day
-- כְּבָר כָּתַבְתִּי – kvar katávti – I have already written it
-
 ## Common mistake
 
 - Building “I bought” directly from “he bought” as kanáti. From קָנָה, the “I” form has י: קָנִיתִי.
