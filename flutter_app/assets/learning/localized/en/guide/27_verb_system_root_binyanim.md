@@ -1,66 +1,53 @@
-# The verb root and binyan
+# To write, a letter, writes: what a root is
 
-A Hebrew verb is made of a root and a binyan. The root is usually three consonants that carry the meaning. The binyan is the pattern the root is put into.
+Look at these words. Each one has כ, ת, and ב, and they are all about writing:
 
 - לִכְתֹּב – likhtóv – to write
 - כּוֹתֵב – kotév – writes
-- כָּתַב – katáv – he wrote
-
-All three words have the root כ־ת־ב.
-
-## The root helps you recognize a word
-
-A root gives more than verbs:
-
 - מִכְתָּב – mikhtáv – a letter (mail)
-- תַּלְמִיד – talmíd – a student, from the root ל־מ־ד (study)
-- עֲבוֹדָה – avodá – work, from the root ע־ב־ד (work)
 
-So you can often link an unfamiliar word to one you already know.
+A group of consonants like this is called a root. Usually there are three. The root gives the topic, and the other letters and vowels turn it into a word.
 
-## The binyan changes the meaning
+## One root, many words
 
-The same root in another binyan gives a different but related verb:
+The root ע־ב־ד, “work”:
 
-- לִלְמֹד – lilmód – to study; to learn
-- לְלַמֵּד – lelaméd – to teach someone
-- לְהִכָּנֵס – lehikanés – to go in
-- לְהַכְנִיס – lehakhnís – to bring in; to let in
+- לַעֲבֹד – la’avód – to work
+- עֲבוֹדָה – avodá – work
+- עוֹבֵד – ovéd – works; a worker
 
-## The four most common binyanim
+The root ל־מ־ד, “learning”:
 
-You can usually recognize them by how the infinitive or the present tense begins.
+- לִלְמֹד – lilmód – to study
+- תַּלְמִיד – talmíd – a student
 
-פָּעַל (pa’ál) is the simplest pattern:
+The root ס־ג־ר, “closed”:
 
-- לִקְרוֹא – likró – to read
 - לִסְגֹּר – lisgór – to close
+- סָגוּר – sagúr – closed
 
-פִּעֵל (pi’él) begins with מְ in the present tense:
+## Why it helps
 
-- לְדַבֵּר – ledabér – to speak
-- לְבַקֵּשׁ – levakésh – to ask for
+You can often link a new word to one you know. You see עֲבוֹדָה, remember עוֹבֵד, and can already guess the topic.
 
-הִפְעִיל (hif’íl) has an infinitive that begins with לְהַ:
+## Look at the letters, not the sound
 
-- לְהַתְחִיל – lehatkhíl – to begin
-- לְהַזְמִין – lehazmín – to invite; to order
+The same letter can sound different. Here כ is “k” in one word and “kh” in the other:
 
-הִתְפַּעֵל (hitpa’él) has an infinitive that begins with לְהִתְ and often describes an action done to oneself:
+- כָּתַב – katáv – he wrote
+- יִכְתֹּב – yikhtóv – he will write
 
-- לְהִתְלַבֵּשׁ – lehitlabésh – to get dressed
-- לְהִתְרַחֵץ – lehitrakhéts – to wash oneself
+Sometimes a root letter disappears. Both words have the root ה־ל־ך:
 
-## Three more binyanim
-
-נִפְעַל (nif’ál) has an infinitive in לְהִ, like לְהִכָּנֵס (to go in). The binyanim פֻּעַל and הֻפְעַל mean that someone else did the action: “was done,” “was invited.” They have a separate lesson.
+- הָלַכְתִּי – halákhti – I went
+- אֵלֵךְ – elékh – I will go
 
 ## Common mistake
 
-- Mixing up verbs from the same root. “I study Hebrew” is אֲנִי לוֹמֵד עִבְרִית, but “I teach Dana” is אֲנִי מְלַמֵּד אֶת דָּנָה.
+- Thinking that “kotév” and “likhtóv” have different roots because they sound different. The letters are the same: כּוֹתֵב, לִכְתֹּב.
 
 ## In short
 
-- The root is three consonants that carry the meaning.
-- The binyan is the pattern that shapes that meaning.
-- The infinitive often shows the binyan: לְדַבֵּר, לְהַתְחִיל, לְהִתְלַבֵּשׁ.
+- A root is usually three consonants with a shared topic.
+- One root gives both verbs and nouns: לַעֲבֹד, עֲבוֹדָה.
+- Look for familiar letters, even if the sound is different.
