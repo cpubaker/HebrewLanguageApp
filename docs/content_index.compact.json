@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_root": "flutter_app/assets/learning/input",
-  "counts": {"vocabulary":1805,"context_sentences":1568,"guide_lessons":82,"reading_lessons":502,"verb_lessons":534},
+  "counts": {"vocabulary":1805,"context_sentences":1568,"guide_lessons":87,"reading_lessons":502,"verb_lessons":534},
   "guide_sections": {"script":"Письмо і читання","foundations":"Базові моделі","verbs":"Дієслівна система","grammar":"Розширена граматика","communication":"Живе спілкування","discourse":"Аргументація і письмо"},
   "guide_lessons": [
     {"id":"intro_alphabet","path":"guide/01_intro_alphabet.md","title":"Знайомство з івритом","section":"script"},
@@ -30,7 +30,7 @@
     {"id":"three_tenses_compared","path":"guide/24_three_tenses_compared.md","title":"Вчора, сьогодні, завтра: три часи","section":"verbs"},
     {"id":"modal_verbs","path":"guide/25_modal_verbs.md","title":"Модальні слова і конструкції","section":"foundations"},
     {"id":"imperative_requests","path":"guide/26_imperative_requests.md","title":"Напиши мені, не йди: прохання і накази","section":"verbs"},
-    {"id":"verb_system_root_binyanim","path":"guide/27_verb_system_root_binyanim.md","title":"Корінь і біньян у дієслові","section":"verbs"},
+    {"id":"verb_system_root_binyanim","path":"guide/27_verb_system_root_binyanim.md","title":"Писати, лист, пише: що таке корінь","section":"verbs"},
     {"id":"present_tense_patterns","path":"guide/28_present_tense_patterns.md","title":"Читає, знає, живе: ще про теперішній час","section":"verbs"},
     {"id":"past_tense_patterns","path":"guide/29_past_tense_patterns.md","title":"Прочитав, почув, жив: ще про минулий час","section":"verbs"},
     {"id":"future_tense_patterns","path":"guide/30_future_tense_patterns.md","title":"Вчитиметься, працюватиме: ще про майбутній час","section":"verbs"},
@@ -53,7 +53,7 @@
     {"id":"dative_experiencer_patterns","path":"guide/47_dative_experiencer_patterns.md","title":"Стани з ל: קר לי, נראה לי, מותר לי","section":"grammar"},
     {"id":"predicative_words_complements","path":"guide/48_predicative_words_and_complements.md","title":"Предикативні слова і доповнення","section":"grammar"},
     {"id":"infinitive_purpose_clause_choice","path":"guide/49_infinitive_purpose_and_clause_choice.md","title":"Інфінітив мети: כדי, בלי, במקום","section":"grammar"},
-    {"id":"passive_reflexive_real_usage","path":"guide/50_passive_reflexive_real_usage.md","title":"Пасивні й зворотні форми","section":"grammar"},
+    {"id":"passive_reflexive_real_usage","path":"guide/50_passive_reflexive_real_usage.md","title":"Мене запросили, двері зачинилися: пасив","section":"grammar"},
     {"id":"word_order_focus_emphasis","path":"guide/51_word_order_focus_and_emphasis.md","title":"Порядок слів і наголос у реченні","section":"grammar"},
     {"id":"action_timing_phase","path":"guide/52_action_timing_and_phase.md","title":"Коли дія почалась, триває або зупинилась","section":"grammar"},
     {"id":"motion_direction_transfer","path":"guide/53_motion_direction_and_transfer.md","title":"Рух і напрямок","section":"grammar"},
@@ -85,7 +85,12 @@
     {"id":"jewish_calendar_holidays","path":"guide/79_jewish_calendar_and_holidays.md","title":"Єврейський календар і свята","section":"communication"},
     {"id":"was_is_will_be","path":"guide/80_was_is_will_be.md","title":"Був, є, буде","section":"verbs"},
     {"id":"take_give_do_see","path":"guide/81_take_give_do_see.md","title":"Брати, давати, робити, бачити","section":"verbs"},
-    {"id":"buy_drink_want","path":"guide/82_buy_drink_want.md","title":"Купити, пити, хотіти: одна група в трьох часах","section":"verbs"}
+    {"id":"buy_drink_want","path":"guide/82_buy_drink_want.md","title":"Купити, пити, хотіти: одна група в трьох часах","section":"verbs"},
+    {"id":"what_is_binyan","path":"guide/83_what_is_binyan.md","title":"Вчитися і навчати: що таке біньян","section":"verbs"},
+    {"id":"binyan_piel","path":"guide/84_speak_ask_piel.md","title":"Говорити, просити: біньян פִּעֵל","section":"verbs"},
+    {"id":"binyan_hifil","path":"guide/85_begin_invite_hifil.md","title":"Починати, запрошувати: біньян הִפְעִיל","section":"verbs"},
+    {"id":"binyan_hitpael","path":"guide/86_dress_call_hitpael.md","title":"Одягатися, телефонувати: біньян הִתְפַּעֵל","section":"verbs"},
+    {"id":"binyan_nifal","path":"guide/87_enter_stay_nifal.md","title":"Зайти, лишитися: біньян נִפְעַל","section":"verbs"}
   ],
   "reading_lessons": [
     {"path":"reading/advanced/01_neighborhood_library.md","level":"advanced","title":"Районна бібліотека"},

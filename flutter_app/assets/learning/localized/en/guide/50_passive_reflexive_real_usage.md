@@ -1,4 +1,4 @@
-# Passive and reflexive forms
+# I was invited, the door closed: the passive
 
 When it does not matter who did something, English says “the door opened” or “I was invited.” Hebrew has special verb forms for this.
 
@@ -18,8 +18,6 @@ Compare an event and a state:
 - הַחֲנוּת נִסְגְּרָה – ha-khanút nisgerá – the shop closed (an event)
 - הַחֲנוּת סְגוּרָה – ha-khanút sgurá – the shop is closed (a state)
 
-The infinitive and the future tense do not have this נִ: לְהִכָּנֵס (lehikanés, “to go in”), יִכָּנֵס (yikanés, “he will go in”).
-
 ## “Was invited,” “was translated”: the vowel “u”
 
 You can recognize the binyanim פֻּעַל and הֻפְעַל by the “u” in the first syllable. They are more common in news and documents:
@@ -37,15 +35,6 @@ Instead of the passive, people often use the “they” form without a pronoun:
 
 - פֹּה מְדַבְּרִים עִבְרִית – po medabrím ivrít – Hebrew is spoken here
 - אָמְרוּ לִי לְחַכּוֹת – amrú li lekhakót – I was told to wait
-
-## Doing something to oneself: הִתְפַּעֵל
-
-Many of these verbs describe what you do to yourself or with each other:
-
-- אֲנִי מִתְלַבֵּשׁ – aní mitlabésh – I am getting dressed (said by a man)
-- אֲנַחְנוּ מִתְכּוֹנְנִים לַמִּבְחָן – anákhnu mitkonením la-mivkhán – we are preparing for the exam
-- הֵם הִתְחַתְּנוּ – hem hitkhatnú – they got married
-- הִתְרַגַּלְתִּי לַחֹם – hitragálti la-khom – I got used to the heat
 
 ## Common mistake
 

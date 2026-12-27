@@ -30,26 +30,11 @@ The same goes for אֶקְרָא (I will read) and אֶשְׁמַע (I will hear
 - יָגוּר – yagúr – he will live
 - יָגוּרוּ – yagúru – they will live
 
-## To speak
+## In a sentence
 
-- אֲדַבֵּר – adabér – I will speak
-- תְּדַבְּרִי – tedabrí – you will speak (to a woman)
-- יְדַבֵּר – yedabér – he will speak
-- יְדַבְּרוּ – yedabrú – they will speak
-
-## To begin
-
-- אַתְחִיל – atkhíl – I will begin
-- תַּתְחִילִי – tatkhíli – you will begin (to a woman)
-- יַתְחִיל – yatkhíl – he will begin
-- יַתְחִילוּ – yatkhílu – they will begin
-
-## To get dressed
-
-- אֶתְלַבֵּשׁ – etlabésh – I will get dressed
-- תִּתְלַבְּשִׁי – titlabshí – you will get dressed (to a woman)
-- יִתְלַבֵּשׁ – yitlabésh – he will get dressed
-- יִתְלַבְּשׁוּ – yitlabshú – they will get dressed
+- אֵיפֹה תָּגוּר? – éifo tagúr? – where will you live? (to a man)
+- הִיא תַּעֲבֹד מָחָר – hi ta’avód makhár – she will work tomorrow
+- הֵם יִלְמְדוּ עִבְרִית – hem yilmedú ivrít – they will study Hebrew
 
 ## Common mistake
 
@@ -59,4 +44,4 @@ The same goes for אֶקְרָא (I will read) and אֶשְׁמַע (I will hear
 
 - The initial letters are always the same: א, ת, י, נ.
 - Remember the vowel: יִכְתֹּב but יִלְמַד.
-- Learn verbs in pairs: לִלְמֹד – יִלְמַד, לְדַבֵּר – יְדַבֵּר.
+- Learn verbs in pairs: לִלְמֹד – יִלְמַד, לַעֲבֹד – יַעֲבֹד.

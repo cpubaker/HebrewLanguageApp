@@ -24,17 +24,6 @@ Here the feminine form ends in “a”:
 - גָּר / גָּרָה – gar / gará – lives (man / woman)
 - גָּרִים / גָּרוֹת – garím / garót – live (men / women)
 
-## Speaks, begins, gets dressed: מ at the beginning
-
-Many verbs begin with מ in the present tense. The endings are familiar:
-
-- מְדַבֵּר / מְדַבֶּרֶת – medabér / medabéret – speaks (man / woman)
-- מְדַבְּרִים / מְדַבְּרוֹת – medabrím / medabrót – speak (men / women)
-- מַתְחִיל / מַתְחִילָה – matkhíl / matkhilá – begins (man / woman)
-- מַתְחִילִים / מַתְחִילוֹת – matkhilím / matkhilót – begin (men / women)
-- מִתְלַבֵּשׁ / מִתְלַבֶּשֶׁת – mitlabésh / mitlabéshet – gets dressed (man / woman)
-- מִתְלַבְּשִׁים / מִתְלַבְּשׁוֹת – mitlabshím / mitlabshót – get dressed (men / women)
-
 ## An action or a person
 
 Some forms name both the action and the person. The sentence shows which is meant:
@@ -43,12 +32,18 @@ Some forms name both the action and the person. The sentence shows which is mean
 - מוֹרֶה – moré – teaches; a teacher
 - עוֹבֵד – ovéd – works; a worker
 
+## In a sentence
+
+- הִיא גָּרָה בְּחֵיפָה – hi gará be-khéifa – she lives in Haifa
+- אַתְּ יוֹדַעַת אֵיפֹה הוּא? – at yodá’at éifo hu? – do you know where he is? (to a woman)
+- אֲנִי תָּמִיד שׁוֹכֵחַ – aní tamíd shokhéakh – I always forget (said by a man)
+
 ## Common mistake
 
-- Adding ת everywhere: מַתְחִילֶת. “She begins” is מַתְחִילָה, with “a.”
+- Adding ת to a short verb: גָּרֶת. “She lives” is גָּרָה.
 
 ## In short
 
 - The feminine form ends in ת or “a”: קוֹרֵאת, גָּרָה.
 - The plural always ends in ־ִים and ־וֹת.
-- An initial מ is normal: מְדַבֵּר, מַתְחִיל, מִתְלַבֵּשׁ.
+- Verbs with an initial מ, like מְדַבֵּר, come at the end of this section.

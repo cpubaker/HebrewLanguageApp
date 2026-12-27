@@ -27,30 +27,18 @@ Here you will find “I,” “he,” “she,” and “they.” Build “you”
 
 The word גָּרָה is spelled the same in two tenses. In standard speech the stress differs: gára is “lived,” gará is “lives.”
 
-## To speak: “i” in the first syllable
+## In a sentence
 
-- דִּבַּרְתִּי – dibárti – I spoke
-- דִּבֵּר – dibér – he spoke
-- דִּבְּרָה – dibrá – she spoke
-- דִּבְּרוּ – dibrú – they spoke
-
-## To begin, to get dressed: הִ at the beginning
-
-- הִתְחַלְתִּי – hitkhálti – I began
-- הִתְחִיל – hitkhíl – he began
-- הִתְחִילָה – hitkhíla – she began
-- הִתְחִילוּ – hitkhílu – they began
-- הִתְלַבַּשְׁתִּי – hitlabáshti – I got dressed
-- הִתְלַבֵּשׁ – hitlabésh – he got dressed
-- הִתְלַבְּשָׁה – hitlabshá – she got dressed
-- הִתְלַבְּשׁוּ – hitlabshú – they got dressed
+- שָׁמַעְתָּ? – shamáta? – did you hear? (to a man)
+- קָרָאתִי אֶת הַסֵּפֶר – karáti et ha-séfer – I read the book
+- הֵם גָּרוּ בְּחֵיפָה – hem gáru be-khéifa – they lived in Haifa
 
 ## Common mistake
 
-- Saying “dabárti” because the present tense sounds like “medabér.” Correct: דִּבַּרְתִּי, dibárti.
+- Stressing the ending: “karatí.” In “I,” “you,” and “we” the stress comes before the ending: קָרָאתִי, karáti.
 
 ## In short
 
 - The endings are the same in all verbs.
 - “I heard” is שָׁמַעְתִּי, “I lived” is גַּרְתִּי.
-- “To speak” has “i” in the first syllable: דִּבֵּר, and “to begin” has הִ: הִתְחִיל.
+- “She” ends in “a” and “they” in “u”: שָׁמְעָה, שָׁמְעוּ.
