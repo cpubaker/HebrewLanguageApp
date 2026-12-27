@@ -4,7 +4,7 @@
   "counts": {
     "vocabulary": 1805,
     "context_sentences": 1568,
-    "guide_lessons": 79,
+    "guide_lessons": 80,
     "reading_lessons": 502,
     "verb_lessons": 534
   },
@@ -379,45 +379,50 @@
     {
       "path": "guide/22_past_tense_intro.md",
       "id": "past_tense_intro",
-      "title": "Минулий час",
+      "title": "Я писав, ти писала: минулий час",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 28,
+      "order": 26,
       "aliases": [
-        "минулий час"
+        "минулий час",
+        "писав",
+        "закінчення"
       ],
       "related_ids": [
         "past_tense_patterns",
         "three_tenses_compared",
-        "irregular_common_verbs"
+        "was_is_will_be"
       ]
     },
     {
       "path": "guide/23_future_tense_intro.md",
       "id": "future_tense_intro",
-      "title": "Майбутній час",
+      "title": "Я напишу, ти напишеш: майбутній час",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 30,
+      "order": 27,
       "aliases": [
-        "майбутній час"
+        "майбутній час",
+        "напишу"
       ],
       "related_ids": [
         "future_tense_patterns",
         "three_tenses_compared",
-        "irregular_common_verbs"
+        "was_is_will_be"
       ]
     },
     {
       "path": "guide/24_three_tenses_compared.md",
       "id": "three_tenses_compared",
-      "title": "Теперішній, минулий і майбутній час",
+      "title": "Вчора, сьогодні, завтра: три часи",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 32,
+      "order": 29,
       "aliases": [
         "три часи",
-        "порівняння часів"
+        "порівняння часів",
+        "теперішній, минулий і майбутній час",
+        "часи"
       ],
       "related_ids": [
         "present_tense_patterns",
@@ -447,13 +452,16 @@
     {
       "path": "guide/26_imperative_requests.md",
       "id": "imperative_requests",
-      "title": "Наказовий спосіб і прохання",
+      "title": "Напиши мені, не йди: прохання і накази",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 35,
+      "order": 30,
       "aliases": [
         "наказовий",
-        "прохання"
+        "прохання",
+        "наказовий спосіб",
+        "заборона",
+        "не роби"
       ],
       "related_ids": [
         "modal_verbs",
@@ -467,7 +475,7 @@
       "title": "Корінь і біньян у дієслові",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 26,
+      "order": 35,
       "aliases": [
         "біньяни",
         "корені",
@@ -485,7 +493,7 @@
       "title": "Теперішній час: форми і вживання",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 27,
+      "order": 36,
       "aliases": [
         "теперішній час",
         "шаблони теперішнього"
@@ -502,7 +510,7 @@
       "title": "Минулий час: форми і вживання",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 29,
+      "order": 37,
       "aliases": [
         "шаблони минулого часу"
       ],
@@ -518,7 +526,7 @@
       "title": "Майбутній час: форми і вживання",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 31,
+      "order": 38,
       "aliases": [
         "шаблони майбутнього часу"
       ],
@@ -534,7 +542,7 @@
       "title": "Дієслова з особливими формами",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 33,
+      "order": 32,
       "aliases": [
         "неправильні дієслова"
       ],
@@ -564,15 +572,16 @@
     {
       "path": "guide/33_et_with_pronoun_objects.md",
       "id": "et_with_pronoun_objects",
-      "title": "Прямий додаток із формами אותי, אותך, אותו",
+      "title": "Бачу тебе, чую її: אותי, אותך, אותו",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 36,
+      "order": 31,
       "aliases": [
         "את з займенниками",
         "мене",
         "тебе",
-        "його"
+        "його",
+        "прямий додаток"
       ],
       "related_ids": [
         "et_direct_object",
@@ -586,7 +595,7 @@
       "title": "Інфінітивні конструкції",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 34,
+      "order": 33,
       "aliases": [
         "інфінітив",
         "щоб зробити",
@@ -604,7 +613,7 @@
       "title": "Дієслова з прийменниками",
       "section": "verbs",
       "section_label": "Дієслівна система",
-      "order": 37,
+      "order": 34,
       "aliases": [
         "дієслово плюс прийменник",
         "керування"
@@ -639,7 +648,7 @@
       "title": "Сполучники між реченнями",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 38,
+      "order": 39,
       "aliases": [
         "зв'язки",
         "зв'язки в тексті",
@@ -657,7 +666,7 @@
       "title": "Підрядні речення",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 39,
+      "order": 40,
       "aliases": [
         "підрядні",
         "що",
@@ -676,7 +685,7 @@
       "title": "ש־: що, який, яка, яке",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 40,
+      "order": 41,
       "aliases": [
         "відносні речення",
         "שה",
@@ -695,7 +704,7 @@
       "title": "Заперечення в різних конструкціях",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 43,
+      "order": 44,
       "aliases": [
         "складне заперечення",
         "ще не",
@@ -713,7 +722,7 @@
       "title": "Порівняння і ступені: יותר, פחות, הכי",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 44,
+      "order": 45,
       "aliases": [
         "порівняння",
         "ступені"
@@ -730,7 +739,7 @@
       "title": "Числівники і порядкові форми",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 45,
+      "order": 46,
       "aliases": [
         "порядкові числівники",
         "дати",
@@ -748,7 +757,7 @@
       "title": "Прийменники місця, часу і причини",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 47,
+      "order": 48,
       "aliases": [
         "простір",
         "час",
@@ -766,7 +775,7 @@
       "title": "Частки і прислівники у фразі: вже, ще, завжди, тільки",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 48,
+      "order": 49,
       "aliases": [
         "прислівники",
         "частки"
@@ -783,7 +792,7 @@
       "title": "Сміхут і конструкція з של",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 50,
+      "order": 51,
       "aliases": [
         "сміхут далі",
         "construct state advanced"
@@ -800,7 +809,7 @@
       "title": "Бути, було, буде: היה, יהיה, יש, אין",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 51,
+      "order": 52,
       "aliases": [
         "бути",
         "є",
@@ -815,7 +824,7 @@
       "related_ids": [
         "nominal_sentences",
         "possession",
-        "past_tense_intro"
+        "was_is_will_be"
       ]
     },
     {
@@ -824,7 +833,7 @@
       "title": "Стани з ל: קר לי, נראה לי, מותר לי",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 52,
+      "order": 53,
       "aliases": [
         "мені холодно",
         "мені здається",
@@ -844,7 +853,7 @@
       "title": "Предикативні слова і доповнення",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 53,
+      "order": 54,
       "aliases": [
         "כדאי",
         "חשוב",
@@ -866,7 +875,7 @@
       "title": "Інфінітив мети: כדי, בלי, במקום",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 54,
+      "order": 55,
       "aliases": [
         "щоб",
         "כדי",
@@ -886,7 +895,7 @@
       "title": "Пасивні й зворотні форми",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 55,
+      "order": 56,
       "aliases": [
         "пасив",
         "зворотність",
@@ -904,7 +913,7 @@
       "title": "Порядок слів і наголос у реченні",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 56,
+      "order": 57,
       "aliases": [
         "фокус",
         "акцент",
@@ -923,7 +932,7 @@
       "title": "Коли дія почалась, триває або зупинилась",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 57,
+      "order": 58,
       "aliases": [
         "вже",
         "ще",
@@ -944,7 +953,7 @@
       "title": "Рух і напрямок",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 58,
+      "order": 59,
       "aliases": [
         "рух",
         "напрямок",
@@ -964,7 +973,7 @@
       "title": "Що змінилося і що залишилося",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 59,
+      "order": 60,
       "aliases": [
         "зміна стану",
         "стало",
@@ -1003,7 +1012,7 @@
       "title": "М’які прохання",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 61,
+      "order": 62,
       "aliases": [
         "м'які прохання",
         "ввічливо",
@@ -1023,7 +1032,7 @@
       "title": "Питальні частки та інтонація",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 60,
+      "order": 61,
       "aliases": [
         "питальні частки",
         "інтонація"
@@ -1040,7 +1049,7 @@
       "title": "Розмовні маркери",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 62,
+      "order": 63,
       "aliases": [
         "розмовні маркери",
         "вставні слова",
@@ -1062,7 +1071,7 @@
       "title": "Мова офіційна, нейтральна і розмовна",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 65,
+      "order": 66,
       "aliases": [
         "формально",
         "розмовно",
@@ -1080,7 +1089,7 @@
       "title": "Книжно правильно і живо по-людськи",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 66,
+      "order": 67,
       "aliases": [
         "книжково",
         "живо",
@@ -1099,7 +1108,7 @@
       "title": "Телефонні розмови і звернення по допомогу",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 63,
+      "order": 64,
       "aliases": [
         "телефон",
         "сервіс",
@@ -1118,7 +1127,7 @@
       "title": "Чат: домовленості й нагадування",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 64,
+      "order": 65,
       "aliases": [
         "чат",
         "домовитися",
@@ -1137,7 +1146,7 @@
       "title": "Дієслова сприйняття, думки й мовлення",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 41,
+      "order": 42,
       "aliases": [
         "я думаю",
         "мені здається",
@@ -1156,7 +1165,7 @@
       "title": "Обережна згода і м’яка незгода",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 68,
+      "order": 69,
       "aliases": [
         "може",
         "мабуть",
@@ -1177,7 +1186,7 @@
       "title": "Причина, наслідок і протиставлення",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 70,
+      "order": 71,
       "aliases": [
         "тому",
         "через це",
@@ -1196,7 +1205,7 @@
       "title": "Умовні речення з אם і без нього",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 71,
+      "order": 72,
       "aliases": [
         "умова",
         "якщо",
@@ -1214,7 +1223,7 @@
       "title": "Кількість і приблизна оцінка",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 46,
+      "order": 47,
       "aliases": [
         "кількість",
         "багато",
@@ -1234,7 +1243,7 @@
       "title": "Позиція й аргументація",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 72,
+      "order": 73,
       "aliases": [
         "позиція",
         "аргумент",
@@ -1253,7 +1262,7 @@
       "title": "Як уточнювати й перефразовувати",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 69,
+      "order": 70,
       "aliases": [
         "уточнення",
         "переформулювання",
@@ -1272,7 +1281,7 @@
       "title": "Як підкріпити свою думку",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 73,
+      "order": 74,
       "aliases": [
         "приклад",
         "доказ",
@@ -1291,7 +1300,7 @@
       "title": "Як порівнювати варіанти",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 74,
+      "order": 75,
       "aliases": [
         "порівняння варіантів",
         "компроміс",
@@ -1310,7 +1319,7 @@
       "title": "Обмеження, вимоги і пріоритети",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 75,
+      "order": 76,
       "aliases": [
         "обмеження",
         "вимоги",
@@ -1330,7 +1339,7 @@
       "title": "Формальні листи і запити",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 76,
+      "order": 77,
       "aliases": [
         "лист",
         "запит",
@@ -1350,7 +1359,7 @@
       "title": "Подальше листування",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 77,
+      "order": 78,
       "aliases": [
         "follow-up",
         "нагадування",
@@ -1370,7 +1379,7 @@
       "title": "Формальні скарги",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 78,
+      "order": 79,
       "aliases": [
         "скарга",
         "ескалація",
@@ -1389,7 +1398,7 @@
       "title": "Підсумки, висновки і наступні кроки",
       "section": "discourse",
       "section_label": "Аргументація і письмо",
-      "order": 79,
+      "order": 80,
       "aliases": [
         "підсумок",
         "висновок",
@@ -1408,7 +1417,7 @@
       "title": "Непряма мова",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 42,
+      "order": 43,
       "aliases": [
         "непряма мова",
         "він сказав що",
@@ -1429,7 +1438,7 @@
       "title": "Прислівники способу дії",
       "section": "grammar",
       "section_label": "Розширена граматика",
-      "order": 49,
+      "order": 50,
       "aliases": [
         "прислівники",
         "способу дії",
@@ -1450,7 +1459,7 @@
       "title": "Єврейський календар і свята",
       "section": "communication",
       "section_label": "Живе спілкування",
-      "order": 67,
+      "order": 68,
       "aliases": [
         "єврейський календар",
         "свята",
@@ -1464,6 +1473,28 @@
         "time_dates",
         "extended_numbers_ordinals",
         "social_formulas_everyday_politeness"
+      ]
+    },
+    {
+      "path": "guide/80_was_is_will_be.md",
+      "id": "was_is_will_be",
+      "title": "Був, є, буде",
+      "section": "verbs",
+      "section_label": "Дієслівна система",
+      "order": 28,
+      "aliases": [
+        "бути",
+        "був",
+        "була",
+        "буду",
+        "буде",
+        "היה",
+        "יהיה"
+      ],
+      "related_ids": [
+        "past_tense_intro",
+        "future_tense_intro",
+        "being_existence_beyond_present"
       ]
     }
   ],

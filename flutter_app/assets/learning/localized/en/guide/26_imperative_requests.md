@@ -1,6 +1,6 @@
-# Imperatives and requests
+# Write to me, don’t go: requests and commands
 
-To ask someone to do something, conversation usually uses the future form for “you.” The separate imperative is shorter and often sounds more abrupt.
+To ask someone to do something, people usually say “you will write,” using the future tense. There is also a short command form, but it often sounds more abrupt.
 
 - תִּכְתֹּב לִי – tikhtóv li – write to me (to a man)
 - כְּתֹב! – ktov! – write! (to a man)
@@ -48,6 +48,8 @@ Wait:
 
 אַל is always followed by the future form:
 
+- אַל תִּכְתֹּב – al tikhtóv – don’t write (to a man)
+- אַל תִּכְתְּבִי – al tikhteví – don’t write (to a woman)
 - אַל תֵּלֵךְ – al telékh – don’t go (to a man)
 - אַל תֵּלְכִי – al telkhí – don’t go (to a woman)
 

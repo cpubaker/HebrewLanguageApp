@@ -56,4 +56,4 @@ Here “to be” agrees with the person:
 - The form depends on the thing: הָיְתָה לִי שְׁאֵלָה.
 - אֵין becomes לֹא הָיָה or לֹא יִהְיֶה.
 
-All the forms of “to be” are in the lessons on the past and future tenses.
+All the forms of “to be” are in the lesson “Was, is, will be.”

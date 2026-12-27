@@ -1,58 +1,47 @@
-# The future tense
+# I will write, you will write: the future tense
 
-In the future tense, the beginning of the word shows the person: א is “I,” ת is “you” or “she,” י is “he,” and נ is “we.”
-
-- אֶכְתֹּב – ekhtóv – I will write
-- הוּא יִכְתֹּב – hu yikhtóv – he will write
-
-## All the forms
-
-The verb לִכְתֹּב (to write):
+In the past tense you looked at the end of the word. Here, look at the beginning: it shows who will act.
 
 - אֶכְתֹּב – ekhtóv – I will write
-- תִּכְתֹּב – tikhtóv – you will write (to a man); she will write
+- נִכְתֹּב – nikhtóv – we will write
+
+## First: I, you, he, she
+
+- אֶכְתֹּב – ekhtóv – I will write
+- תִּכְתֹּב – tikhtóv – you will write (to a man)
 - תִּכְתְּבִי – tikhteví – you will write (to a woman)
-- יִכְתֹּב – yikhtóv – he will write
+- הוּא יִכְתֹּב – hu yikhtóv – he will write
+- הִיא תִּכְתֹּב – hi tikhtóv – she will write
+
+“You” to a man and “she” have the same form, so it is better to keep the word “she.”
+
+## Next: we, you, they
+
 - נִכְתֹּב – nikhtóv – we will write
 - תִּכְתְּבוּ – tikhtevú – you will write (to a group)
 - יִכְתְּבוּ – yikhtevú – they will write
 
-Many verbs have “a” instead of “o”:
+## Sometimes “a” instead of “o”
+
+The beginning is the same, but the vowel inside is different:
 
 - אֶלְמַד – elmád – I will study
+- הוּא יִלְמַד – hu yilmád – he will study
+- אֶקְרָא – ekrá – I will read
 
-The form תִּכְתֹּב has two meanings, so “she” needs the pronoun:
-
-- הִיא תִּכְתֹּב לִי – hi tikhtóv li – she will write to me
-
-## “Will be”
-
-- אֶהְיֶה – ehyé – I will be
-- תִּהְיֶה – tihyé – you will be (to a man); she will be
-- תִּהְיִי – tihyí – you will be (to a woman)
-- יִהְיֶה – yihyé – he will be
-- נִהְיֶה – nihyé – we will be
-- תִּהְיוּ – tihyú – you will be (to a group)
-- יִהְיוּ – yihyú – they will be
+Just learn the vowel together with the verb.
 
 ## In a sentence
 
-- מָחָר אֶהְיֶה בַּבַּיִת – makhár ehyé ba-báyit – tomorrow I will be at home
-- מָתַי תָּבוֹא? – matái tavó? – when will you come? (to a man)
+- מָחָר אֶלְמַד עִבְרִית – makhár elmád ivrít – tomorrow I will study Hebrew
+- מָתַי תִּכְתֹּב לִי? – matái tikhtóv li? – when will you write to me? (to a man)
 - הוּא לֹא יִכְתֹּב הַיּוֹם – hu lo yikhtóv ha-yom – he will not write today
 
-Common time words:
+When it will happen:
 
 - מָחָר – makhár – tomorrow
 - אַחַר כָּךְ – akhár kakh – later; then
 - בַּשָּׁבוּעַ הַבָּא – ba-shavúa ha-ba – next week
-
-## Saying “don’t”
-
-אַל is followed by the same form as “you” in the future tense:
-
-- אַל תִּכְתֹּב – al tikhtóv – don’t write (to a man)
-- אַל תִּכְתְּבִי – al tikhteví – don’t write (to a woman)
 
 ## Common mistake
 

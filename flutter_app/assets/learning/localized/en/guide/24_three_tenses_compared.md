@@ -1,6 +1,6 @@
-# Present, past, and future tense
+# Yesterday, today, tomorrow: three tenses
 
-The three tenses show the person in different places: the present only with a pronoun, the past with an ending, the future at the beginning of the word.
+Each tense shows who acts in its own way: the present with a word like “I” or “he,” the past at the end of the verb, the future at its beginning.
 
 - אֲנִי כּוֹתֵב – aní kotév – I am writing (said by a man)
 - כָּתַבְתִּי – katávti – I wrote
