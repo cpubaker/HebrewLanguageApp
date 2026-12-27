@@ -1,15 +1,13 @@
-# Future tense: forms and usage
+# Will study, will work: more on the future tense
 
-This is a reference. The initial letters א, ת, י, נ are the same in all verbs. The vowels change.
+The initial letters א, ת, י, נ are the same in all verbs. Only the vowels change, so it helps to learn a new verb together with its “he” form.
 
-Each group shows the forms for “I,” “you” (to a woman), “he,” and “they.” Build the others like this:
+Here you will find “I,” “you” to a woman, “he,” and “they.” Build the others like this:
 
 - from “he”: יִכְתֹּב – תִּכְתֹּב (you, she) – נִכְתֹּב (we)
 - from “they”: יִכְתְּבוּ – תִּכְתְּבוּ (plural “you”)
 
-## Verbs with “a”
-
-Some verbs have “a” instead of the “o” in יִכְתֹּב:
+## To study: “a” at the end
 
 - אֶלְמַד – elmád – I will study
 - תִּלְמְדִי – tilmedí – you will study (to a woman)
@@ -18,42 +16,35 @@ Some verbs have “a” instead of the “o” in יִכְתֹּב:
 
 The same goes for אֶקְרָא (I will read) and אֶשְׁמַע (I will hear).
 
-## Root beginning with ע
+## To work
 
 - אֶעֱבֹד – e’evód – I will work
 - תַּעַבְדִי – ta’avdí – you will work (to a woman)
 - יַעֲבֹד – ya’avód – he will work
 - יַעַבְדוּ – ya’avdú – they will work
 
-## Root ending in ה
-
-- אֶקְנֶה – ekné – I will buy
-- תִּקְנִי – tikní – you will buy (to a woman)
-- יִקְנֶה – yikné – he will buy
-- יִקְנוּ – yiknú – they will buy
-
-## Short verbs
+## To live
 
 - אָגוּר – agúr – I will live
 - תָּגוּרִי – tagúri – you will live (to a woman)
 - יָגוּר – yagúr – he will live
 - יָגוּרוּ – yagúru – they will live
 
-## The binyan פִּעֵל
+## To speak
 
 - אֲדַבֵּר – adabér – I will speak
 - תְּדַבְּרִי – tedabrí – you will speak (to a woman)
 - יְדַבֵּר – yedabér – he will speak
 - יְדַבְּרוּ – yedabrú – they will speak
 
-## The binyan הִפְעִיל
+## To begin
 
 - אַתְחִיל – atkhíl – I will begin
 - תַּתְחִילִי – tatkhíli – you will begin (to a woman)
 - יַתְחִיל – yatkhíl – he will begin
 - יַתְחִילוּ – yatkhílu – they will begin
 
-## The binyan הִתְפַּעֵל
+## To get dressed
 
 - אֶתְלַבֵּשׁ – etlabésh – I will get dressed
 - תִּתְלַבְּשִׁי – titlabshí – you will get dressed (to a woman)
@@ -62,10 +53,10 @@ The same goes for אֶקְרָא (I will read) and אֶשְׁמַע (I will hear
 
 ## Common mistake
 
-- Using “o” in every verb: yilmód. Correct: יִלְמַד, yilmád. Learn the future form together with the infinitive.
+- Using “o” in every verb: yilmód. Correct: יִלְמַד, yilmád.
 
 ## In short
 
 - The initial letters are always the same: א, ת, י, נ.
-- You need to remember the vowel: יִכְתֹּב but יִלְמַד.
-- Common verbs with unusual forms are collected in a separate lesson.
+- Remember the vowel: יִכְתֹּב but יִלְמַד.
+- Learn verbs in pairs: לִלְמֹד – יִלְמַד, לְדַבֵּר – יְדַבֵּר.

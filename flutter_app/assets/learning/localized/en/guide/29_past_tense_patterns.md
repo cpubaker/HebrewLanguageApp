@@ -1,58 +1,45 @@
-# Past tense: forms and usage
+# Read, heard, lived: more on the past tense
 
-This is a reference. The past-tense endings are the same in all verbs: ־תִּי, ־תָּ, ־תְּ, ־ָה, ־נוּ, ־תֶּם, ־תֶּן, ־וּ. Only the stem they attach to differs.
+You already know the endings, and they are the same everywhere. Only the part before them changes.
 
-Each group shows the forms for “I,” “he,” “she,” and “they.” Build the forms for “you” and “we” from “I”: כָּתַבְתִּי – כָּתַבְתָּ – כָּתַבְנוּ.
+Here you will find “I,” “he,” “she,” and “they.” Build “you” and “we” from “I”: כָּתַבְתִּי – כָּתַבְתָּ – כָּתַבְנוּ.
 
-## Root ending in א
+## To read
 
 - קָרָאתִי – karáti – I read
 - קָרָא – kará – he read
 - קָרְאָה – kar’á – she read
 - קָרְאוּ – kar’ú – they read
 
-## Root ending in ה
+## To hear
 
-The “I” form has י instead of ה, and the “she” form has ת:
+- שָׁמַעְתִּי – shamáti – I heard
+- שָׁמַע – shamá – he heard
+- שָׁמְעָה – sham’á – she heard
+- שָׁמְעוּ – sham’ú – they heard
 
-- קָנִיתִי – kaníti – I bought
-- קָנָה – kaná – he bought
-- קָנְתָה – kantá – she bought
-- קָנוּ – kanú – they bought
-
-The same goes for רָצִיתִי (I wanted), שָׁתִיתִי (I drank), and רָאִיתִי (I saw).
-
-## Short verbs
+## To live
 
 - גַּרְתִּי – gárti – I lived
 - גָּר – gar – he lived
 - גָּרָה – gára – she lived
 - גָּרוּ – gáru – they lived
 
-The form גָּרָה is spelled the same in two tenses. In standard speech the stress differs: gára is “lived,” gará is “lives.”
+The word גָּרָה is spelled the same in two tenses. In standard speech the stress differs: gára is “lived,” gará is “lives.”
 
-## The binyan פִּעֵל
-
-The first vowel is “i”:
+## To speak: “i” in the first syllable
 
 - דִּבַּרְתִּי – dibárti – I spoke
 - דִּבֵּר – dibér – he spoke
 - דִּבְּרָה – dibrá – she spoke
 - דִּבְּרוּ – dibrú – they spoke
 
-## The binyan הִפְעִיל
-
-The word begins with הִ:
+## To begin, to get dressed: הִ at the beginning
 
 - הִתְחַלְתִּי – hitkhálti – I began
 - הִתְחִיל – hitkhíl – he began
 - הִתְחִילָה – hitkhíla – she began
 - הִתְחִילוּ – hitkhílu – they began
-
-## The binyan הִתְפַּעֵל
-
-The word begins with הִתְ:
-
 - הִתְלַבַּשְׁתִּי – hitlabáshti – I got dressed
 - הִתְלַבֵּשׁ – hitlabésh – he got dressed
 - הִתְלַבְּשָׁה – hitlabshá – she got dressed
@@ -60,10 +47,10 @@ The word begins with הִתְ:
 
 ## Common mistake
 
-- Building “I bought” directly from “he bought” as kanáti. From קָנָה, the “I” form has י: קָנִיתִי.
+- Saying “dabárti” because the present tense sounds like “medabér.” Correct: דִּבַּרְתִּי, dibárti.
 
 ## In short
 
-- The endings are the same in every binyan.
-- הִ at the beginning often marks the past tense of הִפְעִיל or הִתְפַּעֵל.
-- Verbs with ה in the root have י: קָנִיתִי, רָצִיתִי.
+- The endings are the same in all verbs.
+- “I heard” is שָׁמַעְתִּי, “I lived” is גַּרְתִּי.
+- “To speak” has “i” in the first syllable: דִּבֵּר, and “to begin” has הִ: הִתְחִיל.
