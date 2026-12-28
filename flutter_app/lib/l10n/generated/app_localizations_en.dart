@@ -1210,4 +1210,45 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get exerciseBackToLesson => 'Back to the lesson';
+
+  @override
+  String get workspaceVerbFormsTitle => 'Verb forms';
+
+  @override
+  String get workspaceVerbFormsSubtitle =>
+      'Choose the form that fits “I”, “you”, “she”, or “they”.';
+
+  @override
+  String get verbFormsSubtitle =>
+      'Ten short tasks with the most common verbs. New ones every time.';
+
+  @override
+  String get verbFormsPresent => 'Present tense';
+
+  @override
+  String get verbFormsPresentBody => 'Masculine or feminine, one or many.';
+
+  @override
+  String get verbFormsPast => 'Past tense';
+
+  @override
+  String get verbFormsPastBody => 'The end of the word shows who did it.';
+
+  @override
+  String get verbFormsFuture => 'Future tense';
+
+  @override
+  String get verbFormsFutureBody =>
+      'The start of the word shows who will do it, and sometimes the end does too.';
+
+  @override
+  String get verbFormsDoneBody =>
+      'Try another round: the verbs will change, but the pattern stays the same.';
+
+  @override
+  String get verbFormsBack => 'Choose a tense';
+
+  @override
+  String get verbFormsLoadFailure =>
+      'Could not open the tasks. Please try again.';
 }

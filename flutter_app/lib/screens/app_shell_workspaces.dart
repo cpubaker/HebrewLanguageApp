@@ -74,6 +74,7 @@ class AppShellPracticeWorkspace extends StatelessWidget {
     required this.onOpenWritingConstructor,
     required this.onOpenRepetition,
     required this.onOpenSprint,
+    required this.onOpenVerbForms,
     required this.onOpenAiPracticeText,
   });
 
@@ -82,6 +83,7 @@ class AppShellPracticeWorkspace extends StatelessWidget {
   final VoidCallback onOpenWritingConstructor;
   final VoidCallback onOpenRepetition;
   final VoidCallback onOpenSprint;
+  final VoidCallback onOpenVerbForms;
   final VoidCallback onOpenAiPracticeText;
 
   @override
@@ -120,6 +122,13 @@ class AppShellPracticeWorkspace extends StatelessWidget {
           icon: Icons.extension_rounded,
           accent: tokens.guideAccent,
           onTap: onOpenWritingConstructor,
+        ),
+        WorkspaceShortcut(
+          title: localizations.workspaceVerbFormsTitle,
+          subtitle: localizations.workspaceVerbFormsSubtitle,
+          icon: Icons.rule_rounded,
+          accent: tokens.verbAccent,
+          onTap: onOpenVerbForms,
         ),
         WorkspaceShortcut(
           title: localizations.workspaceSprintTitle,

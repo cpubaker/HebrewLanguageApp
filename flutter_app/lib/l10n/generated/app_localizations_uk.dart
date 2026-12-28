@@ -1213,4 +1213,46 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get exerciseBackToLesson => 'До уроку';
+
+  @override
+  String get workspaceVerbFormsTitle => 'Форми дієслів';
+
+  @override
+  String get workspaceVerbFormsSubtitle =>
+      'Виберіть форму, яка підходить до “я”, “ти”, “вона” або “вони”.';
+
+  @override
+  String get verbFormsSubtitle =>
+      'Десять коротких завдань із найчастішими дієсловами. Щоразу нові.';
+
+  @override
+  String get verbFormsPresent => 'Теперішній час';
+
+  @override
+  String get verbFormsPresentBody =>
+      'Чоловіча чи жіноча форма, один чи багато.';
+
+  @override
+  String get verbFormsPast => 'Минулий час';
+
+  @override
+  String get verbFormsPastBody => 'Хто діяв, видно з кінця слова.';
+
+  @override
+  String get verbFormsFuture => 'Майбутній час';
+
+  @override
+  String get verbFormsFutureBody =>
+      'Хто діятиме, видно з початку слова, а інколи ще й з кінця.';
+
+  @override
+  String get verbFormsDoneBody =>
+      'Пройдіть ще раз: дієслова зміняться, а правило те саме.';
+
+  @override
+  String get verbFormsBack => 'До вибору часу';
+
+  @override
+  String get verbFormsLoadFailure =>
+      'Не вдалося відкрити завдання. Спробуйте ще раз.';
 }
