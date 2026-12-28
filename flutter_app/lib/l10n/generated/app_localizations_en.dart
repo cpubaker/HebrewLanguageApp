@@ -1153,4 +1153,61 @@ class AppLocalizationsEn extends AppLocalizations {
   String sprintRecordMatchedBody(Object count) {
     return 'You matched your record: $count correct answers.';
   }
+
+  @override
+  String get exerciseTitle => 'Check yourself';
+
+  @override
+  String get exerciseCardBody =>
+      'A few short tasks on this lesson. You can skip them.';
+
+  @override
+  String get exerciseStart => 'Start';
+
+  @override
+  String get exerciseAgain => 'Try again';
+
+  @override
+  String exerciseBest(int correct, int total) {
+    return 'Best result: $correct of $total';
+  }
+
+  @override
+  String exerciseStep(int current, int total) {
+    return 'Task $current of $total';
+  }
+
+  @override
+  String get exerciseRetryStep => 'Another try at the ones you missed';
+
+  @override
+  String get exerciseShowPronunciation => 'Show pronunciation';
+
+  @override
+  String get exerciseHidePronunciation => 'Hide pronunciation';
+
+  @override
+  String get exerciseBuildHint =>
+      'Tap the words in the right order. One may be extra.';
+
+  @override
+  String get exerciseShowAnswer => 'Show the answer';
+
+  @override
+  String get exerciseDonePerfect => 'All correct on the first try';
+
+  @override
+  String exerciseDoneTitle(int correct, int total) {
+    return 'Correct on the first try: $correct of $total';
+  }
+
+  @override
+  String get exerciseDoneBody =>
+      'If something is still confusing, go back to the lesson and reread that part.';
+
+  @override
+  String get exerciseDoneBadge => 'Tasks done';
+
+  @override
+  String get exerciseBackToLesson => 'Back to the lesson';
 }

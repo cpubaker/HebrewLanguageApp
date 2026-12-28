@@ -6,16 +6,21 @@ import '../l10n/generated/app_localizations.dart';
 import '../models/guide_lesson_status.dart';
 import '../models/learning_bundle.dart';
 import '../models/lesson_document.dart';
+import '../models/lesson_exercise.dart';
 import '../services/guide_detail_links.dart';
 import '../services/lesson_document_loader.dart';
+import '../services/lesson_exercise_loader.dart';
+import '../services/lesson_exercise_results_store.dart';
 import '../services/progress_snapshot.dart';
 import '../theme/app_theme.dart';
+import 'lesson_exercise_screen.dart';
 import 'mixins/lesson_scroll_mixin.dart';
 import 'mixins/lesson_status_handler_mixin.dart';
 import 'widgets/app_section_card.dart';
 import 'widgets/guide/guide_adjacent_lessons_card.dart';
 import 'widgets/guide/guide_detail_header.dart';
 import 'widgets/guide/guide_empty_search_state.dart';
+import 'widgets/guide/guide_exercise_card.dart';
 import 'widgets/guide/guide_lesson_card.dart';
 import 'widgets/guide/guide_outline_card.dart';
 import 'widgets/guide/guide_related_topics_card.dart';
@@ -502,6 +507,9 @@ class GuideDetailScreen extends StatefulWidget {
     required this.documentLoader,
     required this.initialStatus,
     required this.onStatusChanged,
+    this.exerciseLoader = const AssetLessonExerciseLoader(),
+    this.exerciseResultsStore =
+        const SharedPreferencesLessonExerciseResultsStore(),
   });
 
   final LessonEntry lesson;
@@ -514,6 +522,8 @@ class GuideDetailScreen extends StatefulWidget {
   /// previous or next topic keeps the same handler, so the key must come
   /// from the lesson on screen, not from a closure.
   final LessonStatusChangeHandler onStatusChanged;
+  final LessonExerciseLoader exerciseLoader;
+  final LessonExerciseResultsStore exerciseResultsStore;
 
   @override
   State<GuideDetailScreen> createState() => _GuideDetailScreenState();
@@ -526,10 +536,13 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
   late final Future<LessonDocument> _lessonDocumentFuture;
   late final Future<Map<String, String>> _adjacentLessonTitlesFuture;
   late final Future<GuideRelatedTopicsResolution> _relatedTopicsFuture;
+  List<LessonExercise> _exercises = const <LessonExercise>[];
+  LessonExerciseResult? _bestExerciseResult;
 
   @override
   void initState() {
     super.initState();
+    unawaited(_loadExercises());
     _status = widget.initialStatus == GuideLessonStatus.unread
         ? GuideLessonStatus.studying
         : widget.initialStatus;
@@ -562,6 +575,55 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
     }
   }
 
+  Future<void> _loadExercises() async {
+    final exercises = await widget.exerciseLoader.load(widget.lesson.assetPath);
+    if (exercises.isEmpty) {
+      return;
+    }
+
+    final bestResult = await widget.exerciseResultsStore.load(
+      widget.lesson.progressKey,
+    );
+    if (!mounted) {
+      return;
+    }
+
+    setState(() {
+      _exercises = exercises;
+      _bestExerciseResult = bestResult;
+    });
+  }
+
+  Future<void> _saveExerciseResult(LessonExerciseResult result) async {
+    final bestResult = await widget.exerciseResultsStore.saveIfBest(
+      widget.lesson.progressKey,
+      result,
+    );
+    if (mounted) {
+      setState(() {
+        _bestExerciseResult = bestResult;
+      });
+    }
+  }
+
+  Future<void> _openExercises() async {
+    final exit = await Navigator.of(context).push(
+      MaterialPageRoute<LessonExerciseExit>(
+        builder: (_) => LessonExerciseScreen(
+          tasks: _exercises,
+          hasNextLesson: _nextLesson != null,
+          onFinished: _saveExerciseResult,
+        ),
+      ),
+    );
+    final nextLesson = _nextLesson;
+    if (mounted &&
+        exit == LessonExerciseExit.nextLesson &&
+        nextLesson != null) {
+      _openLesson(nextLesson);
+    }
+  }
+
   void _updateStatus(GuideLessonStatus status) {
     if (_status == status) {
       return;
@@ -591,6 +653,8 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
           initialStatus:
               _lessonStatuses[lesson.progressKey] ?? GuideLessonStatus.unread,
           onStatusChanged: widget.onStatusChanged,
+          exerciseLoader: widget.exerciseLoader,
+          exerciseResultsStore: widget.exerciseResultsStore,
         ),
       ),
     );
@@ -671,6 +735,13 @@ class _GuideDetailScreenState extends State<GuideDetailScreen> {
                     body: document.body,
                     accentColor: tokens.guideSecondaryAccent,
                   ),
+                  if (_exercises.isNotEmpty) ...[
+                    const SizedBox(height: 18),
+                    GuideExerciseCard(
+                      bestResult: _bestExerciseResult,
+                      onStart: () => unawaited(_openExercises()),
+                    ),
+                  ],
                   if (_previousLesson != null || _nextLesson != null) ...[
                     const SizedBox(height: 18),
                     FutureBuilder<Map<String, String>>(

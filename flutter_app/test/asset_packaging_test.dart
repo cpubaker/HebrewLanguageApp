@@ -16,6 +16,7 @@ void main() {
       'assets/learning/input/lesson_catalog.json',
       'assets/learning/input/contexts/',
       'assets/learning/input/guide/',
+      'assets/learning/input/exercises/',
       'assets/learning/localized/en/guide/',
       'assets/learning/localized/en/reading/beginner/',
       'assets/learning/localized/en/reading/pre-intermediate/',

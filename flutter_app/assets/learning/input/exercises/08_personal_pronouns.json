@@ -1,0 +1,242 @@
+{
+  "tasks": [
+    {
+      "id": "she",
+      "type": "choose",
+      "prompt": {
+        "uk": "Що означає це слово?",
+        "en": "What does this word mean?"
+      },
+      "phrase": {
+        "text": "הִיא",
+        "say": {
+          "uk": "гі",
+          "en": "hi"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "uk": "вона",
+            "en": "she"
+          },
+          "correct": true
+        },
+        {
+          "label": {
+            "uk": "він",
+            "en": "he"
+          }
+        },
+        {
+          "label": {
+            "uk": "вони",
+            "en": "they"
+          }
+        }
+      ],
+      "result": {
+        "text": "הִיא",
+        "say": {
+          "uk": "гі",
+          "en": "hi"
+        },
+        "meaning": {
+          "uk": "вона",
+          "en": "she"
+        }
+      },
+      "why": {
+        "uk": "הִיא – це “вона”, а “він” – הוּא.",
+        "en": "הִיא means “she,” even though it sounds like English “he.” “He” is הוּא."
+      }
+    },
+    {
+      "id": "you_to_man",
+      "type": "choose",
+      "prompt": {
+        "uk": "Яке слово пропущено?\n“Ти учень” (до чоловіка)",
+        "en": "Which word is missing?\n“You are a student” (to a man)"
+      },
+      "phrase": {
+        "text": "___ תַּלְמִיד",
+        "say": {
+          "uk": "___ тальмíд",
+          "en": "___ talmíd"
+        }
+      },
+      "options": [
+        {
+          "text": "אַתָּה",
+          "say": {
+            "uk": "атá",
+            "en": "atá"
+          },
+          "correct": true
+        },
+        {
+          "text": "אַתְּ",
+          "say": {
+            "uk": "ат",
+            "en": "at"
+          }
+        },
+        {
+          "text": "הוּא",
+          "say": {
+            "uk": "гу",
+            "en": "hu"
+          }
+        }
+      ],
+      "result": {
+        "text": "אַתָּה תַּלְמִיד",
+        "say": {
+          "uk": "атá тальмíд",
+          "en": "atá talmíd"
+        },
+        "meaning": {
+          "uk": "ти учень (до чоловіка)",
+          "en": "you are a student (to a man)"
+        }
+      },
+      "why": {
+        "uk": "До чоловіка кажуть אַתָּה.",
+        "en": "To a man, say אַתָּה."
+      }
+    },
+    {
+      "id": "you_to_group",
+      "type": "choose",
+      "prompt": {
+        "uk": "Як сказати “ви” до Давида і Дани разом?",
+        "en": "How do you say “you” to David and Dana together?"
+      },
+      "options": [
+        {
+          "text": "אַתֶּם",
+          "say": {
+            "uk": "атéм",
+            "en": "atém"
+          },
+          "correct": true
+        },
+        {
+          "text": "הֵם",
+          "say": {
+            "uk": "гем",
+            "en": "hem"
+          }
+        },
+        {
+          "text": "אַתָּה",
+          "say": {
+            "uk": "атá",
+            "en": "atá"
+          }
+        }
+      ],
+      "result": {
+        "text": "אַתֶּם",
+        "say": {
+          "uk": "атéм",
+          "en": "atém"
+        },
+        "meaning": {
+          "uk": "ви (до чоловіків або змішаної групи)",
+          "en": "you (to men or a mixed group)"
+        }
+      },
+      "why": {
+        "uk": "Для змішаної групи беруть чоловічу форму: אַתֶּם.",
+        "en": "For a mixed group, use the masculine form: אַתֶּם."
+      }
+    },
+    {
+      "id": "she_is_teacher",
+      "type": "build",
+      "prompt": {
+        "uk": "Як сказати “вона вчителька”?",
+        "en": "How do you say “she is a teacher”?"
+      },
+      "tiles": [
+        {
+          "text": "הִיא",
+          "say": {
+            "uk": "гі",
+            "en": "hi"
+          }
+        },
+        {
+          "text": "מוֹרָה",
+          "say": {
+            "uk": "морá",
+            "en": "morá"
+          }
+        },
+        {
+          "text": "מוֹרֶה",
+          "say": {
+            "uk": "морé",
+            "en": "moré"
+          }
+        }
+      ],
+      "result": {
+        "text": "הִיא מוֹרָה",
+        "say": {
+          "uk": "гі морá",
+          "en": "hi morá"
+        },
+        "meaning": {
+          "uk": "вона вчителька",
+          "en": "she is a teacher"
+        }
+      },
+      "why": {
+        "uk": "Між “вона” і “вчителька” нічого не додають. Про жінку кажуть מוֹרָה.",
+        "en": "Nothing goes between “she” and “a teacher.” For a woman, say מוֹרָה."
+      }
+    },
+    {
+      "id": "you_to_woman",
+      "type": "choose",
+      "prompt": {
+        "uk": "Як сказати жінці “ти учениця”?",
+        "en": "How do you tell a woman “you are a student”?"
+      },
+      "options": [
+        {
+          "text": "אַתְּ תַּלְמִידָה",
+          "say": {
+            "uk": "ат тальмідá",
+            "en": "at talmidá"
+          },
+          "correct": true
+        },
+        {
+          "text": "אַתָּה תַּלְמִידָה",
+          "say": {
+            "uk": "атá тальмідá",
+            "en": "atá talmidá"
+          }
+        }
+      ],
+      "result": {
+        "text": "אַתְּ תַּלְמִידָה",
+        "say": {
+          "uk": "ат тальмідá",
+          "en": "at talmidá"
+        },
+        "meaning": {
+          "uk": "ти учениця (до жінки)",
+          "en": "you are a student (to a woman)"
+        }
+      },
+      "why": {
+        "uk": "Українське “ти” однакове для всіх, а в івриті до жінки кажуть אַתְּ.",
+        "en": "English “you” is the same for everyone, but in Hebrew a woman is אַתְּ."
+      }
+    }
+  ]
+}

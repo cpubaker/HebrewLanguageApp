@@ -66,6 +66,9 @@ then open only the files needed for the task.
 - Repetition queue: `flutter_app/lib/screens/repetition_screen.dart`.
 - Sprint practice: `flutter_app/lib/screens/sprint_screen.dart`.
 - Guide lessons: `flutter_app/lib/screens/guide_screen.dart`.
+- Exercises after a guide lesson:
+  `flutter_app/lib/screens/lesson_exercise_screen.dart`; tasks and their rules
+  live in `flutter_app/assets/learning/input/exercises/`.
 - Reading lessons: `flutter_app/lib/screens/reading_screen.dart`.
 - Verb lessons: `flutter_app/lib/screens/verbs_screen.dart`.
 - AI practice text UI: `flutter_app/lib/screens/ai_practice_text_screen.dart`.
