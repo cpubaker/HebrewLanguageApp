@@ -2176,6 +2176,78 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'До уроку'**
   String get exerciseBackToLesson;
+
+  /// No description provided for @workspaceVerbFormsTitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Форми дієслів'**
+  String get workspaceVerbFormsTitle;
+
+  /// No description provided for @workspaceVerbFormsSubtitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Виберіть форму, яка підходить до “я”, “ти”, “вона” або “вони”.'**
+  String get workspaceVerbFormsSubtitle;
+
+  /// No description provided for @verbFormsSubtitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Десять коротких завдань із найчастішими дієсловами. Щоразу нові.'**
+  String get verbFormsSubtitle;
+
+  /// No description provided for @verbFormsPresent.
+  ///
+  /// In uk, this message translates to:
+  /// **'Теперішній час'**
+  String get verbFormsPresent;
+
+  /// No description provided for @verbFormsPresentBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Чоловіча чи жіноча форма, один чи багато.'**
+  String get verbFormsPresentBody;
+
+  /// No description provided for @verbFormsPast.
+  ///
+  /// In uk, this message translates to:
+  /// **'Минулий час'**
+  String get verbFormsPast;
+
+  /// No description provided for @verbFormsPastBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Хто діяв, видно з кінця слова.'**
+  String get verbFormsPastBody;
+
+  /// No description provided for @verbFormsFuture.
+  ///
+  /// In uk, this message translates to:
+  /// **'Майбутній час'**
+  String get verbFormsFuture;
+
+  /// No description provided for @verbFormsFutureBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Хто діятиме, видно з початку слова, а інколи ще й з кінця.'**
+  String get verbFormsFutureBody;
+
+  /// No description provided for @verbFormsDoneBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пройдіть ще раз: дієслова зміняться, а правило те саме.'**
+  String get verbFormsDoneBody;
+
+  /// No description provided for @verbFormsBack.
+  ///
+  /// In uk, this message translates to:
+  /// **'До вибору часу'**
+  String get verbFormsBack;
+
+  /// No description provided for @verbFormsLoadFailure.
+  ///
+  /// In uk, this message translates to:
+  /// **'Не вдалося відкрити завдання. Спробуйте ще раз.'**
+  String get verbFormsLoadFailure;
 }
 
 class _AppLocalizationsDelegate

@@ -39,6 +39,7 @@ import 'ai_practice_text_screen.dart';
 import 'reading_screen.dart';
 import 'repetition_screen.dart';
 import 'sprint_screen.dart';
+import 'verb_forms_screen.dart';
 import 'verbs_screen.dart';
 import 'words_screen.dart';
 import 'writing_screen.dart';
@@ -578,6 +579,19 @@ class _AppShellScreenState extends State<AppShellScreen> {
     );
   }
 
+  void _openVerbForms() {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => _FullscreenModuleScreen(
+          child: VerbFormsScreen(
+            lessons: _bundle?.verbLessons ?? const <LessonEntry>[],
+            documentLoader: widget.documentLoader,
+          ),
+        ),
+      ),
+    );
+  }
+
   void _openAiPracticeText() {
     final decision = widget.featureAccessService.accessFor(
       AppFeature.aiPracticeTexts,
@@ -973,6 +987,7 @@ class _AppShellScreenState extends State<AppShellScreen> {
                                 ),
                             onOpenRepetition: _openRepetition,
                             onOpenSprint: _openSprint,
+                            onOpenVerbForms: _openVerbForms,
                             onOpenAiPracticeText: _openAiPracticeText,
                           ),
                           AppShellProfileWorkspace(

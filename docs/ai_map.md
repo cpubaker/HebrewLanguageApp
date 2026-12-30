@@ -69,6 +69,11 @@ then open only the files needed for the task.
 - Exercises after a guide lesson:
   `flutter_app/lib/screens/lesson_exercise_screen.dart`; tasks and their rules
   live in `flutter_app/assets/learning/input/exercises/`.
+- Verb form practice: `flutter_app/lib/screens/verb_forms_screen.dart`. Tasks
+  are made from the verb lessons by
+  `flutter_app/lib/services/verb_form_exercises.dart` and
+  `flutter_app/lib/services/verb_forms.dart`, then shown on the lesson exercise
+  screen.
 - Reading lessons: `flutter_app/lib/screens/reading_screen.dart`.
 - Verb lessons: `flutter_app/lib/screens/verbs_screen.dart`.
 - AI practice text UI: `flutter_app/lib/screens/ai_practice_text_screen.dart`.

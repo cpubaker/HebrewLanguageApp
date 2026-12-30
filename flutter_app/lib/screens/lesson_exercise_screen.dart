@@ -22,12 +22,24 @@ class LessonExerciseScreen extends StatefulWidget {
     required this.onFinished,
     this.hasNextLesson = false,
     this.random,
+    this.title,
+    this.doneBody,
+    this.backLabel,
+    this.tasksForRestart,
   });
 
   final List<LessonExercise> tasks;
   final FutureOr<void> Function(LessonExerciseResult result) onFinished;
   final bool hasNextLesson;
   final Random? random;
+
+  /// Texts for exercises that do not belong to a guide lesson.
+  final String? title;
+  final String? doneBody;
+  final String? backLabel;
+
+  /// Makes new tasks for another round. Without it the same ones repeat.
+  final List<LessonExercise> Function()? tasksForRestart;
 
   @override
   State<LessonExerciseScreen> createState() => _LessonExerciseScreenState();
@@ -51,7 +63,7 @@ class _LessonExerciseScreenState extends State<LessonExerciseScreen> {
   @override
   void initState() {
     super.initState();
-    _startSession();
+    _startSession(widget.tasks);
   }
 
   @override
@@ -60,8 +72,8 @@ class _LessonExerciseScreenState extends State<LessonExerciseScreen> {
     super.dispose();
   }
 
-  void _startSession() {
-    _session = LessonExerciseSession(widget.tasks);
+  void _startSession(List<LessonExercise> tasks) {
+    _session = LessonExerciseSession(tasks);
     _prepareTask();
   }
 
@@ -158,7 +170,7 @@ class _LessonExerciseScreenState extends State<LessonExerciseScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(localizations.exerciseTitle),
+        title: Text(widget.title ?? localizations.exerciseTitle),
         actions: [
           if (!_session.isFinished)
             IconButton(
@@ -197,7 +209,9 @@ class _LessonExerciseScreenState extends State<LessonExerciseScreen> {
           title: isPerfect
               ? localizations.exerciseDonePerfect
               : localizations.exerciseDoneTitle(correct, total),
-          body: isPerfect ? null : localizations.exerciseDoneBody,
+          body: isPerfect
+              ? null
+              : widget.doneBody ?? localizations.exerciseDoneBody,
           stats: const <PracticeCompletionStat>[],
           primaryAction: widget.hasNextLesson
               ? PracticeCompletionAction(
@@ -208,7 +222,7 @@ class _LessonExerciseScreenState extends State<LessonExerciseScreen> {
                   },
                 )
               : PracticeCompletionAction(
-                  label: localizations.exerciseBackToLesson,
+                  label: widget.backLabel ?? localizations.exerciseBackToLesson,
                   icon: Icons.menu_book_rounded,
                   onPressed: () => Navigator.of(context).pop(),
                 ),
@@ -216,7 +230,9 @@ class _LessonExerciseScreenState extends State<LessonExerciseScreen> {
             label: localizations.exerciseAgain,
             icon: Icons.replay_rounded,
             style: PracticeCompletionActionStyle.outlined,
-            onPressed: () => setState(_startSession),
+            onPressed: () => setState(() {
+              _startSession(widget.tasksForRestart?.call() ?? _session.tasks);
+            }),
           ),
         ),
       ],
