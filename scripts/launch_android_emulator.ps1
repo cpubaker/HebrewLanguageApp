@@ -10,11 +10,14 @@ param(
 $ErrorActionPreference = "Stop"
 
 function Get-EmulatorExecutable {
+    # Join-Path fails on null, so skip SDK variables that are not set.
     $candidates = @(
-        (Join-Path $env:LOCALAPPDATA "Android\Sdk\emulator\emulator.exe"),
-        (Join-Path $env:ANDROID_SDK_ROOT "emulator\emulator.exe"),
-        (Join-Path $env:ANDROID_HOME "emulator\emulator.exe")
-    ) | Where-Object { $_ -and (Test-Path $_) }
+        "$env:LOCALAPPDATA\Android\Sdk",
+        $env:ANDROID_SDK_ROOT,
+        $env:ANDROID_HOME
+    ) | Where-Object { $_ } |
+        ForEach-Object { Join-Path $_ "emulator\emulator.exe" } |
+        Where-Object { Test-Path $_ }
 
     $emulatorExe = $candidates | Select-Object -First 1
     if (-not $emulatorExe) {
