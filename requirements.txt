@@ -5,7 +5,7 @@
 openai==3.76.1
 
 # tools/audio_review/analyze.py
-numpy==2.5.5
+numpy==2.6.0
 
 # Local document drafts
 python-docx==1.2.0
